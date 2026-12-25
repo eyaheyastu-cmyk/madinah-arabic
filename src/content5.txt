@@ -1,0 +1,602 @@
+# 1|لَمْ يَحْضُرْ هَارُونُ|হারুন আসেনি: বাক্যের কারখানা|Harun did not come: how sentences work|৩–১৪|classroom|v1
+> ক্লাসে একজন নেই। কেন নেই, সেই আলাপেই “করেনি” আর “এখনো করেনি” পাকা হবে। সাথে বাক্যের ভেতরের অংশগুলোর নাম।|Someone is missing from class. Talking about it, you master “did not” and “not yet”, and learn the names of the parts of a sentence.
+V الْجُمْلَةُ الِاسْمِيَّةُ|নাম দিয়ে শুরু বাক্য|nominal sentence||
+V الْجُمْلَةُ الْفِعْلِيَّةُ|ক্রিয়া দিয়ে শুরু বাক্য|verbal sentence||
+V الْمُبْتَدَأُ|যার কথা বলা হচ্ছে (বাক্যের শুরু)|subject of a nominal sentence||
+V الْخَبَرُ|তার সম্পর্কে যা বলা হলো|the news, predicate||
+V الْفَاعِلُ|যে কাজ করে|the doer||
+V الضَّمَّةُ|পেশ|ḍammah (u)||
+V الْفَتْحَةُ|যবর|fatḥah (a)||
+V الْكَسْرَةُ|জের|kasrah (i)||
+V لَيْلًا|রাতের বেলা|by night|star|
+V الْمَدِينَةُ الْمُنَوَّرَةُ|মদিনা শরিফ|Madinah the Radiant|masjid|
+R لَمْ এর পরে ال এলে জের|لَمْ before ال: a helping kasrah
+T لَمْ শেষে সাকিন দেয়। কিন্তু পরের শব্দে ال থাকলে দুই সাকিন মুখোমুখি হয়, তাই পড়ার সুবিধায় জের বসে।
+t لَمْ gives sukūn. If the next word has ال, two sukūns would meet, so a kasrah is added to make it readable.
+B একা‖Alone|ال এর আগে‖Before ال
+B لَمْ أَكْتُ[بْ]|لَمْ أَكْتُ[بِ] الرِّسَالَةَ
+B لَمْ يَفْتَ[حْ]|لَمْ يَفْتَ[حِ] الْبَابَ
+B لَمْ نَشْرَ[بْ]|لَمْ نَشْرَ[بِ] الْقَهْوَةَ
+R এক কথায় উত্তর: لَمَّا|One-word answer: لَمَّا
+T لَمَّا এর পরে ক্রিয়াটা বাদ দেওয়া যায়, অর্থ তবুও পরিষ্কার।
+t After لَمَّا you may drop the verb; the meaning stays clear.
+X أَخَرَجَ الطُّلَّابُ؟ لَمَّا.|ছাত্ররা কি বেরিয়েছে? এখনো না।|Have the students gone out? Not yet.
+B বাক্য‖Sentence|অর্থ‖Meaning
+B لَمْ أَكْتُبْ|আমি লিখিনি‖I did not write
+B لَمْ أَكْتُبْ بَعْدُ|আমি এখনো লিখিনি‖I have not written yet
+B لَمَّا أَكْتُبْ|আমি এখনো লিখিনি‖I have not written yet
+R বাক্যের অংশের নাম|Naming the parts
+B বাক্য‖Sentence|প্রথম অংশ‖First part|দ্বিতীয় অংশ‖Second part
+B السَّيَّارَ[ةُ] جَمِيلَ[ةٌ]|السَّيَّارَةُ = مُبْتَدَأٌ|جَمِيلَةٌ = خَبَرٌ
+B دَخَلَ الْمُدِي[رُ]|دَخَلَ = فِعْلٌ|الْمُدِيرُ = فَاعِلٌ
+N مُبْتَدَأٌ, خَبَرٌ আর فَاعِلٌ, তিনটাতেই পেশ হয়। এই এক কথা মনে রাখলেই অনেক ভুল কমে যাবে।‖مُبْتَدَأٌ, خَبَرٌ and فَاعِلٌ all take ḍammah. This one fact prevents many mistakes.
+D الْمُدَرِّسُ|لَمْ أَرَ هَارُونَ الْيَوْمَ. أَيْنَ هُوَ؟|আজ হারুনকে দেখলাম না। ও কোথায়?|I have not seen Harun today. Where is he?
+D هَاشِمٌ|ذَهَبَ إِلَى الْمَطَارِ لِاسْتِقْبَالِ خَالِهِ.|মামাকে আনতে এয়ারপোর্টে গেছে।|He went to the airport to receive his uncle.
+D الْمُدَرِّسُ|أَرَجَعَ مِنَ الْمَطَارِ؟|এয়ারপোর্ট থেকে ফিরেছে?|Has he come back from the airport?
+D هَاشِمٌ|لَمَّا، يَا أُسْتَاذُ.|এখনো না, স্যার।|Not yet, sir.
+D الْمُدَرِّسُ|وَأَنْتَ يَا عَبَّاسُ، لِمَ لَمْ تَكْتُبِ الْوَاجِبَاتِ؟|আর আব্বাস, তুমি হোমওয়ার্ক লেখোনি কেন?|And you, Abbas, why did you not write the homework?
+D عَبَّاسٌ|كَتَبْتُهَا، لٰكِنَّنِي لَمْ أَفْهَمِ السُّؤَالَ الْأَخِيرَ.|লিখেছি, তবে শেষ প্রশ্নটা বুঝিনি।|I wrote it, but I did not understand the last question.
+D الْمُدَرِّسُ|سَأَشْرَحُهُ لَكَ مَرَّةً أُخْرَى.|তোমাকে আবার বুঝিয়ে দেব।|I will explain it to you once more.
+Q 93:6|الم يجدك يتيما فاوى|0,1|তিনি কি আপনাকে এতিম পাননি, তারপর আশ্রয় দেননি?|Did He not find you an orphan and give shelter?|أَ + لَمْ + يَجِدْ + كَ। প্রশ্নটা আসলে মনে করিয়ে দেওয়া: “অবশ্যই দিয়েছেন”।‖أَ + لَمْ + يَجِدْ + كَ. The question is a reminder: “He surely did.”
+Q 96:14|الم يعلم بان الله يرى|0,1|সে কি জানে না যে আল্লাহ দেখছেন?|Does he not know that Allah sees?|لَمْ এর কারণে يَعْلَمْ এর শেষে সাকিন।‖Because of لَمْ, the verb يَعْلَمْ ends in sukūn.
+Q 62:3|واخرين منهم لما يلحقوا بهم|2,3|আর তাদের অন্যদের জন্যও, যারা এখনো তাদের সাথে যোগ দেয়নি।|And others of them who have not yet joined them.|لَمَّا = এখনো না। يَلْحَقُونَ এর ن পড়ে গেছে।‖لَمَّا = not yet. The ن of يَلْحَقُونَ has dropped.
+Q 38:8|بل لما يذوقوا عذاب|1,2|বরং তারা এখনো আমার শাস্তির স্বাদ পায়নি।|Rather, they have not yet tasted My punishment.|আবার لَمَّا + ن ছাড়া ক্রিয়া।‖Again لَمَّا plus a verb without its ن.
+Q 2:257|الله ولي الذين امنوا|0,1|আল্লাহ ঈমানদারদের অভিভাবক।|Allah is the Protector of those who believe.|নাম দিয়ে শুরু বাক্য: اللَّهُ = مُبْتَدَأٌ, وَلِيُّ = خَبَرٌ। দুটোতেই পেশ।‖A nominal sentence: اللَّهُ is the subject, وَلِيُّ the predicate. Both have ḍammah.
+P لَمْ أَفْهَ... الدَّرْسَ|مْ;مِ;مُ|1|পরে ال আছে, তাই জের।‖ال follows, so kasrah.
+P أَرَجَعَ أَبُوكَ؟ এক কথায় “এখনো না”‖أَرَجَعَ أَبُوكَ؟ “Not yet” in one word|لَمَّا;لَمْ;لَنْ|0|শুধু لَمَّا একা দাঁড়াতে পারে।‖Only لَمَّا can stand alone.
+P ضَحِكَ الْوَلَدُ এ الْوَلَدُ হলো‖In ضَحِكَ الْوَلَدُ the word الْوَلَدُ is|مُبْتَدَأٌ;فَاعِلٌ;خَبَرٌ|1|আগে ক্রিয়া, তাই সে কর্তা (فَاعِلٌ)।‖The verb comes first, so it is the doer (فَاعِلٌ).
+P الْقَهْوَةُ بَارِدَةٌ এ خَبَرٌ কোনটা?‖Which is the خَبَرٌ in الْقَهْوَةُ بَارِدَةٌ?|الْقَهْوَةُ;بَارِدَةٌ;দুটোই‖both|1|কফি সম্পর্কে যা বলা হলো।‖It is what we say about the coffee.
+W ছাত্রীরা লাইব্রেরিতে যায়নি।‖The female students did not go to the library.|الطَّالِبَاتُ لَمْ يَذْهَبْنَ إِلَى الْمَكْتَبَةِ.
+W আমি এখনো কফি খাইনি।‖I have not drunk the coffee yet.|لَمَّا أَشْرَبِ الْقَهْوَةَ.
+
+# 2|يَذْهَبُ، لَنْ يَذْهَبَ، لَمْ يَذْهَبْ|এক ক্রিয়া, তিন চেহারা|One verb, three faces|১৫|friends|v2
+> গতকাল করেনি, আজ করছে, কাল করবে না: এক ক্রিয়া দিয়ে তিন সময়ের কথা বলা এখানে অভ্যাস করবেন।|Did not yesterday, does today, will not tomorrow: practise saying all three with one verb.
+V الْمُضَارِعُ|বর্তমান-ভবিষ্যৎ ক্রিয়া|present tense verb||
+V الْمَاضِي|অতীত ক্রিয়া|past tense verb||
+V الْأَمْرُ|আদেশ|command||
+V السُّكُونُ|সাকিন (থামা)|sukūn (no vowel)||
+V النُّونُ|নুন অক্ষর|the letter nūn||
+V حَذْفٌ|বাদ দেওয়া|dropping, omission||
+V أَفْعَالٌ|ক্রিয়াগুলো|verbs||^فِعْلٌ
+V حَالَةٌ|অবস্থা|state, condition||حَالَاتٌ
+R চিহ্ন দেখে অবস্থা চিনুন|Spot the mood by its sign
+B দল‖Group|পেশের অবস্থা‖Raf‘|যবরের অবস্থা‖Naṣb|সাকিনের অবস্থা‖Jazm
+B يَذْهَبُ|পেশ‖ḍammah|যবর‖fatḥah|সাকিন‖sukūn
+B يَذْهَبُونَ|ن থাকে‖ن stays|ن পড়ে‖ن drops|ن পড়ে‖ن drops
+B يَذْهَبْنَ|বদলায় না‖no change|বদলায় না‖no change|বদলায় না‖no change
+R তিন সময়ের না|Three kinds of “not”
+B কখন‖When|আমি খাই না...‖I do not eat …|গঠন‖Structure
+B গতকাল‖yesterday|لَمْ آكُ[لْ]|لَمْ + সাকিন‖لَمْ + sukūn
+B এখন, সাধারণত‖now, usually|لَا آكُ[لُ]|لَا + পেশ‖لَا + ḍammah
+B আগামীকাল‖tomorrow|لَنْ آكُ[لَ]|لَنْ + যবর‖لَنْ + fatḥah
+X لَا يَكْذِبُ الْمُؤْمِنُ.|মুমিন মিথ্যা বলে না।|A believer does not lie.
+R দুই রকম لَا|Two kinds of لَا
+T لَا تَلْعَبُ মানে “তুমি খেলো না” (খবর)। لَا تَلْعَبْ মানে “খেলো না!” (নিষেধ)। পার্থক্য শুধু শেষ হরকতে।
+t لَا تَلْعَبُ is a statement, “you do not play”. لَا تَلْعَبْ is an order, “do not play!” Only the last vowel differs.
+B আরবি‖Arabic|অর্থ‖Meaning
+B لَا تَشْرَ[بُ] الْقَهْوَةَ|তুমি কফি খাও না‖You do not drink coffee
+B لَا تَشْرَ[بِ] الْقَهْوَةَ|কফি খেয়ো না!‖Do not drink the coffee!
+N দ্বিতীয়টায় আসলে সাকিন। পরে ال আছে বলে পড়ার সময় জের হয়েছে, আগের লেসনের মতো।‖The second one really has sukūn; it is read with kasrah because ال follows, as in the last lesson.
+D الْأُمُّ|أَلَمْ تَأْكُلْ يَا بُنَيَّ؟|বাবা, খাওনি?|Have you not eaten, my son?
+D بِلَالٌ|لَا، لَمْ آكُلْ. أَنَا أَدْرُسُ الْآنَ.|না, খাইনি। এখন পড়ছি।|No, I have not. I am studying now.
+D الْأُمُّ|لَنْ تَفْهَمَ الدَّرْسَ وَأَنْتَ جَوْعَانُ!|খালি পেটে পড়া বুঝবে না!|You will not understand the lesson while hungry!
+D بِلَالٌ|سَآكُلُ بَعْدَ قَلِيلٍ يَا أُمِّي.|একটু পরে খাব, মা।|I will eat in a little while, mother.
+D الْأُمُّ|لَا تَقُلْ: بَعْدَ قَلِيلٍ. تَعَالَ الْآنَ!|“একটু পরে” বলো না। এখনই এসো!|Do not say “in a little while”. Come now!
+Q 2:286|لا يكلف الله نفسا الا وسعها|0,1|আল্লাহ কাউকে তার সাধ্যের বাইরে দায়িত্ব দেন না।|Allah does not burden a soul beyond what it can bear.|সাধারণ “না”: لَا + পেশ (يُكَلِّفُ)।‖The ordinary “not”: لَا + ḍammah (يُكَلِّفُ).
+Q 63:6|لن يغفر الله لهم|0,1|আল্লাহ তাদের কখনো ক্ষমা করবেন না।|Allah will never forgive them.|ভবিষ্যতের “না”: لَنْ + যবর। মুনাফিকদের কথা।‖The future “not”: لَنْ + fatḥah. It speaks of the hypocrites.
+Q 25:2|ولم يتخذ ولدا ولم يكن له شريك|0,1,3,4|তিনি সন্তান গ্রহণ করেননি, আর তাঁর কোনো শরিক নেই।|He has not taken a son, and He has no partner.|অতীতের “না”: لَمْ + সাকিন, দুইবার।‖The past “not”: لَمْ + sukūn, twice.
+Q 22:37|لن ينال الله لحومها ولا دماؤها|0,1|এগুলোর গোশত আর রক্ত আল্লাহর কাছে পৌঁছায় না।|Their meat and blood will never reach Allah.|কোরবানির আয়াত। তাঁর কাছে পৌঁছায় আপনার তাকওয়া।‖About sacrifice: what reaches Him is your piety.
+Q 31:18|ولا تمش في الارض مرحا|0,1|জমিনে দম্ভ করে হেঁটো না।|Do not walk on the earth in pride.|নিষেধের لَا: শেষের ي ও পড়ে গেছে।‖The forbidding لَا: even the final ي has dropped.
+P “সে কাল আসবে না”‖“He will not come tomorrow”|لَمْ يَحْضُرْ غَدًا;لَنْ يَحْضُرَ غَدًا;مَا حَضَرَ غَدًا|1|ভবিষ্যৎ, তাই لَنْ + যবর।‖Future, so لَنْ + fatḥah.
+P “দরজা খুলো না!” একজন ছেলেকে‖“Do not open it!” to a boy|لَا تَفْتَحُهُ;لَا تَفْتَحْهُ;لَنْ تَفْتَحَهُ|1|নিষেধে সাকিন।‖Prohibition takes sukūn.
+P هُنَّ لَمْ ...|يَكْتُبُوا;يَكْتُبْنَ;تَكْتُبْ|1|মেয়েদের نَ কখনো পড়ে না।‖The feminine نَ never drops.
+W তারা যায়নি, আর যাবেও না।‖They did not go, and they will not go.|لَمْ يَذْهَبُوا وَلَنْ يَذْهَبُوا.
+W আমি রাতে কফি খাই না।‖I do not drink coffee at night.|لَا أَشْرَبُ الْقَهْوَةَ لَيْلًا.
+
+# 3|خَمْسُونَ صَفْحَةً|নতুন শিক্ষক আর পঞ্চাশ পৃষ্ঠা|New teachers and fifty pages|১৬–২৪|teacherclass|v3
+> নতুন শিক্ষকদের সাথে পরিচয়, বইয়ের পৃষ্ঠা গোনা, ব্যাগের দাম। ونَ থেকে ينَ আর ২১ থেকে ৯৯ এর সংখ্যা এখানে অভ্যাস হবে।|Meeting new teachers, counting pages, asking prices. Practise ونَ to ينَ and the numbers 21 to 99.
+V مُوَظَّفٌ|চাকরিজীবী, কর্মকর্তা|employee|clerk|مُوَظَّفُونَ
+V فَلَّاحُونَ|কৃষকেরা|farmers||
+V حُقُولٌ|খেতগুলো|fields||^حَقْلٌ
+V مُؤْمِنٌ|মুমিন, বিশ্বাসী|believer||مُؤْمِنُونَ
+V كَافِرٌ|কাফের, অবিশ্বাসী|disbeliever||كَافِرُونَ
+V أَنْبِيَاءُ|নবীরা|prophets||^نَبِيٌّ
+V آيَةٌ|আয়াত, নিদর্শন|verse, sign|openquran|آيَاتٌ
+V رُوبِيَّةٌ|রুপি|rupee|coins|رُوبِيَّاتٌ
+V عُقُودٌ|দশকগুলো (২০, ৩০ ... ৯০)|the tens (20 to 90)||
+V فَضِيلَةُ الشَّيْخِ|সম্মানিত শায়খ (সম্বোধন)|respected Shaykh||
+R ونَ ওয়ালা শব্দ অন্য নামের সাথে জুড়লে|When a ونَ word is joined to a noun
+T “মসজিদের ইমামরা” জাতীয় জোড়ায় প্রথম শব্দের ن পড়ে যায়।
+t In a noun pair, the ن of the first word drops.
+B আলাদা‖Alone|জোড়ায়‖In a pair|অর্থ‖Meaning
+B مُدَرِّسُو[نَ]|مُدَرِّسُو الْمَدْرَسَةِ|স্কুলের শিক্ষকেরা‖the school’s teachers
+B مُهَنْدِسِي[نَ]|مَعَ مُهَنْدِسِي الشَّرِكَةِ|কোম্পানির ইঞ্জিনিয়ারদের সাথে‖with the company’s engineers
+R ২১ থেকে ২৯: পুরুষ ও স্ত্রী|21 to 29, masculine and feminine
+B সংখ্যা‖Number|ছাত্র‖boys|ছাত্রী‖girls
+B ২১‖21|وَاحِ[دٌ] وَعِشْرُونَ طَالِبًا|إِحْدَ[ى] وَعِشْرُونَ طَالِبَةً
+B ২২‖22|اِثْنَا[نِ] وَعِشْرُونَ طَالِبًا|اِثْنَ[تَانِ] وَعِشْرُونَ طَالِبَةً
+B ২৩‖23|ثَلَاثَ[ةٌ] وَعِشْرُونَ طَالِبًا|ثَلَا[ثٌ] وَعِشْرُونَ طَالِبَةً
+B ২৮‖28|ثَمَانِيَ[ةٌ] وَعِشْرُونَ طَالِبًا|ثَمَا[نٍ] وَعِشْرُونَ طَالِبَةً
+T কর্ম বা জের হলে দুই অংশই বদলায়: قَرَأْتُ ثَلَاثًا وَعِشْرِينَ صَفْحَةً।
+t As object or after a preposition both parts change: قَرَأْتُ ثَلَاثًا وَعِشْرِينَ صَفْحَةً.
+R বইটা কার লেখা? لِـ|Whose book? لِـ for the author
+X الْمُوَطَّأُ لِلْإِمَامِ مَالِكٍ.|মুওয়াত্তা, ইমাম মালিকের লেখা।|Al-Muwaṭṭa’, by Imam Malik.
+N বইয়ের নামের পরে لِـ মানে “অমুকের লেখা”। আরবি বইয়ের মলাটে এটা প্রায়ই দেখবেন।‖After a book title, لِـ means “by”. You will see it on many Arabic book covers.
+D الْمُدَرِّسُ|كَمْ طَالِبًا فِي هٰذَا الْفَصْلِ؟|এই ক্লাসে কতজন ছাত্র?|How many students are in this class?
+D عُمَرُ|فِيهِ ثَلَاثُونَ طَالِبًا، يَا فَضِيلَةَ الشَّيْخِ.|ত্রিশ জন, শায়খ।|Thirty students, respected Shaykh.
+D الْمُدَرِّسُ|لٰكِنَّنِي أَرَى عِشْرِينَ فَقَطْ!|কিন্তু আমি তো শুধু বিশ জন দেখছি!|But I see only twenty!
+D عُمَرُ|الْآخَرُونَ غَائِبُونَ الْيَوْمَ.|বাকিরা আজ অনুপস্থিত।|The others are absent today.
+D الْمُدَرِّسُ|كَمْ صَفْحَةً قَرَأْتُمْ فِي هٰذَا الْكِتَابِ؟|এই বইয়ের কত পৃষ্ঠা পড়েছ তোমরা?|How many pages of this book have you read?
+D عُمَرُ|قَرَأْنَا خَمْسًا وَأَرْبَعِينَ صَفْحَةً.|পঁয়তাল্লিশ পৃষ্ঠা পড়েছি।|We have read forty-five pages.
+Q 23:1|قد افلح المؤمنون|2|মুমিনরা সফল হয়ে গেছে।|The believers have succeeded.|কর্তা, তাই الْمُؤْمِنُونَ।‖It is the subject, so الْمُؤْمِنُونَ.
+Q 37:181|وسلام على المرسلين|2|আর রাসূলদের উপর শান্তি।|And peace be upon the messengers.|عَلَى এর পরে জের, তাই الْمُرْسَلِينَ।‖After عَلَى it is genitive, so الْمُرْسَلِينَ.
+Q 7:142|وواعدنا موسى ثلاثين ليلة|2,3|আমি মূসাকে ত্রিশ রাতের ওয়াদা দিয়েছিলাম।|We appointed for Moses thirty nights.|ثَلَاثُونَ এখানে কর্ম, তাই ثَلَاثِينَ। আর لَيْلَةً একবচন।‖ثَلَاثُونَ is an object here, so ثَلَاثِينَ; and لَيْلَةً is singular.
+Q 58:4|فاطعام ستين مسكينا|1,2|তাহলে ষাটজন গরিবকে খাওয়াতে হবে।|Then the feeding of sixty poor people.|سِتُّونَ থেকে سِتِّينَ, গোনার জিনিস একবচন।‖From سِتُّونَ to سِتِّينَ, with a singular counted noun.
+Q 8:65|ان يكن منكم عشرون صابرون|3,4|তোমাদের মধ্যে বিশজন ধৈর্যশীল থাকলে...|If there are twenty among you who are patient…|দুটো শব্দেই ونَ, কারণ দুটোই কর্তার অবস্থায়।‖Both words end in ونَ because both are nominative.
+Q 9:80|ان تستغفر لهم سبعين مرة|3,4|আপনি তাদের জন্য সত্তর বার ক্ষমা চাইলেও...|Even if you ask forgiveness for them seventy times…|مَرَّةٌ = বার। সত্তর বার = سَبْعِينَ مَرَّةً।‖مَرَّةٌ = a time; seventy times = سَبْعِينَ مَرَّةً.
+P قُلْتُ لِلْـ...|مُدَرِّسُونَ;مُدَرِّسِينَ;مُدَرِّسُو|1|لِ এর পরে জের, তাই ينَ।‖لِ makes it genitive, so ينَ.
+P “২৪ ছাত্রী”‖“24 girl students”|أَرْبَعَةٌ وَعِشْرُونَ طَالِبَةً;أَرْبَعٌ وَعِشْرُونَ طَالِبَةً;أَرْبَعٌ وَعِشْرُونَ طَالِبَاتٍ|1|স্ত্রীবাচকে ة ছাড়া, আর গোনার জিনিস একবচন।‖Feminine: no ة, and a singular noun.
+P “স্কুলের শিক্ষকেরা”‖“The teachers of the school”|مُدَرِّسُونَ الْمَدْرَسَةِ;الْمُدَرِّسُونَ الْمَدْرَسَةِ;مُدَرِّسُو الْمَدْرَسَةِ|2|জোড়ায় ن পড়ে যায়।‖The ن drops in a pair.
+W আমি এই ব্যাগটা ষাট রিয়ালে কিনেছি।‖I bought this bag for sixty riyals.|اِشْتَرَيْتُ هٰذِهِ الْحَقِيبَةَ بِسِتِّينَ رِيَالًا.
+W নিশ্চয়ই আল্লাহ মুমিনদের ভালোবাসেন।‖Surely Allah loves the believers.|إِنَّ اللَّهَ يُحِبُّ الْمُؤْمِنِينَ.
+
+# 4|مِائَةُ أَلْفٍ|বড় সংখ্যা: শত, হাজার, লাখ|Big numbers: hundreds, thousands, a hundred thousand|২৫–৩২|pupils|v4
+> বেতন, দাম, বছর: বাস্তবে বড় সংখ্যাই বেশি লাগে। এখানে সেগুলো বলা আর জোড়া দেওয়া শিখবেন।|Salaries, prices, years: real life needs big numbers. Learn to say them and join them.
+V أَرْبَعُمِائَةٍ|চারশ|four hundred||
+V خَمْسُمِائَةٍ|পাঁচশ|five hundred||
+V ثَمَانِمِائَةٍ|আটশ|eight hundred||
+V مِائَةُ أَلْفٍ|এক লাখ|a hundred thousand||
+V مِلْيُونٌ|দশ লাখ, মিলিয়ন|million||مَلَايِينُ
+V مُرَتَّبٌ|বেতন|salary|coins|مُرَتَّبَاتٌ
+V أُجْرَةٌ|মজুরি, ভাড়া|wage, fare||
+V مُفْرَدٌ|একবচন|singular||
+V جَمْعٌ|বহুবচন|plural||
+V مُذَكَّرٌ|পুরুষবাচক|masculine|boy|
+V مُؤَنَّثٌ|স্ত্রীবাচক|feminine|girlbook|
+R শতকের ঘর: ৩০০ থেকে ৯০০|The hundreds, 300 to 900
+B সংখ্যা‖Number|আরবি‖Arabic
+B ৩০০‖300|ثَلَاثُمِائَةٍ
+B ৪০০‖400|أَرْبَعُمِائَةٍ
+B ৫০০‖500|خَمْسُمِائَةٍ
+B ৬০০‖600|سِتُّمِائَةٍ
+B ৭০০‖700|سَبْعُمِائَةٍ
+B ৮০০‖800|ثَمَانِمِائَةٍ
+B ৯০০‖900|تِسْعُمِائَةٍ
+T প্রথম অংশ বাক্য অনুযায়ী বদলায়: عِنْدِي ثَلَاثُمِائَةِ رِيَالٍ, কিন্তু أُرِيدُ ثَلَاثَمِائَةِ رِيَالٍ।
+t The first part changes with the sentence: عِنْدِي ثَلَاثُمِائَةِ رِيَالٍ, but أُرِيدُ ثَلَاثَمِائَةِ رِيَالٍ.
+R হাজারের ঘর|The thousands
+T أَلْف নিজেও একটা গোনার জিনিস! তাই ৩ থেকে ১০ এর পরে বহুবচন آلَافٍ, ১১ থেকে ৯৯ এর পরে أَلْفَ।
+t أَلْف is itself a counted noun! So after 3 to 10 it is plural آلَافٍ, after 11 to 99 it is أَلْفَ.
+B সংখ্যা‖Number|আরবি‖Arabic
+B ২,০০০‖2,000|أَلْ[فَا] رِيَالٍ
+B ৫,০০০‖5,000|خَمْسَةُ [آلَافِ] رِيَالٍ
+B ১৫,০০০‖15,000|خَمْسَةَ عَشَرَ [أَلْفَ] رِيَالٍ
+B ৫০,০০০‖50,000|خَمْسُونَ [أَلْفَ] رِيَالٍ
+B ১০০,০০০‖100,000|مِائَةُ [أَلْفِ] رِيَالٍ
+N مِائَتَانِ আর أَلْفَانِ এর পরে জিনিসের নাম এলে ن পড়ে যায়: مِائَتَا رِيَالٍ, أَلْفَا رِيَالٍ।‖When a noun follows مِائَتَانِ or أَلْفَانِ the ن drops: مِائَتَا رِيَالٍ, أَلْفَا رِيَالٍ.
+R বড় সংখ্যা পড়া: ছোট থেকে বড়|Reading a big number: small to large
+T একক, তারপর দশক, তারপর শতক। মাঝে শুধু وَ।
+t Units, then tens, then hundreds, with وَ between.
+X فِي السَّنَةِ خَمْسَةٌ وَسِتُّونَ وَثَلَاثُمِائَةِ يَوْمٍ.|বছরে তিনশ পঁয়ষট্টি দিন।|There are 365 days in a year.
+R জিনিসের নাম না বললে তানউইন|Tanwīn when the noun is left out
+B প্রশ্ন‖Question|উত্তর‖Answer
+B كَمْ رِيَالًا عِنْدَكَ؟|عَشَرَ[ةُ] رِيَالَاتٍ
+B كَمْ رِيَالًا عِنْدَكَ؟|عَشَرَ[ةٌ]
+D فَيْصَلٌ|بِكَمِ اشْتَرَيْتَ هٰذِهِ السَّيَّارَةَ يَا أَخِي؟|ভাই, এই গাড়িটা কত দিয়ে কিনলেন?|How much did you buy this car for, brother?
+D يَاسِرٌ|بِثَلَاثِينَ أَلْفَ رِيَالٍ.|ত্রিশ হাজার রিয়ালে।|For thirty thousand riyals.
+D فَيْصَلٌ|هِيَ غَالِيَةٌ! مُرَتَّبِي ثَلَاثَةُ آلَافِ رِيَالٍ.|দাম তো অনেক! আমার বেতন তিন হাজার রিয়াল।|That is expensive! My salary is three thousand riyals.
+D يَاسِرٌ|عِنْدِي دَرَّاجَةٌ بِأَرْبَعِمِائَةِ رِيَالٍ. أَتُرِيدُهَا؟|আমার একটা সাইকেল আছে, চারশ রিয়াল। নেবেন?|I have a bicycle for four hundred riyals. Do you want it?
+D فَيْصَلٌ|نَعَمْ، هٰذَا أَحْسَنُ. خُذْ، هٰذِهِ أَرْبَعُمِائَةٍ.|হ্যাঁ, এটাই ভালো। নিন, এই চারশ।|Yes, that is better. Here, take these four hundred.
+Q 37:147|وارسلناه الى مائة الف او يزيدون|2,3|আমি তাকে এক লাখ বা তার বেশি মানুষের কাছে পাঠিয়েছিলাম।|We sent him to a hundred thousand people or more.|مِائَةِ أَلْفٍ = এক লাখ। ইউনুস (আ.) এর কথা।‖مِائَةِ أَلْفٍ = a hundred thousand. About Jonah.
+Q 29:14|فلبث فيهم الف سنة الا خمسين عاما|2,3,5,6|তিনি তাদের মাঝে পঞ্চাশ কম এক হাজার বছর ছিলেন।|He stayed among them a thousand years less fifty.|أَلْفَ سَنَةٍ (জের) আর خَمْسِينَ عَامًا (দুই যবর): দুই নিয়ম এক আয়াতে।‖أَلْفَ سَنَةٍ (genitive) and خَمْسِينَ عَامًا (accusative): two rules in one verse.
+Q 3:124|ان يمدكم ربكم بثلاثة الاف من الملائكة|3,4|তোমাদের রব তোমাদের তিন হাজার ফেরেশতা দিয়ে সাহায্য করবেন।|That your Lord will aid you with three thousand angels.|৩ এর পরে বহুবচন: آلَافٍ।‖After 3 comes the plural آلَافٍ.
+Q 74:30|عليها تسعة عشر|1,2|তার উপর আছে উনিশজন।|Over it are nineteen.|১৩ থেকে ১৯ এর দুই অংশেই সবসময় যবর।‖Both parts of 13 to 19 always have fatḥah.
+Q 15:44|لها سبعة ابواب|1,2|তার সাতটা দরজা আছে।|It has seven gates.|بَابٌ পুরুষবাচক, তাই سَبْعَةُ তে ة।‖بَابٌ is masculine, so سَبْعَةُ has ة.
+Q 8:66|وان يكن منكم الف يغلبوا الفين|3,5|তোমাদের এক হাজার থাকলে তারা দুই হাজারকে হারাবে।|If there are a thousand of you, they will overcome two thousand.|أَلْفٌ কর্তা, أَلْفَيْنِ কর্ম।‖أَلْفٌ is subject, أَلْفَيْنِ is object.
+P “চার হাজার রিয়াল”‖“Four thousand riyals”|أَرْبَعَةُ أَلْفِ رِيَالٍ;أَرْبَعَةُ آلَافِ رِيَالٍ;أَرْبَعُ آلَافِ رِيَالًا|1|৩ থেকে ১০ এর পরে বহুবচন آلَافِ।‖After 3 to 10 use the plural آلَافِ.
+P “দুইশ ডলার”‖“Two hundred dollars”|مِائَتَا دُولَارٍ;مِائَتَانِ دُولَارٍ;مِائَتَا دُولَارًا|0|ن পড়ে যায়, আর জের হয়।‖The ن drops and the noun is genitive.
+P “বিশ হাজার”‖“Twenty thousand”|عِشْرُونَ آلَافٍ;عِشْرُونَ أَلْفًا;عِشْرُونَ أَلْفٍ|1|১১ থেকে ৯৯ এর পরে একবচন, দুই যবর।‖After 11 to 99: singular with -an.
+W তার বেতন পাঁচ হাজার রিয়াল।‖His salary is five thousand riyals.|مُرَتَّبُهُ خَمْسَةُ آلَافِ رِيَالٍ.
+W আমি দুইশ পৃষ্ঠা পড়েছি।‖I read two hundred pages.|قَرَأْتُ مِائَتَيْ صَفْحَةٍ.
+
+# 5|كَانَ أَبِي مُدَرِّسًا|আগে কী ছিলেন, এখন কী|What he was, what he is now|৩৩–৪০|man|v5
+> কার বাবা আগে কী করতেন, এখন কী করেন? এই গল্পে كَانَ, لَا يَزَالُ আর أَبُو, أَبَا, أَبِي সব একসাথে চলে আসে।|What did your father do, and what does he do now? This talk brings كَانَ, لَا يَزَالُ and the three shapes of أَب together.
+V مُفَتِّشٌ|পরিদর্শক|inspector||مُفَتِّشُونَ
+V مَرْضَى|রোগীরা|sick people|poorly|^مَرِيضٌ
+V جَرِيحٌ|আহত|wounded|brokenleg|جَرْحَى
+V أَسِيرٌ|বন্দি|prisoner||أَسْرَى
+V قَتِيلٌ|নিহত|killed person||قَتْلَى
+V أَحْمَقُ|বোকা|foolish||حَمْقَى
+V مِنْ قَبْلُ|এর আগে|before that||
+V مِنْ بَعْدُ|এর পরে|after that||
+V جَمِيعُ أَنْحَاءِ الْعَالَمِ|সারা দুনিয়া|all parts of the world||
+V نَصْرَانِيٌّ|খ্রিস্টান|Christian||نَصَارَى
+R কে ছিল? كَانَ এর রূপ|Who was? The forms of كَانَ
+B কে‖Who|ছিল‖was|উদাহরণ‖Example
+B هُوَ|كَانَ|كَانَ مَرِيضًا
+B هِيَ|كَانَ[تْ]|كَانَتْ مَرِيضَةً
+B هُمْ|كَانُ[وا]|كَانُوا مُدَرِّسِينَ
+B أَنْتَ|كُ[نْتَ]|كُنْتَ غَائِبًا
+B أَنَا|كُ[نْتُ]|كُنْتُ طَالِبًا
+B نَحْنُ|كُ[نَّا]|كُنَّا طُلَّابًا
+R খবরটা যদি জায়গা হয়|If the news is a place
+T খবরে কোনো অব্যয় থাকলে (فِي, عِنْدَ, مَعَ) كَانَ সেখানে কিছুই বদলায় না।
+t If the news is a phrase with فِي, عِنْدَ or مَعَ, كَانَ changes nothing in it.
+B এখন‖Now|আগে‖Before
+B الْمُدَرِّسُ فِي الْفَصْلِ|كَانَ الْمُدَرِّسُ فِي الْفَصْلِ
+B الْجَوُّ جَمِي[لٌ]|كَانَ الْجَوُّ جَمِي[لًا]
+R مِنْ قَبْلُ আর مِنْ بَعْدُ|“Before that” and “after that”
+T قَبْلَ আর بَعْدَ এর পরে কিছু বলতে হয়। না বললে দুটোর শেষে পেশ বসে যায়, আর বদলায় না।
+t قَبْلَ and بَعْدَ need something after them. If you leave it out, both take a fixed ḍammah.
+X أَبِي الْآنَ مُدِيرٌ، وَكَانَ مِنْ قَبْلُ مُدَرِّسًا.|আব্বু এখন প্রধান, এর আগে শিক্ষক ছিলেন।|My father is now a headmaster; before that he was a teacher.
+R فَعْلَى ছাঁচের বহুবচন|Plurals on the pattern فَعْلَى
+B একজন‖One|অনেক‖Many
+B مَرِيضٌ|مَرْضَ[ى]
+B جَرِيحٌ|جَرْحَ[ى]
+B أَسِيرٌ|أَسْرَ[ى]
+N কষ্ট বা বিপদে পড়া মানুষের বহুবচন প্রায়ই এই ছাঁচে হয়। এতে তানউইন বসে না।‖People in pain or trouble often take this plural. It never has tanwīn.
+D الشَّيْخُ|مَاذَا يَعْمَلُ أَبُوكَ يَا إِبْرَاهِيمُ؟|ইবরাহীম, তোমার বাবা কী করেন?|What does your father do, Ibrahim?
+D إِبْرَاهِيمُ|هُوَ الْآنَ سَفِيرٌ، وَكَانَ مِنْ قَبْلُ وَزِيرًا.|এখন রাষ্ট্রদূত, এর আগে মন্ত্রী ছিলেন।|He is now an ambassador, and before that he was a minister.
+D الشَّيْخُ|وَأَنْتَ يَا بَكْرُ، أَلَا يَزَالُ أَخُوكَ طَبِيبًا فِي الْقَرْيَةِ؟|আর বকর, তোমার ভাই কি এখনো গ্রামেই ডাক্তার?|And you, Bakr, is your brother still a doctor in the village?
+D بَكْرٌ|نَعَمْ، وَيَأْتِيهِ الْمَرْضَى كُلَّ يَوْمٍ.|জি, আর প্রতিদিন রোগীরা উনার কাছে আসে।|Yes, and patients come to him every day.
+D الشَّيْخُ|قُلْ لِأَخِيكَ: أُرِيدُ أَنْ أَزُورَهُ.|ভাইকে বোলো, আমি উনাকে দেখতে যেতে চাই।|Tell your brother I would like to visit him.
+D بَكْرٌ|سَأَقُولُ لَهُ إِنْ شَاءَ اللَّهُ.|বলব, ইনশাআল্লাহ।|I will tell him, God willing.
+Q 33:40|ما كان محمد ابا احد من رجالكم|1,2,3|মুহাম্মদ তোমাদের কোনো পুরুষের বাবা নন।|Muhammad is not the father of any of your men.|كَانَ এর নামে পেশ (مُحَمَّدٌ), খবরে যবর (أَبَا)।‖The noun of كَانَ has ḍammah (مُحَمَّدٌ), its news fatḥah (أَبَا).
+Q 12:8|ليوسف واخوه احب الى ابينا منا|1,4|ইউসুফ আর তার ভাই আমাদের বাবার কাছে আমাদের চেয়ে বেশি প্রিয়।|Joseph and his brother are dearer to our father than we are.|أَخُو (পেশের অবস্থা) আর أَبِي (জেরের অবস্থা) একসাথে।‖أَخُو (nominative) and أَبِي (genitive) together.
+Q 12:69|اوى اليه اخاه|2|তিনি নিজের ভাইকে কাছে টেনে নিলেন।|He took his brother to himself.|কর্ম, তাই أَخَا।‖Object, so أَخَا.
+Q 12:81|ارجعوا الى ابيكم|2|তোমরা তোমাদের বাবার কাছে ফিরে যাও।|Return to your father.|إِلَى এর পরে أَبِي।‖After إِلَى it is أَبِي.
+Q 19:28|ما كان ابوك امرا سوء|1,2|তোমার বাবা খারাপ মানুষ ছিলেন না।|Your father was not an evil man.|كَانَ এর নাম, তাই أَبُو।‖It is the noun of كَانَ, so أَبُو.
+Q 21:15|فما زالت تلك دعواهم|0,1|এটাই তাদের আর্তনাদ হয়ে রইল।|That cry of theirs did not cease.|مَا زَالَ = থামেনি, চলতেই থাকল। স্ত্রীবাচকে زَالَتْ।‖مَا زَالَ = did not stop, still. Feminine: زَالَتْ.
+P كَانَتِ الْمَكْتَبَةُ ...|مُغْلَقَةٌ;مُغْلَقَةً;مُغْلَقًا|1|খবরে যবর, আর লাইব্রেরি স্ত্রীবাচক।‖The news takes -an, and library is feminine.
+P كَانَ الْمُدَرِّسُ فِي ...|الْفَصْلُ;الْفَصْلَ;الْفَصْلِ|2|জায়গার কথায় كَانَ কিছু বদলায় না, فِي এর জেরই থাকে।‖كَانَ changes nothing in a place phrase; فِي still gives -i.
+P هٰذِهِ السَّيَّارَةُ لِـ...كَ|أَبُو;أَبَا;أَبِي|2|لِ এর পরে أَبِي।‖After لِ use أَبِي.
+P مَرِيضٌ এর বহুবচন?‖The plural of مَرِيضٌ?|مَرِيضُونَ;مَرْضَى;أَمْرَاضٌ|1|فَعْلَى ছাঁচ।‖The pattern فَعْلَى.
+W আমার ভাই এখনো ছাত্র।‖My brother is still a student.|لَا يَزَالُ أَخِي طَالِبًا.
+W আমরা গতকাল অনুপস্থিত ছিলাম।‖We were absent yesterday.|كُنَّا غَائِبِينَ أَمْسِ.
+
+# 6|هَا هِيَ ذِي!|মানিব্যাগ হারানো: “এই তো!”|The lost wallet: “Here it is!”|৪১–৫০|wallet|v6
+> মানিব্যাগ হারিয়ে খুঁজে পাওয়ার গল্প। و দিয়ে শুরু ক্রিয়া, “করতেই হবে”, আর “এই তো!” বলা শিখবেন।|A wallet is lost and found. Practise verbs that begin with و, saying “must”, and calling out “Here it is!”
+V وَعَدَ|সে ওয়াদা করল|he promised||~يَعِدُ
+V وَلَجَ|সে ঢুকল|he entered|door|~يَلِجُ
+V بَلِعَ|সে গিলল|he swallowed||~يَبْلَعُ
+V عَرَجَ|সে উপরে উঠল|he ascended||~يَعْرُجُ
+V قُرْصٌ|ট্যাবলেট|tablet, pill|medicine|أَقْرَاصٌ
+V كِيلُوغِرَامٌ|কিলোগ্রাম|kilogram||
+V إِيَابٌ|ফেরা|return||
+V بِانْتِظَامٍ|নিয়মিত|regularly||
+V بِسُرْعَةٍ|তাড়াতাড়ি|quickly|walker|
+V شَدِيدٌ|তীব্র, কঠিন|severe, intense||شِدَادٌ
+V حَبِيبٌ|প্রিয়|dear, beloved||أَحِبَّاءُ
+V صُحُفٌ|খবরের কাগজগুলো|newspapers||^صَحِيفَةٌ
+R “এই তো!” বলা|Saying “Here it is!”
+T কিছু খুঁজতে খুঁজতে হঠাৎ পেলে আরবরা এভাবে বলে। هٰذَا শব্দটা ভেঙে মাঝখানে هُوَ বা هِيَ ঢুকে গেছে।
+t This is what you say when you suddenly find what you were looking for. هٰذَا is split and هُوَ or هِيَ goes in the middle.
+B কে, কী‖Who, what|আরবি‖Arabic|অর্থ‖Meaning
+B কলম (পু)‖pen (m.)|هَا [هُوَ] ذَا|এই তো!‖Here it is!
+B ঘড়ি (স্ত্রী)‖watch (f.)|هَا [هِيَ] ذِي|এই তো!‖Here it is!
+B আমি‖I|هَ[أَنَ]ذَا|এই যে আমি!‖Here I am!
+R করতে হবে, করা যাবে না, না করলেও চলে|Must, must not, need not
+B আরবি‖Arabic|অর্থ‖Meaning
+B يَجِبُ عَلَيْكَ [أَنْ] تَذْهَبَ|তোমাকে যেতেই হবে‖You must go
+B يَجِبُ عَلَيْكَ [أَلَّا] تَذْهَبَ|তোমার যাওয়া চলবে না‖You must not go
+B [لَا] يَجِبُ عَلَيْكَ أَنْ تَذْهَبَ|তোমার যাওয়া জরুরি না‖You need not go
+N “না” কোথায় বসছে খেয়াল করুন। জায়গা বদলালে অর্থ একদম বদলে যায়!‖Watch where “not” stands. Moving it changes the meaning completely!
+R ডাবল অক্ষরের তুলনা|Comparing with doubled letters
+T أَكْبَرُ এর মতো أَقْلَلُ হওয়ার কথা। কিন্তু শেষ দুই অক্ষর এক, তাই জুড়ে أَقَلُّ।
+t On the pattern of أَكْبَرُ it should be أَقْلَلُ, but the last two letters are the same, so they merge: أَقَلُّ.
+B সাধারণ‖Plain|আরও বেশি‖More
+B قَلِيلٌ|أَقَ[لُّ]
+B شَدِيدٌ|أَشَ[دُّ]
+B لَذِيذٌ|أَلَ[ذُّ]
+B حَبِيبٌ|أَحَ[بُّ]
+X الْبَرْدُ الْيَوْمَ أَشَدُّ.|আজ শীত আরও বেশি।|The cold is more severe today.
+D أَحْمَدُ|أَيْنَ مِحْفَظَتِي؟ لَا أَجِدُهَا!|আমার মানিব্যাগ কোথায়? পাচ্ছি না তো!|Where is my wallet? I cannot find it!
+D عُمَرُ|أَفِيهَا نُقُودٌ كَثِيرَةٌ؟|ওতে কি অনেক টাকা?|Is there much money in it?
+D أَحْمَدُ|فِيهَا مِائَتَا رِيَالٍ وَتَذْكِرَةُ الطَّائِرَةِ!|দুইশ রিয়াল আর প্লেনের টিকেট!|Two hundred riyals and my plane ticket!
+D عُمَرُ|قِفْ! مَاذَا تَحْتَ الْكُرْسِيِّ؟ هَا هِيَ ذِي!|দাঁড়াও! চেয়ারের নিচে ওটা কী? এই তো!|Stop! What is that under the chair? Here it is!
+D أَحْمَدُ|الْحَمْدُ لِلَّهِ! يَجِبُ أَنْ أَضَعَهَا فِي جَيْبِي.|আলহামদুলিল্লাহ! এটা পকেটেই রাখতে হবে।|Praise be to Allah! I must keep it in my pocket.
+D عُمَرُ|اِذْهَبْ بِسُرْعَةٍ. تَصِلُ الطَّائِرَةُ بَعْدَ سَاعَةٍ!|তাড়াতাড়ি যাও। এক ঘণ্টা পরেই প্লেন আসছে!|Go quickly. The plane arrives in an hour!
+Q 34:2|يعلم ما يلج في الارض|2|জমিনে যা ঢোকে তিনি তা জানেন।|He knows what enters the earth.|وَلَجَ থেকে يَلِجُ, সামনের و নেই।‖From وَلَجَ comes يَلِجُ, without the و.
+Q 37:24|وقفوهم انهم مسئولون|0|ওদের থামাও, ওদের প্রশ্ন করা হবে।|And stop them; they are to be questioned.|وَ + قِفُوا + هُمْ: قِفْ এর বহুবচন আদেশ।‖وَ + قِفُوا + هُمْ: the plural command of قِفْ.
+Q 17:35|وزنوا بالقسطاس المستقيم|0|আর সঠিক দাঁড়িপাল্লায় ওজন করো।|And weigh with an even balance.|وَزَنَ এর আদেশ زِنُوا। শুরুর و মানে “আর”।‖زِنُوا is the command of وَزَنَ. The first و means “and”.
+Q 2:268|الشيطان يعدكم الفقر|1|শয়তান তোমাদের গরিব হওয়ার ভয় দেখায়।|Satan threatens you with poverty.|وَعَدَ থেকে يَعِدُ + كُمْ। আক্ষরিক: “অভাবের ওয়াদা দেয়”।‖From وَعَدَ: يَعِدُ + كُمْ, literally “promises you poverty”.
+Q 7:157|ويضع عنهم اصرهم|0|আর তিনি তাদের বোঝা নামিয়ে দেন।|And he relieves them of their burden.|وَضَعَ থেকে يَضَعُ।‖From وَضَعَ comes يَضَعُ.
+Q 2:165|والذين امنوا اشد حبا لله|2|আর যারা ঈমান এনেছে, আল্লাহর জন্য তাদের ভালোবাসা সবচেয়ে বেশি।|But those who believe are stronger in love for Allah.|شَدِيدٌ থেকে أَشَدُّ।‖From شَدِيدٌ comes أَشَدُّ.
+P أَيْنَ الْكِتَابُ؟|هَا هِيَ ذِي;هَا هُوَ ذَا;هَأَنَذَا|1|বই পুরুষবাচক, তাই هُوَ।‖Book is masculine, so هُوَ.
+P “তোমার আসা জরুরি না”‖“You need not attend”|يَجِبُ أَلَّا تَحْضُرَ;لَا يَجِبُ أَنْ تَحْضُرَ;يَجِبُ أَنْ تَحْضُرَ|1|“জরুরি”-র আগেই না।‖“Not” stands before “necessary”.
+P وَعَدَ এর বর্তমান?‖The present of وَعَدَ?|يَوْعِدُ;يَعِدُ;يُعِدُ|1|و পড়ে যায়।‖The و drops.
+W চিঠিটা টেবিলের উপর রাখো।‖Put the letter on the desk.|ضَعِ الرِّسَالَةَ عَلَى الْمَكْتَبِ.
+W নিয়মিত হোমওয়ার্ক লেখা আমাদের জন্য জরুরি।‖We must write the homework regularly.|يَجِبُ عَلَيْنَا أَنْ نَكْتُبَ الْوَاجِبَاتِ بِانْتِظَامٍ.
+
+# 7|لِمَ لَمْ تَنَمْ؟|ঘুমাওনি কেন? মাঝে দুর্বল অক্ষর|Why did you not sleep? Weak-middle verbs|৫১–৬৭|room|v7
+> আদম ক্লাসে ঘুমিয়ে পড়েছে! গত রাতে ঘুমায়নি কেন? قَالَ, نَامَ, بَاعَ এর সব রূপ এখানে খুলে দেখব।|Adam has fallen asleep in class! Why did he not sleep last night? We open up all the forms of قَالَ, نَامَ and بَاعَ.
+V ذَاقَ|সে স্বাদ নিল|he tasted|spoon|~يَذُوقُ
+V دَارَ|সে ঘুরল|he turned||~يَدُورُ
+V عَاشَ|সে বেঁচে রইল, বাস করল|he lived||~يَعِيشُ
+V كَالَ|সে মাপল|he measured||~يَكِيلُ
+V غَلَبَ|সে হারিয়ে দিল, কাবু করল|he overcame||~يَغْلِبُ
+V كَامِلٌ|পুরো, সম্পূর্ণ|complete||
+V زَيْتٌ|তেল|oil||زُيُوتٌ
+V زُبْدٌ|মাখন|butter||
+V دَقِيقٌ|আটা|flour||
+V فَاكِهَانِيٌّ|ফলওয়ালা|fruit seller|fruitman|
+V أَسَدٌ|সিংহ|lion||أُسُودٌ
+V غَابَةٌ|বন|forest|tree|غَابَاتٌ
+V مُنْتَصَفُ اللَّيْلِ|মাঝরাত|midnight|clock|
+V ذُو الْقَعْدَةِ|যিলকদ মাস|Dhul-Qa‘dah (month)||
+R অতীতের সব রূপ: তিন দল|All past forms, three groups
+B কে‖Who|বলল‖said|বেচল‖sold|ঘুমাল‖slept
+B هُوَ|قَالَ|بَاعَ|نَامَ
+B هِيَ|قَالَتْ|بَاعَتْ|نَامَتْ
+B هُمْ|قَالُوا|بَاعُوا|نَامُوا
+B هُنَّ|[قُ]لْنَ|[بِ]عْنَ|[نِ]مْنَ
+B أَنْتَ|[قُ]لْتَ|[بِ]عْتَ|[نِ]مْتَ
+B أَنَا|[قُ]لْتُ|[بِ]عْتُ|[نِ]مْتُ
+B نَحْنُ|[قُ]لْنَا|[بِ]عْنَا|[نِ]مْنَا
+T প্রথম তিন সারিতে আলিফ থাকে। বাকি সবখানে আলিফ পড়ে, আর প্রথম অক্ষরের হরকত বদলায়: و এর দলে পেশ, বাকি দুই দলে জের।
+t The first three rows keep the alif. Everywhere else it drops and the first letter changes: ḍammah for the و group, kasrah for the other two.
+R আদেশ: কাকে বলছেন?|Commands: to whom?
+B একজন ছেলে‖one boy|অনেক ছেলে‖many boys|একজন মেয়ে‖one girl|অনেক মেয়ে‖many girls
+B قُ[لْ]|قُولُوا|قُولِي|قُ[لْ]نَ
+B بِ[عْ]|بِيعُوا|بِيعِي|بِ[عْ]نَ
+B نَ[مْ]|نَامُوا|نَامِي|نَ[مْ]نَ
+N লম্বা অক্ষরটা শুধু তখনই থাকে যখন পরে আরেকটা স্বর আসে: قُولُوا, قُولِي।‖The long letter stays only when another vowel follows: قُولُوا, قُولِي.
+R وَاللَّهِ لَقَدْ ... = আল্লাহর কসম|Swearing by Allah
+T কসমের পরে অতীত ক্রিয়ায় لَقَدْ বসে। কিন্তু “না” হলে শুধু مَا।
+t After an oath the past verb takes لَقَدْ. If it is negative, only مَا.
+X وَاللَّهِ لَقَدْ سَمِعْتُ هٰذَا الْخَبَرَ.|আল্লাহর কসম, আমি এই খবর শুনেছি।|By Allah, I did hear this news.
+X وَاللَّهِ مَا قُلْتُ شَيْئًا.|আল্লাহর কসম, আমি কিছুই বলিনি।|By Allah, I said nothing.
+R ظَنَّ এর পরে দুটো যবর|ظَنَّ takes two objects
+B সাধারণ‖Plain|মনে করি‖I think
+B الْبَابُ مُغْلَقٌ|أَظُنُّ الْبَا[بَ] مُغْلَ[قًا]
+B أَنْتَ طَبِيبٌ|أَظُنُّ[كَ] طَبِي[بًا]
+D الْمُدَرِّسُ|قُمْ يَا آدَمُ! أَتَنَامُ فِي الْفَصْلِ؟|ওঠো আদম! ক্লাসে ঘুমাচ্ছ?|Get up, Adam! Are you sleeping in class?
+D آدَمُ|آسِفٌ يَا أُسْتَاذُ، غَلَبَنِي النَّوْمُ.|দুঃখিত স্যার, ঘুমে চোখ জড়িয়ে গেছিল।|Sorry, sir, sleep overcame me.
+D الْمُدَرِّسُ|مَتَى نِمْتَ الْبَارِحَةَ؟|গত রাতে কখন ঘুমিয়েছ?|When did you sleep last night?
+D آدَمُ|نِمْتُ بَعْدَ مُنْتَصَفِ اللَّيْلِ. كَانَ أَخِي مَرِيضًا.|মাঝরাতের পরে। ভাই অসুস্থ ছিল।|After midnight. My brother was ill.
+D الْمُدَرِّسُ|شَفَاهُ اللَّهُ! لَا تَخَفْ، سَيَكُونُ بِخَيْرٍ.|আল্লাহ ওকে সুস্থ করুন! ভয় পেয়ো না, ভালো হয়ে যাবে।|May Allah heal him! Do not be afraid, he will be fine.
+D آدَمُ|زُرْنَا الطَّبِيبَ، وَقَالَ: هُوَ الْآنَ أَحْسَنُ.|আমরা ডাক্তারের কাছে গিয়েছিলাম। বললেন, এখন আগের চেয়ে ভালো।|We visited the doctor, and he said he is better now.
+Q 20:68|قلنا لا تخف انك انت الاعلى|0,1,2|আমি বললাম, ভয় পেয়ো না, তুমিই জয়ী হবে।|We said, “Do not fear; you are the uppermost.”|قُلْنَا আর لَا تَخَفْ, দুটোতেই মাঝের অক্ষর নেই।‖In both قُلْنَا and لَا تَخَفْ the middle letter is gone.
+Q 74:2|قم فانذر|0|উঠুন, আর সতর্ক করুন।|Arise and warn.|قُمْ : প্রথম দিকের ওহীর একটা আদেশ।‖قُمْ: one of the earliest commands revealed.
+Q 2:238|وقوموا لله قانتين|0|আর আল্লাহর সামনে বিনয়ের সাথে দাঁড়াও।|And stand before Allah in devotion.|অনেকজনকে বলা, তাই و ফিরে এসেছে: قُومُوا।‖Said to many, so the و is back: قُومُوا.
+Q 7:144|وكن من الشاكرين|0|আর কৃতজ্ঞদের একজন হও।|And be among the grateful.|كَانَ এর আদেশ كُنْ।‖كُنْ is the command of كَانَ.
+Q 22:29|وليطوفوا بالبيت العتيق|0|আর তারা যেন প্রাচীন ঘরের তাওয়াফ করে।|And let them circle the Ancient House.|طَافَ এর রূপ। এভাবেই হজের তাওয়াফ।‖From طَافَ: this is the ṭawāf of hajj.
+Q 19:23|قالت يا ليتني مت قبل هذا|0,3|সে বলল, হায়! আমি যদি এর আগেই মারা যেতাম!|She said, “Oh, I wish I had died before this!”|قَالَتْ এ আলিফ আছে, مِتُّ তে নেই। মারইয়াম (আ.) এর কথা।‖قَالَتْ keeps the alif, مِتُّ loses it. The words of Mary.
+P “আমরা বেচলাম”‖“We sold”|بَاعْنَا;بِعْنَا;بُعْنَا|1|يَبِيعُ তে ي, তাই জের।‖يَبِيعُ has ي, so kasrah.
+P একজন মেয়েকে “বলো!”‖“Say!” to a girl|قُلْ;قُولِي;قُلْنَ|1|ي এর আগে و ফিরে আসে।‖The و returns before ي.
+P وَاللَّهِ ... رَأَيْتُهُ (আমি তাকে দেখেছি)‖وَاللَّهِ ... رَأَيْتُهُ (I did see him)|مَا;لَقَدْ;لَمْ|1|কসমের পরে হ্যাঁ হলে لَقَدْ।‖A positive oath takes لَقَدْ.
+P أَظُنُّ الِاخْتِبَارَ ...|سَهْلٌ;سَهْلًا;سَهْلٍ|1|ظَنَّ দুটোতেই যবর দেয়।‖ظَنَّ gives both words -a.
+W এই খাবারটা চেখে দেখো, ভাই।‖Taste this food, brother.|ذُقْ هٰذَا الطَّعَامَ يَا أَخِي.
+W মেয়েরা একটু আগে ঘুমিয়েছে।‖The girls slept a little while ago.|نَامَتِ الْبَنَاتُ قَبْلَ قَلِيلٍ.
+
+# 8|لَا تَجْرِ يَا مُحَمَّدُ!|সিঁড়িতে দৌড়িয়ো না! শেষে দুর্বল অক্ষর|Do not run! Weak-ending verbs|৬৮–৮৩|iron|v8
+> ঘরের এক সন্ধ্যা: কাপড় ইস্ত্রি, সিঁড়িতে দৌড়, দাওয়াত। دَعَا, مَشَى, نَسِيَ দলের পুরো ছক এখানে।|An evening at home: ironing, running on the stairs, an invitation. Here are the full tables of دَعَا, مَشَى and نَسِيَ.
+V رَمَى|সে ছুঁড়ে ফেলল|he threw||~يَرْمِي
+V جَرَى|সে দৌড়াল|he ran|walker|~يَجْرِي
+V طَوَى|সে ভাঁজ করল|he folded|cloth|~يَطْوِي
+V مَحَا|সে মুছল|he erased|board|~يَمْحُو
+V رَجَا|সে আশা করল|he hoped||~يَرْجُو
+V تَبِعَ|সে পিছু নিল|he followed||~يَتْبَعُ
+V وَقَعَ|সে পড়ে গেল|he fell|falling|~يَقَعُ
+V تُرَابٌ|মাটি, ধুলা|dust, soil||
+V قَوْمٌ|জাতি, লোকজন|people, nation||أَقْوَامٌ
+V مُمَزَّقٌ|ছেঁড়া|torn|dirtyshirt|
+V تَنَاوُلُ الْعَشَاءِ|রাতের খাবার খাওয়া|having dinner|dinner|
+V حَلَاوَى|মিষ্টি (অনেক রকম)|sweets|sweets|^حَلْوَى
+R অতীত: তিন দলের পুরো ছক|Past tense, three groups in full
+B কে‖Who|ডাকল‖called|হাঁটল‖walked|ভুলল‖forgot
+B هُوَ|دَعَا|مَشَى|نَسِيَ
+B هِيَ|دَعَ[تْ]|مَشَ[تْ]|نَسِيَتْ
+B هُمْ|دَعَ[وْا]|مَشَ[وْا]|نَسُ[وا]
+B هُنَّ|دَعَوْنَ|مَشَيْنَ|نَسِينَ
+B أَنْتَ|دَعَوْتَ|مَشَيْتَ|نَسِيتَ
+B أَنَا|دَعَوْتُ|مَشَيْتُ|نَسِيتُ
+B نَحْنُ|دَعَوْنَا|مَشَيْنَا|نَسِينَا
+T আলিফ আসলে লুকানো و বা ي। “আমি, তুমি, আমরা” বললে সে নিজের আসল চেহারায় ফিরে আসে: دَعَوْتُ, مَشَيْتُ।
+t The alif is a hidden و or ي. With “I, you, we” it returns to its real shape: دَعَوْتُ, مَشَيْتُ.
+R বর্তমান: তিন দলের ছক|Present tense, three groups
+B কে‖Who|ডাকে‖calls|হাঁটে‖walks|ভোলে‖forgets
+B هُوَ|يَدْعُو|يَمْشِي|يَنْسَى
+B هُمْ|يَدْعُونَ|يَمْشُونَ|يَنْسَوْنَ
+B هُنَّ|يَدْعُونَ|يَمْشِينَ|يَنْسَيْنَ
+B أَنْتِ|تَدْعِينَ|تَمْشِينَ|تَنْسَيْنَ
+B أَنَا|أَدْعُو|أَمْشِي|أَنْسَى
+N يَدْعُونَ : “তারা (পু)” আর “তারা (স্ত্রী)” দেখতে একই! কর্তা দেখে বুঝতে হয়।‖يَدْعُونَ looks the same for “they (m.)” and “they (f.)”; the subject tells you which.
+R لَنْ এর পরে কী হয়|What happens after لَنْ
+B শেষ অক্ষর‖Ending|لَنْ সহ‖with لَنْ|যবর শোনা যায়?‖Is the -a heard?
+B و|لَنْ يَدْعُ[وَ]|হ্যাঁ‖yes
+B ي|لَنْ يَمْشِ[يَ]|হ্যাঁ‖yes
+B ى|لَنْ يَنْسَ[ى]|না, আলিফে হরকত বসে না‖no, an alif cannot carry a vowel
+R أَرِ = দেখাও|أَرِ = show!
+B আরবি‖Arabic|অর্থ‖Meaning
+B أَرِ[نِي]|আমাকে দেখাও‖show me
+B أَرِ[نَا]|আমাদের দেখাও‖show us
+B أَرِ[هِ]|তাকে দেখাও‖show him
+X أَرِنَا صُورَةَ بَيْتِكَ.|তোমার বাড়ির ছবি আমাদের দেখাও।|Show us a picture of your house.
+D الْأَبُ|لَا تَجْرِ عَلَى السُّلَّمِ يَا مُحَمَّدُ! أَخْشَى أَنْ تَقَعَ.|মুহাম্মদ, সিঁড়িতে দৌড়িয়ো না! পড়ে যাবে ভয় হচ্ছে।|Do not run on the stairs, Muhammad! I fear you will fall.
+D مُحَمَّدٌ|يَا أَبَتِ، تَعَالَ وَانْظُرْ!|আব্বু, এসে দেখো!|Father, come and look!
+D الْأَبُ|مَا هٰذَا بِيَمِينِكَ؟ أَرِنِي.|ডান হাতে ওটা কী? দেখাও।|What is that in your right hand? Show me.
+D مُحَمَّدٌ|هٰذِهِ حَلْوَى. دَعَانَا عَمِّي إِلَى بَيْتِهِ.|এটা মিষ্টি। চাচা আমাদের বাসায় দাওয়াত দিয়েছেন।|It is a sweet. My uncle has invited us to his house.
+D الْأَبُ|مَتَى دَعَانَا؟ لَمْ أَدْرِ!|কখন দাওয়াত দিলেন? জানতাম না তো!|When did he invite us? I did not know!
+D مُحَمَّدٌ|أَمْسِ. نَسِيتُ أَنْ أَقُولَ لَكَ!|গতকাল। তোমাকে বলতে ভুলে গেছি!|Yesterday. I forgot to tell you!
+Q 28:88|ولا تدع مع الله الها اخر|0,1|আল্লাহর সাথে অন্য কোনো উপাস্যকে ডেকো না।|And do not call upon another god along with Allah.|تَدْعُو থেকে لَا تَدْعُ, শেষের و নেই।‖From تَدْعُو to لَا تَدْعُ: the final و is gone.
+Q 10:25|والله يدعو الى دار السلام|1|আল্লাহ শান্তির ঘরের দিকে ডাকেন।|And Allah calls to the Home of Peace.|কিছুই সামনে নেই, তাই و আছে।‖Nothing stands before it, so the و stays.
+Q 8:17|وما رميت اذ رميت ولكن الله رمى|1,3,6|আপনি যখন ছুঁড়েছিলেন, আপনি ছোঁড়েননি; ছুঁড়েছিলেন আল্লাহ।|You did not throw when you threw; it was Allah who threw.|رَمَى (সে) আর رَمَيْتَ (তুমি): ي ফিরে এসেছে।‖رَمَى (he) and رَمَيْتَ (you): the ي has returned.
+Q 3:159|فاعف عنهم واستغفر لهم|0|তাই তাদের মাফ করে দিন, আর তাদের জন্য ক্ষমা চান।|So pardon them and ask forgiveness for them.|يَعْفُو এর আদেশ اُعْفُ, শেষের و নেই।‖اُعْفُ is the command of يَعْفُو, without its و.
+Q 25:63|الذين يمشون على الارض هونا|1|যারা জমিনে নম্রভাবে হাঁটে।|Those who walk upon the earth humbly.|هُمْ এর রূপ يَمْشُونَ।‖يَمْشُونَ is the “they” form.
+Q 13:39|يمحو الله ما يشاء ويثبت|0|আল্লাহ যা চান মুছে দেন, আর যা চান ঠিক রাখেন।|Allah erases what He wills and confirms.|مَحَا, يَمْحُو, শেষে و।‖مَحَا, يَمْحُو, ending in و.
+P “তারা (পু) হাঁটল”‖“They (m.) walked”|مَشَيُوا;مَشَوْا;مَشُوا|1|আলিফ পড়ে, আগের যবর থাকে।‖The alif drops, the fatḥah stays.
+P “তুমি তিলাওয়াত করলে”‖“You recited” (m.)|تَلَيْتَ;تَلَوْتَ;تَلَاتَ|1|يَتْلُو তে و, তাই تَلَوْتَ।‖يَتْلُو has و, so تَلَوْتَ.
+P “আমাদের দেখাও”‖“Show us”|أَرِنِي;أَرِنَا;أَرِهِ|1|نَا = আমাদের।‖نَا = us.
+P لَا ... الْقُمَامَةَ فِي الشَّارِعِ|تَرْمِي;تَرْمِ;تَرْمِيَ|1|নিষেধে শেষের ي পড়ে।‖In a prohibition the final ي drops.
+W আমি তাকে আমার বাসায় দাওয়াত দিলাম।‖I invited him to my house.|دَعَوْتُهُ إِلَى بَيْتِي.
+W ইমাম সূরা ফিল পড়লেন।‖The imam recited Surah al-Fil.|تَلَا الْإِمَامُ سُورَةَ الْفِيلِ.
+
+# 9|رَائِحَةٌ كَرِيهَةٌ!|এ কেমন গন্ধ! ডাবল অক্ষর আর সাত দল|What is that smell! Doubled verbs and the seven families|৮৪–৯৫|kaaba|v9
+> ক্লাসে একটা বাজে গন্ধ! কোথা থেকে আসছে? সেই সাথে আরবির সব ক্রিয়ার সাতটা দল এক ছকে।|A bad smell in class! Where is it coming from? Plus all Arabic verbs sorted into seven families.
+V رَدَّ|সে ফেরত দিল, উত্তর দিল|he returned, replied||~يَرُدُّ
+V سَبَّ|সে গালি দিল|he insulted||~يَسُبُّ
+V مَسَّ|সে ছুঁল|he touched|hand|~يَمَسُّ
+V حَزِنَ|সে দুঃখ পেল|he was sad|crying|~يَحْزَنُ
+V كَفٌّ|হাতের তালু|palm of the hand|palm|أَكُفٌّ
+V مَزِيدٌ|আরও|more||
+V غَافِلٌ|বেখেয়াল|heedless||
+V كَرِيهٌ|বাজে, অপ্রীতিকর|unpleasant||
+V دِيبَاجٌ|নকশা করা রেশমি কাপড়|brocade|gown|
+V بَالُوعَةٌ|নর্দমা, ড্রেন|drain||
+V هُنَيْهَةٌ|একটু সময়|a little while||
+V نَهَى|সে নিষেধ করল|he forbade||~يَنْهَى
+V وَقَى|সে বাঁচাল, রক্ষা করল|he protected||~يَقِي
+R আরবি ক্রিয়ার সাত দল|The seven families of verbs
+T মূল তিন অক্ষর দেখলেই বোঝা যায় ক্রিয়াটা কোন দলের। এই ছকটা আপনার ম্যাপ।
+t The three root letters tell you the family. This table is your map.
+B দল‖Family|অতীত‖Past|বর্তমান‖Present|لَمْ সহ‖with لَمْ|আদেশ‖Command
+B السَّالِمُ|كَتَبَ|يَكْتُبُ|لَمْ يَكْتُبْ|اُكْتُبْ
+B الْمَهْمُوزُ|أَكَلَ|يَأْكُلُ|لَمْ يَأْكُلْ|كُلْ
+B الْمُضَعَّفُ|عَدَّ|يَعُدُّ|لَمْ يَعُدَّ|عُدَّ
+B الْمِثَالُ|وَقَفَ|يَقِفُ|لَمْ يَقِفْ|قِفْ
+B الْأَجْوَفُ|قَالَ|يَقُولُ|لَمْ يَقُلْ|قُلْ
+B النَّاقِصُ|مَشَى|يَمْشِي|لَمْ يَمْشِ|اِمْشِ
+B اللَّفِيفُ|وَقَى|يَقِي|لَمْ يَقِ|قِ
+N قِ : মাত্র এক অক্ষরের একটা পুরো আদেশ, মানে “বাঁচাও!”। “ওয়াকিনা আযাবান নার” দোয়ায় এটাই আছে: قِ + نَا।‖قِ is a whole command in one letter: “protect!” It is in the du‘ā’ “wa qinā ‘adhāban-nār”: قِ + نَا.
+R কোন দলের কী নাম|What each name means
+B নাম‖Name|মানে‖Meaning
+B السَّالِمُ|কোনো ঝামেলা নেই‖nothing irregular
+B الْمَهْمُوزُ|মূলে একটা হামযা আছে‖a hamzah in the root
+B الْمُضَعَّفُ|শেষ দুই অক্ষর এক‖last two letters the same
+B الْمِثَالُ|শুরুতে و বা ي‖begins with و or ي
+B الْأَجْوَفُ|মাঝে و বা ي‖و or ي in the middle
+B النَّاقِصُ|শেষে و বা ي‖ends in و or ي
+B اللَّفِيفُ|দুইটা দুর্বল অক্ষর‖two weak letters
+R لَمَّا এর দ্বিতীয় অর্থ: যখন|A second لَمَّا: “when”
+T পরে অতীত ক্রিয়া এলে لَمَّا মানে “যখন”। বর্তমান ক্রিয়ার সাথে “যখন” বলতে عِنْدَمَا।
+t Followed by a past verb, لَمَّا means “when”. With a present verb, use عِنْدَمَا for “when”.
+B বাক্য‖Sentence|অর্থ‖Meaning
+B [لَمَّا] سَمِعْتُ الْجَرَسَ دَخَلْتُ الْفَصْلَ|যখন ঘণ্টা শুনলাম, ক্লাসে ঢুকলাম‖When I heard the bell, I entered the class
+B [عِنْدَمَا] أَسْمَعُ الْجَرَسَ أَدْخُلُ الْفَصْلَ|যখন ঘণ্টা শুনি, ক্লাসে ঢুকি‖When I hear the bell, I enter the class
+B [لَمَّا] يَرْجِعْ|সে এখনো ফেরেনি‖He has not returned yet
+R ভদ্রভাবে না|A polite no
+X لَا، وَشُكْرًا.|না, ধন্যবাদ।|No, thank you.
+N মাঝের وَ টা জরুরি। শুধু لَا شُكْرًا বললে শোনায় “কোনো ধন্যবাদ নেই”!‖The وَ matters. لَا شُكْرًا alone sounds like “no thanks to you”!
+D الْمُدَرِّسُ|أَشَمُّ رَائِحَةً كَرِيهَةً. أَلَا تَشُمُّونَهَا؟|একটা বাজে গন্ধ পাচ্ছি। তোমরা পাচ্ছ না?|I smell something bad. Do you not smell it?
+D سَعِيدٌ|بَلَى، شَمِمْتُهَا لَمَّا دَخَلْتُ.|পাচ্ছি তো, ঢোকার সময়ই পেয়েছি।|Yes, I smelled it when I came in.
+D الْمُدَرِّسُ|أَظُنُّهَا مِنَ الْحَمَّامِ.|মনে হয় বাথরুম থেকে।|I think it is from the bathroom.
+D سَعِيدٌ|نَعَمْ، سَدَّتِ الْقُمَامَةُ الْبَالُوعَةَ.|হ্যাঁ, ময়লায় ড্রেন বন্ধ হয়ে গেছে।|Yes, rubbish has blocked the drain.
+D الْمُدَرِّسُ|مَنْ رَمَاهَا؟ لَا تَظُنُّوا أَنَّنِي غَافِلٌ!|কে ফেলেছে? ভেবো না আমি কিছু খেয়াল করি না!|Who threw it there? Do not think I am unaware!
+D سَعِيدٌ|أَنَا آسِفٌ. لَنْ أَعُودَ لِمِثْلِهِ أَبَدًا.|আমি দুঃখিত। এমন আর কখনো করব না।|I am sorry. I will never do it again.
+Q 19:20|ولم يمسسني بشر|1|কোনো মানুষ আমাকে ছোঁয়নি।|No man has touched me.|لَمْ يَمْسَسْ : জোড়া খুলে দুই س আলাদা। لَمْ يَمَسَّ ও হয়, দুটোই ঠিক।‖لَمْ يَمْسَسْ: the pair opens into two س. لَمْ يَمَسَّ is equally correct.
+Q 56:79|لا يمسه الا المطهرون|1|পবিত্ররা ছাড়া কেউ এটা ছোঁয় না।|None touch it except the purified.|يَمَسُّ + هُ, জোড়া বন্ধ আছে।‖يَمَسُّ + هُ: the pair stays closed.
+Q 27:88|وهي تمر مر السحاب|1,2|আর তা মেঘের মতো চলতে থাকবে।|While they pass by like the passing of clouds.|تَمُرُّ (ক্রিয়া) আর مَرَّ (চলা, নাম)। পাহাড়ের কথা।‖تَمُرُّ (verb) and مَرَّ (passing, noun). About the mountains.
+Q 12:96|فلما ان جاء البشير|0,2|তারপর যখন সুসংবাদদাতা এল...|And when the bearer of good news came…|পরে অতীত ক্রিয়া, তাই لَمَّا = যখন।‖A past verb follows, so لَمَّا = when.
+Q 50:30|هل من مزيد|2|আরও আছে কি?|Are there any more?|مَزِيدٌ = আরও। জাহান্নামের কথা।‖مَزِيدٌ = more. The words of Hell.
+Q 2:201|وقنا عذاب النار|0|আর আমাদের আগুনের শাস্তি থেকে বাঁচান।|And protect us from the punishment of the Fire.|وَ + قِ + نَا। এক অক্ষরের আদেশ قِ!‖وَ + قِ + نَا: the one-letter command قِ!
+P كَوَى, দুইটা দুর্বল অক্ষর। কোন দল?‖كَوَى has two weak letters. Which family?|النَّاقِصُ;الْأَجْوَفُ;اللَّفِيفُ|2|و আর ي দুটোই দুর্বল।‖Both و and ي are weak.
+P صَامَ কোন দলের?‖Which family is صَامَ?|الْأَجْوَفُ;الْمِثَالُ;السَّالِمُ|0|মাঝে দুর্বল অক্ষর।‖A weak letter in the middle.
+P ... دَخَلْتُ الْبَيْتَ شَمِمْتُ رَائِحَةً طَيِّبَةً|لَمْ;لَمَّا;لَنْ|1|অতীত ক্রিয়ার সাথে “যখন”।‖“When” with a past verb.
+P “গোনো!” (একজন ছেলেকে)‖“Count!” (to a boy)|يَعُدُّ;عُدَّ;عُدْ|1|জোড়ার উপর যবর। عُدْ মানে “ফিরে এসো”!‖The merged pair takes -a. عُدْ means “come back”!
+W আমাকে আরেকটু চা ঢেলে দাও।‖Pour me some more tea.|صُبَّ لِي مَزِيدًا مِنَ الشَّايِ.
+W দুঃখ কোরো না, ভাই।‖Do not be sad, brother.|لَا تَحْزَنْ يَا أَخِي.
+
+# 10|أَتَوْأَمَانِ أَنْتُمَا؟|যমজ দুই ভাই: দুজনের কথাবার্তা|Are you twins? Talking to two|৯৬–১০৩|twins|v10
+> একই চেহারার দুই ভাই ক্লাসে ঢুকল। দুজনকে কিছু বলা, দুজন সম্পর্কে কিছু বলা, দুটোই অভ্যাস হবে।|Two look-alike brothers enter. Practise speaking to two people and about two people.
+V وَفَّقَكَ اللَّهُ|আল্লাহ তোমাকে সফল করুন|may Allah grant you success||
+V كُتُبٌ مُقَرَّرَةٌ|সিলেবাসের বই|set textbooks|shelf|
+V وَلَدَانِ|দুই ছেলে|two boys|twins|
+V صَدِيقَانِ|দুই বন্ধু|two friends|friends|
+V أُخْتَانِ|দুই বোন|two sisters|girlfriends|
+V أُخْرَيَانِ|আরও দুজন (স্ত্রী)|two others (f.)||^أُخْرَى
+V مُصَلًّى|নামাজের জায়গা|prayer place|masjid|
+V الْأَفْعَالُ الْخَمْسَةُ|পাঁচ ক্রিয়া|the five verbs||
+V وُجُوهٌ|মুখগুলো|faces||^وَجْهٌ
+V رُؤُوسٌ|মাথাগুলো|heads||^رَأْسٌ
+R তিন অবস্থায় পাঁচ ক্রিয়া|The five verbs in three moods
+T এই পাঁচ রূপের শেষে ن আছে। أَنْ, لَنْ, لَمْ আর নিষেধের لَا এলেই ن চলে যায়।
+t These five forms end in ن. After أَنْ, لَنْ, لَمْ or the forbidding لَا, the ن leaves.
+B সাধারণ‖Plain|لَنْ সহ‖with لَنْ|لَمْ সহ‖with لَمْ
+B يَذْهَبَا[نِ]|لَنْ يَذْهَبَا|لَمْ يَذْهَبَا
+B تَذْهَبَا[نِ]|لَنْ تَذْهَبَا|لَمْ تَذْهَبَا
+B يَذْهَبُو[نَ]|لَنْ يَذْهَبُوا|لَمْ يَذْهَبُوا
+B تَذْهَبُو[نَ]|لَنْ تَذْهَبُوا|لَمْ تَذْهَبُوا
+B تَذْهَبِي[نَ]|لَنْ تَذْهَبِي|لَمْ تَذْهَبِي
+R দুজনের সর্বনাম|Pronouns for two
+B কে‖Who|আলাদা‖Separate|বাড়ি (কার)‖house of|সে দেখল (কাকে)‖he saw
+B তারা দুজন‖they two|هُمَا|بَيْتُ[هُمَا]|رَآ[هُمَا]
+B তোমরা দুজন‖you two|أَنْتُمَا|بَيْتُ[كُمَا]|رَآ[كُمَا]
+B আমরা দুজন‖we two|نَحْنُ|بَيْتُ[نَا]|رَآ[نَا]
+N “আমরা দুজন” এর আলাদা কোনো রূপ নেই। দুজন হোক বা দশজন, نَحْنُ।‖There is no special form for “we two”. Two or ten, it is نَحْنُ.
+R “তোমাদের দুজনের নাম”: বহুবচন কেন?|“Your names”: why the plural?
+T যে জিনিস একজনের একটাই থাকে (নাম, মুখ, মাথা), দুজনের বেলায় আরবরা সেটা বহুবচনে বলে।
+t Things each person has only one of (name, face, head) are put in the plural when speaking of two people.
+B আরবি‖Arabic|অর্থ‖Meaning
+B مَا [أَسْمَاؤُ]كُمَا؟|তোমাদের দুজনের নাম কী?‖What are your names?
+B اِغْسِلَا [وُجُوهَ]كُمَا|তোমরা দুজন মুখ ধোও‖Wash your faces
+B حَلَقَا [رُؤُوسَ]هُمَا|তারা দুজন মাথা কামাল‖They both shaved their heads
+D الْمُدِيرُ|مَنْ أَنْتُمَا؟ مَا رَأَيْتُكُمَا مِنْ قَبْلُ.|তোমরা দুজন কে? আগে তো দেখিনি।|Who are you two? I have not seen you before.
+D حَسَنٌ|نَحْنُ طَالِبَانِ جَدِيدَانِ مِنْ إِنْدُونِيسِيَا.|আমরা ইন্দোনেশিয়া থেকে আসা দুজন নতুন ছাত্র।|We are two new students from Indonesia.
+D الْمُدِيرُ|أَتَوْأَمَانِ أَنْتُمَا؟ الشَّبَهُ بَيْنَكُمَا كَبِيرٌ!|তোমরা কি যমজ? তোমাদের চেহারায় খুব মিল!|Are you twins? You look so alike!
+D حُسَيْنٌ|نَعَمْ! وَلَنَا أُخْتَانِ تَدْرُسَانِ فِي مَكَّةَ.|জি! আর আমাদের দুই বোন মক্কায় পড়ে।|Yes! And we have two sisters who study in Makkah.
+D الْمُدِيرُ|اِذْهَبَا إِلَى الْمَكْتَبَةِ وَخُذَا الْكُتُبَ الْمُقَرَّرَةَ.|তোমরা দুজন লাইব্রেরিতে গিয়ে সিলেবাসের বইগুলো নাও।|Go to the library, both of you, and take the set books.
+D حَسَنٌ|شُكْرًا يَا فَضِيلَةَ الْمُدِيرِ. أَيْنَ الْمَكْتَبَةُ؟|ধন্যবাদ, স্যার। লাইব্রেরিটা কোথায়?|Thank you, respected principal. Where is the library?
+D الْمُدِيرُ|أَمَامَ الْمُصَلَّى. وَفَّقَكُمَا اللَّهُ!|নামাজের জায়গার সামনে। আল্লাহ তোমাদের সফল করুন!|In front of the prayer hall. May Allah grant you both success!
+Q 20:44|فقولا له قولا لينا|0|তোমরা দুজন তার সাথে নরম কথা বলবে।|Speak to him, both of you, with gentle words.|قُولَا : দুজনকে আদেশ। মূসা ও হারূন (আ.) কে, ফিরআউনের কাছে পাঠানোর সময়।‖قُولَا: a command to two, Moses and Aaron, when sent to Pharaoh.
+Q 55:19|مرج البحرين يلتقيان|1,2|তিনি দুই সাগরকে ছেড়ে দিয়েছেন, তারা মিলিত হয়।|He released the two seas, meeting together.|দুই সাগর, তাই يَلْتَقِيَانِ।‖Two seas, so يَلْتَقِيَانِ.
+Q 18:61|نسيا حوتهما|0,1|তারা দুজন তাদের মাছের কথা ভুলে গেল।|They both forgot their fish.|نَسِيَ + ا = نَسِيَا। মূসা (আ.) আর তাঁর সঙ্গী।‖نَسِيَ + ا = نَسِيَا. Moses and his companion.
+Q 7:19|ولا تقربا هذه الشجرة|0,1|আর তোমরা দুজন এই গাছের কাছে যেয়ো না।|And do not approach this tree, you two.|تَقْرَبَانِ এর ن পড়ে গেছে, কারণ নিষেধ।‖The ن of تَقْرَبَانِ dropped because it is a prohibition.
+Q 17:24|كما ربياني صغيرا|1|যেমন তারা দুজন ছোটবেলায় আমাকে লালন করেছেন।|As they both raised me when I was small.|رَبَّيَا + نِي। মা-বাবার জন্য দোয়া।‖رَبَّيَا + نِي. The prayer for one’s parents.
+Q 66:4|فقد صغت قلوبكما|2|তোমাদের দুজনের অন্তর তো ঝুঁকে পড়েছে।|For your hearts have inclined.|দুজন মানুষ, কিন্তু শব্দটা বহুবচন: قُلُوبُ + كُمَا। একদম আজকের নিয়ম।‖Two people but a plural noun: قُلُوبُ + كُمَا, exactly today’s rule.
+P يَا بِنْتَانِ، ... إِلَى الْمُدِيرَةِ|اِذْهَبِي;اِذْهَبَا;اِذْهَبْنَ|1|দুজনের আদেশ ছেলে-মেয়ে একই।‖The command for two is the same for boys and girls.
+P الطَّالِبَانِ يُرِيدَانِ أَنْ ...|يَلْعَبَانِ;يَلْعَبَا;يَلْعَبُوا|1|أَنْ এর পরে ن পড়ে।‖After أَنْ the ن drops.
+P “তোমাদের দুজনের মাথা”‖“The heads of you two”|رَأْسُكُمَا;رُؤُوسُكُمَا;رَأْسَانِكُمَا|1|একজনের একটা, তাই বহুবচন।‖Each has one, so use the plural.
+P الْبِنْتَانِ ... إِلَى الْمُصَلَّى (গেল)‖الْبِنْتَانِ ... إِلَى الْمُصَلَّى (went)|ذَهَبَا;ذَهَبَتَا;ذَهَبْنَ|1|স্ত্রীবাচক: ذَهَبَتْ + ا।‖Feminine: ذَهَبَتْ + ا.
+W তোমরা দুজন কখন পৌঁছেছ?‖When did you two arrive?|مَتَى وَصَلْتُمَا؟
+W আমার দুই ভাই কোম্পানিতে কাজ করে।‖My two brothers work in the company.|أَخَوَايَ يَعْمَلَانِ فِي الشَّرِكَةِ.
+
+# 11|مُعْجَمٌ جَيِّدٌ|একটা ভালো ডিকশনারি: বিশেষণের আয়না|A good dictionary: the adjective as a mirror|১০৪–১০৮|shelf|v11
+> শেষ লেসন। একটা ভালো ডিকশনারি কেনার আলাপ, আর বিশেষণ মেলানোর চারটা ধাপ।|The last lesson: choosing a good dictionary, and four steps for matching an adjective.
+V النَّعْتُ|বিশেষণ|adjective||
+V الْمَنْعُوتُ|যার বিশেষণ|the noun described||
+V مَعْرِفَةٌ|নির্দিষ্ট (যেটা চেনা)|definite noun||
+V نَكِرَةٌ|অনির্দিষ্ট (যেকোনো একটা)|indefinite noun||
+V وَسِيطٌ|মাঝারি|medium||
+V الْمُعْجَمُ الْوَسِيطُ|আল-মু‘জামুল ওয়াসীত (বিখ্যাত ডিকশনারি)|a famous Arabic dictionary|shelf|
+V مُمْتَازٌ|চমৎকার|excellent||
+V صَالِحُونَ|নেককার লোকেরা|righteous people||^صَالِحٌ
+V مَنَارَتَانِ|দুইটা মিনার|two minarets|masjid|
+V دِرَاسَةٌ|পড়াশোনা|study|reader|
+R চার ধাপে মেলান|Match in four steps
+B ধাপ‖Step|প্রশ্ন‖Ask|উদাহরণ‖Example
+B ১‖1|ছেলে না মেয়ে?‖Masculine or feminine?|اِبْنٌ كَبِيرٌ ، بِنْتٌ كَبِيرَ[ةٌ]
+B ২‖2|এক, দুই, না অনেক?‖One, two or many?|مُدَرِّسَانِ جَيِّدَ[انِ]
+B ৩‖3|ال আছে কি?‖Does it have ال?|الْكِتَابُ [الْ]جَدِيدُ
+B ৪‖4|শেষে কোন হরকত?‖Which ending?|فِي بَيْتٍ جَمِي[لٍ]
+R নামের বিশেষণে ال লাগবে|Names count as definite
+T মানুষের নামে ال না থাকলেও সেটা নির্দিষ্ট। তাই বিশেষণে ال বসে।
+t A person’s name is definite even without ال, so its adjective takes ال.
+B আরবি‖Arabic|অর্থ‖Meaning
+B أَيْنَ مُحَمَّدٌ [الْ]يَابَانِيُّ؟|জাপানি মুহাম্মদ কোথায়?‖Where is Muhammad the Japanese?
+B هَاتِ دَفْتَرَكَ [الْ]أَوَّلَ|তোমার প্রথম খাতাটা দাও‖Give me your first notebook
+N دَفْتَرَكَ ও নির্দিষ্ট, কারণ كَ (তোমার) লেগে আছে।‖دَفْتَرَكَ is definite too, because كَ (your) is attached.
+R বাক্য না জোড়া?|A sentence or a phrase?
+B আরবি‖Arabic|অর্থ‖Meaning
+B الْبَيْتُ الْجَمِيلُ|সুন্দর বাড়িটা (কথা শেষ হয়নি)‖the beautiful house (not a full sentence)
+B الْبَيْتُ جَمِيلٌ|বাড়িটা সুন্দর (পুরো বাক্য)‖The house is beautiful (a full sentence)
+B بَيْتٌ جَمِيلٌ|একটা সুন্দর বাড়ি‖a beautiful house
+X السَّيَّارَةُ الْجَدِيدَةُ غَالِيَةٌ.|নতুন গাড়িটা দামি।|The new car is expensive.
+D عَلِيٌّ|يَا أُسْتَاذُ، أُرِيدُ أَنْ أَشْتَرِيَ مُعْجَمًا عَرَبِيًّا.|স্যার, আমি একটা আরবি ডিকশনারি কিনতে চাই।|Sir, I want to buy an Arabic dictionary.
+D الْمُدَرِّسُ|اِشْتَرِ الْمُعْجَمَ الْوَسِيطَ. هُوَ مُعْجَمٌ مُمْتَازٌ.|আল-মু‘জামুল ওয়াসীত কেনো। চমৎকার ডিকশনারি।|Buy al-Mu‘jam al-Wasīṭ. It is an excellent dictionary.
+D عَلِيٌّ|أَهُوَ غَالٍ؟|দাম কি বেশি?|Is it expensive?
+D الْمُدَرِّسُ|لَا، ثَمَنُهُ خَمْسُونَ رِيَالًا فَقَطْ.|না, দাম মাত্র পঞ্চাশ রিয়াল।|No, it costs only fifty riyals.
+D عَلِيٌّ|لَقَدِ انْتَهَى الْكِتَابُ! مَاذَا نَدْرُسُ بَعْدَهُ؟|বই তো শেষ হয়ে গেল! এরপর কী পড়ব?|The book is finished! What do we study after it?
+D الْمُدَرِّسُ|الْآنَ تَقْرَأُ الْقُرْآنَ الْكَرِيمَ وَتَفْهَمُهُ.|এখন কুরআন কারীম পড়বে, আর বুঝবে।|Now you will read the Noble Qur’an and understand it.
+Q 68:4|وانك لعلى خلق عظيم|2,3|নিশ্চয়ই আপনি মহান চরিত্রের উপর আছেন।|And you are truly of a great character.|عَلَى এর পরে জের, তাই বিশেষণেও জের: عَظِيمٍ।‖Genitive after عَلَى, so the adjective matches: عَظِيمٍ.
+Q 33:41|اذكروا الله ذكرا كثيرا|2,3|আল্লাহকে অনেক বেশি স্মরণ করো।|Remember Allah with much remembrance.|দুটোতেই দুই যবর।‖Both have -an.
+Q 88:10|في جنة عالية|1,2|উঁচু জান্নাতে।|In a lofty garden.|স্ত্রীবাচক আর জের, দুটোই মিলেছে।‖Feminine and genitive, both matched.
+Q 55:66|فيهما عينان نضاختان|1,2|সে দুটোতে আছে উথলে ওঠা দুই ঝরনা।|In them both are two gushing springs.|দ্বিবচনের বিশেষণও দ্বিবচন।‖A dual noun has a dual adjective.
+Q 48:25|ولولا رجال مؤمنون ونساء مؤمنات|1,2,3,4|আর যদি না থাকত মুমিন পুরুষেরা আর মুমিন নারীরা...|And had there not been believing men and believing women…|এক আয়াতেই পুরুষ ও স্ত্রী বহুবচন, পাশাপাশি।‖Masculine and feminine plurals side by side in one verse.
+Q 66:8|توبوا الى الله توبة نصوحا|0,3,4|আল্লাহর কাছে খাঁটি তওবা করো।|Repent to Allah with sincere repentance.|تَوْبَةً نَصُوحًا : দুটোতেই দুই যবর। نَصُوحٌ ছাঁচে স্ত্রীবাচকেও ة লাগে না।‖تَوْبَةً نَصُوحًا both have -an. Words like نَصُوحٌ take no ة even for the feminine.
+P أَيْنَ خَالِدٌ ...؟ (পাকিস্তানি)‖أَيْنَ خَالِدٌ ...؟ (the Pakistani)|بَاكِسْتَانِيٌّ;الْبَاكِسْتَانِيُّ;بَاكِسْتَانِيًّا|1|নাম নির্দিষ্ট, তাই ال।‖A name is definite, so ال.
+P حَفِظْتُ سُورَتَيْنِ ...|طَوِيلَتَانِ;طَوِيلَتَيْنِ;طَوِيلَةً|1|দ্বিবচন, কর্ম, স্ত্রী।‖Dual, object, feminine.
+P কোনটা পুরো বাক্য?‖Which is a full sentence?|الْكِتَابُ الْجَدِيدُ;كِتَابٌ جَدِيدٌ;الْكِتَابُ جَدِيدٌ|2|প্রথমটায় ال, দ্বিতীয়টায় নেই।‖ال on the first word but not on the second.
+P هُمْ رِجَالٌ ...|صَالِحٌ;صَالِحُونَ;صَالِحِينَ|1|অনেক মানুষ, পেশের অবস্থা।‖Many people, nominative.
+W আমাদের এলাকায় একটা বড় মসজিদ আছে।‖There is a big mosque in our neighbourhood.|فِي حَيِّنَا مَسْجِدٌ كَبِيرٌ.
+W আমি নতুন বইটা পড়েছি।‖I read the new book.|قَرَأْتُ الْكِتَابَ الْجَدِيدَ.

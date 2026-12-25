@@ -1,0 +1,518 @@
+# 1|فِي الْحَافِلَةِ|বাসে আলাপ: কে কোথায় পড়ে|On the bus: who studies where|৩–১৪|bus|sc1
+> বাসে দুই ছাত্রের পরিচয়। ভাই-বোন সবাই কোথায় পড়ে বলতে বলতে বর্তমান ক্রিয়ার সব রূপ ঝালাই হয়ে যাবে।|Two students meet on a bus. Talking about brothers and sisters, you practise every form of the present tense.
+V مُسْتَوْصَفٌ|ছোট ক্লিনিক|clinic|hospital|مُسْتَوْصَفَاتٌ
+V خَيْلٌ|ঘোড়া (একসাথে অনেক)|horses|horse|خُيُولٌ
+V كُلِّيَّةُ الْعُلُومِ|বিজ্ঞান অনুষদ|faculty of science|college|
+V كُلِّيَّةُ التِّجَارَةِ|বাণিজ্য অনুষদ|faculty of commerce||
+V كُلِّيَّةُ الْآدَابِ|কলা অনুষদ|faculty of arts||
+V الْمَدْرَسَةُ الْمُتَوَسِّطَةُ|মাধ্যমিক স্কুল|middle school|school|
+V الْمَدْرَسَةُ الثَّانَوِيَّةُ|উচ্চ মাধ্যমিক স্কুল|secondary school||
+V طَبْعًا|অবশ্যই|of course||
+V فِي أَمَانِ اللَّهِ|আল্লাহর হেফাজতে (বিদায়)|goodbye, in Allah’s care||
+V إِلَى اللِّقَاءِ|আবার দেখা হবে|see you again||
+R মাসদারের একটা ছাঁচ: فُعُولٌ|One pattern for verbal nouns: فُعُولٌ
+T অনেক ক্রিয়ার “কাজের নাম” এই এক ছাঁচে হয়। মূল তিন অক্ষর বসান, মাঝে و দিন।
+t Many action nouns follow this shape: put in the three root letters with a و before the last.
+B করল‖did|করে‖does|কাজের নাম‖action noun
+B دَخَلَ|يَدْخُلُ|دُخُ[و]لٌ
+B خَرَجَ|يَخْرُجُ|خُرُ[و]جٌ
+B نَزَلَ|يَنْزِلُ|نُزُ[و]لٌ
+B رَكِبَ|يَرْكَبُ|رُكُ[و]بٌ
+B سَجَدَ|يَسْجُدُ|سُجُ[و]دٌ
+B رَكَعَ|يَرْكَعُ|رُكُ[و]عٌ
+X الرُّكُوعُ قَبْلَ السُّجُودِ.|রুকু সিজদার আগে।|Rukū‘ comes before sujūd.
+N রুকু আর সিজদা (سُجُودٌ) আসলে এই ছাঁচেরই শব্দ।‖Rukū‘ and sujūd are both words of this very pattern.
+R আমার ভাই, নাকি আমার এক ভাই?|“My brother” or “a brother of mine”?
+B আরবি‖Arabic|অর্থ‖Meaning
+B جَاءَ أَخِي|আমার ভাই এসেছে (নির্দিষ্ট)‖My brother came (a known one)
+B جَاءَ أَخٌ لِي|আমার এক ভাই এসেছে (কোন ভাই, বলা হয়নি)‖A brother of mine came (which one is not said)
+X أَسْكُنُ مَعَ قَرِيبٍ لِي.|আমি আমার এক আত্মীয়ের সাথে থাকি।|I live with a relative of mine.
+R سَ কখন বসে না|When not to use سَ
+T “কখন, কোথায় যাবে?” এমন প্রশ্নে সাধারণত سَ লাগে না। উত্তরে লাগে।
+t Questions like “when will you go?” usually leave سَ out. The answer has it.
+X مَتَى تَذْهَبُ إِلَى الْمَطَارِ؟ سَأَذْهَبُ بَعْدَ سَاعَةٍ.|এয়ারপোর্টে কখন যাবে? এক ঘণ্টা পরে যাব।|When will you go to the airport? I will go in an hour.
+D كَرِيمٌ|السَّلَامُ عَلَيْكُمْ. أَطَالِبٌ أَنْتَ يَا أَخِي؟|আসসালামু আলাইকুম। ভাই, আপনি কি ছাত্র?|Peace be upon you. Are you a student, brother?
+D سَعِيدٌ|وَعَلَيْكُمُ السَّلَامُ. نَعَمْ، أَدْرُسُ فِي كُلِّيَّةِ الْعُلُومِ.|ওয়া আলাইকুমুস সালাম। হ্যাঁ, বিজ্ঞান অনুষদে পড়ি।|And upon you peace. Yes, I study at the faculty of science.
+D كَرِيمٌ|مَنْ هٰؤُلَاءِ الَّذِينَ مَعَكَ؟|আপনার সাথে এরা কারা?|Who are these people with you?
+D سَعِيدٌ|هٰؤُلَاءِ إِخْوَتِي. هُمْ يَدْرُسُونَ فِي الْمَدْرَسَةِ الثَّانَوِيَّةِ.|এরা আমার ভাই। ওরা উচ্চ মাধ্যমিকে পড়ে।|These are my brothers. They study at the secondary school.
+D كَرِيمٌ|وَأَخَوَاتُكَ؟|আর আপনার বোনেরা?|And your sisters?
+D سَعِيدٌ|أَمَّا أَخَوَاتِي فَيَدْرُسْنَ فِي الْمَدْرَسَةِ الْمُتَوَسِّطَةِ.|আর আমার বোনেরা মাধ্যমিকে পড়ে।|As for my sisters, they study at the middle school.
+D كَرِيمٌ|شُكْرًا يَا أَخِي. سَأَنْزِلُ فِي الْمَحَطَّةِ الْقَادِمَةِ.|ধন্যবাদ ভাই। আমি সামনের স্টেশনে নামব।|Thank you, brother. I will get off at the next stop.
+D سَعِيدٌ|فِي أَمَانِ اللَّهِ، وَإِلَى اللِّقَاءِ.|আল্লাহ হাফেজ, আবার দেখা হবে।|Goodbye, and see you again.
+Q 30:3|وهم من بعد غلبهم سيغلبون|4|আর তারা এই পরাজয়ের পর শীঘ্রই জয়ী হবে।|But after their defeat they will overcome.|سَ + يَغْلِبُونَ = তারা জয়ী হবে। রোমানদের নিয়ে ভবিষ্যদ্বাণী।‖سَ + يَغْلِبُونَ = they will overcome. A prophecy about the Romans.
+Q 87:10|سيذكر من يخشى|0|যে ভয় করে সে উপদেশ নেবে।|He who fears will take heed.|سَ একটা শব্দের গায়ে লেগে পুরোটা ভবিষ্যৎ করে দিল।‖One small سَ turns the whole verb into the future.
+Q 93:11|واما بنعمة ربك فحدث|0,3|আর আপনার রবের নেয়ামতের কথা বলতে থাকুন।|And as for the favour of your Lord, speak of it.|أَمَّا ... فَ জোড়া। সূরা দুহার শেষ আয়াত।‖The pair أَمَّا … فَ. This is the last verse of Surah ad-Duha.
+Q 50:39|قبل طلوع الشمس وقبل الغروب|1,4|সূর্য ওঠার আগে আর ডোবার আগে।|Before the rising of the sun and before its setting.|طُلُوعٌ আর غُرُوبٌ, দুটোই فُعُولٌ ছাঁচের মাসদার।‖طُلُوعٌ and غُرُوبٌ are both action nouns of the pattern فُعُولٌ.
+Q 92:7|فسنيسره لليسرى|0|আমি তার জন্য সহজ পথ সহজ করে দেব।|We will ease him toward ease.|فَ + سَ + نُيَسِّرُ + هُ, এক শব্দে চার টুকরো।‖Four pieces in one word: فَ + سَ + نُيَسِّرُ + هُ.
+P صَعِدَ (উপরে উঠল) এর মাসদার?‖The action noun of صَعِدَ (went up)?|صُعُودٌ;صَاعِدٌ;يَصْعَدُ|0|فُعُولٌ ছাঁচ: صُعُودٌ।‖The pattern فُعُولٌ gives صُعُودٌ.
+P أَخَوَاتِي ... فِي الْجَامِعَةِ|يَدْرُسُونَ;يَدْرُسْنَ;تَدْرُسِينَ|1|বোনেরা = তারা (স্ত্রী), তাই نَ।‖Sisters = they (f.), so the ending is نَ.
+P “আমার এক বন্ধু”‖“A friend of mine”|صَدِيقِي;صَدِيقٌ لِي;الصَّدِيقُ|1|অনির্দিষ্ট, তাই তানউইন + لِي।‖Indefinite, so tanwīn plus لِي.
+P أَمَّا أَبِي ... طَبِيبٌ|هُوَ;فَهُوَ;وَهُوَ|1|أَمَّا এর খবরে فَ আসে।‖After أَمَّا the news begins with فَ.
+W আমার ভাইয়েরা বিশ্ববিদ্যালয়ে পড়ে।‖My brothers study at the university.|إِخْوَتِي يَدْرُسُونَ فِي الْجَامِعَةِ.
+W আমি এই স্টেশনে নামব।‖I will get off at this station.|سَأَنْزِلُ فِي هٰذِهِ الْمَحَطَّةِ.
+
+# 2|فِي الْبَيْتِ|বাসায়: কে কী করছে|At home: who is doing what|১৫–২২|laundry|sc2
+> মা ওষুধ খুঁজছেন, ছেলেরা লিখছে, মেয়েরা খেলছে। একজন মেয়ে আর অনেক মেয়েকে “তুমি/তোমরা” বলার পার্থক্য এখানে পাকা হবে।|Mother looks for medicine, the boys write, the girls play. Master “you” for one girl and for many.
+V وَزِيرُ الْخَارِجِيَّةِ|পররাষ্ট্রমন্ত্রী|foreign minister||
+V تِلْمِيذَةٌ|ছাত্রী|pupil (f.)|girlbook|تِلْمِيذَاتٌ
+V زِيَارَةٌ|দেখা করতে যাওয়া, সফর|visit||زِيَارَاتٌ
+V مُجْتَهِدَاتٌ|পরিশ্রমী (মেয়েরা)|hard-working (f. pl.)|girls|
+V جِيرَانٌ|প্রতিবেশীরা|neighbours||
+V صَبَاحًا|সকালে|in the morning||
+V مَسَاءً|সন্ধ্যায়|in the evening||
+V السَّاعَةُ الْوَاحِدَةُ|একটা (বাজে)|one o’clock|clock|
+R ينَ নাকি نَ? দুই মেয়েলি রূপ|ينَ or نَ? The two feminine “you” forms
+B কাকে‖To whom|কী করছ?‖What are you doing?|লেখো‖You write
+B একজন মেয়ে‖one girl|مَاذَا تَفْعَلِ[ينَ]؟|تَكْتُبِ[ينَ]
+B অনেক মেয়ে‖many girls|مَاذَا تَفْعَلْ[نَ]؟|تَكْتُبْ[نَ]
+T মনে রাখার উপায়: একজন হলে লম্বা “ঈনা”, অনেক হলে আগের অক্ষর থেমে গিয়ে ছোট “না”।
+t A trick: one girl gets the long “-īna”; many girls get a stop and a short “-na”.
+X أَحْسَنْتُنَّ يَا بَنَاتِي! تَقْرَأْنَ جَيِّدًا.|সাবাশ মেয়েরা! তোমরা ভালো পড়ো।|Well done, my daughters! You read well.
+R “কখন” বোঝানো শব্দে যবর|Time words take fatḥah
+T কাজটা কখন হলো, সেই শব্দ যবর নেয়। কোনো অব্যয় (في) লাগে না।
+t The word that tells when something happens takes -a, with no preposition needed.
+B আরবি‖Arabic|অর্থ‖Meaning
+B رَجَعَ بِلَالٌ يَوْ[مَ] السَّبْتِ|বিলাল শনিবার ফিরেছে‖Bilal returned on Saturday
+B أَذْهَبُ إِلَى الْمَكْتَبَةِ كُ[لَّ] يَوْمٍ|প্রতিদিন লাইব্রেরিতে যাই‖I go to the library every day
+B ذَهَبْتُ إِلَى السُّوقِ صَبَاحً[ا]|সকালে বাজারে গিয়েছি‖I went to the market in the morning
+N এর নাম مَفْعُولٌ فِيهِ, মানে “যার মধ্যে কাজটা হলো”।‖Its name is مَفْعُولٌ فِيهِ: “that in which the action happened”.
+R বাক্যের শুরুতে সবসময় إِنَّ|At the start of a sentence: always إِنَّ
+B জায়গা‖Place|কোনটা‖Which|উদাহরণ‖Example
+B বাক্যের শুরু‖Sentence start|إِنَّ|[إِنَّ] الْقُرْآنَ كِتَابُ اللَّهِ
+B قَالَ / يَقُولُ এর পরে‖After قَالَ / يَقُولُ|إِنَّ|يَقُولُونَ [إِنَّ] الدَّرْسَ سَهْلٌ
+B অন্য ক্রিয়ার পরে‖After other verbs|أَنَّ|سَمِعْتُ [أَنَّ] الِاخْتِبَارَ غَدًا
+D الْأَبُ|مَاذَا تَفْعَلُونَ يَا أَبْنَائِي؟|বাবারা, কী করছ?|What are you doing, my sons?
+D الْأَبْنَاءُ|نَكْتُبُ الْوَاجِبَاتِ يَا أَبِي.|আব্বু, হোমওয়ার্ক লিখছি।|We are writing our homework, father.
+D الْأَبُ|وَأَنْتُنَّ يَا بَنَاتِي؟ أَتَلْعَبْنَ؟|আর মেয়েরা, তোমরা? খেলছ?|And you, my daughters? Are you playing?
+D الْبَنَاتُ|نَعَمْ، قَرَأْنَا الدُّرُوسَ صَبَاحًا.|হ্যাঁ, সকালে পড়া শেষ করেছি।|Yes, we read our lessons in the morning.
+D الْأَبُ|عَنْ أَيِّ شَيْءٍ تَبْحَثِينَ يَا أُمَّ أَحْمَدَ؟|আহমাদের মা, কী খুঁজছ?|What are you looking for, mother of Ahmad?
+D الْأُمُّ|أَبْحَثُ عَنِ الدَّوَاءِ. يَقُولُ الطَّبِيبُ إِنَّهُ مُفِيدٌ جِدًّا.|ওষুধটা খুঁজছি। ডাক্তার বলেন এটা খুব উপকারী।|I am looking for the medicine. The doctor says it is very useful.
+D الْأَبُ|هُوَ عَلَى الْمَكْتَبِ. شَفَاكِ اللَّهُ.|টেবিলের উপর আছে। আল্লাহ তোমাকে সুস্থ করুন।|It is on the desk. May Allah cure you.
+Q 33:28|ان كنتن تردن الحياة الدنيا|1,2|যদি তোমরা দুনিয়ার জীবন চাও...|If you desire the life of this world…|নবীজির (সা.) স্ত্রীদের বলা হচ্ছে, তাই تُرِدْنَ, অনেক নারীর রূপ।‖Addressed to the Prophet’s wives, so تُرِدْنَ: the form for many women.
+Q 3:18|شهد الله انه لا اله الا هو|0,2|আল্লাহ সাক্ষ্য দেন যে, তিনি ছাড়া কোনো উপাস্য নেই।|Allah bears witness that there is no god but He.|شَهِدَ এর পরে أَنَّ (এখানে أَنَّهُ)।‖After شَهِدَ comes أَنَّ (here أَنَّهُ).
+Q 2:247|قال ان الله اصطفاه عليكم|0,1|তিনি বললেন, “আল্লাহ তাকে তোমাদের উপর বেছে নিয়েছেন।”|He said, “Allah has chosen him over you.”|قَالَ এর পরে إِنَّ, কখনো أَنَّ নয়।‖After قَالَ use إِنَّ, never أَنَّ.
+Q 2:65|ولقد علمتم الذين اعتدوا منكم في السبت|6|তোমাদের মধ্যে যারা শনিবারের ব্যাপারে সীমা ছাড়িয়েছিল, তাদের তো তোমরা জানোই।|You already know of those among you who broke the Sabbath.|السَّبْتُ = শনিবার, বনি ইসরাইলের বিশ্রামের দিন।‖السَّبْتُ = Saturday, the day of rest of the Children of Israel.
+Q 76:9|لا نريد منكم جزاء ولا شكورا|1|আমরা তোমাদের কাছে প্রতিদানও চাই না, কৃতজ্ঞতাও না।|We want no reward or thanks from you.|نُرِيدُ = আমরা চাই। গরিবকে খাওয়ানোর সময় নেককারদের কথা।‖نُرِيدُ = we want. The righteous say this when feeding the poor.
+P أَيْنَ ... يَا أَخَوَاتُ؟|تَذْهَبِينَ;تَذْهَبْنَ;تَذْهَبُونَ|1|অনেক বোন, তাই ছোট “না”।‖Many sisters, so the short -na.
+P “প্রতিদিন”‖“Every day”|كُلُّ يَوْمٍ;كُلَّ يَوْمٍ;كُلِّ يَوْمٍ|1|সময় বোঝালে যবর।‖Time words take fatḥah.
+P أَظُنُّ ... مَرِيضٌ|إِنَّهُ;أَنَّهُ;إِنَّمَا|1|قَالَ ছাড়া অন্য ক্রিয়া, তাই أَنَّ।‖A verb other than قَالَ, so أَنَّ.
+W মা, তুমি কী খুঁজছ? (মাকে)‖What are you looking for, mother?|عَنْ أَيِّ شَيْءٍ تَبْحَثِينَ يَا أُمِّي؟
+W আমি রবিবার ফিরব।‖I will return on Sunday.|سَأَرْجِعُ يَوْمَ الْأَحَدِ.
+
+# 3|يَ + ذْهَبُ + ونَ|বর্তমান ক্রিয়া খুলে দেখা|Taking the present tense apart|২৩–২৫|pupils|
+> একটা ক্রিয়ার ভেতরে কয়টা টুকরো থাকে? খুলে দেখলে আর মুখস্থ করতে হবে না।|How many pieces are hidden in one verb? Open it up and there is nothing left to memorise.
+V حَرْفُ الْمُضَارَعَةِ|বর্তমানের সামনের অক্ষর|present-tense prefix||
+V ضَمِيرٌ مُسْتَتِرٌ|লুকানো সর্বনাম|hidden pronoun||
+V الْغَائِبُ|যার কথা বলছি (সে)|third person||
+V الْمُخَاطَبُ|যাকে বলছি (তুমি)|second person|friends|
+V الْمُتَكَلِّمُ|যে বলছে (আমি)|first person|boy|
+V لُغَاتٌ|ভাষাসমূহ|languages||
+V فَتَيَاتٌ|তরুণীরা|young women|ballgirls|
+V رُبْعٌ|চার ভাগের এক|quarter|clock|
+R টুকরো টুকরো করে দেখি|The pieces
+B ক্রিয়া‖Verb|সামনে‖Prefix|কর্তা কোথায়‖Where the doer is|পেশের চিহ্ন‖Sign of rafʿ
+B يَذْهَبُ|يَ|লুকানো (هُوَ)‖hidden (هُوَ)|[ـُ]
+B تَذْهَبُ|تَ|লুকানো (هِيَ / أَنْتَ)‖hidden (هِيَ / أَنْتَ)|[ـُ]
+B أَذْهَبُ|أَ|লুকানো (أَنَا)‖hidden (أَنَا)|[ـُ]
+B نَذْهَبُ|نَ|লুকানো (نَحْنُ)‖hidden (نَحْنُ)|[ـُ]
+B يَذْهَبُونَ|يَ|و|[نَ]
+B تَذْهَبُونَ|تَ|و|[نَ]
+B تَذْهَبِينَ|تَ|ي|[نَ]
+B يَذْهَبْنَ|يَ|نَ|বদলায় না‖never changes
+B تَذْهَبْنَ|تَ|نَ|বদলায় না‖never changes
+T খেয়াল করুন, يَذْهَبُونَ এর ن শুধু একটা চিহ্ন, তাই পরে পড়ে যেতে পারে। কিন্তু يَذْهَبْنَ এর ن নিজেই কর্তা, তাই কখনো পড়ে না।
+t In يَذْهَبُونَ the ن is only a sign, so it can drop later. In يَذْهَبْنَ the ن is the doer itself, so it never drops.
+R এক রূপ, দুই অর্থ|One form, two meanings
+B রূপ‖Form|অর্থ ১‖Meaning 1|অর্থ ২‖Meaning 2
+B تَذْهَبُ|সে (মেয়ে) যায়‖she goes|তুমি (ছেলে) যাও‖you (m.) go
+X أُخْتِي تَكْتُبُ، وَأَنْتَ تَلْعَبُ.|আমার বোন লিখছে, আর তুমি খেলছ।|My sister is writing and you are playing.
+R কর্তা পরে এলে ক্রিয়া একবচন|If the doer comes after, the verb stays singular
+B আগে নাম‖Name first|আগে ক্রিয়া‖Verb first
+B الطُّلَّابُ يَذْهَبُ[ونَ]|يَذْهَ[بُ] الطُّلَّابُ
+B الطَّالِبَاتُ يَذْهَبْ[نَ]|تَذْهَ[بُ] الطَّالِبَاتُ
+T ক্রিয়া আগে এলে সে এখনো জানে না কয়জন আসবে, তাই একবচন থাকে।
+t When the verb comes first it does not yet “know” how many people follow, so it stays singular.
+D الْمُدَرِّسُ|مَنْ يَلْعَبُ كُرَةَ الْقَدَمِ كُلَّ مَسَاءٍ؟|প্রতি সন্ধ্যায় কে ফুটবল খেলে?|Who plays football every evening?
+D زَيْدٌ|أَنَا أَلْعَبُ، وَإِخْوَتِي يَلْعَبُونَ أَيْضًا.|আমি খেলি, আমার ভাইয়েরাও খেলে।|I play, and my brothers play too.
+D الْمُدَرِّسُ|وَأَخَوَاتُكَ يَا زَيْدُ؟|আর যায়েদ, তোমার বোনেরা?|And your sisters, Zayd?
+D زَيْدٌ|هُنَّ يَقْرَأْنَ الْقُرْآنَ وَيَكْتُبْنَ الدُّرُوسَ.|ওরা কুরআন পড়ে আর পড়া লেখে।|They read the Qur’an and write their lessons.
+D الْمُدَرِّسُ|كَمْ لُغَةً تَعْرِفُ أُخْتُكَ؟|তোমার বোন কয়টা ভাষা জানে?|How many languages does your sister know?
+D زَيْدٌ|تَعْرِفُ ثَلَاثَ لُغَاتٍ، أَمَّا أَنَا فَأَعْرِفُ لُغَتَيْنِ.|সে তিনটা ভাষা জানে, আর আমি দুইটা।|She knows three languages; as for me, I know two.
+Q 2:9|وما يخدعون الا انفسهم وما يشعرون|1,5|তারা শুধু নিজেদেরই ধোঁকা দেয়, অথচ টের পায় না।|They deceive only themselves, and they do not perceive it.|দুটোতেই সামনে يَ, শেষে ونَ : “তারা”।‖Both have يَ in front and ونَ at the end: “they”.
+Q 2:228|والمطلقات يتربصن بانفسهن|1|তালাকপ্রাপ্তা নারীরা নিজেদের অপেক্ষায় রাখবে।|Divorced women shall wait.|يَتَرَبَّصْنَ : অনেক নারী, তাই نَ।‖يَتَرَبَّصْنَ: many women, so نَ.
+Q 56:68|افرايتم الماء الذي تشربون|3|তোমরা যে পানি পান করো, তা কি ভেবে দেখেছ?|Have you considered the water that you drink?|تَ + شْرَبُ + ونَ = তোমরা পান করো।‖تَ + شْرَبُ + ونَ = you all drink.
+Q 2:127|واذ يرفع ابراهيم القواعد من البيت|1,2|যখন ইবরাহীম কাবাঘরের ভিত্তি তুলছিলেন...|And when Abraham was raising the foundations of the House…|ক্রিয়া আগে, কর্তা إِبْرَاهِيمُ পরে।‖Verb first, then the doer إِبْرَاهِيمُ.
+Q 12:3|نحن نقص عليك احسن القصص|0,1|আমি আপনাকে সবচেয়ে সুন্দর কাহিনি শোনাচ্ছি।|We tell you the best of stories.|نَحْنُ এর সাথে نَ। সূরা ইউসুফের শুরু।‖نَحْنُ goes with نَ. This opens the story of Joseph.
+P يَكْتُبُونَ তে কর্তা কোনটা?‖Which part of يَكْتُبُونَ is the doer?|يَ;و;نَ|1|و মানে “তারা”, ن শুধু চিহ্ন।‖و means “they”; the ن is only a sign.
+P ... الطُّلَّابُ إِلَى الْمَلْعَبِ|يَذْهَبُونَ;يَذْهَبُ;يَذْهَبْنَ|1|ক্রিয়া আগে, তাই একবচন।‖The verb comes first, so it stays singular.
+P কোন রূপের ن কখনো পড়ে না?‖Which form never loses its ن?|يَذْهَبُونَ;تَذْهَبِينَ;يَذْهَبْنَ|2|এখানে ن নিজেই কর্তা।‖Here the ن is the doer itself.
+W আমার বোনেরা প্রতিদিন কুরআন পড়ে।‖My sisters read the Qur’an every day.|أَخَوَاتِي يَقْرَأْنَ الْقُرْآنَ كُلَّ يَوْمٍ.
+W তুমি (মেয়ে) কোন ভাষা জানো?‖Which language do you (f.) know?|أَيَّ لُغَةٍ تَعْرِفِينَ؟
+
+# 4|عَقْرَبٌ فِي الْفَصْلِ!|ক্লাসে বিচ্ছু! আদেশের গল্প|A scorpion in class! A story of commands|২৬–৩৬|scorpion|sc4
+> ক্লাসে হঠাৎ একটা বিচ্ছু। দেখো, মারো, বসো, পড়ো: এক গল্পেই সব আদেশ।|Suddenly there is a scorpion in class. Look, kill it, sit, read: every command in one story.
+V هٰهُنَا|এই যে এখানে|right here||
+V مِذْيَاعٌ|রেডিও|radio set|radio|
+V مُوسًى|ক্ষুর|razor|barber|
+V وَرَقَةٌ|একটা কাগজ, পাতা|sheet, leaf||أَوْرَاقٌ
+V قُوَّةٌ|শক্তি|strength||
+V عَلَقٌ|জমাট রক্ত|clinging clot||
+V عَاذَ|সে আশ্রয় চাইল|he sought refuge||~يَعُوذُ
+V كَنَسَ|সে ঝাড়ু দিল|he swept|broom|~يَكْنُسُ
+V حَلَقَ|সে কামাল|he shaved||~يَحْلِقُ
+V وَجْهٌ|মুখমণ্ডল, চেহারা|face||وُجُوهٌ
+R আলিফটা কখন পড়ব না|When the alif is silent
+T আদেশের সামনের আলিফ শুধু শুরুতে পড়া হয়। আগে কোনো শব্দ থাকলে লেখা থাকে, কিন্তু পড়া হয় না।
+t The alif of a command is spoken only at the very start. After another word it is written but not read.
+B লেখা‖Written|পড়া‖Read
+B اُكْتُبْ|উকতুব‖uktub
+B يَا بِلَالُ [ا]كْتُبْ|ইয়া বিলালুকতুব‖yā bilālu-ktub
+B اِقْرَأْ وَ[ا]كْتُبْ|ইকরা’ ওয়াকতুব‖iqra’ wa-ktub
+R পরে ال এলে শেষে জের|Before ال the ending takes kasrah
+T আদেশের শেষ সাকিন, ال এর ل ও সাকিন। দুই সাকিন একসাথে পড়া যায় না, তাই মাঝে একটা জের আসে।
+t The command ends without a vowel and so does ال. Two vowelless letters cannot meet, so a short -i slips in.
+B একা‖Alone|ال এর আগে‖Before ال
+B اِفْتَحْ|اِفْتَ[حِ] الْبَابَ
+B اِشْرَبْ|اِشْرَ[بِ] الْمَاءَ
+B خُذْ|خُ[ذِ] الْكِتَابَ
+R فَإِنَّ = কারণ|فَإِنَّ = because
+T আদেশের পরে কারণ বলতে فَإِنَّ খুব সুন্দর।
+t After a command, فَإِنَّ gives the reason.
+X اِفْتَحِ النَّوَافِذَ فَإِنَّ الْجَوَّ حَارٌّ.|জানালাগুলো খোলো, কারণ আবহাওয়া গরম।|Open the windows, for the weather is hot.
+X كُلْ هٰذَا فَإِنَّكَ جَوْعَانُ.|এটা খাও, তোমার তো ক্ষুধা লেগেছে।|Eat this, for you are hungry.
+R প্রশ্নে অনির্দিষ্ট শব্দ দিয়েও শুরু হয়|A question may open with an indefinite noun
+T বাক্যের শুরু সাধারণত নির্দিষ্ট শব্দ দিয়ে হয়। কিন্তু সামনে أَ থাকলে অনির্দিষ্টও চলে।
+t A sentence normally starts with a definite noun, but after the question particle أَ an indefinite one is fine.
+X أَعَقْرَبٌ فِي الْفَصْلِ؟|ক্লাসে বিচ্ছু?!|A scorpion in the classroom?!
+D أَنَسٌ|يَا أُسْتَاذُ، هٰهُنَا عَقْرَبٌ!|স্যার, এই যে এখানে একটা বিচ্ছু!|Sir, there is a scorpion right here!
+D الْمُدَرِّسُ|أَعَقْرَبٌ فِي الْفَصْلِ؟ أَيْنَ هِيَ؟|ক্লাসে বিচ্ছু? কোথায়?|A scorpion in the classroom? Where is it?
+D أَنَسٌ|اُنْظُرْ تَحْتَ الْمَكْتَبِ يَا أُسْتَاذُ.|স্যার, টেবিলের নিচে দেখুন।|Look under the desk, sir.
+D الْمُدَرِّسُ|خُذْ حِذَاءَكَ وَاقْتُلْهَا.|তোমার জুতা নাও আর ওটাকে মারো।|Take your shoe and kill it.
+D أَنَسٌ|قَتَلْتُهَا وَالْحَمْدُ لِلَّهِ.|মেরে ফেলেছি, আলহামদুলিল্লাহ।|I have killed it, praise be to Allah.
+D الْمُدَرِّسُ|اِجْلِسُوا يَا أَبْنَائِي. اِفْتَحِ النَّوَافِذَ يَا أَنَسُ فَإِنَّ الْغُرْفَةَ مُظْلِمَةٌ.|বাবারা, বসো। আনাস, জানালা খোলো, ঘরটা অন্ধকার।|Sit down, my sons. Open the windows, Anas, for the room is dark.
+D أَنَسٌ|أَيَّ سُورَةٍ نَقْرَأُ الْيَوْمَ؟|আজ কোন সূরা পড়ব?|Which surah shall we read today?
+D الْمُدَرِّسُ|اِقْرَؤُوا سُورَةَ التِّينِ وَاحْفَظُوهَا.|সূরা তীন পড়ো আর মুখস্থ করো।|Read Surah at-Tin and memorise it.
+Q 20:24|اذهب الى فرعون انه طغى|0|ফেরাউনের কাছে যান, সে সীমা ছাড়িয়ে গেছে।|Go to Pharaoh, for he has transgressed.|اِذْهَبْ এর সামনে আলিফে জের। إِنَّهُ এখানে কারণ বোঝাচ্ছে।‖The alif of اِذْهَبْ takes kasrah. Here إِنَّهُ gives the reason.
+Q 19:12|يا يحيى خذ الكتاب بقوة|2,3,4|হে ইয়াহইয়া, কিতাবটা মজবুত করে ধরো।|O John, hold the Scripture firmly.|خُذِ الْكِتَابَ : ال এর আগে জের। আর قُوَّةٌ এই লেসনের শব্দ।‖خُذِ الْكِتَابَ: a kasrah before ال. And قُوَّةٌ is a word of this lesson.
+Q 2:21|يا ايها الناس اعبدوا ربكم|3|হে মানুষ, তোমাদের রবের ইবাদত করো।|O people, worship your Lord.|النَّاسُ اعْبُدُوا : মাঝখানের আলিফ পড়া হয় না।‖النَّاسُ اعْبُدُوا: the alif in the middle is silent.
+Q 27:60|اإله مع الله|0|আল্লাহর সাথে কি আর কোনো উপাস্য আছে?|Is there a god with Allah?|أَ দিয়ে প্রশ্ন, তাই إِلٰهٌ অনির্দিষ্ট হয়েও শুরুতে।‖A question with أَ, so the indefinite إِلٰهٌ can come first.
+Q 96:19|كلا لا تطعه واسجد واقترب|3,4|না, তার কথা শুনবেন না। সিজদা করুন আর কাছে আসুন।|No! Do not obey him. Prostrate and draw near.|পাশাপাশি দুই আদেশ। এটা সিজদার আয়াত।‖Two commands side by side. This is a verse of prostration.
+P “দরজাটা খোলো” ঠিক কোনটা?‖Which is right for “open the door”?|اِفْتَحْ الْبَابَ;اِفْتَحِ الْبَابَ;اِفْتَحَ الْبَابَ|1|দুই সাকিন মিললে জের আসে।‖When two vowelless letters meet, a kasrah comes in.
+P نَظَرَ (يَنْظُرُ) এর আদেশ?‖The command of نَظَرَ (يَنْظُرُ)?|اِنْظُرْ;اُنْظُرْ;نْظُرْ|1|মাঝে পেশ, তাই আলিফেও পেশ।‖The middle vowel is -u, so the alif is u.
+P মেয়েকে “খাও”‖“Eat!” to a girl|كُلْ;كُلُوا;كُلِي|2|كُلْ + ي।‖كُلْ + ي.
+P اِغْسِلِ الْقَمِيصَ ... وَسِخٌ|فَإِنَّهُ;أَنَّهُ;لٰكِنَّهُ|0|فَإِنَّ = কারণ।‖فَإِنَّ gives the reason.
+W মেয়েরা, এই ঘরটা ঝাড়ু দাও।‖Girls, sweep this room.|اُكْنُسْنَ هٰذِهِ الْغُرْفَةَ يَا بَنَاتُ.
+W এই কাগজে তোমার নাম লেখো।‖Write your name on this sheet.|اُكْتُبِ اسْمَكَ عَلَى هٰذِهِ الْوَرَقَةِ.
+
+# 5|لَا تَجْلِسْ هُنَا|“এখানে বোসো না”: শিক্ষকের ক্লাস|“Do not sit here”: the teacher’s class|৩৭–৪৩|carflip|sc5
+> ক্লাসে শিক্ষক একের পর এক মানা করছেন। সাথে “প্রায় হয়ে গিয়েছিল” আর “শুধু” বলা।|The teacher forbids one thing after another. Also: “almost” and “only”.
+V اِنْقَلَبَ|সে উল্টে গেল|it overturned|carflip|~يَنْقَلِبُ
+V الطَّرِيقُ|পথ, রাস্তা|road, way||الطُّرُقُ
+V أَجْوِبَةٌ|উত্তরগুলো|answers||
+V دَفَاتِرُ|খাতাগুলো|notebooks||
+V إِنَّمَا|শুধু, কেবল|only||
+V آكُلُ|আমি খাই|I eat|food|
+V آخُذُ|আমি নিই|I take||
+V لَحْمٌ|মাংস|meat||لُحُومٌ
+R আরও দুটো ছোট নিয়ম|Two small extras
+B আসল রূপ‖Original|যা বলি‖What we say
+B أَأْكُلُ|[آ]كُلُ
+B أَأْخُذُ|[آ]خُذُ
+B لَا تَعْبُدْ + الشَّيْطَانَ|لَا تَعْبُ[دِ] الشَّيْطَانَ
+T দুই হামজা পাশাপাশি এলে মিলে আ হয়ে যায়। আর নিষেধের পরে ال এলে শেষে জের, আদেশের মতোই।
+t Two hamzahs side by side melt into ā. And before ال a prohibition ends in kasrah, just like a command.
+R كَادَ : অতীতে “প্রায়”|كَادَ: “almost” in the past
+T كَادَ এর পরে নাম, তারপর বর্তমান ক্রিয়া। কাজটা কিন্তু শেষ পর্যন্ত হয়নি।
+t كَادَ is followed by a noun and then a present verb. The action did not actually happen.
+B আরবি‖Arabic|অর্থ‖Meaning
+B كَادَ الْوَلَدُ [يَضْحَكُ]|ছেলেটা প্রায় হেসে ফেলেছিল‖The boy almost laughed
+B كَادَتِ الطِّفْلَةُ [تَبْكِي]|বাচ্চাটা প্রায় কেঁদে ফেলেছিল‖The little girl almost cried
+B يَكَادُ الْإِمَامُ [يَرْكَعُ]|ইমাম এই রুকুতে যাচ্ছেন‖The imam is about to bow
+X اِنْقَلَبَتِ السَّيَّارَةُ وَكَادَ الرَّجُلُ يَمُوتُ.|গাড়িটা উল্টে গেল, লোকটা প্রায় মারাই যাচ্ছিল।|The car overturned and the man almost died.
+R إِنَّمَا = শুধু|إِنَّمَا = only
+X لَا أَقْرَأُ الْمَجَلَّةَ، إِنَّمَا أَنْظُرُ إِلَى الصُّوَرِ.|ম্যাগাজিন পড়ছি না, শুধু ছবি দেখছি।|I am not reading the magazine, I am only looking at the pictures.
+X إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ.|কাজ তো নিয়তের উপরেই নির্ভর করে।|Actions are only by intentions.
+N শেষ বাক্যটা একটা বিখ্যাত হাদিসের শুরু, সহীহ বুখারীর প্রথম হাদিস।‖The last sentence opens a famous hadith, the first one in Sahih al-Bukhari.
+D الْمُدَرِّسُ|أَيْنَ تَذْهَبُ يَا سَلْمَانُ؟ لَا تَخْرُجِ الْآنَ.|সালমান, কোথায় যাচ্ছ? এখন বের হয়ো না।|Where are you going, Salman? Do not go out now.
+D سَلْمَانُ|أَذْهَبُ إِلَى الْمُدِيرِ يَا أُسْتَاذُ.|স্যার, হেডস্যারের কাছে যাচ্ছি।|I am going to the headmaster, sir.
+D الْمُدَرِّسُ|اِذْهَبْ إِلَيْهِ بَعْدَ الدَّرْسِ.|ক্লাসের পরে যেয়ো।|Go to him after the lesson.
+D خَالِدٌ|أَآخُذُ هٰذِهِ الدَّفَاتِرَ يَا أُسْتَاذُ؟|স্যার, এই খাতাগুলো নেব?|Shall I take these notebooks, sir?
+D الْمُدَرِّسُ|لَا تَأْخُذْهَا. وَلَا تَكْتُبُوا الْأَجْوِبَةَ بِالْقَلَمِ الْأَحْمَرِ.|নিয়ো না। আর তোমরা লাল কলমে উত্তর লিখো না।|Do not take them. And do not write the answers with a red pen, all of you.
+D خَالِدٌ|أَأَفْتَحُ الْبَابَ؟ يَكَادُ الْجَرَسُ يَرِنُّ.|দরজা খুলব? ঘণ্টা প্রায় বেজে গেল।|Shall I open the door? The bell is about to ring.
+D الْمُدَرِّسُ|اِصْبِرْ يَا بُنَيَّ، وَلَا تَفْتَحْهُ الْآنَ.|বাবা, ধৈর্য ধরো, এখন খুলো না।|Be patient, my son, and do not open it now.
+Q 19:44|يا ابت لا تعبد الشيطان|2,3|হে আমার বাবা, শয়তানের ইবাদত করবেন না।|O my father, do not worship Satan.|ইবরাহীম (আ.) বাবাকে বলেছিলেন। تَعْبُدِ তে জের, কারণ পরে ال।‖Abraham says this to his father. تَعْبُدِ has kasrah because ال follows.
+Q 17:31|ولا تقتلوا اولادكم خشية املاق|0,1|অভাবের ভয়ে তোমাদের সন্তানদের মেরে ফেলো না।|Do not kill your children for fear of poverty.|تَقْتُلُونَ থেকে ن পড়ে تَقْتُلُوا।‖تَقْتُلُونَ lost its ن: تَقْتُلُوا.
+Q 28:76|لا تفرح ان الله لا يحب الفرحين|1,5|দম্ভ কোরো না, আল্লাহ দাম্ভিকদের পছন্দ করেন না।|Do not exult; Allah does not love the exultant.|একই আয়াতে দুই لَا : تَفْرَحْ নিষেধ (সাকিন), يُحِبُّ শুধু “না” (পেশ)।‖Two kinds of لَا in one verse: تَفْرَحْ forbids (no vowel), يُحِبُّ just negates (-u).
+Q 2:71|فذبحوها وما كادوا يفعلون|2,3|তারা সেটা জবাই করল, যদিও প্রায় করছিলই না।|So they slaughtered it, but they almost did not.|كَادُوا + বর্তমান ক্রিয়া। বনি ইসরাইলের গরুর ঘটনা।‖كَادُوا plus a present verb. From the story of the cow.
+Q 9:60|انما الصدقات للفقراء والمساكين|0,1|সদকা তো শুধু ফকির আর মিসকিনদের জন্য...|Charities are only for the poor and the needy…|إِنَّمَا = শুধু। আয়াতে এরপর আরও ছয় শ্রেণির কথা আছে।‖إِنَّمَا = only. The verse goes on to list six more groups.
+P “আমি নিই”‖“I take”|أَأْخُذُ;آخُذُ;أَخَذَ|1|দুই হামজা মিলে আ।‖Two hamzahs merge into ā.
+P لَا تَشْرَبُ মানে?‖What does لَا تَشْرَبُ mean?|পান কোরো না‖do not drink;তুমি পান করো না‖you do not drink;পান করোনি‖you did not drink|1|শেষে পেশ, তাই খবর, নিষেধ নয়।‖It ends in -u, so it is a statement, not a ban.
+P كَادَ الْوَلَدُ يَبْكِي মানে ছেলেটা...‖كَادَ الْوَلَدُ يَبْكِي means the boy…|কেঁদেছে‖cried;প্রায় কেঁদে ফেলেছিল‖almost cried;কাঁদবে‖will cry|1|কাজটা শেষ পর্যন্ত হয়নি।‖In the end it did not happen.
+W রাস্তায় বোসো না।‖Do not sit in the road.|لَا تَجْلِسْ فِي الطَّرِيقِ.
+W মেয়ে, এই ছুরিতে মাংস কেটো না।‖Girl, do not cut the meat with this knife.|لَا تَقْطَعِي اللَّحْمَ بِهٰذَا السِّكِّينِ يَا بِنْتُ.
+
+# 6|مَاذَا تُرِيدُونَ؟|বাবা বাজারে যাচ্ছেন: কার কী চাই|Father goes shopping: who wants what|৪৪–৫৭|file|sc6
+> একজন কালো ব্যাগ চায়, একজন দাগটানা খাতা, একজন বড় হরফের কুরআন। চাওয়া আর জিনিসের বর্ণনা, দুটোই শিখবেন।|One wants a black bag, one a ruled notebook, one a Qur’an in large print. Learn to ask for things and describe them.
+V نَمُوذَجٌ|নমুনা|sample|cloth|نَمَاذِجُ
+V أَسْمَرُ|শ্যামলা|brown-skinned||
+V زَهْرَةٌ|ফুল|flower|flower|أَزْهَارٌ
+V بَلَدِيَّةٌ|পৌরসভা|municipality||
+V مُصْحَفٌ ذُو حَرْفٍ كَبِيرٍ|বড় হরফের কুরআন|Qur’an in large print|openquran|
+V زُحَلُ|শনি গ্রহ|Saturn||
+V صَنَمٌ|মূর্তি|idol||أَصْنَامٌ
+V صَحِيحٌ|সঠিক|correct||
+V مُلَوَّنٌ|রঙিন|coloured||
+R ذُو কখন ذَا|When ذُو becomes ذَا
+T ذُو মানে “ওয়ালা”। কর্ম হলে (যবরের জায়গায়) সেটা ذَا হয়ে যায়।
+t ذُو means “having”. As an object it becomes ذَا.
+B অবস্থা‖Case|উদাহরণ‖Example|অর্থ‖Meaning
+B কর্তা‖Subject|عِنْدِي دَفْتَرٌ [ذُو] غِلَافٍ أَحْمَرَ|আমার লাল মলাটের খাতা আছে‖I have a notebook with a red cover
+B কর্ম‖Object|أُرِيدُ دَفْتَرًا [ذَا] غِلَافٍ أَحْمَرَ|লাল মলাটের খাতা চাই‖I want a notebook with a red cover
+B জের‖After a preposition|كَتَبْتُ فِي دَفْتَرٍ [ذِي] غِلَافٍ أَحْمَرَ|লাল মলাটের খাতায় লিখেছি‖I wrote in a notebook with a red cover
+R তিন রকম مَا|Three kinds of مَا
+B কোন مَا‖Which مَا|উদাহরণ‖Example|অর্থ‖Meaning
+B প্রশ্ন‖question|[مَا] اسْمُكَ؟|তোমার নাম কী?‖What is your name?
+B না‖negation|[مَا] فَهِمْتُ الدَّرْسَ|পড়াটা বুঝিনি‖I did not understand the lesson
+B “যা”‖“what, that which”|آكُلُ [مَا] تَأْكُلُ|তুমি যা খাও আমি তাই খাই‖I eat what you eat
+R একটাই বহুবচন: فُعْلٌ|One plural for both: فُعْلٌ
+B রং‖Colour|পুরুষ‖masc.|স্ত্রী‖fem.|বহুবচন‖plural
+B লাল‖red|أَحْمَرُ|حَمْرَاءُ|حُمْرٌ
+B কালো‖black|أَسْوَدُ|سَوْدَاءُ|سُودٌ
+B সবুজ‖green|أَخْضَرُ|خَضْرَاءُ|خُضْرٌ
+B সাদা‖white|أَبْيَضُ|بَيْضَاءُ|بِيضٌ
+R উমর আর আমর|ʿUmar and ʿAmr
+T عُمَرُ আর عَمْرٌو দেখতে কাছাকাছি, তাই আমরের শেষে একটা و লেখা হয়, পড়া হয় না। যবরের জায়গায় و লাগে না: عَمْرًا।
+t The names look alike, so ʿAmr carries a silent و at the end. With -an it is not needed: عَمْرًا.
+X سَأَلَ عُمَرُ عَمْرًا.|উমর আমরকে জিজ্ঞেস করল।|Umar asked Amr.
+N عُمَرُ এর মতো فُعَلُ ছাঁচের নামে তানউইন হয় না: زُحَلُ, هُبَلُ।‖Names of the pattern فُعَلُ, like عُمَرُ, take no tanwīn: زُحَلُ, هُبَلُ.
+D الْأَبُ|أَنَا ذَاهِبٌ إِلَى السُّوقِ. مَنْ يُرِيدُ شَيْئًا؟|আমি বাজারে যাচ্ছি। কার কী চাই?|I am going to the market. Who wants something?
+D يُوسُفُ|أُرِيدُ دَفْتَرًا ذَا وَرَقٍ مُسَطَّرٍ يَا أَبَتِ.|আব্বু, দাগটানা কাগজের খাতা চাই।|I want a notebook with ruled paper, father.
+D الْأَبُ|وَمَاذَا تُرِيدِينَ أَنْتِ يَا رُقَيَّةُ؟|আর রুকাইয়া, তুমি কী চাও?|And what do you want, Ruqayya?
+D رُقَيَّةُ|عِنْدِي حَقِيبَةٌ حَمْرَاءُ، وَأُرِيدُ أُخْرَى سَوْدَاءَ.|আমার একটা লাল ব্যাগ আছে, আরেকটা কালো চাই।|I have a red bag and I want another, a black one.
+D الْأَبُ|وَأَيْنَ أَخُوكِ حَسَنٌ؟|আর তোমার ভাই হাসান কোথায়?|And where is your brother Hasan?
+D رُقَيَّةُ|هُوَ فِي الْحَمَّامِ. يُرِيدُ مُصْحَفًا ذَا حَرْفٍ كَبِيرٍ.|বাথরুমে। সে বড় হরফের কুরআন চায়।|He is in the bathroom. He wants a Qur’an in large print.
+D الْأَبُ|سَأَشْتَرِي لَكُمْ مَا تُرِيدُونَ إِنْ شَاءَ اللَّهُ.|তোমরা যা চাও, ইনশাআল্লাহ কিনে আনব।|I will buy you what you want, God willing.
+Q 20:22|تخرج بيضاء من غير سوء اية اخرى|1,3,6|তা কোনো দোষ ছাড়াই ধবধবে সাদা হয়ে বের হবে, আরেকটা নিদর্শন হিসেবে।|It will come out white, without harm, as another sign.|মূসা (আ.) এর হাত। এক আয়াতে بَيْضَاءُ, غَيْرُ আর أُخْرَى, তিনটাই!‖The hand of Moses. One verse holds بَيْضَاءُ, غَيْرُ and أُخْرَى!
+Q 23:117|ومن يدع مع الله الها اخر|5|আর যে আল্লাহর সাথে অন্য কোনো উপাস্যকে ডাকে...|And whoever calls upon another god along with Allah…|إِلٰهًا পুরুষবাচক, তাই آخَرَ।‖إِلٰهًا is masculine, so آخَرَ.
+Q 17:26|وات ذا القربى حقه|1|আত্মীয়কে তার হক দিয়ে দাও।|Give the relative his right.|কর্ম, তাই ذُو হয়েছে ذَا।‖It is the object, so ذُو became ذَا.
+Q 3:181|سنكتب ما قالوا|0,1|তারা যা বলেছে আমি তা লিখে রাখব।|We will record what they said.|এখানে مَا মানে “যা”। سَ ও আছে।‖Here مَا means “what”. Notice سَ too.
+Q 19:53|اخاه هارون نبيا|0,1|তার ভাই হারুনকে নবী বানিয়ে...|His brother Aaron as a prophet…|أَخَاهُ এর জায়গায় বসেছে هَارُونَ, দুটোতেই যবরের অবস্থা। একে বলে بَدَلٌ।‖هَارُونَ stands in for أَخَاهُ, in the same case. This is called بَدَلٌ.
+P أُرِيدُ قَمِيصًا ... لَوْنٍ أَبْيَضَ|ذُو;ذَا;ذِي|1|কর্মের জায়গায় ذَا।‖As an object: ذَا.
+P رِجَالٌ ... (কালো)‖رِجَالٌ … (black)|أَسْوَدُ;سَوْدَاءُ;سُودٌ|2|বহুবচন فُعْلٌ ছাঁচে।‖The plural follows فُعْلٌ.
+P أَشْرَبُ مَا تَشْرَبُ এখানে مَا মানে?‖In أَشْرَبُ مَا تَشْرَبُ, what does مَا mean?|কী?‖what?;না‖not;যা‖that which|2|“তুমি যা পান করো আমিও তাই।”‖“I drink what you drink.”
+P سَأَلْتُ ... (আমরকে)‖سَأَلْتُ … (Amr)|عَمْرَو;عَمْرًا;عُمَرَ|1|যবরে و লাগে না।‖With -an the و is not written.
+W এই ফুলটা কী সুন্দর!‖How beautiful this flower is!|مَا أَجْمَلَ هٰذِهِ الزَّهْرَةَ!
+W তুমি যা বলো আমি বুঝি।‖I understand what you say.|أَفْهَمُ مَا تَقُولُ.
+
+# 7|عُطْلَةُ الصَّيْفِ|গরমের ছুটির প্ল্যান|Plans for the summer holiday|৫৮–৬৭|envelope|sc7
+> শিক্ষক জিজ্ঞেস করছেন: ছুটিতে কে কোথায় যেতে চাও, কেন? “চাই যে”, “যাতে”, “পারব কি”: তিনটাই লাগবে।|The teacher asks who wants to go where, and why. You will need “want to”, “so that” and “may I”.
+V ظَرْفٌ|খাম|envelope|envelope|ظُرُوفٌ
+V الذُّبَابُ|মাছি|flies|fly|ذِبَّانٌ
+V إِعْلَانٌ|ঘোষণা, নোটিশ|notice||إِعْلَانَاتٌ
+V الْوِلَايَاتُ الْمُتَّحِدَةُ|যুক্তরাষ্ট্র|the United States||
+V بَلَدِي|আমার দেশ|my country||
+V جَامِعَةُ الْأَزْهَرِ|আল-আযহার বিশ্ববিদ্যালয়|al-Azhar University||
+V سَبَبٌ|কারণ|reason||أَسْبَابٌ
+V بَصَقَ|সে থুতু ফেলল|he spat||~يَبْصُقُ
+V شَفَاكَ اللَّهُ|আল্লাহ আপনাকে সুস্থ করুন|may Allah cure you|sick|
+V الْهَوَاءُ|বাতাস|air||
+R “পারা যায়” আর “অনুমতি”|“May” and “permit”
+B আরবি‖Arabic|অর্থ‖Meaning
+B يُمْكِنُ[كَ] أَنْ تَجْلِسَ|তুমি বসতে পারো‖You may sit
+B أَيُمْكِنُ[نِي] أَنْ أَخْرُجَ؟|আমি কি বের হতে পারি?‖May I go out?
+B لَا يُمْكِنُ[هُ] أَنْ يَذْهَبَ|সে যেতে পারবে না‖He cannot go
+B اِسْمَحْ [لِي بِ]الْجُلُوسِ|আমাকে বসতে দিন‖Allow me to sit
+T يُمْكِنُ নিজে বদলায় না, শুধু পরের সর্বনামটা বদলায়। আর سَمَحَ এর সাথে দুটো অব্যয়: যাকে لِ, যা করতে بِ।
+t يُمْكِنُ itself stays the same; only the pronoun after it changes. سَمَحَ needs two particles: لِ for whom, بِ for what.
+R যাতে: لِ + যবর|So that: لِ + fatḥah
+X أَدْرُسُ الْعَرَبِيَّةَ لِأَفْهَمَ الْقُرْآنَ.|কুরআন বোঝার জন্য আরবি পড়ি।|I study Arabic to understand the Qur’an.
+X فَتَحْتُ النَّافِذَةَ لِيَدْخُلَ الْهَوَاءُ.|জানালা খুলেছি যাতে বাতাস ঢোকে।|I opened the window so that air may come in.
+R مُنْذُ = থেকে, যাবৎ|مُنْذُ = since, for
+T এর পরের শব্দে জের হয়।
+t The word after it takes kasrah.
+X هُوَ غَائِبٌ مُنْذُ أُسْبُوعٍ.|সে এক সপ্তাহ ধরে অনুপস্থিত।|He has been absent for a week.
+X مَا رَأَيْتُهُ مُنْذُ يَوْمِ الْجُمُعَةِ.|শুক্রবার থেকে তাকে দেখিনি।|I have not seen him since Friday.
+R কখন ক্রিয়ায় ত লাগবেই|When the verb must be feminine
+B কর্তা‖Doer|উদাহরণ‖Example|ত কি লাগবে?‖Is ت needed?
+B মানুষ বা প্রাণী‖person or animal|خَرَجَ[تْ] آمِنَةُ|লাগবেই‖always
+B জিনিস‖thing|خَرَجَ[تِ] السَّيَّارَةُ / خَرَجَ السَّيَّارَةُ|দুটোই চলে‖both are fine
+N জিনিসের বেলায় দুটোই ঠিক, তবে ت দেওয়াটাই বেশি শোনা যায়।‖For things both are correct, but the form with ت is more common.
+D الْمُدَرِّسُ|تَبْدَأُ الْعُطْلَةُ بَعْدَ أُسْبُوعٍ. أَيْنَ تُرِيدُ أَنْ تَذْهَبَ يَا طَارِقُ؟|এক সপ্তাহ পরে ছুটি শুরু। তারিক, কোথায় যেতে চাও?|The holiday starts in a week. Where do you want to go, Tariq?
+D طَارِقٌ|أُرِيدُ أَنْ أَذْهَبَ إِلَى مَكَّةَ لِأَزُورَ خَالَتِي.|খালাকে দেখতে মক্কায় যেতে চাই।|I want to go to Makkah to visit my aunt.
+D الْمُدَرِّسُ|مَا شَاءَ اللَّهُ. وَأَنْتَ يَا نُوحُ؟|মাশাআল্লাহ। আর নূহ, তুমি?|Ma sha’ Allah. And you, Nuh?
+D نُوحٌ|أُرِيدُ أَنْ أَبْقَى هُنَا لِأَحْفَظَ الْقُرْآنَ.|কুরআন মুখস্থ করার জন্য এখানেই থাকতে চাই।|I want to stay here to memorise the Qur’an.
+D الْمُدَرِّسُ|وَأَيْنَ زُبَيْرٌ؟ مَا رَأَيْتُهُ مُنْذُ يَوْمِ السَّبْتِ.|আর যুবায়ের কোথায়? শনিবার থেকে ওকে দেখিনি।|And where is Zubayr? I have not seen him since Saturday.
+D نُوحٌ|هُوَ مَرِيضٌ، وَلَا يُمْكِنُهُ أَنْ يَدْرُسَ الْآنَ.|সে অসুস্থ, এখন পড়তে পারছে না।|He is ill and cannot study now.
+D الْمُدَرِّسُ|شَفَاهُ اللَّهُ.|আল্লাহ ওকে সুস্থ করুন।|May Allah cure him.
+D طَارِقٌ|أَيُمْكِنُنِي أَنْ أَخْرُجَ لِأَشْرَبَ الْمَاءَ؟|আমি কি পানি খেতে বের হতে পারি?|May I go out to drink water?
+Q 24:22|الا تحبون ان يغفر الله لكم|2,3|তোমরা কি চাও না যে আল্লাহ তোমাদের ক্ষমা করুন?|Do you not love that Allah should forgive you?|أَنْ يَغْفِرَ : أَنْ এর পরে যবর।‖أَنْ يَغْفِرَ: fatḥah after أَنْ.
+Q 26:82|والذي اطمع ان يغفر لي|2,3|আর যাঁর কাছে আমি আশা করি যে তিনি আমাকে ক্ষমা করবেন।|And who, I hope, will forgive me.|ইবরাহীম (আ.) এর কথা। أَنْ এর আগে “আশা করি”।‖The words of Abraham. “I hope” comes before أَنْ.
+Q 14:1|لتخرج الناس من الظلمات الى النور|0|যাতে আপনি মানুষকে অন্ধকার থেকে আলোতে বের করে আনেন।|So that you may bring people out of darkness into light.|لِتُخْرِجَ : উদ্দেশ্যের لِ, তাই শেষে যবর।‖لِتُخْرِجَ: لِ of purpose, so it ends in -a.
+Q 12:99|ادخلوا مصر ان شاء الله امنين|0,1|মিশরে প্রবেশ করুন, ইনশাআল্লাহ নিরাপদে।|Enter Egypt, God willing, in safety.|ইউসুফ (আ.) মা-বাবাকে বলেছিলেন। مِصْرَ এ তানউইন নেই।‖Joseph says this to his parents. مِصْرَ has no tanwīn.
+Q 22:73|لن يخلقوا ذبابا ولو اجتمعوا له|2|তারা একটা মাছিও বানাতে পারবে না, সবাই মিলে চেষ্টা করলেও।|They will never create a fly, even if they all gather for it.|এই লেসনের শব্দ ذُبَابٌ!‖This lesson’s word: ذُبَابٌ!
+P أَيُمْكِنُـ... أَنْ أَجْلِسَ؟ (আমি)‖أَيُمْكِنُـ… أَنْ أَجْلِسَ؟ (I)|كَ;نِي;هُ|1|“আমার পক্ষে সম্ভব কি?”‖“Is it possible for me?”
+P غَائِبٌ مُنْذُ ...|شَهْرٌ;شَهْرًا;شَهْرٍ|2|مُنْذُ এর পরে জের।‖After مُنْذُ comes kasrah.
+P ذَهَبْتُ إِلَى الْحَمَّامِ لِـ... وَجْهِي|أَغْسِلُ;أَغْسِلَ;أَغْسِلْ|1|উদ্দেশ্যের لِ যবর দেয়।‖لِ of purpose gives fatḥah.
+P “আমাকে ঢুকতে দিন”: اِسْمَحْ لِي ...‖“Allow me to enter”: اِسْمَحْ لِي …|الدُّخُولَ;بِالدُّخُولِ;إِلَى الدُّخُولِ|1|سَمَحَ লোকের জন্য لِ, কাজের জন্য بِ।‖سَمَحَ takes لِ for the person and بِ for the action.
+W আমি খামে ঠিকানা লিখতে ভুলে গেছি।‖I forgot to write the address on the envelope.|نَسِيتُ أَنْ أَكْتُبَ الْعُنْوَانَ عَلَى الظَّرْفِ.
+W তুমি এখন বের হতে পারো।‖You may go out now.|يُمْكِنُكَ أَنْ تَخْرُجَ الْآنَ.
+
+# 8|هَيَّا بِنَا!|“চলো যাই”: হাসপাতালে সালমাকে দেখতে|“Let’s go!”: visiting Salma in hospital|৬৮–৭৬|museum|sc8
+> পরিবারের সবাই কোথাও না কোথাও যেতে চায়। একই “যেতে চাই” কার মুখে কেমন হয়, পাশাপাশি দেখুন।|Everyone in the family wants to go somewhere. See how “want to go” changes for each person.
+V سَيِّدٌ|সাহেব, নেতা|gentleman, master||سَادَةٌ
+V هَيَّا بِنَا|চলো যাই|let’s go|friends|
+V صَلَاةُ الْعَصْرِ|আসরের নামাজ|afternoon prayer||
+V صَلَاةُ الْمَغْرِبِ|মাগরিবের নামাজ|sunset prayer||
+V زُمَلَاءُ|সহপাঠীরা|classmates|pupils|
+V غُرْفَةُ النَّوْمِ|শোবার ঘর|bedroom|bed|
+V التَّارِيخُ|ইতিহাস|history|book|
+V كَمِثْلِ|এর মতো|like||
+V عُلْبَةُ الْحَلْوَى|মিষ্টির বাক্স|box of sweets||
+R এক নজরে: চাই + যেতে|At a glance: want + to go
+B কে‖Who|চায় ... যেতে‖wants to go
+B هُوَ|يُرِيدُ أَنْ يَذْهَ[بَ]
+B هِيَ|تُرِيدُ أَنْ تَذْهَ[بَ]
+B هُمْ|يُرِيدُونَ أَنْ يَذْهَبُ[وا]
+B هُنَّ|يُرِدْنَ أَنْ يَذْهَبْ[نَ]
+B أَنْتِ|تُرِيدِينَ أَنْ تَذْهَبِ[ي]
+B أَنْتُمْ|تُرِيدُونَ أَنْ تَذْهَبُ[وا]
+B أَنْتُنَّ|تُرِدْنَ أَنْ تَذْهَبْ[نَ]
+B أَنَا|أُرِيدُ أَنْ أَذْهَ[بَ]
+B نَحْنُ|نُرِيدُ أَنْ نَذْهَ[بَ]
+T প্রথম ক্রিয়ায় ن থাকে (تُرِيدُونَ), কিন্তু أَنْ এর পরের ক্রিয়ায় পড়ে যায় (تَذْهَبُوا)।
+t The first verb keeps its ن (تُرِيدُونَ); the verb after أَنْ loses it (تَذْهَبُوا).
+R كُلُّ দিয়ে জোর দেওয়া|Emphasis with كُلُّ
+T “সব, পুরোটা” বলতে كُلُّ + সর্বনাম। যার কথা, তার যে হরকত, كُلُّ ও সেটাই নেয়।
+t For “all of it” use كُلُّ plus a pronoun. It copies the case of the word it stresses.
+B আরবি‖Arabic|অর্থ‖Meaning
+B حَضَرَ الطُّلَّابُ كُ[لُّ]هُمْ|ছাত্ররা সবাই হাজির‖All the students attended
+B قَرَأْتُ الْكِتَابَ كُ[لَّ]هُ|পুরো বইটা পড়েছি‖I read the whole book
+B بَحَثْتُ فِي الْمَدْرَسَةِ كُ[لِّ]هَا|পুরো স্কুলে খুঁজেছি‖I searched the whole school
+R “এই ইতিহাসের বইটা”|“This history book”
+T দুই নাম জোড়া লাগলে “এই” শেষে বসে, মাঝখানে নয়।
+t With a noun pair, “this” goes at the end, never in the middle.
+B সাধারণ‖Plain|দুই নামের জোড়া‖Noun pair
+B [هٰذَا] الْكِتَابُ|كِتَابُ التَّارِيخِ [هٰذَا]
+B [هٰذِهِ] الْغُرْفَةُ|غُرْفَةُ النَّوْمِ [هٰذِهِ]
+B [هٰذِهِ] السَّاعَةُ|سَاعَتُكَ [هٰذِهِ]
+R ডাকার শব্দ|Calling someone
+T নামের আগে শুধু يَا। কিন্তু ال থাকলে মাঝে أَيُّهَا লাগে।
+t Before a plain noun use يَا; if the noun has ال, put أَيُّهَا in between.
+X يَا أَيُّهَا الرَّجُلُ، لَا تَجْلِسْ هُنَا!|এই যে ভাই, এখানে বসবেন না!|You there, sir, do not sit here!
+N هَيَّا (চলো), آهِ (উহ্), آمِينَ (কবুল করুন): দেখতে নাম, কাজ করে ক্রিয়ার। এদের বলে اِسْمُ الْفِعْلِ।‖هَيَّا (come on), آهِ (ouch), آمِينَ (accept!) look like nouns but act like verbs: اِسْمُ الْفِعْلِ.
+D الْأَبُ|سَأَذْهَبُ لِعِيَادَةِ سَلْمَى. أَتُرِدْنَ أَنْ تَذْهَبْنَ مَعِي يَا بَنَاتُ؟|সালমাকে দেখতে হাসপাতালে যাব। মেয়েরা, আমার সাথে যেতে চাও?|I am going to visit Salma. Do you want to come with me, girls?
+D الْبَنَاتُ|نَعَمْ يَا أَبَتِ. نُرِيدُ أَنْ نَأْخُذَ لَهَا عُلْبَةَ الْحَلْوَى هٰذِهِ.|হ্যাঁ আব্বু। ওর জন্য এই মিষ্টির বাক্সটা নিতে চাই।|Yes, father. We want to take her this box of sweets.
+D الْأَبُ|وَأَنْتُمْ يَا أَبْنَائِي، أَيْنَ تُرِيدُونَ أَنْ تَذْهَبُوا؟|আর ছেলেরা, তোমরা কোথায় যেতে চাও?|And you, my sons, where do you want to go?
+D الْأَبْنَاءُ|نُرِيدُ أَنْ نَذْهَبَ إِلَى الْمُتْحَفِ مَعَ زُمَلَائِنَا.|সহপাঠীদের সাথে জাদুঘরে যেতে চাই।|We want to go to the museum with our classmates.
+D الْأَبُ|أَرْجُو أَلَّا تَرْجِعُوا بَعْدَ الْمَغْرِبِ.|দয়া করে মাগরিবের পরে ফিরো না।|Please do not come back after sunset.
+D الْبَنَاتُ|أَيُمْكِنُنَا أَنْ نَأْخُذَ هٰذِهِ الْكُتُبَ كُلَّهَا؟|এই বইগুলো সব নিতে পারি?|Can we take all of these books?
+D الْأَبُ|لَا، خُذْنَ كِتَابًا وَاحِدًا. هَيَّا بِنَا!|না, একটা বই নাও। চলো যাই!|No, take one book. Let’s go!
+Q 29:2|احسب الناس ان يتركوا ان يقولوا امنا|3,5|মানুষ কি ভেবেছে, শুধু “ঈমান এনেছি” বললেই তাদের ছেড়ে দেওয়া হবে?|Do people think they will be left alone because they say, “We believe”?|এক আয়াতে দুবার أَنْ, দুবারই ن নেই।‖أَنْ appears twice, and both times the ن is gone.
+Q 15:30|فسجد الملائكة كلهم اجمعون|2|তখন ফেরেশতারা সবাই একসাথে সিজদা করল।|So the angels prostrated, all of them together.|كُلُّهُمْ : জোর দেওয়া, আর الْمَلَائِكَةُ এর মতোই পেশ।‖كُلُّهُمْ adds emphasis and has -u, just like الْمَلَائِكَةُ.
+Q 11:2|الا تعبدوا الا الله|0,1|যেন তোমরা আল্লাহ ছাড়া আর কারও ইবাদত না করো।|That you worship none but Allah.|প্রথমটা أَلَّا = أَنْ + لَا, পরেরটা إِلَّا = ছাড়া।‖The first is أَلَّا = أَنْ + لَا; the second is إِلَّا = except.
+Q 55:24|وله الجوار المنشات في البحر كالاعلام|5|সাগরে পাহাড়ের মতো উঁচু জাহাজগুলো তাঁরই।|His are the ships raised high in the sea like mountains.|كَ + الْأَعْلَامِ = পাহাড়গুলোর মতো।‖كَ + الْأَعْلَامِ = like mountains.
+Q 82:6|يا ايها الانسان ما غرك بربك الكريم|0,1,2|হে মানুষ, কীসে তোমাকে তোমার মহান রব সম্পর্কে ধোঁকায় ফেলল?|O man, what has deceived you about your generous Lord?|الْإِنْسَانُ এ ال আছে, তাই يَا أَيُّهَا।‖الْإِنْسَانُ has ال, so we need يَا أَيُّهَا.
+P أَيْنَ تُرِيدِينَ أَنْ ... ؟|تَجْلِسِينَ;تَجْلِسِي;تَجْلِسْنَ|1|أَنْ এর পরে ن পড়ে।‖The ن drops after أَنْ.
+P حَفِظْتُ السُّورَةَ ...|كُلُّهَا;كُلَّهَا;كُلِّهَا|1|السُّورَةَ তে যবর, তাই كُلَّ তেও।‖السُّورَةَ has -a, so كُلَّ does too.
+P “আমার এই কলমটা”‖“This pen of mine”|هٰذَا قَلَمِي;قَلَمِي هٰذَا;الْقَلَمِي هٰذَا|1|সম্বন্ধ থাকলে “এই” শেষে।‖With a possessive, “this” goes last.
+P ... النَّاسُ|يَا;يَا أَيُّهَا;أَيْنَ|1|ال এর আগে أَيُّهَا লাগে।‖Before ال you need أَيُّهَا.
+W তারা (ছেলেরা) জাদুঘরে যেতে চায়।‖They want to go to the museum.|يُرِيدُونَ أَنْ يَذْهَبُوا إِلَى الْمُتْحَفِ.
+W আমার ঘড়ি তোমার ঘড়ির মতো।‖My watch is like yours.|سَاعَتِي كَسَاعَتِكَ.
+
+# 9|لَنْ أَنْسَى أَبَدًا|“কখনোই না”: ছুটিতে দেশে যাচ্ছি না|“Never!”: not going home this summer|৭৭–৮৩|bank|sc9
+> এক বন্ধু ভারত থেকে একটা উর্দু বই আনাতে চায়, কিন্তু এবার কেউ দেশে যাচ্ছে না। “যাব না”, “কখনোই না” বলা শিখুন।|A friend wants an Urdu book from India, but nobody is going home this year. Learn to say “will not” and “never”.
+V هِنْدِيٌّ|ভারতীয়|Indian|india|هُنُودٌ
+V عُمْرَةٌ|উমরা|‘Umrah|kaaba|
+V اِعْتَمَرَ|সে উমরা করল|he performed ‘Umrah||~يَعْتَمِرُ
+V بَدْءٌ|শুরু|beginning||
+V اللُّغَةُ الْأُرْدِيَّةُ|উর্দু ভাষা|Urdu||
+V لِمَهْ؟|কেন? (একা বললে)|why? (on its own)||
+V جَزَاكَ اللَّهُ خَيْرًا|আল্লাহ আপনাকে উত্তম প্রতিদান দিন|may Allah reward you well||
+V قَرِيبًا|শীঘ্রই|soon||
+V بَاكِسْتَانُ|পাকিস্তান|Pakistan||
+R لَنْ দিয়ে পুরো ছক|The full table with لَنْ
+B কে‖Who|যাবে‖will go|যাবে না‖will not go
+B هُوَ|سَيَذْهَبُ|لَنْ يَذْهَ[بَ]
+B هُمْ|سَيَذْهَبُونَ|لَنْ يَذْهَبُ[وا]
+B هُنَّ|سَيَذْهَبْنَ|لَنْ يَذْهَبْ[نَ]
+B أَنْتِ|سَتَذْهَبِينَ|لَنْ تَذْهَبِ[ي]
+B أَنْتُمْ|سَتَذْهَبُونَ|لَنْ تَذْهَبُ[وا]
+B أَنَا|سَأَذْهَبُ|لَنْ أَذْهَ[بَ]
+T দুটো জিনিস খেয়াল রাখুন: لَنْ এলে سَ চলে যায়, আর শেষটা أَنْ এর মতোই বদলায়।
+t Two things: with لَنْ the سَ disappears, and the ending changes just as it does after أَنْ.
+R দুই রকম “কখনো না”|Two kinds of “never”
+B কাল‖Tense|শব্দ‖Word|উদাহরণ‖Example
+B ভবিষ্যৎ‖future|أَبَدًا|لَنْ أَكْذِبَ [أَبَدًا]
+B অতীত‖past|قَطُّ|مَا كَذَبْتُ [قَطُّ]
+X لَنْ أَتْرُكَ الصَّلَاةَ أَبَدًا.|আমি কখনোই নামাজ ছাড়ব না।|I will never give up prayer.
+X مَا رَأَيْتُهُ قَطُّ.|আমি তাকে কখনো দেখিনি।|I have never seen him.
+R أَلَنْ = হবে না কি?|أَلَنْ = will you not?
+X أَلَنْ تَذْهَبِي إِلَى الطَّائِفِ يَا آمِنَةُ؟|আমিনা, তুমি কি তায়েফ যাবে না?|Will you not go to Taif, Amina?
+N এই প্রশ্নের উত্তরে “হ্যাঁ, যাব না” বলতে نَعَمْ, আর “না না, যাব” বলতে بَلَى।‖To agree (“right, I won’t”) say نَعَمْ; to object (“yes I will”) say بَلَى.
+D عَمْرٌو|أَرْجُو أَنْ تَشْتَرِيَ لِي هٰذَا الْكِتَابَ مِنَ الْهِنْدِ يَا أَيُّوبُ.|আইয়ুব, ভারত থেকে এই বইটা আমার জন্য কিনে এনো, প্লিজ।|Please buy me this book from India, Ayyub.
+D أَيُّوبُ|أَنَا آسِفٌ. لَنْ أَذْهَبَ إِلَى الْهِنْدِ هٰذَا الْعَامَ.|দুঃখিত, এ বছর ভারতে যাব না।|I am sorry. I will not go to India this year.
+D عَمْرٌو|لِمَهْ؟|কেন?|Why?
+D أَيُّوبُ|أُرِيدُ أَنْ أَعْتَمِرَ، وَأَبْقَى فِي مَكَّةَ شَهْرًا.|উমরা করতে চাই, আর এক মাস মক্কায় থাকতে চাই।|I want to perform ‘Umrah and stay in Makkah for a month.
+D عَمْرٌو|وَأَخَوَاتُكَ؟ أَلَنْ يَذْهَبْنَ؟|আর তোমার বোনেরা? ওরা যাবে না?|And your sisters? Will they not go?
+D أَيُّوبُ|لَنْ يَذْهَبْنَ أَيْضًا. لٰكِنَّ جَعْفَرًا سَيَذْهَبُ إِلَى بَلَدِهِ قَرِيبًا.|ওরাও যাবে না। তবে জাফর শীঘ্রই দেশে যাবে।|They will not go either. But Jafar will go to his country soon.
+D عَمْرٌو|سَأَذْهَبُ إِلَيْهِ الْآنَ. جَزَاكَ اللَّهُ خَيْرًا.|এখনই ওর কাছে যাচ্ছি। জাযাকাল্লাহু খাইরান।|I will go to him now. May Allah reward you well.
+Q 2:61|يا موسى لن نصبر على طعام واحد|2,3|হে মূসা, আমরা এক রকম খাবারে ধৈর্য ধরে থাকব না।|O Moses, we will not put up with one kind of food.|لَنْ + نَصْبِرَ, শেষে যবর।‖لَنْ + نَصْبِرَ, ending in -a.
+Q 9:83|فقل لن تخرجوا معي ابدا|1,2,4|বলুন, “তোমরা আর কখনোই আমার সাথে বের হবে না।”|Say, “You will never go out with me again.”|لَنْ, ন ছাড়া تَخْرُجُوا, আর أَبَدًا : পুরো লেসন এক লাইনে।‖لَنْ, تَخْرُجُوا without ن, and أَبَدًا: the whole lesson in one line.
+Q 62:7|ولا يتمنونه ابدا بما قدمت ايديهم|2|তারা কখনোই তা (মৃত্যু) চাইবে না, নিজেদের কাজের কারণে।|They will never wish for it, because of what they have done.|أَبَدًا = কখনোই, ভবিষ্যতের “না” তে জোর।‖أَبَدًا = ever, strengthening “not” in the future.
+Q 90:5|ايحسب ان لن يقدر عليه احد|2,3|সে কি মনে করে, কেউ তার উপর ক্ষমতা রাখবে না?|Does he think that no one will have power over him?|لَنْ يَقْدِرَ, শেষে যবর। أَحَدٌ মানে কেউ।‖لَنْ يَقْدِرَ ends in -a. أَحَدٌ = anyone.
+Q 2:158|فمن حج البيت او اعتمر|1,4|কাজেই যে কাবাঘরের হজ করে বা উমরা করে...|So whoever makes the pilgrimage to the House or performs ‘Umrah…|এই লেসনের ক্রিয়া اِعْتَمَرَ, পাশে حَجَّ।‖This lesson’s verb اِعْتَمَرَ, next to حَجَّ.
+P سَيَرْجِعُونَ غَدًا এর “না” রূপ?‖The negative of سَيَرْجِعُونَ غَدًا?|لَنْ سَيَرْجِعُوا;لَنْ يَرْجِعُوا;لَنْ يَرْجِعُونَ|1|سَ যাবে, ن ও যাবে।‖Both سَ and ن go.
+P مَا شَرِبْتُ الْخَمْرَ ...|أَبَدًا;قَطُّ;غَدًا|1|অতীতে قَطُّ।‖For the past use قَطُّ.
+P لَنْ ... الْحَقِيبَةَ يَا فَاطِمَةُ|تَأْخُذِينَ;تَأْخُذِي;تَأْخُذْنَ|1|একজন মেয়ে, ن পড়ে।‖One girl, and the ن drops.
+W আমরা কখনোই মিথ্যা বলব না।‖We will never lie.|لَنْ نَكْذِبَ أَبَدًا.
+W তারা এ বছর তাদের দেশে যাবে না।‖They will not go to their country this year.|لَنْ يَذْهَبُوا إِلَى بَلَدِهِمْ هٰذَا الْعَامَ.
+
+# 10|بِكَمِ اشْتَرَيْتَهُ؟|“কত দিয়ে কিনলে?”: জোড়া জিনিসের হিসাব|“How much did you pay?”: counting in twos|৮৪–৯১|comb|sc10
+> বাবা জিজ্ঞেস করছেন, ছেলেরা জবাব দিচ্ছে: দুইটা সূরা, দুইটা শব্দ, দুই রিয়াল। দ্বিবচন আর দরদাম একসাথে।|Father asks and the boys answer: two surahs, two words, two riyals. The dual and prices together.
+V جُنَيْهٌ|পাউন্ড (মুদ্রা)|pound (currency)||جُنَيْهَاتٌ
+V دُولَارٌ|ডলার|dollar||دُولَارَاتٌ
+V مِتْرٌ|মিটার|metre||أَمْتَارٌ
+V حَادِثٌ|দুর্ঘটনা|accident|carflip|حَوَادِثُ
+V ذُو وَجْهَيْنِ|দুমুখো|two-faced||
+V ذُو لَوْنَيْنِ|দুই রঙা|two-coloured|pencil|
+V إِحْدَاهُمَا|দুজনের একজন (স্ত্রী)|one of the two (f.)||
+V أَزْرَارٌ|বোতামগুলো|buttons|button|
+V مَرَايَا|আয়নাগুলো|mirrors|mirror|
+R بِكَمْ : দাম জিজ্ঞেস করা|بِكَمْ: asking the price
+T কয়টা জানতে كَمْ, কত দামে জানতে بِكَمْ। উত্তরেও بِ আসে, তাই দ্বিবচনে ـَيْنِ।
+t كَمْ asks how many, بِكَمْ how much. The answer also has بِ, so the dual ends in ـَيْنِ.
+B প্রশ্ন‖Question|উত্তর‖Answer
+B كَمْ رِيَالًا عِنْدَكَ؟|عِنْدِي رِيَالَ[انِ]
+B كَمْ قَلَمًا تُرِيدُ؟|أُرِيدُ قَلَمَ[يْنِ]
+B بِكَمِ اشْتَرَيْتَ الْقَلَمَ؟|بِرِيَالَ[يْنِ]
+N بِكَمْ এর পরে মুদ্রার নামে দুটোই ঠিক: بِكَمْ رِيَالًا আর بِكَمْ رِيَالٍ।‖After بِكَمْ both are correct: بِكَمْ رِيَالًا and بِكَمْ رِيَالٍ.
+R দুইটা-ওয়ালা জিনিস|Things with two of something
+T ذُو (পুরুষ) আর ذَاتُ (স্ত্রী) এর পরে জের, তাই দ্বিবচন সবসময় ـَيْنِ।
+t After ذُو (m.) and ذَاتُ (f.) comes the genitive, so the dual is always ـَيْنِ.
+B আরবি‖Arabic|অর্থ‖Meaning
+B مَسْجِدٌ [ذُو] مَنَارَتَيْنِ|দুই মিনারের মসজিদ‖a mosque with two minarets
+B سَيَّارَةٌ [ذَاتُ] بَابَيْنِ|দুই দরজার গাড়ি‖a car with two doors
+B رَجُلٌ [ذُو] وَجْهَيْنِ|দুমুখো লোক‖a two-faced man
+R একজন ... আর অন্যজন|One … and the other
+B লিঙ্গ‖Gender|উদাহরণ‖Example|অর্থ‖Meaning
+B পুরুষ‖masc.|لِي أَخَوَانِ، [أَحَدُهُمَا] مُهَنْدِسٌ وَ[الْآخَرُ] تَاجِرٌ|দুই ভাই: একজন ইঞ্জিনিয়ার, অন্যজন ব্যবসায়ী‖two brothers: one an engineer, the other a merchant
+B স্ত্রী‖fem.|لِي أُخْتَانِ، [إِحْدَاهُمَا] مُدَرِّسَةٌ وَ[الْأُخْرَى] مُمَرِّضَةٌ|দুই বোন: একজন শিক্ষিকা, অন্যজন নার্স‖two sisters: one a teacher, the other a nurse
+D الْأَبُ|كَمْ كَلِمَةً جَدِيدَةً حَفِظْتَ الْيَوْمَ يَا سَالِمُ؟|সালিম, আজ কয়টা নতুন শব্দ মুখস্থ করলে?|How many new words did you memorise today, Salim?
+D سَالِمٌ|حَفِظْتُ كَلِمَتَيْنِ جَدِيدَتَيْنِ، يَا أَبَتِ.|আব্বু, দুইটা নতুন শব্দ মুখস্থ করেছি।|I memorised two new words, father.
+D الْأَبُ|مَا هُمَا؟|কী কী?|What are they?
+D سَالِمٌ|هُمَا الْمُشْطُ وَالْمِخَدَّةُ. شَرَحَ لَنَا الْمُدَرِّسُ مَعْنَاهُمَا.|চিরুনি আর বালিশ। স্যার অর্থ বুঝিয়ে দিয়েছেন।|“Comb” and “pillow”. The teacher explained their meaning to us.
+D الْأَبُ|مِنْ أَيْنَ لَكَ هٰذَا الْقَلَمُ ذُو اللَّوْنَيْنِ؟|এই দুই রঙের কলমটা কোথায় পেলে?|Where did you get this two-coloured pen?
+D سَالِمٌ|اِشْتَرَيْتُهُ مِنَ السُّوقِ أَمْسِ.|গতকাল বাজার থেকে কিনেছি।|I bought it at the market yesterday.
+D الْأَبُ|بِكَمِ اشْتَرَيْتَهُ؟|কত দিয়ে কিনলে?|How much did you buy it for?
+D سَالِمٌ|بِرِيَالَيْنِ، يَا أَبَتِ.|দুই রিয়াল দিয়ে, আব্বু।|For two riyals, father.
+Q 12:36|ودخل معه السجن فتيان قال احدهما|3,5|তার সাথে দুই যুবক জেলে ঢুকল। তাদের একজন বলল...|Two young men entered the prison with him. One of them said…|فَتَيَانِ কর্তা, তাই انِ। তারপর أَحَدُهُمَا = দুজনের একজন।‖فَتَيَانِ is the subject, so انِ. Then أَحَدُهُمَا = one of the two.
+Q 36:14|اذ ارسلنا اليهم اثنين فكذبوهما|3|যখন আমি তাদের কাছে দুজনকে পাঠালাম, তারা দুজনকেই মিথ্যাবাদী বলল।|When We sent two to them, they denied them both.|اثْنَيْنِ কর্ম, তাই يْنِ। আর هُمَا = দুজনকে।‖اثْنَيْنِ is the object, so يْنِ. And هُمَا = them both.
+Q 55:46|ولمن خاف مقام ربه جنتان|4|যে তার রবের সামনে দাঁড়ানোকে ভয় করে, তার জন্য দুটো জান্নাত।|For him who fears standing before his Lord there are two gardens.|جَنَّتَانِ : পেশের অবস্থা, তাই انِ।‖جَنَّتَانِ is nominative, so انِ.
+Q 2:282|ان تضل احداهما فتذكر احداهما الاخرى|2,4,5|একজন ভুলে গেলে অন্যজন তাকে মনে করিয়ে দেবে।|So that if one of them forgets, the other can remind her.|إِحْدَاهُمَا আর الْأُخْرَى : দুজন নারী সাক্ষীর কথা।‖إِحْدَاهُمَا and الْأُخْرَى: about two women witnesses.
+Q 13:3|ومن كل الثمرات جعل فيها زوجين اثنين|5,6|আর প্রত্যেক ফল তিনি জোড়ায় জোড়ায় বানিয়েছেন।|And of every fruit He made two kinds, in pairs.|زَوْجَيْنِ কর্ম, তাই يْنِ।‖زَوْجَيْنِ is the object, so يْنِ.
+P اِشْتَرَيْتُ الْكِتَابَ بِـ...|دُولَارَانِ;دُولَارَيْنِ;دُولَارٌ|1|بِ এর পরে ـَيْنِ।‖After بِ use ـَيْنِ.
+P حَقِيبَةٌ ... لَوْنَيْنِ|ذُو;ذَا;ذَاتُ|2|ব্যাগ স্ত্রীবাচক, তাই ذَاتُ।‖Bag is feminine, so ذَاتُ.
+P عِنْدِي سَاعَتَانِ، ... جَدِيدَةٌ وَالْأُخْرَى قَدِيمَةٌ|أَحَدُهُمَا;إِحْدَاهُمَا;وَاحِدٌ|1|ঘড়ি স্ত্রীবাচক।‖Watch is feminine.
+P “দুর্ঘটনায় দুজন লোক মারা গেছে”‖“Two men died in the accident”|مَاتَ رَجُلَيْنِ;مَاتَ رَجُلَانِ;مَاتُوا رَجُلَانِ|1|কর্তা, তাই انِ, আর আগে আসা ক্রিয়া একবচন।‖They are the subject, so انِ; the verb in front stays singular.
+W এই চিরুনিটা কত দিয়ে কিনলে?‖How much did you buy this comb for?|بِكَمِ اشْتَرَيْتَ هٰذَا الْمُشْطَ؟
+W আমি আমার বাবাকে দুইটা চিঠি লিখেছি।‖I wrote two letters to my father.|كَتَبْتُ رِسَالَتَيْنِ إِلَى أَبِي.
