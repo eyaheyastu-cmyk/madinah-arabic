@@ -128,7 +128,7 @@ function pairs(h, W, back) {
   const C = shuf(six.flatMap(v => [{ v, p: 1 }, { v }]));
   let open = [], ok = 0, moves = 0;
   h.innerHTML = `<p class="ld">${solo('দুইটা কার্ড উল্টান। ছবি আর তার আরবি শব্দ মিললে থেকে যাবে।', 'Flip two cards. A picture and its Arabic word stay open.')} <span id="mv"></span></p><div class="mg">${C.map((c, i) =>
-    `<button class="mc" data-i="${i}" ${lab('কার্ড ' + bd(i + 1), 'Card ' + (i + 1))}><span class="mf">${rosette(8)}</span><span class="mk">${c.p ? em(c.v.i) : ar(c.v.a)}</span></button>`).join('')}</div><div id="me1"></div>`;
+    `<button class="mc" data-i="${i}" ${lab('কার্ড ' + bd(i + 1), 'Card ' + (i + 1))}><span class="mf">${rosette(8)}</span><span class="mk" aria-hidden="true">${c.p ? em(c.v.i) : ar(c.v.a)}</span></button>`).join('')}</div><div id="me1"></div>`;
   $('.mg', h).onclick = e => {
     const b = e.target.closest('.mc');
     if (!b || b.classList.contains('on') || open.length == 2) return;

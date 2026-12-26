@@ -67,12 +67,23 @@ const shuf = a => {
   return a;
 };
 const clean = s => s.replace(/[\[\]]/g, '');
-const strip = t => t.replace(/[\u064b-\u0652\u0670]/g, '').replace(/[أإآٱ]/g, 'ا').toLowerCase();
+/* For comparing and searching, from strict to forgiving.
+   strip: Arabic without vowel signs and hamza, whatever keyboard it was typed on */
+const FORM = { ٱ: 'ا', ى: 'ي', ی: 'ي', ک: 'ك', ة: 'ه', ہ: 'ه', ۃ: 'ه' };
+const strip = t =>
+  String(t).normalize('NFD').replace(/[\u0610-\u061a\u0640\u064b-\u065f\u0670\u06d6-\u06ed]/g, '').replace(/[ٱىیکةہۃ]/g, c => FORM[c]).toLowerCase();
+/* norm: also without accents, quotes and hyphens; Bangla past its common spelling differences (ি ী, ু ূ, ন ণ, ত ৎ, ঁ, ্) */
 const norm = t =>
-  strip(String(t))
-    .replace(/[’‘'ʿʾ-]/g, '')
-    .replace(/[āáà]/g, 'a').replace(/[īí]/g, 'i').replace(/[ūú]/g, 'u')
-    .replace(/ḥ/g, 'h').replace(/ṣ/g, 's').replace(/ḍ/g, 'd').replace(/ṭ/g, 't').replace(/ẓ/g, 'z');
+  strip(t).replace(/[\u0300-\u036f’‘'"ʿʾʼ-]/g, '').replace(/ı/g, 'i')
+    .replace(/ক্ব/g, 'ক').replace(/[ঁ্\u200c\u200d]/g, '').replace(/[ীূণৎঈঊ]/g, c => 'িুনতইউ'['ীূণৎঈঊ'.indexOf(c)]);
+/* loose: names as people spell them, yaseen for Ya-Sin, kausar for Kawthar, কাউছার for কাওসার. For when nothing else fits */
+const loose = t =>
+  norm(t).replace(/([a-z])h\b|হ(?=\s|$)/g, '$1').replace(/[^a-z0-9\u0980-\u09ff\u0621-\u064a]/g, '')
+    .replace(/th/g, 's').replace(/([dgks])h/g, '$1').replace(/q/g, 'k').replace(/a[uwo]|o[uo]?/g, 'u').replace(/a[eiy]|e[aeiy]?|ie/g, 'i')
+    .replace(/[শষছ]/g, 'স').replace(/য(?!়)/g, 'জ').replace(/[ওঔ]/g, 'উ').replace(/ে[াৗ]/g, 'ু').replace(/ঃ/g, '').replace(/(.)\1+/g, '$1');
 const undigit = t => t.replace(/[০-৯]/g, d => '০১২৩৪৫৬৭৮৯'.indexOf(d));
 const calm = matchMedia('(prefers-reduced-motion:reduce)');
+const jump = y => scrollTo({ top: y, behavior: 'instant' });            // a page opens at its place, it does not roll there
+/* a row of tabs that is wider than a phone: bring the open one into view */
+const centre = b => { const r = b?.parentElement; if (r) r.scrollLeft += b.getBoundingClientRect().left - r.getBoundingClientRect().left - (r.clientWidth - b.offsetWidth) / 2; };
 const main = $('#main');

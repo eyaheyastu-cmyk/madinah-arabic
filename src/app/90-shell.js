@@ -21,11 +21,13 @@ const GROUP = () => [
 const name1 = k => solo(PAGE[k][0], PAGE[k][1]);
 const section = h => (/^\d+$|^abc$|^level$/.test(h) ? 'lessons' : h == 'read' ? 'quran' : h);
 const siteName = () => plain(CFG.name.bn, CFG.name.en);
+const madeBy = c => `<p class="mkby ${c}" lang="en">${c && CFG.author.photo ? `<img src="${IMG[CFG.author.photo + '-small']}" alt="" width="144" height="144">` : ''}<span>${CFG.author.app} <span class="by1">by <a href="${to('about')}">${CFG.author.name}</a></span></span></p>`;
 const nowIn = (k, on) => (k == on ? ' aria-current="page"' : '');
 
 let drawn = '';                                                                   // the language the footer was drawn in
 function shell(h) {
   const on = section(h);
+  if (SITE && !HASH) otherLanguage();
   $('.logo').href = to('home');
   $('.logo b').textContent = siteName();
   $('#nv').innerHTML = mainNav().map(k => `<a href="${to(k)}"${nowIn(k, on)}>${name1(k)}</a>`).join('')
@@ -36,7 +38,7 @@ function shell(h) {
   $('#lgm').innerHTML = LANGS.map(x => `<button data-lang="${x[0]}" lang="${x[0] == 'en' ? 'en' : 'bn'}" aria-pressed="${x[0] == mode}"><b>${x[1]}</b><small lang="${x[0] == 'en' ? 'bn' : 'en'}">${x[2]}</small>${x[0] == mode ? icon(I.tick) : ''}</button>`).join('');
   $('#mr1').href = to('me');
   $('#mr1').innerHTML = ring(BUILD ? 0 : todayN() / goal, icon(I.chart), 'sm');
-  for (const [q, b, e] of [['#fb', 'খুঁজুন', 'Search'], ['#lg', 'ভাষা বদলান', 'Change language'], ['#mr1', 'আমার অগ্রগতি', 'My progress'], ['#gr', 'সেটিং', 'Settings'], ['#mb', 'মেনু', 'Menu']])
+  for (const [q, b, e] of [['#fb', 'খুঁজুন', 'Search'], ['#lg', ...LANGS.filter(x => x[0] == mode).flatMap(x => ['ভাষা: ' + x[1], 'Language: ' + x[1]])], ['#mr1', 'আমার অগ্রগতি', 'My progress'], ['#gr', 'সেটিং', 'Settings'], ['#mb', 'মেনু', 'Menu']])
     $(q).setAttribute('aria-label', plain(b, e));
   $('#nv').setAttribute('aria-label', plain('প্রধান মেনু', 'Main'));
   $('#tb').setAttribute('aria-label', plain('নিচের মেনু', 'Quick'));
@@ -47,7 +49,7 @@ function shell(h) {
 const groupList = () => GROUP().map(g => `<div><h2>${solo(...g[0])}</h2><ul>${g[1].map(k => `<li><a href="${to(k)}">${name1(k)}</a></li>`).join('')}</ul></div>`).join('');
 function footer() {
   $('#ft').innerHTML = `<div class="wrap"><div class="fg"><div class="fa"><a class="logo2" href="${to('home')}">${$('.logo svg').outerHTML}<b>${siteName()}</b></a><p>${solo('কুরআন বোঝার জন্য আরবি শেখার সঙ্গী। ফ্রি, সবার জন্য।', 'A companion for learning Arabic to understand the Qur’an. Free, for everyone.')}</p>${SITE ? `<p class="fl">${icon(I.globe)}<a data-lang="en" href="${other('en')}" hreflang="en" lang="en">English</a><a data-lang="bn" href="${other('bn')}" hreflang="bn" lang="bn">বাংলা</a></p>` : ''}</div>${groupList()}</div>
-<div class="fz"><p>${solo('আরবি লেখা: Tanzil। তিলাওয়াত: EveryAyah। এই সাইট মূল বইগুলোর লেখক বা প্রকাশকের সাথে যুক্ত নয়।', 'Arabic text: Tanzil. Recitation: EveryAyah. This site is not affiliated with the authors or publishers of the books it follows.')} <a href="${to('sources')}">${solo('সব সূত্র', 'All sources')}</a></p></div></div>`;
+<div class="fz">${madeBy('')}<p>${solo('আরবি লেখা: Tanzil। তিলাওয়াত: EveryAyah। এই সাইট মূল বইগুলোর লেখক বা প্রকাশকের সাথে যুক্ত নয়।', 'Arabic text: Tanzil. Recitation: EveryAyah. This site is not affiliated with the authors or publishers of the books it follows.')} <a href="${to('sources')}">${solo('সব সূত্র', 'All sources')}</a></p></div></div>`;
 }
 
 /* panels that open under a header button */
@@ -109,14 +111,11 @@ function settings() {
   if (from) $(`#${from} [aria-pressed="true"]`).focus(); else openDialog(d);
 }
 
-/* tell a visitor once that the site also speaks their language */
-function suggest() {
-  if (!SITE || store.get('mode') || store.get('lb')) return;
-  const bn = fromBangladesh(), b = $('#bar');
-  if (bn == (DOC.lang == 'bn')) return;
-  b.innerHTML = `<div class="wrap" lang="${bn ? 'bn' : 'en'}"><span>${bn ? 'এই সাইট বাংলায়ও আছে।' : 'This site is also available in English.'}</span><a class="btn sm g" data-lang="${bn ? 'bn' : 'en'}" href="${other(bn ? 'bn' : 'en')}">${bn ? 'বাংলায় দেখুন' : 'Switch to English'}</a><button class="ico" id="bx" aria-label="${bn ? 'বন্ধ করুন' : 'Close'}">${icon(I.x)}</button></div>`;
-  b.hidden = false;
-  $('#bx').onclick = () => { b.hidden = true; store.set('lb', 1); };
+/* a line at the top for visitors whose browser speaks the site's other language; boot.js decides who sees it */
+function otherLanguage() {
+  const l = DOC.lang == 'bn' ? 'en' : 'bn';
+  $('#bar').innerHTML = `<div class="wrap" lang="${l}"><span>${l == 'bn' ? 'এই সাইট বাংলায়ও আছে।' : 'This site is also available in English.'}</span><a class="btn sm g" data-lang="${l}" href="${other(l)}">${l == 'bn' ? 'বাংলায় দেখুন' : 'Switch to English'}</a><button class="ico" id="bx" aria-label="${l == 'bn' ? 'বন্ধ করুন' : 'Close'}">${icon(I.x)}</button></div>`;
+  $('#bx').onclick = () => { DOC.classList.remove('sug'); store.set('lb', 1); };
 }
 
 /* keep the site on the phone like an app */

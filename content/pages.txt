@@ -72,6 +72,8 @@ A না। এটা আলাদা, স্বাধীন একটা শে
 # about | আমাদের কথা | About us | {name} কী, কার জন্য আর কীভাবে বানানো: মদিনা আরবি বই ধরে বাংলায় আরবি শিখে কুরআন বোঝার একটা ফ্রি সাইট। | What {name} is, who it is for and how it is made: a free way to learn Arabic with the Madinah books and understand the Qur’an.
 P অনেকেই কুরআন পড়তে পারেন, কিন্তু অর্থ ধরতে পারেন না। {name} সেই দূরত্বটা কমানোর একটা চেষ্টা। | Many people can recite the Qur’an without understanding it. {name} is an attempt to close that gap.
 P এর শুরু বাংলাদেশে, একটা সহজ ইচ্ছা থেকে: নামাজে যা পড়ছি তার অর্থ বোঝা। তাই প্রতিটা নতুন শব্দ আর নিয়মের পাশে কুরআনের আয়াত রাখা হয়েছে, যেন শেখা জিনিসটা সাথে সাথেই কাজে লাগে। | It began in Bangladesh with a simple wish: to understand what we recite in prayer. That is why every new word and rule sits next to a verse of the Qur’an, so you can use what you learn right away.
+H এই সাইটের পেছনে যিনি | The person behind this site
+X maker
 H এখানে যা আছে | What you will find here
 L মদিনা আরবি বই ১ থেকে ৮ ধরে [{lessons}টা ছোট লেসন](lessons): শব্দ, নিয়ম, কথোপকথন, আয়াত আর কুইজ | [{lessons} short lessons](lessons) that follow Madinah Arabic Books 1 to 8: words, rules, conversations, verses and quizzes
 L [১২৫টা শব্দ](top), যা কুরআনের প্রায় অর্ধেক জুড়ে আছে | [125 words](top) that make up almost half of the Qur’an
@@ -103,7 +105,7 @@ H ছবি ও ফন্ট | Pictures and fonts
 P ছোট ছবিগুলো Microsoft Fluent Emoji (MIT)। ফন্ট: Amiri, Scheherazade New, Noto Sans Bengali, Noto Serif Bengali, Alegreya আর Commissioner, সবগুলো SIL Open Font License এ। | The small pictures are Microsoft Fluent Emoji (MIT). Fonts: Amiri, Scheherazade New, Noto Sans Bengali, Noto Serif Bengali, Alegreya and Commissioner, all under the SIL Open Font License.
 
 # privacy | আপনার তথ্য | Privacy | {name} আপনার কোনো তথ্য জমা করে না: অ্যাকাউন্ট নেই, cookie নেই, নজরদারি নেই। অগ্রগতি থাকে শুধু আপনার ব্রাউজারে। | {name} collects no personal data: no accounts, no cookies, no tracking. Your progress stays in your own browser.
-P সংক্ষেপে: আমরা আপনার কোনো তথ্য নিই না। | In short: we do not collect your data.
+P সংক্ষেপে: সাইটটা আপনার কোনো তথ্য নেয় না। | In short: this site does not collect your data.
 H যা আপনার ব্রাউজারে থাকে | What stays in your browser
 P আপনার অগ্রগতি, সেটিং আর সেভ করা আয়াত ব্রাউজারের নিজের জায়গায় (local storage) রাখা হয়। এগুলো আমাদের কাছে আসে না। [আমার অগ্রগতি](me) পাতা থেকে কপি নিতে পারেন, আর সেটিং থেকে সব মুছে ফেলতে পারেন। | Your progress, settings and saved verses are kept in your browser’s own storage (local storage). They never reach us. You can copy them from [My progress](me) and delete them all in the settings.
 H যা নেই | What we do not use
@@ -114,6 +116,8 @@ H কখন অন্য সাইটে যোগাযোগ হয় | When 
 L তিলাওয়াতে চাপ দিলে অডিও আসে everyayah.com থেকে | When you play a recitation, the audio comes from everyayah.com
 L তাফহীম খুললে পাতা আসে amartafheem.com থেকে | When you open Tafheem, the page comes from amartafheem.com
 P তখন সেই সাইট আপনার IP address দেখতে পায়, যেকোনো ওয়েবসাইটে গেলে যেমন হয়। আপনি চাপ না দিলে এসব সাইটে কিছুই যায় না। | Those sites then see your IP address, as any website you visit does. Nothing is sent to them until you press the button.
+H আমাদের লিখলে বা ফোন করলে | When you write or call
+P তখন আপনার ইমেইল বা ফোন নম্বর আমরা দেখতে পাই। সেটা শুধু আপনাকে উত্তর দেওয়ার জন্য। | We then see your email address or phone number. We use it only to answer you.
 H সাইটের হোস্ট | Our host
 P যে কোম্পানির সার্ভারে সাইটটা রাখা, তারা নিরাপত্তার জন্য সাধারণ সার্ভার লগ (যেমন IP address) রাখতে পারে। আমরা সেগুলো দিয়ে কাউকে চিনি না। | The company whose servers hold this site may keep ordinary server logs, such as IP addresses, for security. We do not use them to identify anyone.
 H শিশুরা | Children

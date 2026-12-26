@@ -28,7 +28,7 @@ function cell(b, e, mute) {
   return !e || bd(e) == b || mode != 'both' ? rich(t) : st(b, e);
 }
 const table = x => `<div class="tw"><table>${x.r.map((r, i) =>
-  `<tr>${r.map((c, j) => (i ? `<td>${cell(c, x.e?.[i][j])}</td>` : `<th scope="col">${cell(c, x.e?.[0][j], 1)}</th>`)).join('')}</tr>`).join('')}</table></div>`;
+  `<tr>${r.map((c, j) => (i || !c ? `<td>${cell(c, x.e?.[i][j])}</td>` : `<th scope="col">${cell(c, x.e?.[0][j], 1)}</th>`)).join('')}</tr>`).join('')}</table></div>`;
 const tip = (b, e) => `<div class="tip">${icon(I.tip)}<div class="rich">${two(b, e)}</div></div>`;
 const RULE = {
   T: x => `<div class="t rich">${two(x.b, x.e)}</div>`,

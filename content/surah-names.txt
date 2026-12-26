@@ -1,114 +1,114 @@
-1|আল-ফাতিহা|Al-Fatihah|الفاتحة|7|meccan
-2|আল-বাকারা|Al-Baqarah|البقرة|286|medinan
-3|আলে ইমরান|Ali ’Imran|آل عمران|200|medinan
-4|আন-নিসা|An-Nisa|النساء|176|medinan
-5|আল-মায়িদা|Al-Ma’idah|المائدة|120|medinan
-6|আল-আনআম|Al-An’am|الأنعام|165|meccan
-7|আল-আরাফ|Al-A’raf|الأعراف|206|meccan
-8|আল-আনফাল|Al-Anfal|الأنفال|75|medinan
-9|আত-তাওবা|At-Tawbah|التوبة|129|medinan
-10|ইউনুস|Yunus|يونس|109|meccan
-11|হুদ|Hud|هود|123|meccan
-12|ইউসুফ|Yusuf|يوسف|111|meccan
-13|আর-রাদ|Ar-Ra’d|الرعد|43|medinan
-14|ইবরাহীম|Ibrahim|ابراهيم|52|meccan
-15|আল-হিজর|Al-Hijr|الحجر|99|meccan
-16|আন-নাহল|An-Nahl|النحل|128|meccan
-17|আল-ইসরা|Al-Isra|الإسراء|111|meccan
-18|আল-কাহফ|Al-Kahf|الكهف|110|meccan
-19|মারইয়াম|Maryam|مريم|98|meccan
-20|ত্বহা|Ta-Ha|طه|135|meccan
-21|আল-আম্বিয়া|Al-Anbiya|الأنبياء|112|meccan
-22|আল-হাজ্জ|Al-Hajj|الحج|78|medinan
-23|আল-মুমিনুন|Al-Mu’minun|المؤمنون|118|meccan
-24|আন-নূর|An-Nur|النور|64|medinan
-25|আল-ফুরকান|Al-Furqan|الفرقان|77|meccan
-26|আশ-শুআরা|Ash-Shu’ara|الشعراء|227|meccan
-27|আন-নামল|An-Naml|النمل|93|meccan
-28|আল-কাসাস|Al-Qasas|القصص|88|meccan
-29|আল-আনকাবুত|Al-’Ankabut|العنكبوت|69|meccan
-30|আর-রূম|Ar-Rum|الروم|60|meccan
-31|লুকমান|Luqman|لقمان|34|meccan
-32|আস-সাজদা|As-Sajdah|السجدة|30|meccan
-33|আল-আহযাব|Al-Ahzab|الأحزاب|73|medinan
-34|সাবা|Saba|سبإ|54|meccan
-35|ফাতির|Fatir|فاطر|45|meccan
-36|ইয়াসীন|Ya-Sin|يس|83|meccan
-37|আস-সাফফাত|As-Saffat|الصافات|182|meccan
-38|সাদ|Sad|ص|88|meccan
-39|আয-যুমার|Az-Zumar|الزمر|75|meccan
-40|গাফির|Ghafir|غافر|85|meccan
-41|ফুসসিলাত|Fussilat|فصلت|54|meccan
-42|আশ-শূরা|Ash-Shura|الشورى|53|meccan
-43|আয-যুখরুফ|Az-Zukhruf|الزخرف|89|meccan
-44|আদ-দুখান|Ad-Dukhan|الدخان|59|meccan
-45|আল-জাসিয়া|Al-Jathiyah|الجاثية|37|meccan
-46|আল-আহকাফ|Al-Ahqaf|الأحقاف|35|meccan
-47|মুহাম্মাদ|Muhammad|محمد|38|medinan
-48|আল-ফাতহ|Al-Fath|الفتح|29|medinan
-49|আল-হুজুরাত|Al-Hujurat|الحجرات|18|medinan
-50|কাফ|Qaf|ق|45|meccan
-51|আয-যারিয়াত|Adh-Dhariyat|الذاريات|60|meccan
-52|আত-তূর|At-Tur|الطور|49|meccan
-53|আন-নাজম|An-Najm|النجم|62|meccan
-54|আল-কামার|Al-Qamar|القمر|55|meccan
-55|আর-রহমান|Ar-Rahman|الرحمن|78|medinan
-56|আল-ওয়াকিয়া|Al-Waqi’ah|الواقعة|96|meccan
-57|আল-হাদীদ|Al-Hadid|الحديد|29|medinan
-58|আল-মুজাদালা|Al-Mujadilah|المجادلة|22|medinan
-59|আল-হাশর|Al-Hashr|الحشر|24|medinan
-60|আল-মুমতাহিনা|Al-Mumtahanah|الممتحنة|13|medinan
-61|আস-সাফ|As-Saff|الصف|14|medinan
-62|আল-জুমুআ|Al-Jumu’ah|الجمعة|11|medinan
-63|আল-মুনাফিকুন|Al-Munafiqun|المنافقون|11|medinan
-64|আত-তাগাবুন|At-Taghabun|التغابن|18|medinan
-65|আত-তালাক|At-Talaq|الطلاق|12|medinan
-66|আত-তাহরীম|At-Tahrim|التحريم|12|medinan
-67|আল-মুলক|Al-Mulk|الملك|30|meccan
-68|আল-কলম|Al-Qalam|القلم|52|meccan
-69|আল-হাক্কাহ|Al-Haqqah|الحاقة|52|meccan
-70|আল-মাআরিজ|Al-Ma’arij|المعارج|44|meccan
-71|নূহ|Nuh|نوح|28|meccan
-72|আল-জিন|Al-Jinn|الجن|28|meccan
-73|আল-মুযযাম্মিল|Al-Muzzammil|المزمل|20|meccan
-74|আল-মুদ্দাসসির|Al-Muddaththir|المدثر|56|meccan
-75|আল-কিয়ামাহ|Al-Qiyamah|القيامة|40|meccan
-76|আল-ইনসান|Al-Insan|الانسان|31|medinan
-77|আল-মুরসালাত|Al-Mursalat|المرسلات|50|meccan
-78|আন-নাবা|An-Naba|النبإ|40|meccan
-79|আন-নাযিআত|An-Nazi’at|النازعات|46|meccan
-80|আবাসা|’Abasa|عبس|42|meccan
-81|আত-তাকভীর|At-Takwir|التكوير|29|meccan
-82|আল-ইনফিতার|Al-Infitar|الإنفطار|19|meccan
-83|আল-মুতাফফিফীন|Al-Mutaffifin|المطففين|36|meccan
-84|আল-ইনশিকাক|Al-Inshiqaq|الإنشقاق|25|meccan
-85|আল-বুরূজ|Al-Buruj|البروج|22|meccan
-86|আত-তারিক|At-Tariq|الطارق|17|meccan
-87|আল-আলা|Al-A’la|الأعلى|19|meccan
-88|আল-গাশিয়াহ|Al-Ghashiyah|الغاشية|26|meccan
-89|আল-ফাজর|Al-Fajr|الفجر|30|meccan
-90|আল-বালাদ|Al-Balad|البلد|20|meccan
-91|আশ-শামস|Ash-Shams|الشمس|15|meccan
-92|আল-লাইল|Al-Layl|الليل|21|meccan
-93|আদ-দুহা|Ad-Duha|الضحى|11|meccan
-94|আল-ইনশিরাহ|Ash-Sharh|الشرح|8|meccan
-95|আত-তীন|At-Tin|التين|8|meccan
-96|আল-আলাক|Al-’Alaq|العلق|19|meccan
-97|আল-কদর|Al-Qadr|القدر|5|meccan
-98|আল-বাইয়িনাহ|Al-Bayyinah|البينة|8|medinan
-99|আয-যিলযাল|Az-Zalzalah|الزلزلة|8|medinan
-100|আল-আদিয়াত|Al-’Adiyat|العاديات|11|meccan
-101|আল-কারিয়াহ|Al-Qari’ah|القارعة|11|meccan
-102|আত-তাকাসুর|At-Takathur|التكاثر|8|meccan
-103|আল-আসর|Al-’Asr|العصر|3|meccan
-104|আল-হুমাযা|Al-Humazah|الهمزة|9|meccan
-105|আল-ফীল|Al-Fil|الفيل|5|meccan
-106|কুরাইশ|Quraysh|قريش|4|meccan
-107|আল-মাউন|Al-Ma’un|الماعون|7|meccan
-108|আল-কাওসার|Al-Kawthar|الكوثر|3|meccan
-109|আল-কাফিরুন|Al-Kafirun|الكافرون|6|meccan
-110|আন-নাসর|An-Nasr|النصر|3|medinan
-111|আল-মাসাদ|Al-Masad|المسد|5|meccan
-112|আল-ইখলাস|Al-Ikhlas|الإخلاص|4|meccan
-113|আল-ফালাক|Al-Falaq|الفلق|5|meccan
-114|আন-নাস|An-Nas|الناس|6|meccan
+1|আল-ফাতিহা|Al-Fatihah|الفاتحة|7|meccan|সূচনা|The Opening
+2|আল-বাকারা|Al-Baqarah|البقرة|286|medinan|গাভী|The Cow
+3|আলে ইমরান|Ali ’Imran|آل عمران|200|medinan|ইমরানের পরিবার|The Family of Imran
+4|আন-নিসা|An-Nisa|النساء|176|medinan|নারী|The Women
+5|আল-মায়িদা|Al-Ma’idah|المائدة|120|medinan|খাবারের দস্তরখান|The Table Spread
+6|আল-আনআম|Al-An’am|الأنعام|165|meccan|গবাদি পশু|The Cattle
+7|আল-আরাফ|Al-A’raf|الأعراف|206|meccan|উঁচু জায়গা|The Heights
+8|আল-আনফাল|Al-Anfal|الأنفال|75|medinan|যুদ্ধে পাওয়া সম্পদ|The Spoils of War
+9|আত-তাওবা|At-Tawbah|التوبة|129|medinan|তওবা|The Repentance
+10|ইউনুস|Yunus|يونس|109|meccan|নবী ইউনুস (আ.)|Jonah
+11|হুদ|Hud|هود|123|meccan|নবী হুদ (আ.)|The Prophet Hud
+12|ইউসুফ|Yusuf|يوسف|111|meccan|নবী ইউসুফ (আ.)|Joseph
+13|আর-রাদ|Ar-Ra’d|الرعد|43|medinan|মেঘের গর্জন|The Thunder
+14|ইবরাহীম|Ibrahim|ابراهيم|52|meccan|নবী ইবরাহীম (আ.)|Abraham
+15|আল-হিজর|Al-Hijr|الحجر|99|meccan|পাথুরে এলাকা|The Rocky Land
+16|আন-নাহল|An-Nahl|النحل|128|meccan|মৌমাছি|The Bee
+17|আল-ইসরা|Al-Isra|الإسراء|111|meccan|রাতের সফর|The Night Journey
+18|আল-কাহফ|Al-Kahf|الكهف|110|meccan|গুহা|The Cave
+19|মারইয়াম|Maryam|مريم|98|meccan|মারইয়াম (আ.)|Mary
+20|ত্বহা|Ta-Ha|طه|135|meccan|দুইটা আরবি হরফ|Two Arabic letters
+21|আল-আম্বিয়া|Al-Anbiya|الأنبياء|112|meccan|নবীরা|The Prophets
+22|আল-হাজ্জ|Al-Hajj|الحج|78|medinan|হজ|The Pilgrimage
+23|আল-মুমিনুন|Al-Mu’minun|المؤمنون|118|meccan|মুমিনরা|The Believers
+24|আন-নূর|An-Nur|النور|64|medinan|আলো|The Light
+25|আল-ফুরকান|Al-Furqan|الفرقان|77|meccan|সত্য-মিথ্যার ফয়সালাকারী|The Criterion
+26|আশ-শুআরা|Ash-Shu’ara|الشعراء|227|meccan|কবিরা|The Poets
+27|আন-নামল|An-Naml|النمل|93|meccan|পিঁপড়া|The Ant
+28|আল-কাসাস|Al-Qasas|القصص|88|meccan|কাহিনি|The Stories
+29|আল-আনকাবুত|Al-’Ankabut|العنكبوت|69|meccan|মাকড়সা|The Spider
+30|আর-রূম|Ar-Rum|الروم|60|meccan|রোমানরা|The Romans
+31|লুকমান|Luqman|لقمان|34|meccan|জ্ঞানী লুকমান|Luqman the Wise
+32|আস-সাজদা|As-Sajdah|السجدة|30|meccan|সিজদা|The Prostration
+33|আল-আহযাব|Al-Ahzab|الأحزاب|73|medinan|শত্রুদের জোট|The Allied Forces
+34|সাবা|Saba|سبإ|54|meccan|সাবা দেশ|Sheba
+35|ফাতির|Fatir|فاطر|45|meccan|যিনি প্রথম সৃষ্টি করেছেন|The Originator
+36|ইয়াসীন|Ya-Sin|يس|83|meccan|দুইটা আরবি হরফ|Two Arabic letters
+37|আস-সাফফাত|As-Saffat|الصافات|182|meccan|সারি বেঁধে দাঁড়ানো ফেরেশতারা|Those Lined Up in Rows
+38|সাদ|Sad|ص|88|meccan|একটা আরবি হরফ|An Arabic letter
+39|আয-যুমার|Az-Zumar|الزمر|75|meccan|দলে দলে|The Crowds
+40|গাফির|Ghafir|غافر|85|meccan|যিনি ক্ষমা করেন|The Forgiver
+41|ফুসসিলাত|Fussilat|فصلت|54|meccan|খুলে বলা|Explained in Detail
+42|আশ-শূরা|Ash-Shura|الشورى|53|meccan|পরামর্শ|The Consultation
+43|আয-যুখরুফ|Az-Zukhruf|الزخرف|89|meccan|সোনার সাজ|The Gold Ornaments
+44|আদ-দুখান|Ad-Dukhan|الدخان|59|meccan|ধোঁয়া|The Smoke
+45|আল-জাসিয়া|Al-Jathiyah|الجاثية|37|meccan|হাঁটু গেড়ে বসা|The Kneeling
+46|আল-আহকাফ|Al-Ahqaf|الأحقاف|35|meccan|বালির টিলা|The Sand Dunes
+47|মুহাম্মাদ|Muhammad|محمد|38|medinan|নবী মুহাম্মাদ (সা.)|The Prophet Muhammad
+48|আল-ফাতহ|Al-Fath|الفتح|29|medinan|বিজয়|The Victory
+49|আল-হুজুরাত|Al-Hujurat|الحجرات|18|medinan|নবীজির ঘরগুলো|The Private Rooms
+50|কাফ|Qaf|ق|45|meccan|একটা আরবি হরফ|An Arabic letter
+51|আয-যারিয়াত|Adh-Dhariyat|الذاريات|60|meccan|ধুলা ওড়ানো বাতাস|The Scattering Winds
+52|আত-তূর|At-Tur|الطور|49|meccan|তূর পাহাড়|The Mount
+53|আন-নাজম|An-Najm|النجم|62|meccan|তারা|The Star
+54|আল-কামার|Al-Qamar|القمر|55|meccan|চাঁদ|The Moon
+55|আর-রহমান|Ar-Rahman|الرحمن|78|medinan|পরম করুণাময়|The Most Merciful
+56|আল-ওয়াকিয়া|Al-Waqi’ah|الواقعة|96|meccan|যা ঘটবেই|The Inevitable
+57|আল-হাদীদ|Al-Hadid|الحديد|29|medinan|লোহা|Iron
+58|আল-মুজাদালা|Al-Mujadilah|المجادلة|22|medinan|যে নারী তর্ক করেছিলেন|The Woman Who Pleaded
+59|আল-হাশর|Al-Hashr|الحشر|24|medinan|জড়ো করা|The Gathering
+60|আল-মুমতাহিনা|Al-Mumtahanah|الممتحنة|13|medinan|যে নারীকে যাচাই করা হয়|The Woman Tested
+61|আস-সাফ|As-Saff|الصف|14|medinan|সারি|The Rows
+62|আল-জুমুআ|Al-Jumu’ah|الجمعة|11|medinan|জুমার দিন|Friday
+63|আল-মুনাফিকুন|Al-Munafiqun|المنافقون|11|medinan|মুনাফিকরা|The Hypocrites
+64|আত-তাগাবুন|At-Taghabun|التغابن|18|medinan|কে জিতল, কে ঠকল|Mutual Loss and Gain
+65|আত-তালাক|At-Talaq|الطلاق|12|medinan|তালাক|Divorce
+66|আত-তাহরীম|At-Tahrim|التحريم|12|medinan|নিষেধ করা|The Prohibition
+67|আল-মুলক|Al-Mulk|الملك|30|meccan|রাজত্ব|The Dominion
+68|আল-কলম|Al-Qalam|القلم|52|meccan|কলম|The Pen
+69|আল-হাক্কাহ|Al-Haqqah|الحاقة|52|meccan|যা সত্যি হবেই|The Sure Reality
+70|আল-মাআরিজ|Al-Ma’arij|المعارج|44|meccan|ওপরে ওঠার সিঁড়ি|The Ways of Ascent
+71|নূহ|Nuh|نوح|28|meccan|নবী নূহ (আ.)|Noah
+72|আল-জিন|Al-Jinn|الجن|28|meccan|জিন জাতি|The Jinn
+73|আল-মুযযাম্মিল|Al-Muzzammil|المزمل|20|meccan|চাদর জড়ানো ব্যক্তি|The Wrapped One
+74|আল-মুদ্দাসসির|Al-Muddaththir|المدثر|56|meccan|কাপড় মুড়ি দেওয়া ব্যক্তি|The Cloaked One
+75|আল-কিয়ামাহ|Al-Qiyamah|القيامة|40|meccan|কিয়ামত|The Resurrection
+76|আল-ইনসান|Al-Insan|الانسان|31|medinan|মানুষ|The Human Being
+77|আল-মুরসালাত|Al-Mursalat|المرسلات|50|meccan|যাদের পাঠানো হয়|Those Sent Forth
+78|আন-নাবা|An-Naba|النبإ|40|meccan|বড় খবর|The Great News
+79|আন-নাযিআত|An-Nazi’at|النازعات|46|meccan|যারা টেনে বের করে|Those Who Pull Out
+80|আবাসা|’Abasa|عبس|42|meccan|তিনি ভ্রু কুঁচকালেন|He Frowned
+81|আত-তাকভীর|At-Takwir|التكوير|29|meccan|গুটিয়ে নেওয়া|The Folding Up
+82|আল-ইনফিতার|Al-Infitar|الإنفطار|19|meccan|ফেটে যাওয়া|The Splitting
+83|আল-মুতাফফিফীন|Al-Mutaffifin|المطففين|36|meccan|যারা মাপে কম দেয়|Those Who Give Less
+84|আল-ইনশিকাক|Al-Inshiqaq|الإنشقاق|25|meccan|ফেটে চৌচির হওয়া|The Tearing Open
+85|আল-বুরূজ|Al-Buruj|البروج|22|meccan|আকাশের তারামণ্ডল|The Constellations
+86|আত-তারিক|At-Tariq|الطارق|17|meccan|রাতে যে আসে|The Night Visitor
+87|আল-আলা|Al-A’la|الأعلى|19|meccan|সবচেয়ে মহান|The Most High
+88|আল-গাশিয়াহ|Al-Ghashiyah|الغاشية|26|meccan|যা সব ঢেকে ফেলবে|The Overwhelming
+89|আল-ফাজর|Al-Fajr|الفجر|30|meccan|ভোর|The Dawn
+90|আল-বালাদ|Al-Balad|البلد|20|meccan|নগরী|The City
+91|আশ-শামস|Ash-Shams|الشمس|15|meccan|সূর্য|The Sun
+92|আল-লাইল|Al-Layl|الليل|21|meccan|রাত|The Night
+93|আদ-দুহা|Ad-Duha|الضحى|11|meccan|সকালের আলো|The Morning Light
+94|আল-ইনশিরাহ|Ash-Sharh|الشرح|8|meccan|মন খুলে দেওয়া|The Relief
+95|আত-তীন|At-Tin|التين|8|meccan|ডুমুর|The Fig
+96|আল-আলাক|Al-’Alaq|العلق|19|meccan|জমাট রক্ত|The Clinging Clot
+97|আল-কদর|Al-Qadr|القدر|5|meccan|মহিমার রাত|The Night of Decree
+98|আল-বাইয়িনাহ|Al-Bayyinah|البينة|8|medinan|স্পষ্ট প্রমাণ|The Clear Proof
+99|আয-যিলযাল|Az-Zalzalah|الزلزلة|8|medinan|ভূমিকম্প|The Earthquake
+100|আল-আদিয়াত|Al-’Adiyat|العاديات|11|meccan|ছুটন্ত ঘোড়া|The Racing Horses
+101|আল-কারিয়াহ|Al-Qari’ah|القارعة|11|meccan|প্রচণ্ড আঘাত|The Striking Calamity
+102|আত-তাকাসুর|At-Takathur|التكاثر|8|meccan|বেশি পাওয়ার প্রতিযোগিতা|Competing for More
+103|আল-আসর|Al-’Asr|العصر|3|meccan|সময়|Time
+104|আল-হুমাযা|Al-Humazah|الهمزة|9|meccan|যে নিন্দা করে বেড়ায়|The Slanderer
+105|আল-ফীল|Al-Fil|الفيل|5|meccan|হাতি|The Elephant
+106|কুরাইশ|Quraysh|قريش|4|meccan|কুরাইশ গোত্র|The Tribe of Quraysh
+107|আল-মাউন|Al-Ma’un|الماعون|7|meccan|নিত্যদিনের ছোট জিনিস|Small Kindnesses
+108|আল-কাওসার|Al-Kawthar|الكوثر|3|meccan|অঢেল কল্যাণ|Abundance
+109|আল-কাফিরুন|Al-Kafirun|الكافرون|6|meccan|অবিশ্বাসীরা|The Disbelievers
+110|আন-নাসর|An-Nasr|النصر|3|medinan|সাহায্য|The Help
+111|আল-মাসাদ|Al-Masad|المسد|5|meccan|খেজুরের আঁশ|The Palm Fibre
+112|আল-ইখলাস|Al-Ikhlas|الإخلاص|4|meccan|একনিষ্ঠতা|Sincerity
+113|আল-ফালাক|Al-Falaq|الفلق|5|meccan|ভোরের আলো|The Daybreak
+114|আন-নাস|An-Nas|الناس|6|meccan|মানবজাতি|Mankind

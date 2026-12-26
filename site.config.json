@@ -2,5 +2,15 @@
   "name": { "bn": "মদিনা আরবি", "en": "Madinah Arabic" },
   "url": "",
   "repo": "https://github.com/eyaheyastu-cmyk/madinah-arabic-book-1-html",
-  "email": ""
+  "email": "eyaheyastu@gmail.com",
+  "phone": "+880 1560-000581",
+  "author": {
+    "name": "Md Eyah Eya",
+    "app": "Madina Arabic Learning App",
+    "photo": "author",
+    "about": {
+      "bn": ["এমএসসি, স্ট্যাটিস্টিকস অ্যান্ড ডেটা সায়েন্স বিভাগ", "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়"],
+      "en": ["MSc, Department of Statistics and Data Science", "Jahangirnagar University"]
+    }
+  }
 }

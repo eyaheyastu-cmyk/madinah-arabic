@@ -35,7 +35,7 @@ function tafFrame(host, u) {
   let y = null, dy = 0;
   const keep = () => {
     if (!f.isConnected) return free();
-    if (y != null && Math.abs(scrollY - y) > 1) scrollTo(0, y);
+    if (y != null && Math.abs(scrollY - y) > 1) jump(y);
     if (box1 && box1.scrollTop != dy) box1.scrollTop = dy;
   };
   function free() {
@@ -78,7 +78,7 @@ function tafFit(host) {
   f.style.cssText = `width:${F}px;height:${H / z + Y}px;left:${-X * z}px;top:${-Y * z}px;transform:scale(${z})`;
 }
 const tafWatch = window.ResizeObserver && new ResizeObserver(a => a.forEach(x => tafFit(x.target)));
-const zoomBtns = () => `<span class="zm"><button class="ico" data-z="-1" ${lab('লেখা ছোট', 'Smaller')}>A−</button><button class="ico" data-z="1" ${lab('লেখা বড়', 'Larger')}>A+</button></span>`;
+const zoomBtns = () => `<span class="zm"><button class="ico" data-z="-1" ${lab('A− লেখা ছোট', 'A− Smaller text')}>A−</button><button class="ico" data-z="1" ${lab('A+ লেখা বড়', 'A+ Larger text')}>A+</button></span>`;
 const zoom = (d, host) => {
   const z = ZS[ZS.indexOf(zoomNow()) + d];
   if (!z) return;
@@ -114,7 +114,7 @@ function tafheem(p = '') {
   }) + `<div class="wrap tfg"><div class="tfm"><div class="tbr"><div class="pick"><button class="btn" id="tsb" aria-expanded="false" aria-controls="tsl"></button><div id="tsl"><input type="search" id="tsi" autocomplete="off" ${lab('সূরা খুঁজুন', 'Find a surah')} placeholder="${plain('সূরার নাম বা নম্বর', 'Surah name or number')}"><div id="tss"></div></div></div><div class="tfn" id="tfn"></div><div class="row tz">${canFrame() ? zoomBtns() + `<button class="btn" id="tfu" aria-pressed="false">${icon(I.full)}<span>${solo('পুরো পর্দা', 'Full screen')}</span></button>` : ''}</div></div>
 <div class="chips" id="tvs" role="group" ${lab('কী দেখবেন', 'What to show')}>${TV.map(x => `<button data-v1="${x[0]}">${solo(x[1], x[2])}</button>`).join('')}</div><div class="tfr" id="tfr"></div><p class="src">${solo('এই অংশের সব লেখা amartafheem.com এর, সরাসরি সেখান থেকে দেখানো হয়।', 'Everything in this panel belongs to amartafheem.com and is shown live from there.')} <a id="tou" target="_blank" rel="noopener">${solo('মূল সাইটে খুলুন', 'Open the original')}</a></p></div><div id="tfx"></div></div>`;
   const list = () => {
-    const q = norm(undigit($('#tsi').value.trim())), R = QN.map((n, i) => [n, i + 1]).filter(([n, i]) => !q || String(i) == q || norm(n[0] + ' ' + n[1]).includes(q));
+    const R = findSurahs(undigit($('#tsi').value.trim())).map(i => [QN[i - 1], i]);
     $('#tss').innerHTML = R.length
       ? R.map(([n, i]) => `<button data-s1="${i}"${i == s ? ' aria-current="true"' : ''}><span class="nn">${N(i)}</span><span>${solo(n[0], n[1])}</span><small>${solo(bd(n[2]) + ' আয়াত', n[2] + ' verses')}</small></button>`).join('')
       : `<p>${st('এই নামে সূরা নেই।', 'No surah by that name.')}</p>`;
@@ -131,6 +131,7 @@ function tafheem(p = '') {
     if (!BUILD) { taf.last = k; taf.view = v; store.set('taf', taf); }
     $('#tsb').innerHTML = icon(I.book) + solo(bd(s) + '. ' + q[0], s + '. ' + q[1]) + icon(I.chev);
     $$('#tvs button').forEach(b => b.setAttribute('aria-pressed', b.dataset.v1 == v));
+    centre($('#tvs [aria-pressed="true"]'));
     $('#tfn').innerHTML = v == 'ayah'
       ? `<div class="row"><button class="ico" id="ap" ${s == 1 && a == 1 ? 'disabled' : ''} ${lab('আগের আয়াত', 'Previous verse')}>${icon(I.left)}</button><label><span class="lb">${solo('আয়াত', 'Verse')}</span> <select id="an">${Array.from({ length: q[2] }, (_, i) => `<option value="${i + 1}"${i + 1 == a ? ' selected' : ''}>${N(i + 1)}</option>`).join('')}</select></label><button class="ico" id="ax" ${s == 114 && a == q[2] ? 'disabled' : ''} ${lab('পরের আয়াত', 'Next verse')}>${icon(I.right)}</button>${star(k, 'ico')}</div>` : '';
     const u = tafUrl(s, a, v);
@@ -145,7 +146,7 @@ function tafheem(p = '') {
   };
   const up = () => {
     const y = $('.tfm').getBoundingClientRect().top;
-    if (y < 0 || y > innerHeight * 0.6) scrollTo(0, scrollY + y - 84);
+    if (y < 0 || y > innerHeight * 0.6) jump(scrollY + y - 84);
   };
   const shut = () => { $('.pick')?.classList.remove('opn'); $('#tsb')?.setAttribute('aria-expanded', false); };
   $('#tsb').onclick = () => {

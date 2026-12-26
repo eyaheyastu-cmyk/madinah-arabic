@@ -28,7 +28,9 @@ const t0 = Date.now(), log = s => console.log(`${((Date.now() - t0) / 1000).toFi
 const cfg = JSON.parse(read('site.config.json'));
 cfg.url = (process.env.SITE_URL || cfg.url || '').replace(/\/*$/, '/').replace(/^\/$/, '');
 const DATA = JSON.parse(read('build/out/data.json'));
-const PICTURES = JSON.parse(read('build/out/pictures.json'));
+const PHOTOS = cfg.author.photo ? [cfg.author.photo, cfg.author.photo + '-small'] : [];      // static/author.webp, static/author-small.webp
+const PICTURES = [...JSON.parse(read('build/out/pictures.json')), ...PHOTOS];
+const picture = n => at(`${PHOTOS.includes(n) ? 'static' : 'pictures'}/${n}.webp`);
 const FONTS = JSON.parse(read('build/out/fonts.json'));
 const text = c => read('build/out/q', c + '.txt');
 
@@ -86,7 +88,7 @@ function dataFor(lang) {
   D.TG = D.TG.map(g => drop(g, 'b'));
   D.SU = D.SU.map(s => ({ ...drop(s, 'b'), y: s.y.map(y => ({ ...drop(y, 'b'), w: y.w.map(w => [w[0], '', w[2], w[3]]) })) }));
   D.AL = D.AL.map(a => [a[0], '', '', a[3], a[4], a[5]]);
-  D.QN = D.QN.map(q => ['', ...q.slice(1)]);
+  D.QN = D.QN.map(q => q.map((x, i) => (i == 0 || i == 5 ? '' : x)));
   D.ML = D.ML.map(m => drop(m, 'b'));
   const en = x => ['', x[1]];
   D.PG = map(D.PG, (p, k) => k == 'books'
@@ -121,7 +123,7 @@ files.fonts = FONTS.map(f => named('fonts/' + f.file, font(f)));
 files.css = named('css/app.css', face((f, i) => '../' + files.fonts[i]) + css);
 files.app = named('js/app.js', app);
 files.data = { en: named('js/data-en.js', asScript(dataFor('en'))), bn: named('js/data-bn.js', asScript(dataFor('bn'))) };
-for (const n of PICTURES) fs.cpSync(at(`pictures/${n}.webp`), path.join(WEB, `img/${n}.webp`));
+for (const n of PICTURES) fs.cpSync(picture(n), path.join(WEB, `img/${n}.webp`));
 put(WEB, 'icons/icon.svg', read('static/icons/icon.svg'));
 const NOTICE = {
   ar: 'Tanzil Quran Text (Simple). Copyright (C) 2007-2024 Tanzil Project. License: Creative Commons Attribution 3.0. This copy of the Quran text is carefully produced, highly verified and continuously monitored by a group of specialists at Tanzil Project. Permission is granted to copy and distribute verbatim copies of this text, but changing it is not allowed. Please check updates at: http://tanzil.net/updates/',
@@ -137,7 +139,7 @@ const oneCss = face(f => 'data:font/woff2;base64,' + font(f).toString('base64'))
 await pages({ WEB, put, cfg, DATA, files, shell, boot, css: oneCss, quick, log, read, PICTURES });
 
 /* ---------- the copy for inside another page: no data-root, so routes stay after "#" ---------- */
-const uri = n => 'data:image/webp;base64,' + fs.readFileSync(at(`pictures/${n}.webp`)).toString('base64');
+const uri = n => 'data:image/webp;base64,' + fs.readFileSync(picture(n)).toString('base64');
 const about = read('src/about-app.txt').trim();
 const NAME = `${cfg.name.en} · ${cfg.name.bn}`;
 {

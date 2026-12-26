@@ -7,21 +7,22 @@ at = lambda *p: os.path.join(ROOT, *p)
 SIMPLE = {(v['chapter'], v['verse']): v['text'] for v in json.load(open(at('vendor/quran/ara-quransimple.json')))['quran']}
 BASMALA = 'بِسْمِ'
 
-# [number, Bangla name, English name, Arabic name, verses, meccan or medinan]
+# [number, Bangla name, English name, Arabic name, verses, meccan or medinan, what the name means in Bangla, in English]
 SURAHS = []
 for ln in open(at('content/surah-names.txt')):
-    n, bn, en, ar, verses, place = ln.rstrip('\n').split('|')
-    SURAHS.append((int(n), bn, en, ar, int(verses), place))
+    n, bn, en, ar, verses, place, mbn, men = ln.rstrip('\n').split('|')
+    SURAHS.append((int(n), bn, en, ar, int(verses), place, mbn, men))
 KEYS = [(s[0], a + 1) for s in SURAHS for a in range(s[4])]
 assert len(SURAHS) == 114 and len(KEYS) == 6236 and set(KEYS) == set(SIMPLE)
 
 
 def translation(code):
-    """verse -> text, with the punctuation of the source"""
+    """verse -> text, with the punctuation of the source. Three Bangla letters can be written as one character or as two; the
+    rest of the site uses two, so that searching finds them everywhere"""
     t = {}
     for ln in open(at(f'vendor/quran/translations/{code}.txt'), encoding='utf-8-sig'):
         m = re.match(r'(\d+)\|(\d+)\|(.*)', ln)
-        if m: t[int(m[1]), int(m[2])] = ' '.join(m[3].split())
+        if m: t[int(m[1]), int(m[2])] = ' '.join(m[3].split()).replace('\u09df', '\u09af\u09bc').replace('\u09dc', '\u09a1\u09bc').replace('\u09dd', '\u09a2\u09bc')
     assert set(t) == set(KEYS) and all(t.values()), code
     return t
 

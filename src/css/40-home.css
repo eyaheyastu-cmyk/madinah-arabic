@@ -34,6 +34,7 @@
 :is([data-ph="night"], [data-ph="fajr"]) .uc { opacity: 1; }
 [data-ph="night"] .stars path:nth-child(3n) { animation: tw 3.2s ease-in-out calc(var(--i) * .3s) infinite; }
 @keyframes tw { 50% { opacity: .25; } }
+.mkby.onsky { display: flex; align-items: center; gap: 12px; padding-top: 14px; border-top: 1px solid #ffffff4d; font-size: 16.5px; line-height: 1.35; a { color: #ffe2a0; font-weight: 600; } img { flex: none; width: 44px; height: 44px; border-radius: 50%; border: 2px solid #ffe2a0; } }
 .ticks { display: flex; flex-wrap: wrap; gap: 6px 22px; font-weight: 500; li { display: inline-flex; align-items: center; gap: 7px; } .i { color: #ffe2a0; stroke-width: 2.8; width: 19px; height: 19px; } }
 .skyb { position: absolute; top: 20px; right: max(clamp(16px, 4vw, 32px), calc((100vw - 1212px) / 2 + 32px)); display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 17px; border-radius: 22px; background: #0b1a33b0; color: #fff; font-weight: 600; font-size: 15.5px; backdrop-filter: blur(6px); .i { color: #ffd873; } &:hover { background: #0b1a33e0; } }
 
@@ -150,5 +151,6 @@ details[open] > summary::after { rotate: 225deg; translate: 0 3px; }
   .tdy { padding: 14px 4px; small { font-size: 13.5px; } }
   .four { grid-template-columns: 1fr; gap: 20px; li { grid-template-columns: 42px 1fr; } .i { grid-row: span 2; } }
   .gc { padding: 15px 16px; }
-  .fq summary { font-size: 17px; padding-inline: 16px; }
+  .fq summary { font-size: 17px; }
+  .fq summary, .fq details > div { padding-inline: 16px; }
 }

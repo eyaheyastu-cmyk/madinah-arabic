@@ -1,0 +1,45 @@
+# The content
+
+Everything the site teaches is in these plain text files. Change a line, run `./build.sh`, and every page, the search, the quizzes and the word cards follow. The build stops with the line in question if something does not fit, for example a verse that does not contain the quoted phrase.
+
+Fields are separated by `|`. Every text comes in Bangla and English. Pronunciation is worked out by the build, so it is not written here.
+
+## Lessons: `lessons/book-1.txt` to `book-8.txt`
+
+The first letter of a line says what it is.
+
+| Line | Fields |
+|---|---|
+| `#` | a new lesson: number, Arabic title, Bangla title, English title, pages in the printed book, picture |
+| `>` | what the lesson is about: Bangla, English |
+| `V` | a word: Arabic, Bangla, English, picture, plural (or another form to know) |
+| `R` | a new rule: title in Bangla, title in English |
+| `T`, then `t` | an explanation: Bangla on the `T` line, English on the `t` line after it |
+| `X` | an example: Arabic, Bangla, English; `[ ]` around the letters to colour |
+| `N` | a tip in Bangla |
+| `B` | a row of a table; the first `B` line is the heading |
+| `D` | a line of conversation: speaker, Arabic, Bangla, English |
+| `Q` | a verse: `surah:verse`, the phrase, which words to colour (counted from 0), Bangla, English, a note |
+| `P` | a question: the question, three answers with `;` between them, the right one (0, 1 or 2), why |
+| `W` | a sentence to write: Bangla, the Arabic answer |
+
+In `book-1.txt` a verse gives the first and the last word by number instead of the phrase.
+
+Tips, tables, notes, questions and writing sentences are written in Bangla; their English is in `english.json`, under the letter of the line, then the Bangla text. English can also be put right behind the Bangla: `বাংলা‖English`.
+
+The name of a picture is the name of a file in `pictures/`; `picture-names.txt` gives some of them a shorter name, and `boy+book` shows two together.
+
+## The other files
+
+| File | What |
+|---|---|
+| `letters.txt` | the alphabet |
+| `words-125.txt` | the 125 words, in groups (`G`): word, kind, root, how often it occurs, meaning, the pattern that finds it in the Qur’an, an example |
+| `more-verses.txt` | more verses for the lessons, by `book.lesson` |
+| `word-verses.json`, `word-verse-notes.txt` | which verse shows a word of a lesson; `-` leaves a word out, `=` chooses another verse |
+| `surahs-word-by-word.txt` | the meaning of each word of the short surahs |
+| `prayers.txt` | prayers from the Qur’an and when to use them |
+| `surah-names.txt` | number, name in Bangla, English and Arabic, verses, where it was revealed, what the name means |
+| `translations.txt` | the translations offered; the texts are in `vendor/quran/translations/` |
+| `pages.txt` | the information pages: questions and answers, about, sources, privacy, terms, contact, accessibility |
+| `picture-extra.txt` | pictures used by the app itself |

@@ -1,42 +1,97 @@
-# মদিনা আরবি · Madinah Arabic
+# Madinah Arabic · মদিনা আরবি
 
-বাংলা আর ইংরেজিতে আরবি শেখার ইন্টারঅ্যাকটিভ কোর্স: মদিনা আরবি বই ১ থেকে ৮ ধরে ১২৩টা লেসন, কুরআনের ১২৫টা দরকারি শব্দ, কুইজ, আর অনুবাদসহ পুরো কুরআন।
+**Madina Arabic Learning App by Md Eyah Eya**
+MSc, Department of Statistics and Data Science, Jahangirnagar University
 
-An interactive Arabic course in Bangla and English: 123 lessons that follow the Madinah Arabic Reader books 1 to 8, the 125 most useful Qur'an words, quizzes, and the whole Qur'an with translations. It works offline.
+A free website for learning Arabic to understand the Qur’an, in English and Bangla.
 
-## Build
+- 123 lessons that follow the order of the Madinah Arabic Reader, books 1 to 8: words, grammar, conversations, verses, practice
+- 125 frequent words of the Qur’an, a dictionary, the alphabet, grammar tables
+- The whole Qur’an with 10 translations, pronunciation and recitation, plus short surahs word by word
+- Flashcards that come back when it is time, games, a level test, progress that stays on the reader’s own device
+- Works on phones and computers, without the internet, with a keyboard and with a screen reader
+- No account, no ads, no cookies, no tracking
+
+বাংলা আর ইংরেজিতে আরবি শেখার ফ্রি ওয়েবসাইট। মদিনা আরবি বই ১ থেকে ৮ ধরে ১২৩টা লেসন, কুরআনের ১২৫টা দরকারি শব্দ, আর অনুবাদসহ পুরো কুরআন।
+
+## Build it
+
+Needs Node 20 or newer and Python 3.11 or newer.
 
 ```sh
-pip install fonttools brotli
+npm ci
+npx playwright install chromium
+pip install -r requirements.txt
 ./build.sh
+npm run serve          # http://localhost:8080
 ```
 
-This writes to `dist/` (not kept in git):
+This fills `dist/`, which is not kept in git:
 
-- `Madinah-Arabic.html`: everything in one file
-- `website/`: the site to upload; see `README-website.txt`
-- `website-live/`: a copy without the offline worker, with pictures packed in scripts
+| | |
+|---|---|
+| `dist/website/` | the website: every page as its own HTML file, English at the top, Bangla under `/bn/` |
+| `dist/Madinah-Arabic.html` | the whole course in one file, for sending to someone or opening without a server |
+| `dist/live/` | the same course as a small app inside another page |
 
-Check it with `tests/run.sh` (needs Node with Playwright).
+## Put it online
+
+`dist/website/` is plain files, so any web host can serve it. Tell the build where the site will live, so that search engines and shared links get full addresses and a sitemap:
+
+```sh
+SITE_URL=https://example.org/ ./build.sh
+```
+
+The same address can be written into `site.config.json`, together with the site’s name, who made it, and the email address and phone number shown on the contact page.
+
+- **GitHub Pages:** in the repository’s settings open *Pages* and choose *GitHub Actions* as the source. From then on every push to `main` builds, tests and publishes the site (`.github/workflows/site.yml`). Until then the same workflow only builds and tests.
+- **Netlify, Cloudflare Pages:** build command `pip install -r requirements.txt && npx playwright install chromium && ./build.sh`, folder `dist/website`. `_headers` in that folder sets caching and security rules there.
+- **Any other host:** upload the contents of `dist/website/`.
+
+## Test it
+
+```sh
+npm test                       # everything, side by side
+node tests/run.mjs quran       # one of them
+```
+
+| Test | What it checks |
+|---|---|
+| `pages-files` | every page: links, pictures, titles, descriptions, languages, structured data |
+| `pages-phone` | every page on a phone: nothing wider than the screen, no errors |
+| `pages-kinds` | one page of each kind in all modes, light and dark, at five widths |
+| `games` | quizzes, cards, games and the level test, played to the end |
+| `quran` | reading, searching, translations, recitation, saved verses |
+| `shell` | menus, search, settings, languages, addresses, progress, backup |
+| `first-view` | the first page of a visit: nothing jumps, and it ends up exactly as the app draws it |
+| `offline` | the site without the internet, and a new version arriving |
+| `copies` | the one-file copy, and the copy inside another page |
+| `tafheem` | the Tafheem pages fill the screen |
+| `access` | accessibility, with axe |
 
 ## Where things are
 
 | Folder | What |
 |---|---|
-| `src/content*.txt` | lessons, one file per book |
-| `src/top125.txt`, `sura.txt`, `dua.txt`, `more1.txt` | 125 words, short surahs, prayers, extra examples |
-| `src/b7_app.js`, `new.js`, `v9.js`, `patch8.py` | the app's code, joined by `patch8.py` |
-| `src/b7_app.css`, `v8.css`, `v9.css`, `css8.py` | the design, joined by `css8.py` |
-| `src/build.py`, `site.py` | make the single file and the website |
-| `pictures/`, `static/icons/` | lesson pictures and app icons |
-| `vendor/` | fonts and Qur'an text, with their licences |
+| `content/` | everything that is taught, as plain text: see [content/README.md](content/README.md) |
+| `src/app/` | the app, one part per file, joined in the order of the numbers |
+| `src/css/` | the design; colours and sizes are in `00-tokens.css` |
+| `src/shell.html`, `boot.js`, `sw.js` | the frame of a page, the first lines that run, the offline part |
+| `build/` | Python reads the content and prepares the fonts; Node writes the pages |
+| `pictures/`, `static/` | lesson pictures; the icon and the author’s photo |
+| `vendor/` | fonts, the Qur’an text and its translations, unchanged, with their licences |
 
-`src/app.js`, `src/app.css` and `src/shell.html` are generated: do not edit them.
+## Sources and thanks
 
-## Sources
+This is an independent project. It is not affiliated with the authors and publishers below, and the books themselves are not included.
 
-- Lesson order: Madinah Arabic Reader, Dr. V. Abdur Rahim. Word list and counts: "125 Words of the Qur'an", Understand Al-Qur'an Academy. This project is not affiliated with them, and the books themselves are not included.
-- Arabic Qur'an text: [Tanzil](https://tanzil.net). Translations: Muhiuddin Khan (Bangla) and Saheeh International (English), from the `quran-json` package.
-- Recitation: Mishary Alafasy, streamed from everyayah.com. Tafheem pages: shown live from amartafheem.com.
-- Fonts: Amiri, Scheherazade New, Noto Sans Bengali, Noto Serif Bengali (SIL Open Font License 1.1).
-- Pictures: based on Microsoft Fluent Emoji.
+- **Order of the lessons:** Madinah Arabic Reader by Dr. V. Abdur Rahim. The explanations, examples and exercises here were written for this site.
+- **125 words and how often they occur:** “125 Words of the Qur’an”, Understand Al-Qur’an Academy.
+- **Arabic text of the Qur’an:** [Tanzil Project](https://tanzil.net), Creative Commons Attribution 3.0, unchanged.
+- **Translations:** from [tanzil.net/trans](https://tanzil.net/trans/), for non-commercial use only; the rights stay with each translator. The list is in [vendor/quran/SOURCES.md](vendor/quran/SOURCES.md).
+- **Recitation:** streamed from [everyayah.com](https://everyayah.com).
+- **Tafheem pages:** shown live from [amartafheem.com](https://www.amartafheem.com), with permission.
+- **Fonts:** Amiri, Scheherazade New, Alegreya, Commissioner, Noto Sans Bengali, Noto Serif Bengali (SIL Open Font License 1.1).
+- **Pictures:** based on Microsoft Fluent Emoji (MIT).
+
+Found a mistake? Please [open an issue](https://github.com/eyaheyastu-cmyk/madinah-arabic-book-1-html/issues) or write to eyaheyastu@gmail.com, and name the lesson or the verse.

@@ -34,6 +34,7 @@ function quran(s = '') {
     t: t ? st(T[1] == 'দোয়া' ? 'কুরআনের দোয়া' : T[1], t == 'dua' ? 'Prayers from the Qur’an' : t == 'all' ? 'Examples from the Qur’an' : t == 'saved' ? 'Saved verses' : 'Word by word') : st('কুরআন', 'The Qur’an'), p: P1,
   }) + `<div class="tabsb"><nav class="wrap" ${lab('কুরআনের অংশ', 'Qur’an sections')}>${QTABS.map(x => `<a href="${to('quran' + (x[0] ? '/' + x[0] : ''))}"${x[0] == t ? ' aria-current="page"' : ''}>${solo(x[1], x[2])}</a>`).join('')}</nav></div>` + sec('<div id="qh"></div>', 'und');
   const h = $('#qh');
+  centre($('.tabsb [aria-current]'));
   ({
     '': () => {
       surahList(h);
@@ -56,7 +57,7 @@ function examples(h) {
   let lim = 12;
   h.innerHTML = `<div class="f"><input type="search" id="qs" autocomplete="off" ${lab('আয়াত খুঁজুন', 'Search the verses')} placeholder="${plain('ইউসুফ, রহমত, الله', 'Yusuf, mercy, الله')}"><span class="ld">${solo(`মোট ${bd(A.length)}টা`, `${A.length} in all`)}</span></div><div id="ql"></div>`;
   const draw = () => {
-    const k = strip($('#qs').value.trim()), r = A.filter(({ q }) => strip(`${q.w.join(' ')} ${q.b} ${q.e} ${q.sb} ${q.se} ${q.r}`).includes(k));
+    const k = norm(undigit($('#qs').value.trim())), r = A.filter(x => (x.k ??= norm(`${x.q.w.join(' ')} ${x.q.b} ${x.q.e} ${x.q.sb} ${x.q.se} ${x.q.r}`)).includes(k));
     $('#ql').innerHTML = r.length
       ? r.slice(0, lim).map(({ q, i, small, o }) => ayah(q, small ? 'mini' : '', o != null
         ? `<button class="wt" data-open="${o}">${ar(TP[o].a)}${inl(TP[o].b, TP[o].e)}</button>`
@@ -112,7 +113,7 @@ function surahWords(k) {
     quiz(h, [...q.slice(0, 4).map(ask), qMatch(uniq(q).slice(0, 4)), ...q.slice(4, 7).map(ask), ...order], {
       score: p => { if (p >= 0.7 && !sdone.includes(k)) { sdone.push(k); store.set('sura', sdone); } },
       again: go,
-      done: () => { document.body.classList.remove('inq'); read(); scrollTo(0, 0); },
+      done: () => { document.body.classList.remove('inq'); read(); jump(0); },
     });
   };
   $('#sq').onclick = go;

@@ -29,14 +29,16 @@ function tables() {
 }
 
 function wordsPage() {
+  const keys = {};
   let b = 0, lim = 40, only = false;
   main.innerHTML = head({
     k: 'words', star: 10, up: [['home', 'হোম', 'Home'], ['', 'সব শব্দ', 'Dictionary']], t: st('সব শব্দ', 'Dictionary'),
     p: st(`লেসনের ${bd(ALL.length)}টা শব্দ। বাংলা, ইংরেজি বা আরবিতে খুঁজুন।`, `All ${ALL.length} words from the lessons. Search in ${mode == 'en' ? 'English' : 'Bangla, English'} or Arabic.`),
   }) + sec(`<div class="f"><input type="search" id="s" autocomplete="off" ${lab('শব্দ খুঁজুন', 'Search words')} placeholder="${plain('বই, book, كتاب', 'book, kitāb, كتاب')}"><div class="seg" id="wb" role="group" ${lab('বই', 'Book')}>${[0, ...BKS].map(x => `<button data-b="${x}" aria-pressed="${!x}" ${x ? lab(...bookName(x)) : lab('সব বই', 'All books')}>${x ? N(x) : solo('সব বই', 'All books')}</button>`).join('')}</div><button class="btn" id="oq" aria-pressed="false">${icon(I.moon)}${solo('শুধু কুরআনের', 'In the Qur’an only')}</button></div><div id="wl"></div>`, 'und');
   const draw = () => {
-    const q = norm($('#s').value.trim());
-    const r = ALL.filter(v => (!only || v.y) && (!b || L[v.li].bk == b) && norm(`${v.b} ${v.e} ${v.a} ${v.p} ${v.t || ''} ${v.l || ''}`).includes(q));
+    const raw = $('#s').value.trim(), q = norm(raw), z = loose(raw), W = ALL.filter(v => (!only || v.y) && (!b || L[v.li].bk == b));
+    let r = W.filter(v => (keys[v.a] ??= norm(`${v.b} ${v.e} ${v.a} ${v.p} ${v.t || ''} ${v.l || ''}`)).includes(q));
+    if (!r.length && z.length > 2) r = W.filter(v => loose(v.l || v.t || '').includes(z));
     $('#wl').innerHTML = r.length
       ? `<div class="vl">${r.slice(0, lim).map(v => word({ ...v, i: '' })).join('')}</div>${r.length > lim ? `<div class="row mid mt"><button class="btn" id="mr">${solo('আরও দেখুন', 'Show more')}</button></div>` : ''}`
       : `<p>${st('এই শব্দ এখানে নেই। অন্য বানানে চেষ্টা করুন।', 'No match. Try another spelling.')}</p>`;
@@ -75,7 +77,7 @@ ${tip('বাংলা উচ্চারণ শুধু সাহায্য�
 ${mode == 'en' ? `<h2 class="mt4">How we write Arabic sounds</h2><p class="ld">Under the Arabic you see the same word in Latin letters.</p>${table({ r: LATIN, e: LATIN })}` : ''}
 <div class="foot"><span></span><a class="btn p" href="${to('1')}">${solo('লেসন ১', 'Lesson 1')}${icon(I.right)}</a></div>`, 'und')}</div>`;
   $('#aq').onclick = () => {
-    const go = () => quiz($('#aqz'), shuf(AL).slice(0, 8).map(letterQ), { again: go, done: () => { document.body.classList.remove('inq'); abc(); scrollTo(0, 0); } });
+    const go = () => quiz($('#aqz'), shuf(AL).slice(0, 8).map(letterQ), { again: go, done: () => { document.body.classList.remove('inq'); abc(); jump(0); } });
     go();
     $('#aqz').scrollIntoView({ block: 'center' });
   };

@@ -77,9 +77,8 @@ else {
   setTheme();
   DOC.style.setProperty('--arz', store.get('arz', 1));
   document.body.classList.toggle('x-tr', store.get('notr', false));
-  route();
+  if (SITE && !HASH) takeOver(route); else route();
   DOC.classList.add('on');                                                        // the app has taken over from the plain page
-  suggest();
   if (SITE && !HASH && 'serviceWorker' in navigator) {
     navigator.serviceWorker.register(ROOT + 'sw.js').then(() => navigator.serviceWorker.ready).then(r => {
       const here1 = [location.href.split('#')[0], ...performance.getEntriesByType('resource').map(x => x.name)];

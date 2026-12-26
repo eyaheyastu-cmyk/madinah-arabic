@@ -103,7 +103,7 @@ function route(force) {
   /* another verse of the surah that is already open */
   if (!force && !back && h == 'read' && s?.includes(':') && was.split(':')[0] == 'read/' + s.split(':')[0] && window.readTo) { cur = key; return window.readTo(s); }
   popped = false;
-  if (was && !force) pos[was] = lastY;
+  if (was && !force) pos[was] = HASH ? lastY : scrollY;                           // after "#" the browser has moved already
   cur = key;
   keyer = fkey = main.onclick = null;
   document.body.classList.remove('inq');
@@ -119,13 +119,49 @@ function route(force) {
   if (first && !BUILD) { if (s && !DOC.dataset.route?.includes('/' + s)) land(h, s); return m; }
   if (force) return m;
   if (!stay) { main.classList.remove('go'); void main.offsetWidth; main.classList.add('go'); }
-  if (stay) scrollTo(0, back ? pos[key] || 0 : $('.steps').offsetTop - 62);
-  else if (!(h == 'read' && s && !back)) scrollTo(0, back ? pos[key] || 0 : 0);
+  if (stay) jump(back ? pos[key] || 0 : $('.steps').offsetTop - 62);
+  else if (!(h == 'read' && s && !back)) jump(back ? pos[key] || 0 : 0);
   if (!BUILD) main.focus({ preventScroll: true });
   return m;
 }
 /* a link straight to a step of a lesson */
-const land = (h, s) => { if (+h && s != 'w') scrollTo(0, $('.steps').offsetTop - 62); };
+const land = (h, s) => { if (+h && s != 'w') jump($('.steps').offsetTop - 62); };
+
+/* The website's pages arrive as finished HTML, and when the app starts it draws the same page once more. This lets that first
+   drawing change only what is different: what the reader already sees stays where it is, without a blink. */
+let leave = () => {};                                                             // leave(box): what the box shows stays until it is drawn again
+function takeOver(draw) {
+  const E = Element.prototype, H = Object.getOwnPropertyDescriptor(E, 'innerHTML'), aside = document.implementation.createHTMLDocument('');
+  const old = new Map();                                                         // boxes the page leaves empty for now -> what they held
+  const fit = (a, b) => {
+    const A = [...a.childNodes], B = [...b.childNodes];
+    if (!B.length) return A.length && old.set(a, A);
+    B.forEach((n, i) => {
+      const o = A[i];
+      if (!o) a.append(n);
+      else if (o.isEqualNode(n)) return;
+      else if (o.nodeType == 3 && n.nodeType == 3) o.data = n.data;
+      else if (o.nodeType != 1 || o.nodeName != n.nodeName || o.id != n.id) o.replaceWith(n);
+      else {
+        for (const { name, value } of n.attributes) if (o.getAttribute(name) != value && o[name] !== value) o.setAttribute(name, value);
+        for (const { name } of [...o.attributes]) if (!n.hasAttribute(name) && name != 'open') o.removeAttribute(name);
+        fit(o, n);
+      }
+    });
+    for (const o of A.slice(B.length)) o.remove();
+  };
+  Object.defineProperty(E, 'innerHTML', {
+    ...H, set(html) {
+      const n = aside.importNode(this, false);
+      H.set.call(n, html);
+      old.delete(this);
+      fit(this, n);
+    },
+  });
+  leave = box => old.delete(box);
+  try { draw(); } finally { Object.defineProperty(E, 'innerHTML', H); leave = () => {}; }
+  for (const nodes of old.values()) for (const o of nodes) o.remove();
+}
 
 /* title, description and the addresses search engines read */
 let META = {};

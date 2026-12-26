@@ -34,9 +34,10 @@
   #ro { margin-inline-start: auto; }
 }
 #rpg { position: absolute; inset: auto auto -1px 0; height: 3px; width: 0; background: var(--gold); }
-.rd { max-width: 1040px; padding-block: 24px 8px; min-height: 60vh; }
+.rd { max-width: 1040px; padding-block: 24px 8px; min-height: 60vh; &[aria-busy] > * { opacity: .45; transition: opacity .2s .5s; } }
 .bsm { text-align: center; padding: 14px 0 22px; .ar { font-family: var(--qr); font-size: calc(36px * var(--arz)); } }
 .rv { display: flex; gap: 22px; padding: 26px 8px 14px; border-bottom: 1px solid var(--line); scroll-margin-top: 52px; content-visibility: auto; contain-intrinsic-size: auto 260px;
+  &.firm { content-visibility: visible; }
   > .num { margin-top: 12px; }
   .rt { flex: 1; }
   .txt { font-size: calc(34px * var(--arz)) !important; line-height: 2.1 !important; }
@@ -90,6 +91,7 @@
 dialog:has(.tpk) { width: min(1240px, calc(100vw - 32px)); }
 @media (min-width: 981px) { .tfr { border: 1px solid var(--line); border-radius: 16px; } }
 @media (max-width: 720px) {
+  .rv .ac { gap: 0; margin-inline-start: -8px; button, a { padding-inline: 8px; } .tf .i, .les .i { display: none; } }
   .tabsb, .rtb { top: 60px; }
   .tabsb a { padding: 13px 13px 10px; }
   .rtb { .btn span { display: none; } .btn { padding-inline: 13px; } label:first-child { flex: 1 1 100px; } label { flex: 0 0 114px; } .wrap { flex-wrap: nowrap; gap: 7px; } select { padding-inline: 11px 27px; background-position: right 7px center; } }

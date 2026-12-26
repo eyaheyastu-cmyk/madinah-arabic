@@ -28,9 +28,9 @@ function lessons(b) {
   const T = bookName(n), B = PG.books[n - 1], ls = inBook(n), k = BUILD ? 0 : doneIn(n);
   main.innerHTML = head({
     bk: n, k: 'book', star: PETALS[n], up: [['lessons', 'লেসন', 'Lessons'], ['', ...T]], t: `${st(...T)}<small>${solo(...BOOKS[n])}</small>`, p: st(...B.d),
-    side: `<div class="row"><a class="btn g" href="${to(String(ls.find(x => !isDone(x)) || ls[0]))}">${k ? solo('চালিয়ে যান', 'Continue') : solo('শুরু করুন', 'Start')}</a><a class="btn gl" href="${to('tables')}">${icon(I.grid)}${solo('দরকারি ছক', 'Handy tables')}</a></div>`,
+    side: `<div class="row"><a class="btn g" href="${to(String(ls.find(x => !isDone(x)) || ls[0]))}">${k ? solo('চালিয়ে যান', 'Continue') : solo('শুরু করুন', 'Start')}</a><a class="btn gl" href="${to('tables')}">${icon(I.grid)}${solo('দরকারি ছক', 'Grammar tables')}</a></div>`,
   }) + sec(`<div data-bk="${n}"><div class="bi"><div><h2>${st('এই বই শেষে যা পারবেন', 'After this book you can')}</h2><ul class="tk">${B.can.map(x => `<li>${icon(I.tick)}<span>${st(...x)}</span></li>`).join('')}</ul></div><div class="bp">${ring(k / ls.length, `${N(k)}/${N(ls.length)}`)}<p>${solo('লেসন শেষ', 'lessons done')}</p></div></div>
-<h2 class="mt4">${st('লেসন', 'Lessons')}</h2><div class="lgr">${n == 1 ? `<a class="lc" href="${to('abc')}"><span class="num">${ar('ا')}</span><span class="lt">${ar('الْحُرُوفُ', 'big')}${st('অক্ষর ও হরকত', 'Letters and vowel signs')}</span></a>` : ''}${ls.map(lessonCard).join('')}</div></div>
+<h2 class="mt4">${st('লেসন', 'Lessons')}</h2><div class="lgr">${n == 1 ? `<a class="lc" href="${to('abc')}"><span class="num">${ar('ا')}</span><span class="lt">${ar('الْحُرُوفُ', 'big')}${st('অক্ষর ও হরকত', 'The Arabic alphabet')}</span></a>` : ''}${ls.map(lessonCard).join('')}</div></div>
 <div class="foot">${n > 1 ? `<a class="btn" href="${to('lessons/' + (n - 1))}">${icon(I.left)}${solo(...bookName(n - 1))}</a>` : '<span></span>'}${n < 8 ? `<a class="btn" href="${to('lessons/' + (n + 1))}">${solo(...bookName(n + 1))}${icon(I.right)}</a>` : ''}</div>`, 'und');
   return {
     t: [`মদিনা আরবি বই ${bd(n)}: সব লেসন`, `Madinah Arabic Book ${n}: all ${ls.length} lessons`],

@@ -40,7 +40,7 @@ for (const f of all) {
     const h = attr(m[0], m[1] == 'a' || m[1] == 'link' ? 'href' : 'src');
     if (h == null) continue;
     check(f + ' empty link', h != '' || m[1] != 'a', m[0]);
-    if (/^(https?:|mailto:|data:)/.test(h)) {
+    if (/^(https?:|mailto:|tel:|data:)/.test(h)) {
       if (m[1] == 'a' && /^http/.test(h) && !(url && h.startsWith(url))) check(f + ' outside link', /rel="[^"]*noopener/.test(m[0]) || !/target=/.test(m[0]), m[0]);
       continue;
     }

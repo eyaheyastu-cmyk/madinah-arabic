@@ -63,6 +63,10 @@ const chosen = () => {
 const showLat = () => (BUILD ? mode == 'en' : store.get('lat', mode == 'en'));
 const wanted = () => ['ar', ...(showLat() ? ['lat'] : []), ...chosen()];
 
+/* the same text without accents and capitals, made once, for searching */
+const bare = {};
+const bareText = c => (bare[c] ??= QX[c].map(c == 'ar' ? strip : c == 'lat' ? loose : norm));
+
 /* names and places */
 const JUZ = ['1:1', '2:142', '2:253', '3:93', '4:24', '4:148', '5:82', '6:111', '7:88', '8:41', '9:93', '11:6', '12:53', '15:1', '17:1', '18:75', '21:1', '23:1',
   '25:21', '27:56', '29:46', '33:31', '36:28', '39:32', '41:47', '46:1', '51:31', '58:1', '67:1', '78:1'].map(x => x.split(':').map(Number));
@@ -71,6 +75,34 @@ const city = s => (QN[s - 1][4] ? ['মাদানী', 'Madinan'] : ['মা�
 const surahName = s => ['সূরা ' + QN[s - 1][0], 'Surah ' + QN[s - 1][1]];
 const verseName = k => { const [s, a] = k.split(':'); return solo(`${QN[s - 1][0]} ${bd(s)}:${bd(a)}`, `${QN[s - 1][1]} ${k}`); };
 const BASMALA = 'بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ';
+
+/* ---------- a surah or a verse from what someone types ---------- */
+/* other names some of them go by */
+const ALSO = {
+  1: 'Al-Hamd', 9: 'Al-Baraah বারাআত তওবা', 17: 'Bani Israil বনি ইসরাইল', 20: 'Toha তাহা', 32: 'Alif Lam Mim Sajdah সেজদা', 35: 'Al-Malaikah মালাইকা',
+  40: 'Al-Mumin মুমিন', 41: 'Ha Mim Sajdah হা মিম সাজদা', 47: 'Al-Qital কিতাল', 55: 'রাহমান', 56: 'ওয়াকিআ', 62: 'Jumma জুমা জুমআ', 67: 'Tabarak তাবারাকা',
+  68: 'Nun নুন', 76: 'Ad-Dahr দাহর', 78: 'Amma আম্মা', 83: 'At-Tatfif তাতফিফ', 94: 'Al-Inshirah Alam Nashrah আলাম নাশরাহ', 96: 'Iqra ইকরা', 99: 'Az-Zilzal',
+  110: 'নসর', 111: 'Al-Lahab Tabbat লাহাব তাব্বাত',
+};
+const FAMOUS = [
+  ['2:255', 'Ayat al-Kursi, Ayatul Kursi, Throne Verse, আয়াতুল কুরসি, آية الكرسي'], ['2:285', 'Amanar Rasul, আমানার রাসুল, آمن الرسول'],
+  ['24:35', 'Ayat an-Nur, Ayatun Nur, Verse of Light, আয়াতুন নুর, آية النور'],
+];
+const surahKey = i => { const q = QN[i - 1]; return `${q[0]}, ${q[1]}, ${q[3]}, ${q[5]}, ${q[6]}, ${ALSO[i] || ''}`; };
+function findSurahs(raw) {
+  const q = norm(raw).replace(/^(surat(ul|al)?|surah?|সুরা|سوره)(\s+|$)/, ''), l = loose(q), all = QN.map((_, i) => i + 1);
+  if (!q) return all;
+  const r = all.filter(i => String(i) == q || norm(surahKey(i)).includes(q));
+  return r.length || l.length < 3 ? r : all.filter(i => surahKey(i).split(',').some(x => loose(x).includes(l)));
+}
+/* "2:255", "baqarah 255" or "ayatul kursi" -> [2, 255] */
+function findVerse(raw) {
+  const t = ref(raw), m = raw.match(/^(.*[^\d\s:.,-])[\s:.,-]+(\d+)$/);
+  if (t) return t;
+  if (m) { const s = findSurahs(m[1]).find(i => m[2] >= 1 && m[2] <= QN[i - 1][2]); return s ? [s, +m[2]] : null; }
+  const l = loose(raw), f = l.length > 5 && FAMOUS.find(x => x[1].split(',').some(y => loose(y).includes(l)));
+  return f ? ref(f[0]) : null;
+}
 
 /* where a verse is used in the course: verse -> Map(route -> name) */
 let used = null;

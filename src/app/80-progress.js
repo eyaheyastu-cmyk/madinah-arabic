@@ -52,7 +52,7 @@ ${installBox()}${offlineBox()}
     store.set('goal', goal);
     const y = scrollY;
     me();
-    scrollTo(0, y);
+    jump(y);
   };
   $('#cy').onclick = () => copyText(pack(), 'কোড কপি হয়েছে। অন্য জায়গায় এই পাতায় গিয়ে পেস্ট করুন।', 'Code copied. Paste it on this page on your other device.');
   $('#ex').onclick = () => {

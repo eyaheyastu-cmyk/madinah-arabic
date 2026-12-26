@@ -231,7 +231,7 @@ for o in TP:
             for r, i in places: H.setdefault(r, []).append(i)
     most = 14 if len(H) < 60 else 11
     c = sorted((abs(len(VERSES[r]) - 6) + (key(r)[0] * 7 % 5) * .3, r, sorted(h)) for r, h in H.items()
-               if r not in taken and 3 <= len(VERSES[r]) <= most and len(BN[key(r)]) <= 130 and len(EN[key(r)]) <= 125)
+               if r not in taken and 3 <= len(VERSES[r]) <= most and len(BN[key(r)].replace('\u09bc', '')) <= 130 and len(EN[key(r)]) <= 125)
     o['x'], used = [], set()
     for _, r, h in c:
         if r.split(':')[0] in used: continue                    # three different surahs
@@ -271,7 +271,7 @@ for ln in lines('translations.txt'):
     ML.append(dict(c=c, n=native, b=b, e=e, w=by, wb=by_bn, v=translation(c)[54, 17]))
 ML[0]['ar'] = arabic(54, 17)
 
-QN = [[bn, en, n, ar, int(p == 'medinan')] for _, bn, en, ar, n, p in SURAHS]
+QN = [[bn, en, n, ar, int(p == 'medinan'), mbn, men] for _, bn, en, ar, n, p, mbn, men in SURAHS]
 UI = [x for ln in lines('picture-extra.txt') for x in ln.split()]
 DATA = dict(L=L, AL=AL, SU=SU, DU=DU, TP=TP, TG=TG, QN=QN, QW=sum(map(len, VERSES.values())), PG=PG, ML=ML)
 # the Latin reading of every quoted verse

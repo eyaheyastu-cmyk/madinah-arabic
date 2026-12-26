@@ -2,6 +2,7 @@
   "name": "madinah-arabic",
   "private": true,
   "description": "Learn Arabic and understand the Qur'an: a free course in English and Bangla",
+  "author": "Md Eyah Eya",
   "type": "module",
   "scripts": {
     "build": "./build.sh",

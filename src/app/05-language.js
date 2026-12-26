@@ -26,7 +26,7 @@ if (DATA.only == 'en') {
   for (const d of DU) { d.b = d.e; d.tb = d.te; }
   for (const o of TP) { o.b = o.e; for (const q of [o.y, ...o.x]) q.b = q.e; }
   for (const g of TG) g.b = g.e;
-  for (const q of QN) q[0] = q[1];
+  for (const q of QN) { q[0] = q[1]; q[5] = q[6]; }
 }
 /* every quoted verse carries the names of its surah */
 for (const q of [...L.flatMap(l => [...l.q, ...l.v.flatMap(v => v.y || [])]), ...TP.flatMap(o => [o.y, ...o.x]), ...DU]) [q.sb, q.se] = QN[parseInt(q.r) - 1];
@@ -61,6 +61,7 @@ const LANGS = [['en', 'English', 'ইংরেজি'], ['bn', 'বাংলা'
 function choose(m) {
   const en = m == 'en';
   store.set('mode', m);
+  DOC.classList.remove('sug');
   if (SITE && en != (mode == 'en')) { location.href = other(en ? 'en' : 'bn'); return; }
   setMode(m);
   route(true);

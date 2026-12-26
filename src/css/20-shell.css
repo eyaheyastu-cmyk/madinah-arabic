@@ -34,6 +34,7 @@ kbd { font: 600 13px/1 var(--body); padding: 5px 8px; border-radius: 6px; border
 #lgm [aria-pressed="true"] { background: var(--as); color: var(--a); }
 #mb { display: none; }
 
+html:not(.sug) #bar { display: none; }
 #bar { background: var(--deep); color: #fff;
   .wrap { display: flex; align-items: center; justify-content: center; gap: 12px; padding-block: 7px; }
   .ico { color: #fff; width: 40px; height: 40px; }
@@ -99,6 +100,8 @@ kbd { font: 600 13px/1 var(--body); padding: 5px 8px; border-radius: 6px; border
 .fl a { text-decoration: underline !important; padding: 6px 0; }
 .fz { margin-top: 40px; padding-top: 22px; border-top: 1px solid #ffffff24; font-size: 14.5px; color: #b9cdc2; }
 .fz a { text-decoration: underline !important; color: #dbe9e1; }
+.by1 { white-space: nowrap; }
+.fz .mkby { margin-bottom: 8px; font-size: 17px; font-weight: 500; color: #fff; a { color: #ffe2a0; font-weight: 600; } }
 .tabs { display: none; }
 
 /* ---------- dialogs ---------- */

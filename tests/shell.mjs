@@ -33,9 +33,10 @@ jobs.push(async () => {                                                         
   await p.waitForTimeout(150);
   await click(p, 'main a[href*="lessons/book-6/"]');
   await p.waitForTimeout(200);
+  check('a new page opens at the top', await p.evaluate(() => scrollY) == 0);
   await p.goBack();
-  await p.waitForTimeout(400);
-  const y = await p.evaluate(() => scrollY);
+  await p.waitForFunction(() => document.title.includes('Arabic course'));
+  const y = await p.evaluate(() => scrollY);                                       // at once, without rolling there
   check('back returns to the same place', Math.abs(y - 700) < 60, y);
   check('links error', !p.problems.length, p.problems);
   await p.context().close();
@@ -45,7 +46,7 @@ jobs.push(async () => {                                                         
   const p = await visitor(b, { locale: 'en-GB' });
   await p.goto(BASE + 'lessons/book-1/lesson-5/#quran');
   await ready(p);
-  check('no hint for a reader in English', await p.evaluate(() => document.querySelector('#bar').hidden));
+  check('no hint for a reader in English', await p.evaluate(() => !document.querySelector('#bar').offsetHeight));
   await click(p, '#lg');
   check('language menu opens', await p.evaluate(() => !document.querySelector('#lgm').hidden && document.querySelector('#lg').getAttribute('aria-expanded') == 'true'));
   await Promise.all([p.waitForNavigation(), click(p, '#lgm [data-lang="bn"]')]);
@@ -67,11 +68,11 @@ jobs.push(async () => {                                                         
   const q = await visitor(b, { locale: 'bn-BD' });                                 // a new reader in Bangladesh on an English page
   await q.goto(BASE + 'lessons/');
   await ready(q);
-  check('the site says it speaks Bangla too', await q.evaluate(() => !document.querySelector('#bar').hidden && /বাংলা/.test(document.querySelector('#bar').textContent)));
+  check('the site says it speaks Bangla too', await q.evaluate(() => document.querySelector('#bar').offsetHeight > 30 && /বাংলা/.test(document.querySelector('#bar').textContent)));
   await click(q, '#bx');
   await q.reload();
   await ready(q);
-  check('and says it once', await q.evaluate(() => document.querySelector('#bar').hidden));
+  check('and says it once', await q.evaluate(() => !document.querySelector('#bar').offsetHeight));
   await q.context().close();
 });
 
@@ -83,10 +84,17 @@ for (const [m, L] of [['en', ''], ['bn', 'bn/']]) {
     const find = async q => { await p.fill('#fq', q); await p.waitForTimeout(60); return p.$$eval('#fr .fi', x => x.map(a => a.getAttribute('href') || 'word ' + a.dataset.open)); };
     await p.keyboard.press('/');
     check(m + ' "/" opens the search', await p.evaluate(() => document.querySelector('#find').open && document.activeElement.id == 'fq'));
-    for (const [q, want] of [[m == 'en' ? 'plural' : 'বহুবচন', /book-1\/lesson-13\//], ['كتاب', /book-1\/lesson-1\/$/], [m == 'en' ? 'kitabun' : 'কিতাবুন', /book-1\/lesson-1\/$/], ['2:255', /2-al-baqarah\/#255/], [m == 'en' ? 'yasin' : 'ইয়াসীন', /36-ya-sin/], [m == 'en' ? 'privacy' : 'আপনার তথ্য', /privacy\//], [m == 'en' ? 'mercy' : 'রহমত', /./]]) {
+    for (const [q, want] of [[m == 'en' ? 'plural' : 'বহুবচন', /book-1\/lesson-13\//], ['كتاب', /book-1\/lesson-1\/$/], [m == 'en' ? 'kitabun' : 'কিতাবুন', /book-1\/lesson-1\/$/], ['2:255', /2-al-baqarah\/#255/], [m == 'en' ? 'yasin' : 'ইয়াসীন', /36-ya-sin/], [m == 'en' ? 'privacy' : 'আপনার তথ্য', /privacy\//], [m == 'en' ? 'mercy' : 'রহমত', /./], [m == 'en' ? 'yaseen' : 'কাউছার', m == 'en' ? /36-ya-sin/ : /108-al-kawthar/], [m == 'en' ? 'baqara 255' : 'বাকারা ২৫৫', /2-al-baqarah\/#255/], [m == 'en' ? 'masjeed' : 'মসজিদ', /word|lessons/]]) {
       const r = await find(q);
       check(`${m} search ${q}`, r.some(x => want.test(x)), r.slice(0, 12));
     }
+    await find(m == 'en' ? 'orphan' : 'এতিম');
+    await click(p, '#fa1');
+    await p.waitForSelector('#lv .rv', { timeout: 6000 }).catch(() => {});
+    check(m + ' search goes on in the whole Qur’an', at(p) == L + 'quran/' && await p.evaluate(() => document.querySelectorAll('#lv .rv').length > 5 && !document.querySelector('#find').open), at(p));
+    await p.keyboard.press('Escape');
+    await p.evaluate(() => document.activeElement.blur());
+    await p.keyboard.press('/');
     await find('2:255');
     await p.keyboard.press('Enter');
     await p.waitForTimeout(500);

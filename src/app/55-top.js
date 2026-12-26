@@ -48,7 +48,7 @@ function topPage() {
     group = +b.dataset.g;
     $$('.tbar [data-g]').forEach(x => x.setAttribute('aria-pressed', x == b));
     list();
-    b.scrollIntoView({ block: 'nearest', inline: 'center' });
+    centre(b);
   };
   $$('[data-f]').forEach(b => (b.onclick = () => {
     only = only == b.dataset.f ? '' : b.dataset.f;
@@ -76,12 +76,12 @@ function topPage() {
   /* cards and quiz take the place of the list */
   const host = () => {
     $('.tbar').hidden = true;
-    scrollTo(0, $('#tl').offsetTop - 90);
+    jump($('#tl').offsetTop - 90);
     $('#tl').className = 'wrap body';
     $('#tl').onclick = null;
     return $('#tl');
   };
-  const back = () => { document.body.classList.remove('inq'); topPage(); scrollTo(0, 0); };
+  const back = () => { document.body.classList.remove('inq'); topPage(); jump(0); };
   $('#tf').onclick = () => {
     const s = picked().map(x => x[0]), w = [...s.filter(o => !topk.includes(o.a)), ...shuf(s.filter(o => topk.includes(o.a)))].slice(0, 12);
     flash(host(), w.map(o => ({ a: o.a, b: o.b, e: o.e, t: o.t, l: o.l, p: '', i: '', top: 1, q: o.y })), back);

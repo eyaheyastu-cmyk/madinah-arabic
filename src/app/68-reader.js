@@ -14,32 +14,41 @@ function surahList(h) {
   h.innerHTML = `${last ? `<a class="cont" href="${to('read/' + last.join(':'))}">${icon(I.book)}<span><small>${solo('যেখানে ছিলেন', 'Where you stopped')}</small><b>${verseName(last.join(':'))}</b></span>${icon(I.right)}</a>` : ''}<div class="f"><input type="search" id="ls" autocomplete="off" ${lab('সূরা বা আয়াত খুঁজুন', 'Find a surah or verse')} placeholder="${plain('সূরার নাম, ২:২৫৫, বা যেকোনো শব্দ', 'Surah name, 2:255, or any word')}">${seg('lt', [['', solo('সব', 'All')], ['0', solo('মাক্কী', 'Makkan')], ['1', solo('মাদানী', 'Madinan')]], '', ['কোথায় নাজিল', 'Place of revelation'])}</div><div id="lr"></div><div id="lv"></div>`;
   const card = i => {
     const q = QN[i - 1];
-    return `<a class="sc1 sq" href="${to('read/' + i)}"><span class="num">${N(i)}</span><span>${st(q[0], q[1])}<small>${solo(`${city(i)[0]}, ${bd(q[2])} আয়াত`, `${city(i)[1]}, ${q[2]} verses`)}</small></span>${ar(q[3], 'qr')}</a>`;
+    return `<a class="sc1 sq" href="${to('read/' + i)}"><span class="num">${N(i)}</span><span>${st(q[0], q[1])}<small>${solo(q[5], q[6])}<br>${solo(`${city(i)[0]}, ${bd(q[2])} আয়াত`, `${city(i)[1]}, ${q[2]} verses`)}</small></span>${ar(q[3], 'qr')}</a>`;
   };
   async function inVerses(raw) {
     const cs = chosen();
     $('#lv').innerHTML = `<p class="ld">${solo('সব আয়াতে খুঁজছি...', 'Searching every verse…')}</p>`;
     try { await Promise.all(['ar', ...cs].map(loadAll)); } catch { if ($('#lv')) $('#lv').innerHTML = textFailed(); return; }
     if (!$('#ls') || undigit($('#ls').value.trim()) != raw) return;
-    const A = strip(raw), T = raw.toLowerCase(), F = [];
+    const same = () => $('#ls') && undigit($('#ls').value.trim()) == raw, F = [];
     let n = 0;
-    for (let s = 1; s <= 114; s++)
-      for (let a = 1; a <= QN[s - 1][2]; a++)
-        if ((ARB.test(raw) && strip(verse(s, a)).includes(A)) || cs.some(c => verse(s, a, c).toLowerCase().includes(T))) {
-          n++;
-          if (F.length < 25) F.push([s, a]);
+    /* t: the texts to look in, k: what to look for, all of it in the same verse */
+    const look = (t, k) => {
+      F.length = n = 0;
+      for (let s = 1; s <= 114; s++)
+        for (let a = 1; a <= QN[s - 1][2]; a++) {
+          const i = nth(s, a);
+          if (t.some(x => k.every(w => x[i].includes(w))) && ++n <= 25) F.push([s, a]);
         }
-    if (n && showLat()) try { await loadAll('lat'); } catch {}
-    if (!$('#lv')) return;
+      return n;
+    };
+    const T = [...cs.map(bareText)], q = norm(raw);
+    if (ARB.test(raw)) T.push(bareText('ar'));
+    /* the words as typed, then the same words anywhere in a verse, then the pronunciation: "inna maal usri" */
+    look(T, [q]) || (/\s/.test(q) && look(T, q.split(/\s+/)));
+    if (showLat() || (!n && LT.test(raw))) try { await loadAll('lat'); } catch {}
+    if (!same()) return;
+    if (!n && LT.test(raw) && whole.lat && QX.lat && loose(raw).length > 4) look([bareText('lat')], [loose(raw)]);
     $('#lv').innerHTML = n
       ? `<h2>${st(bd(n) + 'টা আয়াতে পাওয়া গেছে', `Found in ${n} ${n == 1 ? 'verse' : 'verses'}`)}</h2>${n > 25 ? `<p class="ld">${solo('প্রথম ২৫টা দেখানো হচ্ছে।', 'Showing the first 25.')}</p>` : ''}${F.map(([s, a]) => `<h3 class="sv1">${verseName(s + ':' + a)}</h3>` + readVerse(s, a)).join('')}`
       : $('#lr').innerHTML ? '' : `<p>${st('কিছু পাওয়া গেল না। অন্য শব্দে খুঁজুন।', 'Nothing found. Try another word.')}</p>`;
     rbar();
   }
   const find = () => {
-    const raw = undigit($('#ls').value.trim()), q = norm(raw), t = ref(raw);
-    const R = QN.map((n, i) => [n, i + 1]).filter(([n, i]) => (kind === '' || n[4] == kind) && (!q || t?.[0] == i || String(i) == q || norm(n[0] + ' ' + n[1] + ' ' + n[3]).includes(q)));
-    $('#lr').innerHTML = (t ? `<a class="cont" href="${to('read/' + t.join(':'))}">${icon(I.right)}<b>${verseName(t.join(':'))}</b></a>` : '') + (R.length ? `<div class="su">${R.map(x => card(x[1])).join('')}</div>` : '');
+    const raw = undigit($('#ls').value.trim()), q = norm(raw), t = findVerse(raw);
+    const R = (t ? [t[0]] : findSurahs(raw)).filter(i => kind === '' || QN[i - 1][4] == kind);
+    $('#lr').innerHTML = (t ? `<a class="cont" href="${to('read/' + t.join(':'))}">${icon(I.right)}<b>${verseName(t.join(':'))}</b></a>` : '') + (R.length ? `<div class="su">${R.map(card).join('')}</div>` : '');
     $('#lv').innerHTML = '';
     clearTimeout(timer);
     if (q.length > 2 && !t) timer = setTimeout(inVerses, 300, raw);
@@ -53,7 +62,14 @@ function surahList(h) {
     $$('#lt button').forEach(x => x.setAttribute('aria-pressed', x == b));
     find();
   };
+  if (wish) { $('#ls').value = wish; wish = ''; }
   find();
+}
+/* a search handed over from another page */
+let wish = '';
+function searchVerses(q) {
+  wish = q;
+  if (cur == 'quran') route(true); else nav('quran');
 }
 
 function reader(p = '') {
@@ -66,29 +82,33 @@ function reader(p = '') {
   if (!keep) {
     main.innerHTML = head({
       k: 'read', star: 0, c: 'sur', up: [['quran', 'কুরআন', 'The Qur’an'], ['', ...surahName(s)]], t: st(...surahName(s)),
-      p: solo(`${bd(s)} নম্বর সূরা, ${city(s)[0]}, ${bd(n)} আয়াত`, `Surah ${s}, revealed in ${city(s)[1] == 'Makkan' ? 'Makkah' : 'Madinah'}, ${n} verses`), side: ar(q[3], 'qr nm'),
-    }) + `<div class="rtb"><div class="wrap"><label><span class="vh">${solo('সূরা', 'Surah')}</span><select id="rs1">${QN.map((x, i) => `<option value="${i + 1}"${i + 1 == s ? ' selected' : ''}>${plain(`${bd(i + 1)}. ${x[0]}`, `${i + 1}. ${x[1]}`)}</option>`).join('')}</select></label><label><span class="vh">${solo('আয়াত', 'Verse')}</span><select id="ra1">${Array.from({ length: n }, (_, i) => `<option value="${i + 1}">${plain('আয়াত ' + bd(i + 1), 'Verse ' + (i + 1))}</option>`).join('')}</select></label><button class="btn" id="rpl">${icon(I.play)}<span>${solo('সূরা শুনুন', 'Play surah')}</span></button><button class="btn" id="ro">${icon(I.gear)}<span>${solo('অনুবাদ ও ক্বারী', 'Translation and reciter')}</span></button></div><i id="rpg"></i></div>
+      p: `<b>${solo(q[5], q[6])}</b><br>${solo(`${bd(s)} নম্বর সূরা, ${city(s)[0]}, ${bd(n)} আয়াত`, `Surah ${s}, revealed in ${city(s)[1] == 'Makkan' ? 'Makkah' : 'Madinah'}, ${n} verses`)}`, side: ar(q[3], 'qr nm'),
+    }) + `<div class="rtb"><div class="wrap"><label><span class="vh">${solo('সূরা', 'Surah')}</span><select id="rs1">${QN.map((x, i) => `<option value="${i + 1}"${i + 1 == s ? ' selected' : ''}>${plain(`${bd(i + 1)}. ${x[0]}`, `${i + 1}. ${x[1]}`)}</option>`).join('')}</select></label><label><span class="vh">${solo('আয়াত', 'Verse')}</span><select id="ra1">${Array.from({ length: n }, (_, i) => `<option value="${i + 1}">${plain('আয়াত ' + bd(i + 1), 'Verse ' + (i + 1))}</option>`).join('')}</select></label><button class="btn" id="rpl" ${lab('সূরা শুনুন', 'Play surah')}>${icon(I.play)}<span>${solo('সূরা শুনুন', 'Play surah')}</span></button><button class="btn" id="ro" ${lab('অনুবাদ ও ক্বারী', 'Translation and reciter')}>${icon(I.gear)}<span>${solo('অনুবাদ ও ক্বারী', 'Translation and reciter')}</span></button></div><i id="rpg"></i></div>
 <div class="wrap rd" id="rd"></div>
 <div class="wrap"><div class="foot">${s > 1 ? `<a class="btn" href="${to('read/' + (s - 1))}">${icon(I.left)}${solo(QN[s - 2][0], QN[s - 2][1])}</a>` : '<span></span>'}${wbw >= 0 ? `<a class="btn p" href="${to('quran/' + wbw)}">${solo('শব্দে শব্দে শিখুন', 'Learn word by word')}</a>` : ''}${s < 114 ? `<a class="btn" href="${to('read/' + (s + 1))}">${solo(QN[s][0], QN[s][1])}${icon(I.right)}</a>` : ''}</div><div id="rsr">${readSrc()}</div></div>`;
   }
   const here1 = () => cur.startsWith('read/' + s) && $('#rd');
   const at = x => (flow ? $(`[data-mk="${s}:${x}"]`) : document.getElementById(String(x)));
+  let stop;
   const seek = (x, smooth) => {
+    stop?.abort();                                                                // still aiming at another verse
     const go = b => at(x)?.scrollIntoView({ block: flow ? 'center' : 'start', behavior: b });
+    /* verses that were not on the screen yet have a guessed height: those above this one get their real height first */
+    if (!flow) for (let v = at(x), i = 0; v && i < 17; i++, v = v.previousElementSibling) v.classList.add('firm');
     go(smooth ? 'smooth' : 'instant');
     if (smooth) return;
-    /* the verses above get their real height only now, and once more when the fonts arrive: aim again until the reader moves */
-    const stop = new AbortController(), signal = stop.signal;
-    for (const e of ['wheel', 'touchmove', 'keydown', 'pointerdown']) addEventListener(e, () => stop.abort(), { once: true, passive: true, signal });
+    /* heights change once more when the fonts arrive: aim again until the reader moves */
+    const now = stop = new AbortController(), signal = now.signal;
+    for (const e of ['wheel', 'touchmove', 'keydown', 'pointerdown']) addEventListener(e, () => now.abort(), { once: true, passive: true, signal });
     let left = 10;
     const again = () => {
       if (signal.aborted || !here1()) return;
       go('instant');
-      if (left--) requestAnimationFrame(again);
+      if (left-- > 0) requestAnimationFrame(again);
     };
     requestAnimationFrame(again);
     document.fonts.ready.then(() => { left = 4; again(); });
-    setTimeout(() => stop.abort(), 3000);
+    setTimeout(() => now.abort(), 3000);
   };
   const draw = () => {
     if (flow) $('#rd').innerHTML = `${basmala(s)}<p class="mus ar qr" lang="ar" dir="rtl">${Array.from({ length: n }, (_, i) => `<span class="mw" data-mk="${s}:${i + 1}">${verse(s, i + 1)}</span> <button class="med" data-cite="${s}:${i + 1}" ${lab('আয়াত ' + bd(i + 1), 'Verse ' + (i + 1))}>${N(i + 1)}</button> `).join('')}</p>`;
@@ -96,17 +116,26 @@ function reader(p = '') {
     $('#rsr').innerHTML = readSrc();
     rbar();
   };
+  const buttons = () => { for (const v of $$('#rl .rv')) $('.ac', v).innerHTML = readActs(v.dataset.k); };
   const load = async back => {
     if (!wanted().every(c => hasText(c, s))) {
-      $('#rd').innerHTML = `<p class="ld">${solo('আসছে...', 'Loading…')}</p>`;
-      try { await need(s, wanted()); } catch { if (here1()) $('#rd').innerHTML = textFailed(); return; }
+      const box = $('#rd'), old = $('#rl');                                       // verses that are on the screen stay until the other text is here
+      if (old) { leave(box); box.setAttribute('aria-busy', true); }
+      else box.innerHTML = `<p class="ld">${solo('আসছে...', 'Loading…')}</p>`;
+      const failed = await need(s, wanted()).then(() => '', textFailed);
       if (!here1()) return;
+      box.removeAttribute('aria-busy');
+      if (failed) {
+        if (!old?.isConnected) return (box.innerHTML = failed);
+        buttons();
+        return old.insertAdjacentHTML('beforebegin', failed);
+      }
     }
     draw();
     if (back || a > 1) seek(a);
   };
   if (keep) {
-    for (const v of $$('#rl .rv')) $('.ac', v).innerHTML = readActs(v.dataset.k);
+    buttons();
     if (a > 1) seek(a);
   } else load();
   $('#ra1').value = a;
@@ -114,9 +143,10 @@ function reader(p = '') {
   window.readTo = k => {
     const [x, y] = k.split(':').map(Number);
     if (!here1() || x != s) return;
+    const near = Math.abs(y - a) < 4;                                             // glide to a verse close by, go straight to one far away
     a = y;
     $('#ra1').value = y;
-    seek(y, !calm.matches);
+    seek(y, near && !calm.matches);
     $$('.mw').forEach(m => m.classList.toggle('on', m.dataset.mk == k));
   };
   $('#rs1').onchange = e => nav('read/' + e.target.value);
@@ -142,10 +172,11 @@ function reader(p = '') {
       store.set('read', s + ':' + a);
     });
   };
+  if (a > 1) rscroll();                                                           // already at the verse, so nothing scrolls
   const e = surahName(s);
   return {
-    t: [`${e[0]}: আরবি, বাংলা অর্থ ও তিলাওয়াত`, `${e[1]} (${s}): Arabic, pronunciation and translation`],
-    d: [`${e[0]} পড়ুন আর শুনুন: ${bd(n)} আয়াতের আরবি লেখা, বাংলা অর্থ (মুহিউদ্দীন খান) আর আয়াত ধরে তিলাওয়াত।`, `Read and listen to ${e[1]}, surah ${s} of the Qur’an: all ${n} verses in Arabic with pronunciation, English meaning (Saheeh International) and recitation.`],
+    t: [`${e[0]} (${q[5]}): আরবি, বাংলা অর্থ ও তিলাওয়াত`, `${e[1]} (${q[6]}): Arabic, pronunciation and translation`],
+    d: [`${e[0]} পড়ুন আর শুনুন: ${bd(n)} আয়াতের আরবি লেখা, বাংলা অর্থ (মুহিউদ্দীন খান) আর আয়াত ধরে তিলাওয়াত।`, `Read and listen to ${e[1]} (${q[6]}), surah ${s} of the Qur’an: all ${n} verses in Arabic with pronunciation, English meaning (Saheeh International) and recitation.`],
   };
 }
 
@@ -197,7 +228,7 @@ function savedVerses(h) {
   Promise.all([...new Set(F.map(k => ref(k)[0]))].map(s => need(s, wanted())))
     .then(() => {
       if (!h.isConnected) return;
-      h.innerHTML = F.map(k => `<h3 class="sv1">${verseName(k)}</h3>` + readVerse(...ref(k))).join('');
+      h.innerHTML = F.map(k => `<h2 class="sv1">${verseName(k)}</h2>` + readVerse(...ref(k))).join('');
       rbar();
     })
     .catch(() => (h.innerHTML = textFailed()));

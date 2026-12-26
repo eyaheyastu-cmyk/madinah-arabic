@@ -10,6 +10,7 @@ body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
 .c .ros { position: absolute; z-index: -1; right: -120px; top: -40px; width: 710px; height: 710px; color: var(--leaf); opacity: .42; stroke-width: 1.8; }
 .c .lg0 { display: flex; align-items: center; gap: 18px; font: 700 34px/1 var(--head); }
 .c .lg0 svg { width: 62px; height: 62px; }
+.c .lg0 small { display: block; margin-top: 9px; font: 500 21px/1 var(--body); color: #ffffffd9; }
 .c h1 { font-size: 84px; line-height: 1.08; max-width: 800px; text-wrap: balance; }
 .m-bn .c h1 { font-size: 74px; line-height: 1.3; }
 .c .k { font: 700 38px/1.3 var(--head); color: #ffe2a0; margin-bottom: 14px; }
@@ -43,7 +44,7 @@ export async function shareCards({ browser, tab, WEB, cfg, DATA, css, log }) {
     for (const [k, f] of Object.entries(cards)) {
       const [c, back, h, p, top = '', w = '', b = ''] = f(bn);
       await page.evaluate(html => { document.body.innerHTML = html; return document.fonts.ready; },
-        `<div class="c ${c}" data-ph="maghrib"${b ? ` data-bk="${b}"` : ''}>${back}<div class="lg0">${logo}<span>${cfg.name[lang]}</span></div><div>${top}<h1${w ? ` style="max-width:${w}px"` : ''}>${h}</h1><p class="p"${w ? ` style="max-width:${w - 60}px"` : ''}>${p}</p></div></div>`);
+        `<div class="c ${c}" data-ph="maghrib"${b ? ` data-bk="${b}"` : ''}>${back}<div class="lg0">${logo}<span>${cfg.name[lang]}<small>by ${cfg.author.name}</small></span></div><div>${top}<h1${w ? ` style="max-width:${w}px"` : ''}>${h}</h1><p class="p"${w ? ` style="max-width:${w - 60}px"` : ''}>${p}</p></div></div>`);
       await page.screenshot({ path: `${WEB}/share/${lang}-${k}.jpg`, type: 'jpeg', quality: 86 });
     }
   }

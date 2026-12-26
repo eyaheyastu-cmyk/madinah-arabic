@@ -101,7 +101,7 @@ function home() {
   const start = `<a class="btn g lg" href="${to(isNew ? 'abc' : store.get('pos', '') || String(nextL()))}">${isNew ? solo('শেখা শুরু করি', 'Start learning') : solo('চালিয়ে যান', 'Continue')}</a>`;
   main.innerHTML = `<section class="hero" data-ph="${PH[p][0]}">${sky()}<div class="wrap"><div class="tx">${ar('السَّلَامُ عَلَيْكُمْ', 'big')}<h1>${solo('আরবি শিখি, কুরআন বুঝি', 'Learn Arabic. Understand the Qur’an.')}</h1><p>${solo(
     `মদিনা আরবি বই ধরে ${bd(L.length)}টা ছোট লেসন। সাথে পুরো কুরআন, অর্থ আর তিলাওয়াতসহ।`, `A free course that follows the Madinah Arabic books in ${L.length} short lessons, with the whole Qur’an beside you.`)}</p>
-<div class="row">${start}<a class="btn gl lg" href="${to('level')}">${solo('আমি কোথা থেকে শুরু করব?', 'Find your level')}</a></div><ul class="ticks">${[['ফ্রি', 'Free'], ['অ্যাকাউন্ট লাগে না', 'No account'], ['বিজ্ঞাপন নেই', 'No ads']].map(x => `<li>${icon(I.tick)}${solo(...x)}</li>`).join('')}</ul></div></div><button class="skyb" id="sk">${skyLabel(p)}</button></section>
+<div class="row">${start}<a class="btn gl lg" href="${to('level')}">${solo('আমি কোথা থেকে শুরু করব?', 'Find your level')}</a></div><ul class="ticks">${[['ফ্রি', 'Free'], ['অ্যাকাউন্ট লাগে না', 'No account'], ['বিজ্ঞাপন নেই', 'No ads']].map(x => `<li>${icon(I.tick)}${solo(...x)}</li>`).join('')}</ul>${madeBy('onsky')}</div></div><button class="skyb" id="sk">${skyLabel(p)}</button></section>
 ${isNew ? tryVerse() : dashboard()}
 ${isNew ? howItWorks() : ''}
 ${sec(`${title('আটটা বই, একটা পথ', 'Eight books, one path', st('বই ১ থেকে ৩ এ মূল শেখা। বই ৪ থেকে ৮ এ বই ২ আর ৩ এর বাড়তি চর্চা।', 'Books 1 to 3 teach the language. Books 4 to 8 are extra practice for Books 2 and 3.'), more('lessons', 'সব লেসন', 'All lessons'))}<div class="books">${BKS.map(bookCard).join('')}</div>`, isNew ? 'alt' : '')}
@@ -110,7 +110,7 @@ ${tenLanguages()}
 ${mode == 'en' ? '' : `<section class="band tfb"><div class="wrap"><div><h2>${st('তাফহীমুল কুরআন', 'Tafheemul Quran')}</h2><p>${st('যেকোনো আয়াতের বাংলা অর্থ আর তাফসীর, amartafheem.com থেকে সরাসরি।', 'The Bangla meaning and commentary of any verse, live from amartafheem.com.')}</p></div><div class="row"><a class="btn g" href="${to('tafheem')}">${icon(I.book)}${solo('খুলুন', 'Open')}</a><a class="btn gl" href="${to('tafheem/2:255')}">${solo('আয়াতুল কুরসি', 'Ayat al-Kursi')}</a><a class="btn gl" href="${to('tafheem/36')}">${solo('ইয়াসীন', 'Ya-Sin')}</a></div></div></section>`}
 ${sec(`${title('খেলে খেলে শেখা', 'Learn by playing', st('দিনে পাঁচ মিনিট হলেও চলে।', 'Even five minutes a day helps.'), more('review', 'সব খেলা', 'All games'))}<div class="gm">${GAMES.slice(1, 5).map(gameCard).join('')}</div>`, 'alt')}
 ${isNew ? promise() + sec(`${title('অনেকে যা জানতে চান', 'Questions people ask', '', more('faq', 'সব প্রশ্ন', 'All questions'))}${faqList(PG.faq.x, 5)}`, 'faq')
-    : sec(`<div class="duo"><div><h2>${st('আজকের আয়াত', 'Verse of the day')}</h2>${ayah(va, 'fine')}</div><div><h2>${st('হাতের কাছে', 'Close at hand')}</h2>${quick()}</div></div>`)}
+    : sec(`<div class="duo"><div><h2>${st('আজকের আয়াত', 'Verse of the day')}</h2>${ayah(va, 'fine')}</div><div><h2>${st('হাতের কাছে', 'Close at hand')}</h2>${quick(['quran', 'abc', 'words', 'tables', 'quran/dua', 'me'])}</div></div>`)}
 ${isNew ? `<section class="band deep last"><div class="wrap">${rosette(16)}<h2>${st('আজ একটা শব্দ দিয়েই শুরু হোক।', 'Start with one word today.')}</h2><div class="row mid"><a class="btn g lg" href="${to('1')}">${solo('লেসন ১ খুলুন', 'Open Lesson 1')}</a><a class="btn gl lg" href="${to('abc')}">${solo('আগে অক্ষর শিখব', 'Learn the letters first')}</a></div></div></section>` : ''}`;
 
   $('#sk').onclick = () => {
@@ -152,11 +152,6 @@ ${isNew ? `<section class="band deep last"><div class="wrap">${rosette(16)}<h2>$
 }
 const skyLabel = p => icon(p == 1 || p == 2 ? I.sun : I.moon) + solo(PH[p][1], PH[p][2]);
 const QA = L.flatMap(l => l.q);
-const quick = () => `<nav class="lk">${[
-  ['quran', I.moon, 'পুরো কুরআন', 'The whole Qur’an', '১১৪টা সূরা, অর্থ আর সূত্রসহ', 'All 114 surahs, with meanings and references'],
-  ['tables', I.grid, 'দরকারি ছক', 'Handy tables', `${bd(TABLES.length)}টা নিয়ম এক পাতায়`, `${TABLES.length} rules on one page`],
-  ['words', I.book, 'সব শব্দ', 'All words', `${bd(ALL.length)}টা, খোঁজা যায়`, `${ALL.length} words, searchable`],
-  ['abc', I.pen, 'অক্ষর ও হরকত', 'Letters and vowel signs', 'একদম শুরু থেকে', 'From the very start'],
-  ['quran/dua', I.moon, 'কুরআনের দোয়া', 'Prayers from the Qur’an', `${bd(DU.length)}টা, কখন পড়বেন সহ`, `${DU.length}, and when to use them`],
-  ['me', I.chart, 'আমার অগ্রগতি', 'My progress', 'ব্যাজ, দিন, ব্যাকআপ', 'Badges, days, backup'],
-].map(x => `<a href="${to(x[0])}">${icon(x[1])}<span><b>${solo(x[2], x[3])}</b><small>${solo(x[4], x[5])}</small></span>${icon(I.right)}</a>`).join('')}</nav>`;
+/* a list of links to pages, named as they are in the menus */
+const quick = pages => `<nav class="lk" ${lab('আরও পাতা', 'More pages')}>${pages.map(k => [k, PAGE[k]]).map(([k, x]) =>
+  `<a href="${to(k)}">${icon(x[2])}<span><b>${solo(x[0], x[1])}</b><small>${solo(x[3], x[4])}</small></span>${icon(I.right)}</a>`).join('')}</nav>`;

@@ -175,6 +175,7 @@ th, td { padding: 11px 16px; text-align: start; vertical-align: middle; border-b
 tr:last-child td { border-bottom: 0; }
 th { background: var(--as); color: var(--a); font-weight: 600; font-size: 15.5px; white-space: nowrap; }
 td + td, th + th { border-inline-start: 1px solid var(--line); }
+tr:first-child > td:empty { background: var(--as); }
 td .ar { font-size: calc(1.5em * var(--arz)); line-height: 1.6; }
 td .ar[data-say]:hover { color: var(--a); }
 
@@ -186,6 +187,9 @@ td .ar[data-say]:hover { color: var(--a); }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
 }
+/* pages that turn out longer or shorter once the app knows the reader: the footer starts below the screen, so it is not seen moving */
+[data-route^="review"] main, [data-route="quran/saved"] main { min-height: 100vh; }
 /* a returning reader: hold back the parts the app is about to replace */
 .ret:not(.on) #main > :not(.hero), .wait:not(.on) #main { opacity: 0; animation: show 0s 4s forwards; }
+.late { padding-block: 60px 90px; opacity: 0; animation: show 0s 1.5s forwards; }
 @keyframes show { to { opacity: 1; } }

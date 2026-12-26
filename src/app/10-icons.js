@@ -36,6 +36,7 @@ const I = {
   info: '<circle cx="12" cy="12" r="8.500"/><path d="M12 11v5.500M12 7.700v.1"/>',
   aim: '<circle cx="12" cy="12" r="8.500"/><circle cx="12" cy="12" r="4"/><path d="M12 12h.01"/>',
   mail: '<path d="M4 6h16v12H4zM4 7l8 6 8-6"/>',
+  phone: '<path d="M7 3h10v18H7zM11 18h2"/>',
 };
 const say = s => `<button class="sp" data-say="${clean(s)}" ${lab('শুনুন', 'Listen')}>${icon(I.say)}</button>`;
 

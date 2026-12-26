@@ -55,7 +55,7 @@ export async function pages({ WEB, put, cfg, DATA, files, shell, boot, css, quic
   const name = l => cfg.name[l];
 
   /* ---------- <head> ---------- */
-  const head = ({ lang, route, at, title, desc, up, meta, extra = '' }) => {
+  const head = ({ lang, route, at, title, desc, up, meta, body = '', extra = '' }) => {
     const alt = url && !hidden(route) && route != 'lost', here = url + folder(lang) + at;
     return `<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -72,12 +72,13 @@ ${url ? `<meta property="og:url" content="${here}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-` : ''}<meta name="theme-color" content="#0b4634">
+` : ''}<meta name="author" content="${cfg.author.name}">
+<meta name="theme-color" content="#0b4634">
 <link rel="icon" href="${up}icons/icon.svg" type="image/svg+xml">
 <link rel="icon" href="${up}icons/icon-48.png" sizes="48x48" type="image/png">
 <link rel="apple-touch-icon" href="${up}icons/icon-180.png">
 <link rel="manifest" href="${up}${lang}.webmanifest">
-${(lang == 'bn' ? [6, 8, 4] : [0, 2, 4]).map(i => `<link rel="preload" href="${up}${files.fonts[i]}" as="font" type="font/woff2" crossorigin>`).join('\n')}
+${[...(lang == 'bn' ? [6, 8] : [0, 2]), ...(!body.includes('lang="ar"') ? [] : /^(read\/|quran\/(\d|dua|all))/.test(route) ? [5] : [4])].map(i => `<link rel="preload" href="${up}${files.fonts[i]}" as="font" type="font/woff2" crossorigin>`).join('\n')}
 <link rel="stylesheet" href="${up}${files.css}">
 <script>${boot}</script>
 <script defer src="${up}${files.data[lang]}"></script>
@@ -99,7 +100,9 @@ ${body}
   const facts = (lang, route, at, title, desc, crumbs) => {
     if (!url || hidden(route)) return '';
     const here = url + folder(lang) + at, i = lang == 'bn' ? 0 : 1, home = url + folder(lang), G = [];
-    const by = { '@type': 'Organization', name: name(lang), url: home, logo: url + 'icons/icon-512.png' };
+    const [work, place] = cfg.author.about[lang], person = { '@type': 'Person', name: cfg.author.name, ...(cfg.author.photo && { image: `${url}img/${cfg.author.photo}.webp` }), description: work, affiliation: { '@type': 'CollegeOrUniversity', name: place } };
+    const by = { '@type': 'Organization', name: name(lang), url: home, logo: url + 'icons/icon-512.png', founder: person, ...(cfg.email && { email: cfg.email }) };
+    if (route == 'about') G.push({ '@type': 'AboutPage', name: title, url: here, inLanguage: lang, mainEntity: person });
     const course = b => ({
       '@type': 'Course', '@id': home + `lessons/book-${b}/#course`, name: lang == 'bn' ? `মদিনা আরবি বই ${b}` : `Madinah Arabic Book ${b}`, description: DATA.PG.books[b - 1].d[i],
       url: home + `lessons/book-${b}/`, inLanguage: lang, isAccessibleForFree: true, provider: by, teaches: 'Arabic',
@@ -139,7 +142,7 @@ ${body}
       const up = lost ? (url ? new URL(url).pathname : '/') : '../'.repeat(file.split('/').length - 1) || './';
       const body = d.body.replaceAll(BASE + folder(lang) + at + '#', '#').replaceAll(BASE, up).trim();
       const desc = d.meta.d?.[lang == 'bn' ? 0 : 1] || '';
-      put(WEB, file, page(lang, route, up, head({ lang, route, at, title: d.title, desc, up, meta: d.meta, extra: facts(lang, route, at, d.title, desc, d.crumbs) }), d.cls, body));
+      put(WEB, file, page(lang, route, up, head({ lang, route, at, title: d.title, desc, up, meta: d.meta, body, extra: facts(lang, route, at, d.title, desc, d.crumbs) }), d.cls, body));
       if (!hidden(route) && !lost && !(lang == 'bn' && !only(route))) listed.push([route, at]);
     }
   }));
@@ -147,7 +150,12 @@ ${body}
   /* the page the service worker shows for addresses that were never opened: the app draws it from the address */
   for (const lang of LANGS) {
     const cls = 'm-' + lang, up = '__ROOT__';
-    put(WEB, `offline-${lang}.html`, page(lang, '', up, head({ lang, route: 'lost', at: '', title: name(lang), desc: '', up }), cls, shell));
+    /* the app fills this page; the message shows only when the lessons are not on the device yet */
+    const [h, t, again] = lang == 'bn'
+      ? ['ইন্টারনেট নেই', 'এই পাতাটা এখনো আপনার ডিভাইসে নেই। ইন্টারনেট এলে আবার খুলুন।', 'আবার চেষ্টা করুন']
+      : ['You are offline', 'This page is not on your device yet. Open it again when you are connected.', 'Try again'];
+    put(WEB, `offline-${lang}.html`, page(lang, 'lost', up, head({ lang, route: 'lost', at: '', title: name(lang), desc: '', up }), cls,
+      shell.replace(/(<main[^>]*>)/, `$1<div class="wrap late"><h1>${h}</h1><p>${t}</p><p><a class="btn p" href="">${again}</a></p></div>`)));
   }
   log(`${listed.length} pages in ${LANGS.length} languages`);
   await icons({ browser, WEB });
