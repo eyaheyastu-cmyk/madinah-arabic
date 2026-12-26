@@ -20,6 +20,12 @@ const GROUP = () => [
 ];
 const name1 = k => solo(PAGE[k][0], PAGE[k][1]);
 const section = h => (/^\d+$|^abc$|^level$/.test(h) ? 'lessons' : h == 'read' ? 'quran' : h);
+const tab = h => (/^(tables|words)$/.test(h) ? 'lessons' : h == 'tafheem' ? 'quran' : h == 'me' ? 'home' : section(h));      // the bar at the bottom has fewer places
+const nameOf = r => {
+  const [h, s] = r.split('/');
+  return (+h ? ['লেসন ' + bd(L[h - 1].no), 'Lesson ' + L[h - 1].no] : h == 'lessons' && s ? bookName(s) : h == 'read' ? QN[parseInt(s) - 1] : h == 'quran' && SU[s] ? [SU[s].b, SU[s].e]
+    : h == 'review' && s ? GAMES.find(g => g[0] == s)?.slice(2) : PAGE[r]) || PAGE[h] || PAGE[section(h)] || PAGE.home;
+};
 const siteName = () => plain(CFG.name.bn, CFG.name.en);
 const madeBy = c => `<p class="mkby ${c}" lang="en">${c && CFG.author.photo ? `<img src="${IMG[CFG.author.photo + '-small']}" alt="" width="144" height="144">` : ''}<span>${CFG.author.app} <span class="by1">by <a href="${to('about')}">${CFG.author.name}</a></span></span></p>`;
 const nowIn = (k, on) => (k == on ? ' aria-current="page"' : '');
@@ -32,7 +38,8 @@ function shell(h) {
   $('.logo b').textContent = siteName();
   $('#nv').innerHTML = mainNav().map(k => `<a href="${to(k)}"${nowIn(k, on)}>${name1(k)}</a>`).join('')
     + `<div class="pop"><button id="mo" aria-expanded="false" aria-controls="mm">${solo('আরও', 'More')}${icon(I.chev)}</button><div class="panel" id="mm" hidden>${moreNav.map(k => `<a href="${to(k)}">${icon(PAGE[k][2])}<span><b>${name1(k)}</b><small>${PAGE[k][3] ? solo(PAGE[k][3], PAGE[k][4]) : solo('সবচেয়ে বেশি জানতে চাওয়া', 'What people ask most')}</small></span></a>`).join('')}</div></div>`;
-  $('#tb').innerHTML = ['home', 'lessons', 'quran', 'top', 'review'].map(k => `<a href="${to(k)}"${nowIn(k, on)}>${icon(PAGE[k][2])}<span>${name1(k)}</span></a>`).join('');
+  $('#tb').innerHTML = ['home', 'lessons', 'quran', 'top', 'review'].map(k => `<a href="${to(k)}"${nowIn(k, tab(h))}><i>${icon(PAGE[k][2])}</i><span>${name1(k)}</span></a>`).join('');
+  phoneBar(h);
   $('#fb').innerHTML = `${icon(I.find)}<span>${solo('খুঁজুন', 'Search')}</span><kbd aria-hidden="true">/</kbd>`;
   $('#lg').innerHTML = `${icon(I.globe)}<span>${LANGS.find(x => x[0] == mode)[1]}</span>${icon(I.chev)}`;
   $('#lgm').innerHTML = LANGS.map(x => `<button data-lang="${x[0]}" lang="${x[0] == 'en' ? 'en' : 'bn'}" aria-pressed="${x[0] == mode}"><b>${x[1]}</b><small lang="${x[0] == 'en' ? 'bn' : 'en'}">${x[2]}</small>${x[0] == mode ? icon(I.tick) : ''}</button>`).join('');
@@ -46,6 +53,24 @@ function shell(h) {
   if (drawn != mode) { drawn = mode; footer(); }
   for (const a of $$('#ft [data-lang]')) if (a.href) a.href = other(a.dataset.lang);
 }
+/* The bar on top of a phone has the colour of the page. It shows where the arrow leads and, once the heading has left the screen, the name of the page. */
+const headGone = !BUILD && window.IntersectionObserver ? new IntersectionObserver(x => $('.top').classList.toggle('dn', !x.at(-1).isIntersecting && x.at(-1).boundingClientRect.top < 60), { rootMargin: '-60px 0px 0px' }) : null;
+function phoneBar(h) {
+  const t = $('.top'), band = $('main :is(.ph, header.band)'), up = $$('main .crumb a').pop(), b = $('#back'), bk = band?.closest('[data-bk]')?.dataset.bk;
+  t.dataset.k = band ? band.dataset.k || h : 'home';
+  if (bk) t.dataset.bk = bk; else delete t.dataset.bk;
+  b.href = up ? up.getAttribute('href') : to('home');
+  $('span', b).textContent = trail.from ? plain(...nameOf(trail.from)) : up ? up.textContent : plain('হোম', 'Home');
+  b.setAttribute('aria-label', plain('ফিরে যান: ', 'Back to ') + $('span', b).textContent);
+  $('#ttl').textContent = +h ? plain(...lessonName(L[h - 1])) : $('main .crumb span')?.textContent || plain(...nameOf(cur));
+  t.classList.remove('dn');
+  headGone?.disconnect();
+  const h1 = $('main h1');
+  if (h1) headGone?.observe(h1);
+  tint();
+}
+/* a phone's own bar, above ours, takes the same colour */
+const tint = () => { const m = !BUILD && $('meta[name="theme-color"]'); if (m) m.content = getComputedStyle($('.top')).getPropertyValue('--ak').trim(); };
 const groupList = () => GROUP().map(g => `<div><h2>${solo(...g[0])}</h2><ul>${g[1].map(k => `<li><a href="${to(k)}">${name1(k)}</a></li>`).join('')}</ul></div>`).join('');
 function footer() {
   $('#ft').innerHTML = `<div class="wrap"><div class="fg"><div class="fa"><a class="logo2" href="${to('home')}">${$('.logo svg').outerHTML}<b>${siteName()}</b></a><p>${solo('কুরআন বোঝার জন্য আরবি শেখার সঙ্গী। ফ্রি, সবার জন্য।', 'A companion for learning Arabic to understand the Qur’an. Free, for everyone.')}</p>${SITE ? `<p class="fl">${icon(I.globe)}<a data-lang="en" href="${other('en')}" hreflang="en" lang="en">English</a><a data-lang="bn" href="${other('bn')}" hreflang="bn" lang="bn">বাংলা</a></p>` : ''}</div>${groupList()}</div>
@@ -70,7 +95,7 @@ function menu() {
 
 /* light, dark, or whatever the device uses */
 const night = matchMedia('(prefers-color-scheme:dark)');
-const setTheme = () => { DOC.dataset.theme = store.get('dark', night.matches) ? 'dark' : 'light'; };
+const setTheme = () => { DOC.dataset.theme = store.get('dark', night.matches) ? 'dark' : 'light'; tint(); };
 night.addEventListener?.('change', setTheme);
 
 function settings() {

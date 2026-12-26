@@ -167,7 +167,6 @@ function quiz(host, qs, end) {
   }
   function draw() {
     keyer = null;
-    document.body.classList.toggle('inq', i < qs.length);
     if (i >= qs.length) return finish();
     const q = qs[i];
     host.innerHTML = `<div class="qz"><div class="cnt"><div class="bar"><i style="width:${(i / qs.length) * 100}%"></i></div><span>${N(i + 1)} / ${N(qs.length)}</span></div><div class="ask">${q.ask}</div><div id="qa"></div></div>`;

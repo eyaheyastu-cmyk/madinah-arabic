@@ -37,6 +37,7 @@
   --ar: Amiri, "Traditional Arabic", serif;
   --qr: Quran, Amiri, serif;
   --arz: 1;                            /* the reader's own size for Arabic */
+  --tabh: env(safe-area-inset-bottom, 0px);   /* the bar at the bottom of a phone */
   --pat: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72' fill='none' stroke='%23fff'%3E%3Cpath d='M36 8l8.2 8.2h11.6v11.6L64 36l-8.2 8.2v11.6H44.2L36 64l-8.2-8.2H16.2V44.2L8 36l8.2-8.2V16.2h11.6zM36 0v8M36 64v8M0 36h8M64 36h8M16.2 16.2L0 0M55.8 16.2L72 0M16.2 55.8L0 72M55.8 55.8L72 72'/%3E%3C/svg%3E");
 }
 :root[data-theme="dark"] {

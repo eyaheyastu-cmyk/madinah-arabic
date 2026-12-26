@@ -26,7 +26,7 @@ function review(s = '') {
     };
   }
   main.innerHTML = head({ k: 'review', star: 14, up: [home0, ['review', 'প্র্যাকটিস', 'Practice'], ['', G[2], G[3]]], t: em(G[1]) + st(G[2], G[3]), p: solo(G[4], G[5]) }) + sec('<div id="gg"></div>', 'und');
-  const h = $('#gg'), back = () => { document.body.classList.remove('inq'); nav('review'); };
+  const h = $('#gg'), back = () => nav('review');
   const m = { t: [G[2] + ', আরবি শব্দের খেলা', G[3] + ', Arabic practice game'], d: [G[4] + '। শেখা শব্দ দিয়ে ছোট খেলা।', G[5] + ' A short game with the Arabic words you have learned.'] };
   if (BUILD) { h.innerHTML = `<p>${solo('খেলা শুরু হচ্ছে...', 'Starting the game…')}</p>`; return m; }
   const W = myWords(), LS = myLessons();

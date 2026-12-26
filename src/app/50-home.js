@@ -99,7 +99,8 @@ const promise = () => sec(`<ul class="four">${[
 function home() {
   const isNew = BUILD || fresh(), p = sky.now ?? phase(), va = QA[BUILD ? 0 : (today() * 37) % QA.length];
   const start = `<a class="btn g lg" href="${to(isNew ? 'abc' : store.get('pos', '') || String(nextL()))}">${isNew ? solo('শেখা শুরু করি', 'Start learning') : solo('চালিয়ে যান', 'Continue')}</a>`;
-  main.innerHTML = `<section class="hero" data-ph="${PH[p][0]}">${sky()}<div class="wrap"><div class="tx">${ar('السَّلَامُ عَلَيْكُمْ', 'big')}<h1>${solo('আরবি শিখি, কুরআন বুঝি', 'Learn Arabic. Understand the Qur’an.')}</h1><p>${solo(
+  if (!BUILD) DOC.dataset.ph = PH[p][0];
+  main.innerHTML = `<section class="hero">${sky()}<div class="wrap"><div class="tx">${ar('السَّلَامُ عَلَيْكُمْ', 'big')}<h1>${solo('আরবি শিখি, কুরআন বুঝি', 'Learn Arabic. Understand the Qur’an.')}</h1><p>${solo(
     `মদিনা আরবি বই ধরে ${bd(L.length)}টা ছোট লেসন। সাথে পুরো কুরআন, অর্থ আর তিলাওয়াতসহ।`, `A free course that follows the Madinah Arabic books in ${L.length} short lessons, with the whole Qur’an beside you.`)}</p>
 <div class="row">${start}<a class="btn gl lg" href="${to('level')}">${solo('আমি কোথা থেকে শুরু করব?', 'Find your level')}</a></div><ul class="ticks">${[['ফ্রি', 'Free'], ['অ্যাকাউন্ট লাগে না', 'No account'], ['বিজ্ঞাপন নেই', 'No ads']].map(x => `<li>${icon(I.tick)}${solo(...x)}</li>`).join('')}</ul>${madeBy('onsky')}</div></div><button class="skyb" id="sk">${skyLabel(p)}</button></section>
 ${isNew ? tryVerse() : dashboard()}
@@ -114,9 +115,11 @@ ${isNew ? promise() + sec(`${title('অনেকে যা জানতে চ�
 ${isNew ? `<section class="band deep last"><div class="wrap">${rosette(16)}<h2>${st('আজ একটা শব্দ দিয়েই শুরু হোক।', 'Start with one word today.')}</h2><div class="row mid"><a class="btn g lg" href="${to('1')}">${solo('লেসন ১ খুলুন', 'Open Lesson 1')}</a><a class="btn gl lg" href="${to('abc')}">${solo('আগে অক্ষর শিখব', 'Learn the letters first')}</a></div></div></section>` : ''}`;
 
   $('#sk').onclick = () => {
-    sky.now = ((sky.now ?? phase()) + 1) % 4;
-    $('.hero').dataset.ph = PH[sky.now][0];
+    sky.now = ((sky.now ?? p) + 1) % 4;
+    $('.hero').classList.add('tap');
+    DOC.dataset.ph = PH[sky.now][0];
     $('#sk').innerHTML = skyLabel(sky.now);
+    tint();
   };
   reachNow(+$('#wn').value);
   $('#wn').oninput = e => reachNow(+e.target.value);
@@ -139,7 +142,7 @@ ${isNew ? `<section class="band deep last"><div class="wrap">${rosette(16)}<h2>$
       $$('.hows button').forEach(x => x.setAttribute('aria-selected', x == b));
       $('#howp').innerHTML = howPart(b.dataset.h);
       if (b.dataset.h == 'p') {
-        const go = () => { quiz($('#hq'), [qWord(shuf(L[0].v.filter(v => v.i))[0]), qGrammar(L[0].p[0])], { again: go, done: () => nav('1') }); document.body.classList.remove('inq'); };
+        const go = () => { quiz($('#hq'), [qWord(shuf(L[0].v.filter(v => v.i))[0]), qGrammar(L[0].p[0])], { again: go, done: () => nav('1') }); };
         go();
       }
     };

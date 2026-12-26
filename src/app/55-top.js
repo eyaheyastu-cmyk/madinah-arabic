@@ -81,7 +81,7 @@ function topPage() {
     $('#tl').onclick = null;
     return $('#tl');
   };
-  const back = () => { document.body.classList.remove('inq'); topPage(); jump(0); };
+  const back = () => { topPage(); jump(0); };
   $('#tf').onclick = () => {
     const s = picked().map(x => x[0]), w = [...s.filter(o => !topk.includes(o.a)), ...shuf(s.filter(o => topk.includes(o.a)))].slice(0, 12);
     flash(host(), w.map(o => ({ a: o.a, b: o.b, e: o.e, t: o.t, l: o.l, p: '', i: '', top: 1, q: o.y })), back);

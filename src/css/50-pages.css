@@ -18,8 +18,7 @@ button.ty:hover { background: var(--pan); }
 .tb1 { display: grid; justify-items: center; align-content: start; gap: 2px; width: 100%; height: 100%; padding: 16px 12px 14px; text-align: center; border-radius: 12px; .ar { font-size: calc(34px * var(--arz)); } .mm { font-weight: 500; line-height: 1.4; } .ct { margin-top: auto; padding-top: 6px; font-size: 14.5px; color: var(--mut); } }
 .kn { position: absolute; top: 2px; right: 2px; display: grid; place-items: center; width: 44px; height: 44px; color: transparent; &::before { content: ""; position: absolute; width: 26px; height: 26px; border-radius: 50%; border: 2px solid var(--edge); } .i { position: relative; width: 17px; height: 17px; stroke-width: 3; } &:hover::before { border-color: var(--ok); } &[aria-pressed="true"] { color: var(--on); &::before { background: var(--ok); border-color: var(--ok); } } }
 .tw1.k { background: linear-gradient(var(--oks), var(--pan)); }
-.hideT .mm { filter: blur(7px); }
-.hideT .tb1:is(:hover, :focus-visible) .mm { filter: none; }
+.hideT .tb1:hover .mm, .hideT .tb1:focus-visible .mm { background: none; &, * { color: inherit !important; } }
 .tsh .tt { display: flex; align-items: center; gap: 22px; margin-bottom: 6px; > div { flex: 1; } h2 { font-size: 27px; } p { color: var(--mut); .ar { font-size: 1.35em; color: var(--ink); } } }
 .tsh .ty { padding-inline: 0; }
 .fam { margin: 12px 0; font-size: 15.5px; color: var(--mut); .ar { font-size: 22px; line-height: 1.3; } .btn { padding-block: 4px; } }
@@ -31,7 +30,13 @@ button.ty:hover { background: var(--pan); }
 .scr { display: inline-flex; align-items: center; gap: 6px; font-size: 20px; color: var(--ok); }
 .big-sp { display: grid; place-items: center; width: 116px; height: 116px; border-radius: 50%; background: var(--a); color: var(--on); box-shadow: var(--shh); .i { width: 50px; height: 50px; } }
 .mg { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; max-width: 660px; margin: 20px auto 0; }
-.mc { position: relative; aspect-ratio: 1; perspective: 900px; > span { position: absolute; inset: 0; display: grid; place-items: center; border-radius: 18px; backface-visibility: hidden; transition: transform .4s; } .mf { background: linear-gradient(140deg, var(--c6k), color-mix(in srgb, var(--c6k) 70%, #000)); color: var(--leaf); .ros { width: 76%; height: 76%; opacity: .8; } } .mk { background: var(--pan); border: 1.5px solid var(--line); transform: rotateY(180deg); .ar { font-size: calc(clamp(19px, 5vw, 32px) * var(--arz)); } .em { width: 62%; height: 62%; } } &.on .mf { transform: rotateY(180deg); } &.on .mk { transform: rotateY(360deg); } &.ok .mk { border-color: var(--ok); background: var(--oks); } }
+.mc { position: relative; aspect-ratio: 1; perspective: 900px; > span { position: absolute; inset: 0; display: grid; place-items: center; border-radius: 18px; backface-visibility: hidden; transition: transform .4s; } .mf { background: linear-gradient(140deg, var(--c6k), color-mix(in srgb, var(--c6k) 70%, #000)); color: var(--leaf); .ros { width: 76%; height: 76%; stroke-opacity: .8; } } .mk { background: var(--pan); border: 1.5px solid var(--line); transform: rotateY(180deg); .ar { font-size: calc(clamp(19px, 5vw, 32px) * var(--arz)); } .em { width: 62%; height: 62%; } } &.on .mf { transform: rotateY(180deg); } &.on .mk { transform: rotateY(360deg); } &.ok .mk { border-color: var(--ok); background: var(--oks); } }
+/* On a phone the cards turn without depth: 24 cards in depth would be 24 sheets to keep, now only the one that turns is. */
+@media (hover: none), (pointer: coarse) {
+  .mc { perspective: none; > span { backface-visibility: visible; transition: none; } .mk { visibility: hidden; transform: none; } &.on { .mf, .mk { transform: none; } .mk { visibility: visible; } } }
+  @media (prefers-reduced-motion: no-preference) { .mc.on .mk { animation: flip .2s ease-out; } }
+}
+@keyframes flip { from { transform: scaleX(.05); } }
 
 /* ---------- the course ---------- */
 .course .wrap { display: grid; gap: clamp(44px, 6vw, 72px); }
@@ -39,7 +44,7 @@ button.ty:hover { background: var(--pan); }
   header { position: sticky; top: 92px; }
   header a { position: relative; isolation: isolate; overflow: hidden; display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; min-height: 176px; padding: 24px 24px 22px 40px; border-radius: 5px 16px 16px 5px; color: #fff; text-decoration: none; background: var(--ak); background: linear-gradient(150deg, color-mix(in srgb, var(--ak) 90%, #fff), var(--ak) 45%, color-mix(in srgb, var(--ak) 76%, #000)); box-shadow: 0 14px 26px -18px #000a; }
   header a::before { content: ""; position: absolute; inset: 0 auto 0 0; width: 14px; background: linear-gradient(90deg, #0005, #0002 60%, #fff3 80%, #0002); }
-  header .ros { position: absolute; z-index: -1; right: -40px; top: -50px; width: 190px; height: 190px; color: var(--leaf); opacity: .5; }
+  header .ros { position: absolute; z-index: -1; right: -40px; top: -50px; width: 190px; height: 190px; color: var(--leaf); stroke-opacity: .5; }
   header small { font-size: 16px; font-weight: 600; color: #ffe2a0; }
   header h2 { font-size: 24px; .st > .e { color: #ffffffd9; } }
   header p { margin-top: 14px; color: var(--mut); font-size: 16.5px; }
@@ -55,7 +60,7 @@ button.ty:hover { background: var(--pan); }
 .lsd { display: grid; justify-items: end; gap: 14px; .pic { padding: 14px 20px; border-radius: 20px; background: #ffffff1c; border: 1px solid #ffffff2e; } .pic img { width: 88px; height: 88px; } .pic.n2 img { width: 66px; height: 66px; } }
 .lsm { display: grid; justify-items: end; gap: 6px; font-size: 15.5px; color: #ffffffd9; }
 .twn { color: #ffe2a0; }
-.steps { position: sticky; top: 69px; z-index: 12; background: color-mix(in srgb, var(--pan) 96%, transparent); backdrop-filter: blur(12px); border-bottom: 1px solid var(--line);
+.steps { position: sticky; top: 69px; z-index: 12; background: var(--pan); border-bottom: 1px solid var(--line);
   .wrap { display: flex; gap: 4px; }
   a { flex: 1; display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 60px; padding: 6px 10px; color: var(--mut); text-decoration: none; font-weight: 500; border-bottom: 3px solid transparent; border-top: 3px solid transparent; }
   i { display: grid; place-items: center; flex: none; width: 29px; height: 29px; border-radius: 50%; border: 1.5px solid currentColor; font: 700 15px/1 var(--head); font-variant-numeric: lining-nums; .i { width: 15px; height: 15px; stroke-width: 3; } }
@@ -73,7 +78,7 @@ button.ty:hover { background: var(--pan); }
 .js .stp:not(.on) { display: none; }
 .js:not(.on) .stp:target { display: block; }
 .js:not(.on) #lesson:has(.stp:target) .stp:not(:target) { display: none; }
-.stp.on { animation: in .25s ease-out; }
+@media (hover: hover) and (pointer: fine) { .stp.on { animation: in .25s ease-out; } }
 .foot.wrap { max-width: 1040px; margin-top: 0; padding-bottom: 72px; }
 .js .wsp { display: none; }
 .wsp { margin-top: 20px; h3 { margin-top: 24px; } ol { display: grid; gap: 14px; margin-top: 12px; list-style: decimal; padding-inline-start: 24px; } .wo { display: block; margin-top: 4px; } i { display: inline-block; width: 13px; height: 13px; margin-inline: 12px 6px; border: 1.5px solid var(--edge); border-radius: 50%; } u { display: block; height: 34px; border-bottom: 1px solid var(--edge); text-decoration: none; } }

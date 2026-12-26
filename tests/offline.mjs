@@ -102,8 +102,8 @@ for (const [L, text] of [['', 'You are offline'], ['bn/', 'ইন্টারন
   await c.setOffline(true);
   await p.goto(HOME + L + 'lessons/book-4/lesson-2/');
   await p.waitForTimeout(1800);
-  const o = await p.evaluate(() => [document.querySelector('h1')?.textContent, getComputedStyle(document.querySelector('.late') || document.body).opacity]);
-  check(`nothing here yet: ${text}`, o[0] == text && o[1] == '1', o);
+  const o = await p.evaluate(() => [document.querySelector('h1')?.textContent, getComputedStyle(document.querySelector('.late') || document.body).visibility]);
+  check(`nothing here yet: ${text}`, o[0] == text && o[1] == 'visible', o);
   await c.close();
 }
 

@@ -40,11 +40,11 @@ export async function shareCards({ browser, tab, WEB, cfg, DATA, css, log }) {
   };
   for (const lang of ['en', 'bn']) {
     const bn = lang == 'bn';
-    await page.setContent(`<!DOCTYPE html><html lang="${lang}"><meta charset="utf-8"><style>${css}${STYLE}</style><body class="m-${lang}"></body></html>`);
+    await page.setContent(`<!DOCTYPE html><html lang="${lang}" data-ph="maghrib"><meta charset="utf-8"><style>${css}${STYLE}</style><body class="m-${lang}"></body></html>`);
     for (const [k, f] of Object.entries(cards)) {
       const [c, back, h, p, top = '', w = '', b = ''] = f(bn);
       await page.evaluate(html => { document.body.innerHTML = html; return document.fonts.ready; },
-        `<div class="c ${c}" data-ph="maghrib"${b ? ` data-bk="${b}"` : ''}>${back}<div class="lg0">${logo}<span>${cfg.name[lang]}<small>by ${cfg.author.name}</small></span></div><div>${top}<h1${w ? ` style="max-width:${w}px"` : ''}>${h}</h1><p class="p"${w ? ` style="max-width:${w - 60}px"` : ''}>${p}</p></div></div>`);
+        `<div class="c ${c}"${b ? ` data-bk="${b}"` : ''}>${back}<div class="lg0">${logo}<span>${cfg.name[lang]}<small>by ${cfg.author.name}</small></span></div><div>${top}<h1${w ? ` style="max-width:${w}px"` : ''}>${h}</h1><p class="p"${w ? ` style="max-width:${w - 60}px"` : ''}>${p}</p></div></div>`);
       await page.screenshot({ path: `${WEB}/share/${lang}-${k}.jpg`, type: 'jpeg', quality: 86 });
     }
   }

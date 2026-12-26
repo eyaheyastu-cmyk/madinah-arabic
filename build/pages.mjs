@@ -13,7 +13,7 @@ const BASE = 'https://root.invalid/', PAGE = 'https://build.invalid/';
 const esc = s => s.replace(/&(?!#?\w+;)/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const LANGS = ['en', 'bn'];
 
-export async function pages({ WEB, put, cfg, DATA, files, shell, boot, css, quick, log, read, PICTURES }) {
+export async function pages({ WEB, put, cfg, DATA, files, shell, boot, styles, css, quick, log, read, PICTURES }) {
   const browser = await chromium.launch();
   const mime = { '.js': 'text/javascript', '.css': 'text/css', '.webp': 'image/webp', '.woff2': 'font/woff2' };
 
@@ -54,8 +54,12 @@ export async function pages({ WEB, put, cfg, DATA, files, shell, boot, css, quic
   const only = r => (r == 'tafheem' ? 'bn' : '');                 // pages that exist in one language
   const name = l => cfg.name[l];
 
+  /* the colour of the bar on top of a page, looked up in the styles; a phone gives its own bar the same */
+  const value = v => (v.startsWith('var(') ? value(styles.match(RegExp(v.slice(4, -1) + ': ([^;]+);'))[1]) : v);
+  const colour = ({ k, bk } = {}) => value(bk ? `var(--c${bk}k)` : styles.match(RegExp(`\\[data-k="${k}"\\] \\{ --ak: ([^;]+);`))?.[1] || 'var(--deep)');
+
   /* ---------- <head> ---------- */
-  const head = ({ lang, route, at, title, desc, up, meta, body = '', extra = '' }) => {
+  const head = ({ lang, route, at, title, desc, up, meta, bar, body = '', extra = '' }) => {
     const alt = url && !hidden(route) && route != 'lost', here = url + folder(lang) + at;
     return `<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -73,7 +77,7 @@ ${url ? `<meta property="og:url" content="${here}">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 ` : ''}<meta name="author" content="${cfg.author.name}">
-<meta name="theme-color" content="#0b4634">
+<meta name="theme-color" content="${colour(bar)}">
 <link rel="icon" href="${up}icons/icon.svg" type="image/svg+xml">
 <link rel="icon" href="${up}icons/icon-48.png" sizes="48x48" type="image/png">
 <link rel="apple-touch-icon" href="${up}icons/icon-180.png">
@@ -132,7 +136,7 @@ ${body}
         APP.route(true);
         await 0;
         return {
-          title: document.title, meta: APP.meta(), cls: document.body.className, body: document.body.innerHTML,
+          title: document.title, meta: APP.meta(), cls: document.body.className, body: document.body.innerHTML, bar: { ...document.querySelector('.top').dataset },
           crumbs: [...document.querySelectorAll('.crumb > *')].map(x => [x.textContent, x.href || '']),
         };
       }, route);
@@ -142,7 +146,7 @@ ${body}
       const up = lost ? (url ? new URL(url).pathname : '/') : '../'.repeat(file.split('/').length - 1) || './';
       const body = d.body.replaceAll(BASE + folder(lang) + at + '#', '#').replaceAll(BASE, up).trim();
       const desc = d.meta.d?.[lang == 'bn' ? 0 : 1] || '';
-      put(WEB, file, page(lang, route, up, head({ lang, route, at, title: d.title, desc, up, meta: d.meta, body, extra: facts(lang, route, at, d.title, desc, d.crumbs) }), d.cls, body));
+      put(WEB, file, page(lang, route, up, head({ lang, route, at, title: d.title, desc, up, meta: d.meta, bar: d.bar, body, extra: facts(lang, route, at, d.title, desc, d.crumbs) }), d.cls, body));
       if (!hidden(route) && !lost && !(lang == 'bn' && !only(route))) listed.push([route, at]);
     }
   }));

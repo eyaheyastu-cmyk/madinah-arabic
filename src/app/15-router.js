@@ -74,12 +74,33 @@ function nav(r) {
     return;
   }
   history.scrollRestoration = 'manual';
-  if (to(r) != location.href) history.pushState(null, '', to(r));
+  if (to(r) != location.href) { history.replaceState({ ...trail, ...spot() }, ''); history.pushState(null, '', to(r)); } else if (r == cur) toTop();
   route();
+}
+/* a tap on the place you are in: back to its top */
+const toTop = () => scrollTo({ top: 0, behavior: calm.matches || scrollY > innerHeight * 4 ? 'instant' : 'smooth' });
+
+/* The way back: the page the reader came from lies n steps back in the browser's history. The steps of a lesson, the verses of a
+   surah and neighbouring lessons are one place. Every address that was visited keeps its own way back in history.state, and how far
+   the page was read: a weak phone drops a page that is not looked at and loads it again, and then nothing else remembers. */
+let trail = { n: 0 };
+const place = r => { const [h] = r.split('/'); return +h ? 'lesson' : h == 'read' || h == 'tafheem' ? h : r; };
+function follow(was, now) {
+  if (history.state?.n != null) trail = history.state;                             // back, forward, or loaded again
+  else {
+    trail = !was ? { n: 0 } : place(was) == place(now) ? { from: trail.from, n: trail.n + 1 } : { from: was, n: 1 };
+    history.replaceState(trail, '');
+  }
 }
 
 let cur = '', shown = 0, lastY = 0, popped = false;
 const pos = {};
+const spot = () => ({ y: Math.round(HASH ? lastY : scrollY), v: cur.startsWith('read/') && store.get('read') });      // v: in a surah the verse is surer than the height
+/* loaded again, the browser itself finds the place; while the app is here, the app does */
+const finds = who => { if (!HASH) history.scrollRestoration = who; };
+addEventListener('pagehide', () => finds('auto'));
+document.addEventListener('visibilitychange', () => finds(document.hidden ? 'auto' : 'manual'));
+addEventListener('pageshow', e => e.persisted && finds('manual'));
 addEventListener('scroll', () => { lastY = scrollY; }, { passive: true });
 addEventListener('popstate', () => {
   popped = true;
@@ -92,7 +113,8 @@ document.addEventListener('click', e => {
   const a = e.target.closest('a[href]');
   if (!a || e.defaultPrevented || e.button || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey || a.target || a.hasAttribute('download')) return;
   popped = false;
-  if (HASH) return;
+  if (a.id == 'back' && trail.from) { e.preventDefault(); return history.go(-trail.n); }
+  if (HASH) return void (a.hash && a.hash == location.hash && toTop());
   const u = new URL(a.href), base = langRoot(), p = u.origin + u.pathname;
   if (a.getAttribute('href')[0] == '#' || !p.startsWith(base) || (DOC.lang == 'en' && p.startsWith(ROOT + 'bn/'))) return;
   const r = unpath(p.slice(base.length), u.hash);
@@ -108,14 +130,14 @@ function route(force) {
   if (!P[h] && !L[h - 1]) h = 'home';
   const key = h + (s ? '/' + s : '');
   if (key == cur && !force) return;
+  if (!BUILD && !force) follow(cur, key);
   const was = cur, same = +h && was.split('/')[0] == h, back = popped, first = !shown;
   /* another verse of the surah that is already open */
   if (!force && !back && h == 'read' && s?.includes(':') && was.split(':')[0] == 'read/' + s.split(':')[0] && window.readTo) { cur = key; return window.readTo(s); }
   popped = false;
-  if (was && !force) pos[was] = HASH ? lastY : scrollY;                           // after "#" the browser has moved already
+  if (was && !force) pos[was] = spot();                                           // after "#" the browser has moved already
   cur = key;
   keyer = fkey = main.onclick = null;
-  document.body.classList.remove('inq');
   for (const d of $$('dialog[open]')) d.close();
   window.topSync = window.readTo = window.rscroll = null;
   if (RE.k && !RE.flow) rstop();
@@ -128,8 +150,10 @@ function route(force) {
   if (first && !BUILD) { if (s && !DOC.dataset.route?.includes('/' + s)) land(h, s); return m; }
   if (force) return m;
   if (!stay) { main.classList.remove('go'); void main.offsetWidth; main.classList.add('go'); }
-  if (stay) jump(back ? pos[key] || 0 : $('.steps').offsetTop - 62);
-  else if (!(h == 'read' && s && !back)) jump(back ? pos[key] || 0 : 0);
+  const old = back && (pos[key] || history.state) || {};
+  if (stay) jump(back ? old.y || 0 : $('.steps').offsetTop - 62);
+  else if (h == 'read' && old.y > 400 && parseInt(old.v) == parseInt(s)) window.readTo(old.v, true);
+  else if (!(h == 'read' && s && !back)) jump(old.y || 0);
   if (!BUILD) main.focus({ preventScroll: true });
   return m;
 }

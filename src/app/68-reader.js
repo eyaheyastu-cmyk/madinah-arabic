@@ -140,13 +140,13 @@ function reader(p = '') {
   } else load();
   $('#ra1').value = a;
 
-  window.readTo = k => {
+  window.readTo = (k, now) => {
     const [x, y] = k.split(':').map(Number);
     if (!here1() || x != s) return;
     const near = Math.abs(y - a) < 4;                                             // glide to a verse close by, go straight to one far away
     a = y;
     $('#ra1').value = y;
-    seek(y, near && !calm.matches);
+    seek(y, near && !now && !calm.matches);
     $$('.mw').forEach(m => m.classList.toggle('on', m.dataset.mk == k));
   };
   $('#rs1').onchange = e => nav('read/' + e.target.value);

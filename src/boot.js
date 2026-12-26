@@ -5,6 +5,10 @@
   try {
     var get = function (k) { return JSON.parse(localStorage.getItem('mdn_' + k)); };
     var dark = get('dark'), mode = get('mode');
+    /* the time of day, for the sky on the home page; the bar above it and a phone's own bar have the colour of that sky */
+    var h = new Date().getHours(), sky = h < 4 || h > 18 ? ['night', '#0b2350'] : h < 7 ? ['fajr', '#1b2a5e'] : h < 16 ? ['day', '#0c5f9f'] : ['maghrib', '#3a2a63'];
+    d.dataset.ph = sky[0];
+    if (d.dataset.route == 'home') document.querySelector('meta[name="theme-color"]').content = sky[1];
     d.dataset.theme = (dark == null ? matchMedia('(prefers-color-scheme:dark)').matches : dark) ? 'dark' : 'light';
     if (mode == 'both' && d.lang == 'bn') d.classList.add('wait');
     /* a visitor whose browser speaks the site's other language is told once that the site does too */

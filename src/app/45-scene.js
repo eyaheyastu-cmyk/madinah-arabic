@@ -52,5 +52,6 @@ ${Array.from({ length: 23 }, (_, i) => (i == 13 || i == 19 ? '' : arch(14 + i * 
 ${min(690, 1.02, '#fbf0d4', '#dcc592')}${min(1010, 0.98, '#fbf0d4', '#dcc592')}</g>
 <g class="gr"><path d="M0 430h1200v90H0z" fill="#ecdcb6"/><path d="M0 430h1200v90H0z" fill="url(#fl)"/><path d="M0 430h1200v6H0z" fill="#c9ad74"/>${umb(600, 470, 0.8)}${umb(745, 470, 0.8)}${umb(890, 470, 0.8)}${umb(1035, 470, 0.8)}${umb(1180, 470, 0.8)}${umb(672, 500, 1)}${umb(850, 500, 1)}${umb(1028, 500, 1)}${palm(520, 474, 0.95)}${palm(1150, 512, 1.25)}</g></svg>`,
     m = H.match(/<g class="bld">[\s\S]*?(?=\n<g class="gr">)/)[0];
-  return H.replace(m, () => m + m.replace('"bld"', '"nw"'));
+  /* every colour of the buildings is a variable with the name of its daytime colour; 40-home.css has the other hours */
+  return H.replace(m, () => m + m.replace('"bld"', '"nw"')).replace(/"(#[0-9a-f]{6})"/g, (_, c) => `"var(--${c.slice(1)},${c})"`);
 };

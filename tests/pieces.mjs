@@ -38,9 +38,9 @@ await many(jobs, 5, () => async ([u, store, width]) => {
     await p.goto(`http://localhost:${slow.address().port}/${u}`);
     await ready(p);
     await p.waitForTimeout(250);
-    const o = await p.evaluate(() => ({ moved, what, top: +getComputedStyle(document.querySelector('main :is(.hero, .ph, .lh, header)') || document.body).opacity }));
+    const o = await p.evaluate(() => ({ moved, what, top: getComputedStyle(document.querySelector('main :is(.hero, .ph, .lh, header)') || document.body).visibility }));
     check(name + ' stays where it is', o.moved < 0.02, o.moved.toFixed(3) + ' ' + o.what.join(', '));
-    check(name + ' shows its top', o.top == 1, o.top);
+    check(name + ' shows its top', o.top == 'visible', o.top);
     check(name + ' error', !p.problems.length, p.problems);
   } catch (e) { check(name + ' opens', false, e.message); }
   await p.context().close();

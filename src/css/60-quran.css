@@ -1,5 +1,5 @@
 /* ---------- the Qur'an section ---------- */
-.tabsb { position: sticky; top: 69px; z-index: 12; background: color-mix(in srgb, var(--pan) 96%, transparent); backdrop-filter: blur(12px); border-bottom: 1px solid var(--line);
+.tabsb { position: sticky; top: 69px; z-index: 12; background: var(--pan); border-bottom: 1px solid var(--line);
   nav { display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; }
   a { flex: none; padding: 15px 16px 12px; color: var(--mut); text-decoration: none; font-weight: 500; border-bottom: 3px solid transparent; white-space: nowrap; }
   a:hover { color: var(--a); }
@@ -26,7 +26,7 @@
 /* ---------- reading a surah ---------- */
 .sur > .wrap { padding-block: clamp(20px, 3vw, 36px); }
 .sur .nm { font-size: calc(clamp(38px, 6vw, 60px) * var(--arz)); line-height: 1.5; color: #ffe2a0; }
-.rtb { position: sticky; top: 69px; z-index: 12; background: color-mix(in srgb, var(--pan) 96%, transparent); backdrop-filter: blur(12px); border-bottom: 1px solid var(--line);
+.rtb { position: sticky; top: 69px; z-index: 12; background: var(--pan); border-bottom: 1px solid var(--line);
   .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding-block: 9px; }
   label:first-child { flex: 0 1 250px; }
   label { flex: 0 1 150px; }
@@ -67,7 +67,7 @@
 .va { margin-top: 18px; border-radius: 20px; background: var(--pan); border: 1px solid var(--line); box-shadow: var(--sh); overflow: clip; .ws { padding: 18px 18px 4px; } .m { padding: 12px 24px 16px; margin-top: 0; border-top: 1px dashed var(--line); margin-inline: 0; } }
 .wbw .wd { cursor: default; }
 .lw { display: inline-flex; align-items: flex-start; .med { margin-top: 24px; } }
-.hideg { .wd { cursor: pointer; background: var(--soft); border-color: var(--line); .gl { filter: blur(6px); } &.on { background: var(--as); .gl { filter: none; } } } .m { filter: blur(6px); &:hover { filter: none; } } }
+.hideg .wd { cursor: pointer; background: var(--soft); border-color: var(--line); &.on { background: var(--as); } }
 
 /* ---------- Tafheem: amartafheem.com inside a frame ---------- */
 .tfh > .wrap { padding-block: clamp(18px, 2.4vw, 30px); }

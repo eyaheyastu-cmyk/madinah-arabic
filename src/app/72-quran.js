@@ -90,12 +90,11 @@ function surahWords(k) {
     }).join('')}</div><div class="m rich">${two(y.b, y.e)}</div>${verseActs(sn + ':' + y.n)}</article>`).join('')
       + `<p class="src">${solo('পুরো আয়াতের অনুবাদ: মুহিউদ্দীন খান।', 'Verse translation: Saheeh International.')}</p>`;
   };
-  h.onclick = e => { if (hide) e.target.closest('.wd')?.classList.toggle('on'); };
+  h.onclick = e => { if (hide) e.target.closest('.wd, .m')?.classList.toggle('on'); };
   $('#hg').onclick = () => {
     hide = !hide;
     $('#hg').setAttribute('aria-pressed', hide);
     label();
-    document.body.classList.remove('inq');
     read();
   };
   const go = () => {
@@ -113,7 +112,7 @@ function surahWords(k) {
     quiz(h, [...q.slice(0, 4).map(ask), qMatch(uniq(q).slice(0, 4)), ...q.slice(4, 7).map(ask), ...order], {
       score: p => { if (p >= 0.7 && !sdone.includes(k)) { sdone.push(k); store.set('sura', sdone); } },
       again: go,
-      done: () => { document.body.classList.remove('inq'); read(); jump(0); },
+      done: () => { read(); jump(0); },
     });
   };
   $('#sq').onclick = go;

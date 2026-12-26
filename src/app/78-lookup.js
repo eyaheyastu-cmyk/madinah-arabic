@@ -77,7 +77,7 @@ ${tip('বাংলা উচ্চারণ শুধু সাহায্য�
 ${mode == 'en' ? `<h2 class="mt4">How we write Arabic sounds</h2><p class="ld">Under the Arabic you see the same word in Latin letters.</p>${table({ r: LATIN, e: LATIN })}` : ''}
 <div class="foot"><span></span><a class="btn p" href="${to('1')}">${solo('লেসন ১', 'Lesson 1')}${icon(I.right)}</a></div>`, 'und')}</div>`;
   $('#aq').onclick = () => {
-    const go = () => quiz($('#aqz'), shuf(AL).slice(0, 8).map(letterQ), { again: go, done: () => { document.body.classList.remove('inq'); abc(); jump(0); } });
+    const go = () => quiz($('#aqz'), shuf(AL).slice(0, 8).map(letterQ), { again: go, done: () => { abc(); jump(0); } });
     go();
     $('#aqz').scrollIntoView({ block: 'center' });
   };

@@ -109,11 +109,44 @@ const asScript = (o, more = {}) => `window.CFG=${JSON.stringify({ ...drop(cfg, '
 
 /* ---------- code and styles ---------- */
 const source = fs.readdirSync(at('src/app')).sort().map(f => read('src/app', f)).join('\n');
+/* all parts share one scope, and of two functions with one name the later one would win without a word */
+const names = [...source.matchAll(/^(?:async )?function (\w+)/gm)].map(m => m[1]), twice = names.filter((n, i) => names.indexOf(n) < i);
+if (twice.length) throw new Error('src/app has two functions with the name ' + twice.join(', '));
 const js = s => esbuild.transformSync(s, { minify: true, target: 'es2021', charset: 'utf8', legalComments: 'none' }).code;
 const app = js(`{${source}\n}`);
 const boot = js(read('src/boot.js')).trim();
 const styles = fs.readdirSync(at('src/css')).filter(f => f.endsWith('.css')).sort().map(f => read('src/css', f)).join('\n');
-const css = esbuild.transformSync(styles, { loader: 'css', minify: true, target: ['chrome100', 'safari15.4', 'firefox100'], charset: 'utf8' }).code;
+/* A finger that scrolls also touches what is under it, and a phone then switches the :hover styles of that thing on: it would lift
+   and turn a book cover in the middle of a scroll. So every rule with :hover applies only where there is a mouse. */
+function forMouse(css) {
+  const rules = s => {                                                             // [what stands before "{", what is inside], or a statement
+    const out = [];
+    for (let i = 0, from = 0, depth = 0, open = 0; i < s.length; i++) {
+      const c = s[i];
+      if (c == '"' || c == "'") { while (s[++i] != c) if (s[i] == '\\') i++; }
+      else if (c == '{') { if (!depth++) open = i; }
+      else if (c == '}') { if (!--depth) { out.push([s.slice(from, open), s.slice(open + 1, i)]); from = i + 1; } }
+      else if (c == ';' && !depth) { out.push([s.slice(from, i + 1)]); from = i + 1; }
+    }
+    return out;
+  };
+  const parts = s => {                                                             // selectors, cut at the commas outside brackets
+    const out = [''];
+    let depth = 0;
+    for (const c of s) { if ('(['.includes(c)) depth++; else if (')]'.includes(c)) depth--; if (c == ',' && !depth) out.push(''); else out[out.length - 1] += c; }
+    return out;
+  };
+  let out = '', held = '';
+  const flush = () => { if (held) out += `@media (hover:hover) and (pointer:fine){${held}}`; held = ''; };
+  for (const [head, body] of rules(css)) {
+    const mouse = body != null && head[0] != '@' ? parts(head).filter(x => x.includes(':hover')) : [], rest = mouse.length ? parts(head).filter(x => !x.includes(':hover')) : [head];
+    if (rest.length) { flush(); out += body == null ? head : `${rest.join(',')}{${/^@(media|supports)/.test(head) ? forMouse(body) : body}}`; }
+    if (mouse.length) held += `${mouse.join(',')}{${body}}`;
+  }
+  flush();
+  return out;
+}
+const css = forMouse(esbuild.transformSync(styles, { loader: 'css', minify: true, target: ['chrome100', 'safari15.4', 'firefox100'], charset: 'utf8' }).code.trim());
 const face = url => FONTS.map((f, i) => `@font-face{font-family:${f.family};font-weight:${f.weight};font-display:swap;src:url(${url(f, i)}) format("woff2");unicode-range:${f.range}}`).join('');
 const font = f => fs.readFileSync(at('build/out/fonts', f.file));
 const shell = read('src/shell.html');
@@ -136,7 +169,7 @@ log(`code ${app.length >> 10} KB, styles ${css.length >> 10} KB, data ${['en', '
 
 /* ---------- the site ---------- */
 const oneCss = face(f => 'data:font/woff2;base64,' + font(f).toString('base64')) + css;
-await pages({ WEB, put, cfg, DATA, files, shell, boot, css: oneCss, quick, log, read, PICTURES });
+await pages({ WEB, put, cfg, DATA, files, shell, boot, styles, css: oneCss, quick, log, read, PICTURES });
 
 /* ---------- the copy for inside another page: no data-root, so routes stay after "#" ---------- */
 const uri = n => 'data:image/webp;base64,' + fs.readFileSync(picture(n)).toString('base64');

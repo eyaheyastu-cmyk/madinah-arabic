@@ -23,7 +23,6 @@ function level() {
   function run(i) {
     const v = LEVELS[i], qs = levelQs(v), h = $('#lq');
     let k = 0, good = 0;
-    document.body.classList.add('inq');
     const next = ok => {
       if (ok) good++;
       k++;
@@ -51,7 +50,6 @@ function level() {
     ask();
   }
   function result(i) {
-    document.body.classList.remove('inq');
     keyer = null;
     const v = LEVELS[i], n = v ? (v.go ? null : v.in()[0]) : null, r = v ? v.go || String(n) : 'quran';
     if (n) store.set('pos', n + '/w');
