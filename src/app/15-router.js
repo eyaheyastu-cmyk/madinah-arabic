@@ -26,8 +26,8 @@ function path(r) {
 /* the other way round; null when the address is not one of ours */
 function unpath(p, hash = '') {
   const [a, b, c] = p.replace(/index\.html$/, '').replace(/^\/|\/$/g, '').split('/');
-  hash = decodeURIComponent(hash.replace(/^#/, ''));
-  if (!a) return hash && (P[hash.split('/')[0]] || L[parseInt(hash) - 1]) ? hash : 'home';      // old links: index.html#top
+  try { hash = decodeURIComponent(hash.replace(/^#/, '')); } catch { hash = ''; }      // a link that was cut off
+  if (!a) return older(hash);
   if (a == 'lessons') {
     const bk = b && +b.replace('book-', ''), no = c && +c.replace('lesson-', '');
     if (!b) return 'lessons';
@@ -45,6 +45,15 @@ function unpath(p, hash = '') {
   if (a == 'practice') return b ? (flip(GSUB)[b] ? 'review/' + flip(GSUB)[b] : null) : 'review';
   const k = flip(PAGES)[a + '/'];
   return k ? k + (k == 'tafheem' && hash ? '/' + hash : '') : null;
+}
+/* a link from before every page had an address of its own: index.html#read/2:255 */
+function older(hash) {
+  const [h] = hash.split('/');
+  try {
+    const [p, x] = path(hash).split('#'), r = p && unpath(p, x);
+    if (r) return r;
+  } catch { /* there is no such page */ }
+  return h == 'read' ? 'quran' : ['lessons', 'quran', 'review'].includes(h) ? h : 'home';
 }
 const langRoot = (l = DOC.lang) => ROOT + (l == 'bn' ? 'bn/' : '');
 const to = r => (!HASH ? langRoot() + path(r) : (SITE ? langRoot() + 'index.html' : '') + '#' + r);

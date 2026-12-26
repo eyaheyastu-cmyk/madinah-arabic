@@ -182,12 +182,24 @@ jobs.push(async () => {                                                         
 
 jobs.push(async () => {                                                            // addresses: old links, wrong ones, not found
   const p = await visitor(b, { store: { mode: 'en' } });
-  for (const [u, want] of [['#top', '125'], ['#12/r', 'Lesson 12'], ['#quran', 'Qur’an'], ['#read/36:5', 'Ya-Sin']]) {
+  for (const [u, want, to] of [['#top', '125', '125-words/'], ['#12/r', 'Lesson 12', 'lessons/book-1/lesson-12/#rules'], ['#quran', 'Qur’an', 'quran/'], ['#read/36:5', 'Ya-Sin', 'quran/36-ya-sin/#5'], ['#tafheem/2:255', 'তাফহীমুল', 'bn/tafheem/#2:255'],
+    ['#read/999', 'Qur’an', 'quran/'], ['#quran/nothing', 'Qur’an', 'quran/'], ['#review/nothing', 'practice', 'practice/'], ['#12/nothing', 'Lesson 12', 'lessons/book-1/lesson-12/'], ['#500', 'Madinah', 'index.html#500'], ['#%E0%A6', 'Madinah', 'index.html#%E0%A6']]) {
     await p.goto('about:blank');
     await p.goto(BASE + 'index.html' + u);
+    await p.waitForURL(BASE + to, { timeout: 5000 }).catch(() => {});
     await ready(p);
+    check('old link gets its own address ' + u, at(p) == to, at(p));
     check('old link ' + u, (await p.title()).includes(want) || (await p.evaluate(() => document.querySelector('main').innerText)).includes(want), await p.title());
   }
+  const q = await visitor(b, { timezoneId: 'Asia/Dhaka' });
+  await q.goto(BASE + '#read/2:255');
+  await q.waitForURL(BASE + 'bn/quran/2-al-baqarah/#255', { timeout: 5000 }).catch(() => {});
+  await ready(q);
+  await q.waitForTimeout(700);
+  const top = await q.evaluate(() => Math.round(document.getElementById('255')?.getBoundingClientRect().top ?? -1));
+  check('an old link opens in Bangla in Bangladesh, at the verse', at(q) == 'bn/quran/2-al-baqarah/#255' && top > 0 && top < 400, [at(q), top]);
+  check('old link in Bangladesh error', !q.problems.length, q.problems);
+  await q.context().close();
   /* "not found" pages are shown at any address, so they name their files from the root: serve the site at the place it was built for */
   const root = read('404.html').match(/data-root="([^"]*)"/)[1], s = serve(WEB, 0, root);
   await new Promise(r => s.on('listening', r));

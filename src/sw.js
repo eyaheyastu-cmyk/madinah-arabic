@@ -13,7 +13,8 @@ addEventListener('install', e => e.waitUntil((async () => {
   await skipWaiting();
 })()));
 addEventListener('activate', e => e.waitUntil((async () => {
-  for (const k of await caches.keys()) if (k.startsWith(NAME + 'files') && k != FILES) await caches.delete(k);
+  /* older files of ours, also those of the first version of the site; other sites at this address keep theirs */
+  for (const k of await caches.keys()) if ((k.startsWith(NAME + 'files') && k != FILES) || /^madinah-[0-9a-f]{10}$/.test(k)) await caches.delete(k);
   await clients.claim();
 })()));
 

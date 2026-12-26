@@ -3,7 +3,7 @@
 **Madina Arabic Learning App by Md Eyah Eya**
 MSc, Department of Statistics and Data Science, Jahangirnagar University
 
-**Website: https://eyaheyastu-cmyk.github.io/madinah-arabic-book-1-html/** · বাংলা: https://eyaheyastu-cmyk.github.io/madinah-arabic-book-1-html/bn/
+**Website: https://eyaheyastu-cmyk.github.io/madinah-arabic/** · বাংলা: https://eyaheyastu-cmyk.github.io/madinah-arabic/bn/
 
 A free website for learning Arabic to understand the Qur’an, in English and Bangla.
 
@@ -97,4 +97,4 @@ This is an independent project. It is not affiliated with the authors and publis
 - **Fonts:** Amiri, Scheherazade New, Alegreya, Commissioner, Noto Sans Bengali, Noto Serif Bengali (SIL Open Font License 1.1).
 - **Pictures:** based on Microsoft Fluent Emoji (MIT).
 
-Found a mistake? Please [open an issue](https://github.com/eyaheyastu-cmyk/madinah-arabic-book-1-html/issues) or write to eyaheyastu@gmail.com, and name the lesson or the verse.
+Found a mistake? Please [open an issue](https://github.com/eyaheyastu-cmyk/madinah-arabic/issues) or write to eyaheyastu@gmail.com, and name the lesson or the verse.

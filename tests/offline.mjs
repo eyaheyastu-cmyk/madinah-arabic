@@ -111,6 +111,7 @@ for (const [L, text] of [['', 'You are offline'], ['bn/', 'ইন্টারন
 {
   const p = await open('bn/', { mode: 'bn' }), c = p.context();
   await kept(p, 'data-bn');
+  await p.evaluate(() => Promise.all(['madinah-7ee33e06af', 'another-site-v1'].map(k => caches.open(k))));
   const names = () => p.evaluate(() => caches.keys());
   const before = await names();
   version = 'next';
@@ -121,6 +122,8 @@ for (const [L, text] of [['', 'You are offline'], ['bn/', 'ইন্টারন
   const swapped = () => after.filter(k => /files/.test(k)).map(k => k.split(' ').pop()).join() == 'next';
   for (let i = 0; i < 100 && !swapped(); i++) { await wait(200); after = await names().catch(() => []); }
   check('a new version replaces the old files', swapped(), { before, after, broken });
+  const left = await names();
+  check('the first version’s files go, another site’s stay', !left.includes('madinah-7ee33e06af') && left.includes('another-site-v1'), left);
   await c.setOffline(true);
   const o = await see(p, 'bn/lessons/book-8/lesson-2/');
   check('and the lessons are still there offline', o.words > 5 && o.lang == 'bn', o);

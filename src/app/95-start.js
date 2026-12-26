@@ -77,13 +77,26 @@ else {
   setTheme();
   DOC.style.setProperty('--arz', store.get('arz', 1));
   document.body.classList.toggle('x-tr', store.get('notr', false));
+  /* links to the first version of the site, #top or #read/2:255, get the address the page has now. That site opened in Bangla,
+     and so do they for a reader from Bangladesh; Tafheem is there in Bangla only */
+  const old = SITE && !HASH && DOC.dataset.route == 'home' && location.hash ? here() : 'home';
+  if (old != 'home') {
+    if (DOC.lang == 'en' && (old.startsWith('tafheem') || (!store.get('mode') && fromBangladesh()))) location.replace(langRoot('bn') + path(old));
+    else history.replaceState(null, '', to(old));
+  }
   if (SITE && !HASH) takeOver(route); else route();
   DOC.classList.add('on');                                                        // the app has taken over from the plain page
   if (SITE && !HASH && 'serviceWorker' in navigator) {
-    navigator.serviceWorker.register(ROOT + 'sw.js').then(() => navigator.serviceWorker.ready).then(r => {
-      const here1 = [location.href.split('#')[0], ...performance.getEntriesByType('resource').map(x => x.name)];
-      r.active.postMessage({ keep: here1.filter(u => u.startsWith(ROOT)) });      // what this first visit loaded, for later
-    }).catch(() => {});
+    /* what this visit has loaded, for later: a new worker, on the first visit or after an update, did not see it pass */
+    const sw = navigator.serviceWorker;
+    let told;
+    const keep = () => sw.ready.then(r => {
+      if (told == r.active) return;
+      told = r.active;
+      told.postMessage({ keep: [location.href.split('#')[0], ...performance.getEntriesByType('resource').map(x => x.name)].filter(u => u.startsWith(ROOT)) });
+    });
+    sw.addEventListener('controllerchange', keep);
+    sw.register(ROOT + 'sw.js').then(keep).catch(() => {});
     addEventListener('beforeinstallprompt', e => { e.preventDefault(); installer = e; showInstall(); });
     addEventListener('appinstalled', () => { installer = null; showInstall(); });
   }
