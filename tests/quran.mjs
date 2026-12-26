@@ -106,7 +106,7 @@ for (const [m, L] of [['en', ''], ['bn', 'bn/']]) {
   });
   jobs.push(async () => {                                                          // search
     const p = await page('quran/');
-    const find = async (q, ms = 1200) => { await p.fill('#ls', q); await p.waitForTimeout(ms); return p.evaluate(() => ({ surahs: [...document.querySelectorAll('#lr .sc1')].map(x => x.getAttribute('href')), go: document.querySelector('#lr .cont')?.getAttribute('href'), verses: [...document.querySelectorAll('#lv .rv')].map(x => x.dataset.k), head: document.querySelector('#lv h2')?.textContent })); };
+    const find = async (q, ms = 600) => { await p.fill('#ls', q); await p.waitForTimeout(ms); await p.waitForFunction(() => !/^(সব আয়াতে খুঁজছি|Searching)/.test(document.querySelector('#lv').textContent), null, { timeout: 20000 }); return p.evaluate(() => ({ surahs: [...document.querySelectorAll('#lr .sc1')].map(x => x.getAttribute('href')), go: document.querySelector('#lr .cont')?.getAttribute('href'), verses: [...document.querySelectorAll('#lv .rv')].map(x => x.dataset.k), head: document.querySelector('#lv h2')?.textContent })); };
     let r = await find('2:255', 200);
     check(m + ' search 2:255', /2-al-baqarah\/#255$/.test(r.go || ''), r);
     r = await find(m == 'en' ? 'yusuf' : 'ইউসুফ', 200);

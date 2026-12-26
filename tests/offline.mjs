@@ -80,6 +80,19 @@ await many([['en', '', 'bn/', 'data-en', 'data-bn'], ['bn', 'bn/', '', 'data-bn'
   } catch (e) { check(m + ' offline stopped', false, e.message.split('\n')[0] + ' ' + (e.stack.match(/offline\.mjs:\d+/) || '')); }
 });
 
+/* a lesson that was never opened: its pictures are not here, and nothing looks broken */
+{
+  const p = await open('', {}), c = p.context();
+  await kept(p, 'data-en');
+  await c.setOffline(true);
+  await see(p, 'lessons/book-4/lesson-2/');
+  const look = () => p.evaluate(() => [...document.querySelectorAll('main img')].filter(i => i.checkVisibility() && i.getBoundingClientRect().top < innerHeight).map(i => i.complete && i.naturalWidth > 0));
+  let o = [];
+  for (let i = 0; i < 40 && !(o.length && o.every(Boolean)); i++) { await wait(100); o = await look(); }
+  check('a missing picture leaves an empty place', o.length && o.every(Boolean), o);
+  await c.close();
+}
+
 /* the internet goes before the lessons are here */
 for (const [L, text] of [['', 'You are offline'], ['bn/', 'ইন্টারনেট নেই']]) {
   const p = await open(L, {}), c = p.context();

@@ -52,7 +52,7 @@ async function page(req) {
 async function file(req) {
   const old = await caches.match(req, { ignoreVary: true });
   const net = () => fetch(req).then(async r => { if (r.ok) await (await caches.open(place(req.url))).put(req, r.clone()); return r; });
-  if (!old) return net();
+  if (!old) return /\/img\//.test(req.url) ? net().catch(() => new Response('<svg xmlns="http://www.w3.org/2000/svg"/>', { headers: { 'Content-Type': 'image/svg+xml' } })) : net();     // an empty place, not a broken picture
   /* pictures and texts keep their name when they change: look for a newer copy once a month */
   if (place(req.url) == KEPT && Date.now() - Date.parse(old.headers.get('date') || 0) > 26e8) net().catch(() => {});
   return old;

@@ -191,5 +191,6 @@ td .ar[data-say]:hover { color: var(--a); }
 [data-route^="review"] main, [data-route="quran/saved"] main { min-height: 100vh; }
 /* a returning reader: hold back the parts the app is about to replace */
 .ret:not(.on) #main > :not(.hero), .wait:not(.on) #main { opacity: 0; animation: show 0s 4s forwards; }
-.late { padding-block: 60px 90px; opacity: 0; animation: show 0s 1.5s forwards; }
+.late { display: grid; justify-items: start; gap: 20px; padding-block: 72px 100px; font-size: 18px; opacity: 0; animation: show 0s 1.5s forwards; }
+body:has(.late) .acts { visibility: hidden; }
 @keyframes show { to { opacity: 1; } }

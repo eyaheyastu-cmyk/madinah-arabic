@@ -155,7 +155,7 @@ ${body}
       ? ['ইন্টারনেট নেই', 'এই পাতাটা এখনো আপনার ডিভাইসে নেই। ইন্টারনেট এলে আবার খুলুন।', 'আবার চেষ্টা করুন']
       : ['You are offline', 'This page is not on your device yet. Open it again when you are connected.', 'Try again'];
     put(WEB, `offline-${lang}.html`, page(lang, 'lost', up, head({ lang, route: 'lost', at: '', title: name(lang), desc: '', up }), cls,
-      shell.replace(/(<main[^>]*>)/, `$1<div class="wrap late"><h1>${h}</h1><p>${t}</p><p><a class="btn p" href="">${again}</a></p></div>`)));
+      shell.replace('<b></b>', `<b>${name(lang)}</b>`).replace(/(<main[^>]*>)/, `$1<div class="wrap late"><h1>${h}</h1><p>${t}</p><p><a class="btn p" href="">${again}</a></p></div>`)));
   }
   log(`${listed.length} pages in ${LANGS.length} languages`);
   await icons({ browser, WEB });

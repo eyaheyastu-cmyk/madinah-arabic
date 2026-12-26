@@ -35,7 +35,8 @@ export async function visitor(b, { store = {}, width = 1280, height = 800, outsi
   const c = await b.newContext({ viewport: { width, height }, serviceWorkers: 'block', ...more });
   await c.addInitScript(s => { try { for (const [k, v] of Object.entries(s)) if (localStorage.getItem('mdn_' + k) == null) localStorage.setItem('mdn_' + k, JSON.stringify(v)); } catch {} }, store);   // a blocked frame has no storage
   await c.route(u => !/^(localhost|127\.)/.test(u.hostname) && !/^(data|blob|file):/.test(u.protocol), r => (/amartafheem/.test(r.request().url()) ? r.fulfill({ contentType: 'text/html', body: fs.readFileSync(new URL('tafheem.html', import.meta.url)) }) : outside ? outside(r) : r.abort()));
-  const p = await c.newPage();
+  const p = await c.newPage(), pause = p.waitForTimeout.bind(p), slow = +process.env.PATIENCE || 1;
+  p.waitForTimeout = ms => pause(ms * slow);                                      // PATIENCE=2: longer pauses for a slow machine
   p.problems = [];
   p.on('pageerror', e => p.problems.push(e.stack?.split('\n').slice(0, 3).join(' ') || e.message));
   return p;
