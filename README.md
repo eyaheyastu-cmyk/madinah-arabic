@@ -62,6 +62,7 @@ node tests/run.mjs quran       # one of them
 | `pages-files` | every page: links, pictures, titles, descriptions, languages, structured data |
 | `pages-phone` | every page on a phone: nothing wider than the screen, no errors |
 | `phone` | the way back and the bar at the bottom, tapped with a thumb; and that pages are light enough for a weak phone |
+| `touch` | what a finger can do: swipe between steps, throw cards to the side, pull a sheet down, unfold a book |
 | `pages-kinds` | one page of each kind in all modes, light and dark, at five widths |
 | `games` | quizzes, cards, games and the level test, played to the end |
 | `quran` | reading, searching, translations, recitation, saved verses |

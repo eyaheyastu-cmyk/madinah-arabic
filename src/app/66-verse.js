@@ -19,6 +19,7 @@ const closeBtn = () => `<button class="ico" data-x ${lab('বন্ধ করু
 /* every dialog has a name and is read from its beginning */
 const openDialog = (d, name = $('h2, .mn1', d)?.textContent.trim()) => {
   if (name) d.setAttribute('aria-label', name);
+  pullable(d);
   if (!d.open) d.showModal();
   d.scrollTop = 0;
   d.focus();

@@ -151,14 +151,9 @@ dialog[open] { animation: in .2s ease-out; }
   .ar { line-height: 1.4; }
 }
 #menu { width: min(420px, 100vw); height: 100dvh; max-height: none; margin: 0 0 0 auto; border-radius: 22px 0 0 22px; border-width: 0 0 0 1px;
-  .dl { padding-bottom: 40px; }
   .mn1 { font: 800 22px/1.2 var(--head); }
-  .fg { grid-template-columns: 1fr 1fr; gap: 24px 16px; }
   h2 { font: 600 15px/1.4 var(--body); color: var(--mut); margin-bottom: 4px; }
-  li a { display: block; padding: 9px 0; color: var(--ink); text-decoration: none; font-weight: 500; }
-  li a:hover { color: var(--a); }
-  .ml1 { margin-top: 28px; padding-top: 22px; border-top: 1px solid var(--line); }
-  .ml1 .btn { margin-top: 18px; }
+  .ml1 { border-top: 1px solid var(--line); }
 }
 #toast { position: fixed; z-index: 60; inset: auto 16px calc(14px + var(--tabh)); width: fit-content; max-width: min(520px, calc(100vw - 32px)); margin-inline: auto; padding: 13px 22px; border-radius: 14px; background: #10261d; color: #fff; box-shadow: 0 14px 36px -12px #000b; border: 1px solid #ffffff26; animation: in .2s ease-out; }
 

@@ -3,6 +3,7 @@ const KIND = { n: ['নাম', 'noun'], v: ['ক্রিয়া', 'verb'], p
 const topCard = (o, i) =>
   `<article class="tw1 ${topk.includes(o.a) ? 'k' : ''}" data-ty="${o.k}"><button class="tb1" data-open="${i}">${ar(o.a, 'big')}${mode == 'en' ? tr(o) : ''}<span class="mm">${st(o.b, o.e)}</span><span class="ct">${solo(bd(o.c) + ' বার', o.c + '×')}</span></button><button class="kn" data-know="${i}" aria-pressed="${topk.includes(o.a)}" ${lab('জানি: ' + o.b, 'I know it: ' + o.e)}>${icon(I.tick)}</button></article>`;
 
+const topAsCard = o => ({ a: o.a, b: o.b, e: o.e, t: o.t, l: o.l, p: '', i: '', top: 1, q: o.y });
 function topSheet(i) {
   const o = TP[i], n = TP.length, d = $('#sheet'), known = topk.includes(o.a);
   const family = o.r ? TP.map((x, j) => [x, j]).filter(([x, j]) => x.r == o.r && j != i) : [];
@@ -84,7 +85,7 @@ function topPage() {
   const back = () => { topPage(); jump(0); };
   $('#tf').onclick = () => {
     const s = picked().map(x => x[0]), w = [...s.filter(o => !topk.includes(o.a)), ...shuf(s.filter(o => topk.includes(o.a)))].slice(0, 12);
-    flash(host(), w.map(o => ({ a: o.a, b: o.b, e: o.e, t: o.t, l: o.l, p: '', i: '', top: 1, q: o.y })), back);
+    flash(host(), w.map(topAsCard), back);
   };
   const go = () => quiz(host(), topQs(picked().map(x => x[0])), { again: go, done: back });
   $('#tq').onclick = go;

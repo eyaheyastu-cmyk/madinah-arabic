@@ -19,7 +19,7 @@ button.ty:hover { background: var(--pan); }
 .kn { position: absolute; top: 2px; right: 2px; display: grid; place-items: center; width: 44px; height: 44px; color: transparent; &::before { content: ""; position: absolute; width: 26px; height: 26px; border-radius: 50%; border: 2px solid var(--edge); } .i { position: relative; width: 17px; height: 17px; stroke-width: 3; } &:hover::before { border-color: var(--ok); } &[aria-pressed="true"] { color: var(--on); &::before { background: var(--ok); border-color: var(--ok); } } }
 .tw1.k { background: linear-gradient(var(--oks), var(--pan)); }
 .hideT .tb1:hover .mm, .hideT .tb1:focus-visible .mm { background: none; &, * { color: inherit !important; } }
-.tsh .tt { display: flex; align-items: center; gap: 22px; margin-bottom: 6px; > div { flex: 1; } h2 { font-size: 27px; } p { color: var(--mut); .ar { font-size: 1.35em; color: var(--ink); } } }
+.tsh .tt { display: flex; align-items: center; gap: 22px; margin-bottom: 6px; > div { flex: 1; } h2 { font-size: 27px; } p { color: var(--mut); .ar { font-size: 1.35em; color: var(--ink); white-space: nowrap; } } }
 .tsh .ty { padding-inline: 0; }
 .fam { margin: 12px 0; font-size: 15.5px; color: var(--mut); .ar { font-size: 22px; line-height: 1.3; } .btn { padding-block: 4px; } }
 .tsh .ay { box-shadow: none; }

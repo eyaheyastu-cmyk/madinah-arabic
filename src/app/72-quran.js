@@ -35,6 +35,7 @@ function quran(s = '') {
   }) + `<div class="tabsb"><nav class="wrap" ${lab('কুরআনের অংশ', 'Qur’an sections')}>${QTABS.map(x => `<a href="${to('quran' + (x[0] ? '/' + x[0] : ''))}"${x[0] == t ? ' aria-current="page"' : ''}>${solo(x[1], x[2])}</a>`).join('')}</nav></div>` + sec('<div id="qh"></div>', 'und');
   const h = $('#qh');
   centre($('.tabsb [aria-current]'));
+  sideways(h, d => { const x = QTABS[QTABS.indexOf(T) + d]; return x && [solo(x[1], x[2]), 'quran' + (x[0] ? '/' + x[0] : '')]; });
   ({
     '': () => {
       surahList(h);

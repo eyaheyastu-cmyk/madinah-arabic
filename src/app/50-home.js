@@ -32,18 +32,47 @@ const tryVerse = () => {
   const y = SU[0].y[1];
   return `<section class="try" id="try"><div class="wrap"><div class="tryc"><div><h2>${st('একটু চেখে দেখুন: শব্দে চাপ দিন', 'Try it now: tap a word')}</h2><p>${st('নামাজের প্রতি রাকাতে এই আয়াত পড়া হয়।', 'This verse is recited in every unit of prayer.')}</p></div>
 <div class="ws" dir="rtl">${y.w.map((w, i) => `<button class="wd ${i ? '' : 'on'}" aria-pressed="${!i}">${ar(w[0])}<span class="gl" dir="ltr">${solo(w[1], w[2])}</span></button>`).join('')}</div>
-<div class="tryf"><p class="rich" hidden>${two(y.b, y.e)}</p><a class="more" href="${to('quran/0')}">${solo('পুরো সূরা ফাতিহা, শব্দে শব্দে', 'All of Al-Fatihah, word by word')}${icon(I.right)}</a></div></div></div></section>`;
+<div class="tryf"><p class="rich" hidden>${two(y.b, y.e)}</p><a class="more" href="${to('quran/0')}">${solo('পুরো সূরা ফাতিহা, শব্দে শব্দে', 'All of Al-Fatihah, word by word')}${icon(I.right)}</a></div></div>${apps(['abc', 'level', 'quran/words', 'tables', mode == 'en' ? 'quran/saved' : 'tafheem', 'words', 'quran/dua', 'me'])}</div></section>`;
 };
 /* returning: where you stopped, today's goal, words to review */
 function dashboard() {
   const p = store.get('pos', ''), k = parseInt(p), open = L[k - 1] && !done.includes(k), n = open ? k : nextL();
   const l = L[n - 1], r = open ? p : String(n), d = due().length, t = todayN();
-  const tile = (to1, g, b, e, s) => `<a class="tdy" href="${to(to1)}">${g}<span><b>${solo(b, e)}</b><small>${s}</small></span></a>`;
+  const box1 = (to1, g, b, e, s) => `<a class="tdy" href="${to(to1)}">${g}<span><b>${solo(b, e)}</b><small>${s}</small></span></a>`;
   return `<section class="wrap" ${lab('আজ', 'Today')}><div class="nowg"><a class="nx1" data-bk="${l.bk}" href="${to(r)}">${pic(l.im)}<span><small>${solo('এখানে ছিলেন', 'Continue')}</small><b>${st(l.b, l.e)}</b><span class="lnm">${solo(...lessonName(l))}</span>${stepDots(n)}</span>${icon(I.right)}</a>
-${tile('me', ring(t / goal, t >= goal ? icon(I.tick) : N(t)), 'আজকের লক্ষ্য', 'Today’s goal', solo(`${bd(goal)}টা প্রশ্ন বা কার্ড`, `${goal} questions or cards`))}
-${tile('review/cards', ring(d ? 1 : 0, N(d), 'w'), 'রিভিশন', 'Review', d ? solo('আজ দেখার শব্দ', 'words due today') : solo('আজ কিছু বাকি নেই', 'nothing due today'))}
-${tile('me', ring(Math.min(1, streak() / 7), N(streak()), 'g'), 'টানা দিন', 'Day streak', solo('৭ দিনের দিকে', 'towards 7 days'))}</div></section>`;
+${box1('me', ring(t / goal, t >= goal ? icon(I.tick) : N(t)), 'আজকের লক্ষ্য', 'Today’s goal', solo(`${bd(goal)}টা প্রশ্ন বা কার্ড`, `${goal} questions or cards`))}
+${box1('review/cards', ring(d ? 1 : 0, N(d), 'w'), 'রিভিশন', 'Review', d ? solo('আজ দেখার শব্দ', 'words due today') : solo('আজ কিছু বাকি নেই', 'nothing due today'))}
+${box1('me', ring(Math.min(1, streak() / 7), N(streak()), 'g'), 'টানা দিন', 'Day streak', solo('৭ দিনের দিকে', 'towards 7 days'))}</div>${readOn()}${apps(['abc', 'quran/words', 'review/cards', 'me', mode == 'en' ? 'quran/saved' : 'tafheem', 'words', 'tables', 'quran/dua'], d)}${week(t)}${installBox()}</section>`;
 }
+/* phones: today and the last seven days on one card */
+const WEEKDAY = [['র', 'S'], ['সো', 'M'], ['ম', 'T'], ['বু', 'W'], ['বৃ', 'T'], ['শু', 'F'], ['শ', 'S']];
+const week = t => {
+  const s = streak(), d0 = today(), wd = new Date().getDay();
+  return `<a class="wk" href="${to('me')}">${ring(t / goal, t >= goal ? icon(I.tick) : N(t))}<span class="wk1"><b>${t >= goal ? solo('লক্ষ্য পূরণ!', 'Goal reached!') : solo('আজকের লক্ষ্য', 'Today’s goal')}</b><small>${solo(`${bd(goal)}টা প্রশ্ন বা কার্ড`, `${goal} questions or cards`)}</small></span><span class="fr1${s ? ' on' : ''}">${icon(I.fire)}<b>${N(s)}</b>${solo('দিন', s == 1 ? 'day' : 'days')}</span>
+<span class="w7" aria-hidden="true">${[6, 5, 4, 3, 2, 1, 0].map(k => `<span class="${days.includes(d0 - k) ? (act[d0 - k] || 0) >= goal ? 'on g' : 'on' : ''}${k ? '' : ' td'}"><i>${days.includes(d0 - k) ? icon(I.tick) : ''}</i>${solo(...WEEKDAY[(wd - k + 7) % 7])}</span>`).join('')}</span></a>`;
+};
+/* phones: a handful of cards on the first page: words due for review, or else the next of the 125 */
+const fiveCards = () => {
+  const d = due(), w = byCount.filter(o => !topk.includes(o.a));
+  return d.length ? shuf(d).slice(0, 5) : shuf((w.length ? w : byCount).slice(0, 12)).slice(0, 5).map(topAsCard);
+};
+const playFive = () => flash($('#fv'), fiveCards(), playFive, { more1: ['আরও ৫টা', 'Five more'], keys: false });
+/* an answer given on the first page shows there at once */
+const freshWeek = () => {
+  const w = $('main .wk'), n = $('.apps .nt'), d = due().length;
+  if (w) w.outerHTML = week(todayN());
+  if (n) d ? (n.innerHTML = N(d)) : n.remove();
+};
+const readOn = () => {
+  const r = ref(store.get('read', ''))?.join(':');
+  return r ? `<a class="cont ph1" href="${to('read/' + r)}">${icon(I.moon)}<span><small>${solo('কুরআনে যেখানে ছিলেন', 'Your place in the Qur’an')}</small><b>${verseName(r)}</b></span>${icon(I.right)}</a>` : '';
+};
+/* phones: the parts of the site that are not in the bar at the bottom, one tap away */
+const APPS = {
+  abc: ['অক্ষর', 'Alphabet'], level: ['লেভেল', 'Level'], 'quran/words': ['শব্দে শব্দে', 'Word by word'], 'quran/dua': ['দোয়া', 'Prayers'], 'quran/saved': ['সেভ করা', 'Saved'],
+  tafheem: ['তাফহীম', 'Tafheem'], words: ['সব শব্দ', 'Dictionary'], tables: ['ছক', 'Tables'], 'review/cards': ['রিভিশন', 'Review'], me: ['অগ্রগতি', 'Progress'],
+};
+const apps = (list, due1 = 0) => `<nav class="apps" ${lab('সব অংশ', 'All parts')}>${list.map(k => tile(k, `<span>${solo(...APPS[k])}</span>${k == 'review/cards' && due1 ? `<b class="nt">${N(due1)}</b>` : ''}`)).join('')}</nav>`;
 const stepDots = n => `<span class="dots" aria-hidden="true">${STEPS.map(s => `<i class="${(seen[n] || []).includes(s[0]) ? 'v' : ''}"></i>`).join('')}</span>`;
 
 /* a small working model of a lesson */
@@ -99,19 +128,22 @@ const promise = () => sec(`<ul class="four">${[
 function home() {
   const isNew = BUILD || fresh(), p = sky.now ?? phase(), va = QA[BUILD ? 0 : (today() * 37) % QA.length];
   const start = `<a class="btn g lg" href="${to(isNew ? 'abc' : store.get('pos', '') || String(nextL()))}">${isNew ? solo('শেখা শুরু করি', 'Start learning') : solo('চালিয়ে যান', 'Continue')}</a>`;
-  if (!BUILD) DOC.dataset.ph = PH[p][0];
+  if (!BUILD) { DOC.dataset.ph = PH[p][0]; DOC.classList.toggle('ret', !isNew); }
+  const small = !isNew && narrow.matches;
+  const books = sec(`${title('আটটা বই, একটা পথ', 'Eight books, one path', st('বই ১ থেকে ৩ এ মূল শেখা। বই ৪ থেকে ৮ এ বই ২ আর ৩ এর বাড়তি চর্চা।', 'Books 1 to 3 teach the language. Books 4 to 8 are extra practice for Books 2 and 3.'), more('lessons', 'সব লেসন', 'All lessons'))}<div class="books">${BKS.map(bookCard).join('')}</div>`, isNew || small ? 'alt' : '');
+  const games = sec(`${title('খেলে খেলে শেখা', 'Learn by playing', st('দিনে পাঁচ মিনিট হলেও চলে।', 'Even five minutes a day helps.'), more('review', 'সব খেলা', 'All games'))}<div class="gm">${GAMES.slice(1, 5).map(gameCard).join('')}</div>`, small ? '' : 'alt');
+  const day = isNew ? '' : sec(`<div class="duo"><div><h2>${st('আজকের আয়াত', 'Verse of the day')}</h2>${ayah(va, 'fine')}</div><div><h2>${st('হাতের কাছে', 'Close at hand')}</h2>${quick(['quran', 'abc', 'words', 'tables', 'quran/dua', 'me'])}</div></div>`);
   main.innerHTML = `<section class="hero">${sky()}<div class="wrap"><div class="tx">${ar('السَّلَامُ عَلَيْكُمْ', 'big')}<h1>${solo('আরবি শিখি, কুরআন বুঝি', 'Learn Arabic. Understand the Qur’an.')}</h1><p>${solo(
     `মদিনা আরবি বই ধরে ${bd(L.length)}টা ছোট লেসন। সাথে পুরো কুরআন, অর্থ আর তিলাওয়াতসহ।`, `A free course that follows the Madinah Arabic books in ${L.length} short lessons, with the whole Qur’an beside you.`)}</p>
 <div class="row">${start}<a class="btn gl lg" href="${to('level')}">${solo('আমি কোথা থেকে শুরু করব?', 'Find your level')}</a></div><ul class="ticks">${[['ফ্রি', 'Free'], ['অ্যাকাউন্ট লাগে না', 'No account'], ['বিজ্ঞাপন নেই', 'No ads']].map(x => `<li>${icon(I.tick)}${solo(...x)}</li>`).join('')}</ul>${madeBy('onsky')}</div></div><button class="skyb" id="sk">${skyLabel(p)}</button></section>
 ${isNew ? tryVerse() : dashboard()}
 ${isNew ? howItWorks() : ''}
-${sec(`${title('আটটা বই, একটা পথ', 'Eight books, one path', st('বই ১ থেকে ৩ এ মূল শেখা। বই ৪ থেকে ৮ এ বই ২ আর ৩ এর বাড়তি চর্চা।', 'Books 1 to 3 teach the language. Books 4 to 8 are extra practice for Books 2 and 3.'), more('lessons', 'সব লেসন', 'All lessons'))}<div class="books">${BKS.map(bookCard).join('')}</div>`, isNew ? 'alt' : '')}
+${small ? sec(`${title('আজকের ৫টা শব্দ', 'Five words for today')}<div id="fv"></div>`, 'alt') + day + books + games : books}
 ${words125()}
 ${tenLanguages()}
 ${mode == 'en' ? '' : `<section class="band tfb"><div class="wrap"><div><h2>${st('তাফহীমুল কুরআন', 'Tafheemul Quran')}</h2><p>${st('যেকোনো আয়াতের বাংলা অর্থ আর তাফসীর, amartafheem.com থেকে সরাসরি।', 'The Bangla meaning and commentary of any verse, live from amartafheem.com.')}</p></div><div class="row"><a class="btn g" href="${to('tafheem')}">${icon(I.book)}${solo('খুলুন', 'Open')}</a><a class="btn gl" href="${to('tafheem/2:255')}">${solo('আয়াতুল কুরসি', 'Ayat al-Kursi')}</a><a class="btn gl" href="${to('tafheem/36')}">${solo('ইয়াসীন', 'Ya-Sin')}</a></div></div></section>`}
-${sec(`${title('খেলে খেলে শেখা', 'Learn by playing', st('দিনে পাঁচ মিনিট হলেও চলে।', 'Even five minutes a day helps.'), more('review', 'সব খেলা', 'All games'))}<div class="gm">${GAMES.slice(1, 5).map(gameCard).join('')}</div>`, 'alt')}
-${isNew ? promise() + sec(`${title('অনেকে যা জানতে চান', 'Questions people ask', '', more('faq', 'সব প্রশ্ন', 'All questions'))}${faqList(PG.faq.x, 5)}`, 'faq')
-    : sec(`<div class="duo"><div><h2>${st('আজকের আয়াত', 'Verse of the day')}</h2>${ayah(va, 'fine')}</div><div><h2>${st('হাতের কাছে', 'Close at hand')}</h2>${quick(['quran', 'abc', 'words', 'tables', 'quran/dua', 'me'])}</div></div>`)}
+${small ? '' : games}
+${isNew ? promise() + sec(`${title('অনেকে যা জানতে চান', 'Questions people ask', '', more('faq', 'সব প্রশ্ন', 'All questions'))}${faqList(PG.faq.x, 5)}`, 'faq') : small ? '' : day}
 ${isNew ? `<section class="band deep last"><div class="wrap">${rosette(16)}<h2>${st('আজ একটা শব্দ দিয়েই শুরু হোক।', 'Start with one word today.')}</h2><div class="row mid"><a class="btn g lg" href="${to('1')}">${solo('লেসন ১ খুলুন', 'Open Lesson 1')}</a><a class="btn gl lg" href="${to('abc')}">${solo('আগে অক্ষর শিখব', 'Learn the letters first')}</a></div></div></section>` : ''}`;
 
   $('#sk').onclick = () => {
@@ -121,6 +153,7 @@ ${isNew ? `<section class="band deep last"><div class="wrap">${rosette(16)}<h2>$
     $('#sk').innerHTML = skyLabel(sky.now);
     tint();
   };
+  if (small) { centre($(`.books [data-bk="${L[nextL() - 1].bk}"]`)); playFive(); }
   reachNow(+$('#wn').value);
   $('#wn').oninput = e => reachNow(+e.target.value);
   $('.qxc .chips').onclick = e => {

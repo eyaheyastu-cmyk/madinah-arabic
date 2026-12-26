@@ -11,15 +11,24 @@ const lessonRow = n => {
   const l = L[n - 1];
   return `<li><a class="${isDone(n) ? 'done' : ''}" href="${to(String(n))}"><span class="num">${isDone(n) ? icon(I.tick) : N(l.no)}</span><span>${st(l.b, l.e)}</span></a></li>`;
 };
+const unfolded = new Set([1]);                                                    // phones: the books whose lessons are listed
 function lessons(b) {
   b = +b;
   const n = b ? b : 0, home0 = ['home', 'হোম', 'Home'];
   if (!BKS.includes(b)) {
+    if (!BUILD) unfolded.add(L[(parseInt(store.get('pos', '')) || 1) - 1]?.bk || 1);
     main.innerHTML = head({
       k: 'lessons', star: 8, up: [home0, ['', 'লেসন', 'Lessons']], t: st('পুরো কোর্স: আট বই', 'The full course: eight books'),
       p: st(`${bd(L.length)}টা লেসন। একদম নতুন হলে অক্ষর দিয়ে শুরু করুন, আগে কিছু শেখা থাকলে লেভেল দেখে নিন।`, `${L.length} lessons. If you are new, start with the letters. If you already know some Arabic, find your level.`),
       side: `<div class="row"><a class="btn g" href="${to('abc')}">${solo('অক্ষর থেকে শুরু', 'Start with the letters')}</a><a class="btn gl" href="${to('level')}">${icon(I.aim)}${solo('আমার লেভেল দেখি', 'Find your level')}</a></div>`,
-    }) + sec(BKS.map(x => `<section class="cb" data-bk="${x}"><header><a href="${to('lessons/' + x)}">${rosette(PETALS[x])}<span><small>${solo(...bookName(x))}</small><h2>${st(...BOOKS[x])}</h2></span>${icon(I.right)}</a><p>${st(...PG.books[x - 1].d)}</p></header><ol class="cl">${inBook(x).map(lessonRow).join('')}</ol></section>`).join(''), 'und course');
+    }) + sec(BKS.map(x => `<section class="cb${unfolded.has(x) ? ' unf' : ''}" data-bk="${x}"><header><a href="${to('lessons/' + x)}">${rosette(PETALS[x])}<span><small>${solo(...bookName(x))}</small><h2>${st(...BOOKS[x])}</h2></span>${icon(I.right)}</a><p>${st(...PG.books[x - 1].d)}</p></header><button class="cbt" aria-expanded="${unfolded.has(x)}">${solo(`${bd(inBook(x).length)}টা লেসন`, `${inBook(x).length} lessons`)}<span class="bar"><i style="width:${BUILD ? 0 : (doneIn(x) / inBook(x).length) * 100}%"></i></span>${icon(I.chev)}</button><ol class="cl">${inBook(x).map(lessonRow).join('')}</ol></section>`).join(''), 'und course');
+    main.onclick = e => {
+      const t = e.target.closest('.cbt'), c = t?.closest('.cb'), k = +c?.dataset.bk;
+      if (!t) return;
+      const on = c.classList.toggle('unf');
+      t.setAttribute('aria-expanded', on);
+      on ? unfolded.add(k) : unfolded.delete(k);
+    };
     return {
       t: ['আরবি কোর্স: মদিনা আরবি বই ১ থেকে ৮', 'Arabic course: Madinah Arabic Books 1 to 8'],
       d: [`মদিনা আরবি বই ১ থেকে ৮ ধরে ${bd(L.length)}টা লেসনের পুরো তালিকা, একদম শুরু থেকে।`, `The full list of ${L.length} free Arabic lessons that follow Madinah Arabic Books 1 to 8, from the first word to advanced grammar.`],
@@ -74,6 +83,15 @@ ${l.sc ? `<div class="scn" aria-hidden="true">${l.sc.split('+').map(x => `<img s
 <section class="stp" id="practice"><h2>${st('প্র্যাকটিস', 'Practice')}</h2><div id="pz"></div>${worksheet(l)}</section>
 </div><div class="foot wrap" id="lf"></div></div>`;
   wireLesson(l, n);
+  sideways($('.body', main), d => {
+    const j = STEPS.findIndex(x => SSUB[x[0]] == $('.stp.on')?.id) + d;
+    return STEPS[j] && [solo(STEPS[j][1], STEPS[j][2]), n + '/' + STEPS[j][0]];
+  });
+  $('.steps').onclick = e => {
+    if (!e.target.closest('a') || !finger.matches || store.get('hint', 0)) return;
+    store.set('hint', 1);
+    toast('আঙুল দিয়ে পাশে টেনেও ধাপ বদলানো যায়।', 'You can also swipe sideways to change the step.');
+  };
   step(s);
   return lessonMeta(l);
 }
@@ -134,7 +152,12 @@ function wireLesson(l, n) {
     if (v == 'card') flash($('#wv'), shuf(l.v), () => show('grid')); else $('#wv').innerHTML = words(l.v);
   };
   if (view == 'card' && !BUILD) show('card');
-  $('#vw').onclick = e => { const b = e.target.closest('[data-v]'); if (b) show(b.dataset.v); };
+  $('#vw').onclick = e => {
+    const b = e.target.closest('[data-v]');
+    if (!b) return;
+    show(b.dataset.v);
+    if (b.dataset.v == 'card' && narrow.matches) $('#words').scrollIntoView();     // on a phone the card would be below the screen
+  };
   /* rules: cover the table and test yourself */
   const R = $('#rules');
   const open1 = t => t.classList.add('on');

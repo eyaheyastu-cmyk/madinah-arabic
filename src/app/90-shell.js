@@ -2,11 +2,11 @@
 const PAGE = {                                                                    // [Bangla, English, icon, what it is for]
   home: ['হোম', 'Home', I.home], lessons: ['লেসন', 'Lessons', I.book, 'আট বই, ১২৩টা লেসন', 'Eight books, 123 lessons'],
   quran: ['কুরআন', 'Qur’an', I.moon, 'পড়ুন, শুনুন, খুঁজুন', 'Read, listen and search'], top: ['১২৫ শব্দ', '125 words', I.star, 'কুরআনের প্রায় অর্ধেক', 'Almost half of the Qur’an'],
-  review: ['প্র্যাকটিস', 'Practice', I.pen, 'খেলা আর রিভিশন', 'Games and review'], tafheem: ['তাফহীম', 'Tafheem', I.book, 'আয়াতের তাফসীর', 'Commentary in Bangla'],
-  abc: ['অক্ষর ও হরকত', 'Alphabet', I.pen, 'একদম শুরু থেকে', 'From the very start'], level: ['আমার লেভেল', 'Find your level', I.aim, 'কোথা থেকে শুরু করবেন', 'Know where to start'],
-  tables: ['দরকারি ছক', 'Grammar tables', I.grid, 'সব নিয়ম এক পাতায়', 'Every rule on one page'], words: ['সব শব্দ', 'Dictionary', I.find, 'লেসনের শব্দ খুঁজুন', 'Find any word you met'],
-  'quran/words': ['শব্দে শব্দে', 'Word by word', I.eye, 'ছোট সূরার প্রতিটা শব্দ', 'Short surahs, every word'], 'quran/dua': ['কুরআনের দোয়া', 'Prayers', I.moon, 'কখন পড়বেন সহ', 'And when to use them'],
-  'quran/saved': ['সেভ করা আয়াত', 'Saved verses', I.star], me: ['আমার অগ্রগতি', 'My progress', I.chart, 'ব্যাজ, দিন, ব্যাকআপ', 'Badges, days, backup'],
+  review: ['প্র্যাকটিস', 'Practice', I.pen, 'খেলা আর রিভিশন', 'Games and review'], tafheem: ['তাফহীম', 'Tafheem', I.note, 'আয়াতের তাফসীর', 'Commentary in Bangla'],
+  abc: ['অক্ষর ও হরকত', 'Alphabet', I.ayn, 'একদম শুরু থেকে', 'From the very start'], level: ['আমার লেভেল', 'Find your level', I.aim, 'কোথা থেকে শুরু করবেন', 'Know where to start'],
+  tables: ['দরকারি ছক', 'Grammar tables', I.grid, 'সব নিয়ম এক পাতায়', 'Every rule on one page'], words: ['সব শব্দ', 'Dictionary', I.dict, 'লেসনের শব্দ খুঁজুন', 'Find any word you met'],
+  'quran/words': ['শব্দে শব্দে', 'Word by word', I.gloss, 'ছোট সূরার প্রতিটা শব্দ', 'Short surahs, every word'], 'quran/dua': ['কুরআনের দোয়া', 'Prayers', I.dua, 'কখন পড়বেন সহ', 'And when to use them'],
+  'quran/saved': ['সেভ করা আয়াত', 'Saved verses', I.mark], 'review/cards': ['আজকের শব্দ', 'Today’s words', I.cards], me: ['আমার অগ্রগতি', 'My progress', I.chart, 'ব্যাজ, দিন, ব্যাকআপ', 'Badges, days, backup'],
 };
 for (const k of INFOPAGES) PAGE[k] = [...PG[k].t, I.info];
 const MORE = ['abc', 'level', 'tables', 'words', 'quran/words', 'quran/dua', 'me', 'tafheem', ...INFOPAGES].map(k => [k, PAGE[k][2], PAGE[k][0], PAGE[k][1]]);
@@ -30,7 +30,7 @@ const siteName = () => plain(CFG.name.bn, CFG.name.en);
 const madeBy = c => `<p class="mkby ${c}" lang="en">${c && CFG.author.photo ? `<img src="${IMG[CFG.author.photo + '-small']}" alt="" width="144" height="144">` : ''}<span>${CFG.author.app} <span class="by1">by <a href="${to('about')}">${CFG.author.name}</a></span></span></p>`;
 const nowIn = (k, on) => (k == on ? ' aria-current="page"' : '');
 
-let drawn = '';                                                                   // the language the footer was drawn in
+let drawn = '', lit1 = '';                                                        // the language the footer was drawn in, the lit place in the bar at the bottom
 function shell(h) {
   const on = section(h);
   if (SITE && !HASH) otherLanguage();
@@ -39,6 +39,8 @@ function shell(h) {
   $('#nv').innerHTML = mainNav().map(k => `<a href="${to(k)}"${nowIn(k, on)}>${name1(k)}</a>`).join('')
     + `<div class="pop"><button id="mo" aria-expanded="false" aria-controls="mm">${solo('আরও', 'More')}${icon(I.chev)}</button><div class="panel" id="mm" hidden>${moreNav.map(k => `<a href="${to(k)}">${icon(PAGE[k][2])}<span><b>${name1(k)}</b><small>${PAGE[k][3] ? solo(PAGE[k][3], PAGE[k][4]) : solo('সবচেয়ে বেশি জানতে চাওয়া', 'What people ask most')}</small></span></a>`).join('')}</div></div>`;
   $('#tb').innerHTML = ['home', 'lessons', 'quran', 'top', 'review'].map(k => `<a href="${to(k)}"${nowIn(k, tab(h))}><i>${icon(PAGE[k][2])}</i><span>${name1(k)}</span></a>`).join('');
+  $('#tb').classList.toggle('go', !!lit1 && lit1 != tab(h));
+  lit1 = tab(h);
   phoneBar(h);
   $('#fb').innerHTML = `${icon(I.find)}<span>${solo('খুঁজুন', 'Search')}</span><kbd aria-hidden="true">/</kbd>`;
   $('#lg').innerHTML = `${icon(I.globe)}<span>${LANGS.find(x => x[0] == mode)[1]}</span>${icon(I.chev)}`;
@@ -85,11 +87,20 @@ function popup(btn, panel, open = panel.hidden) {
 }
 const shutPopups = () => { for (const p of $$('.panel:not([hidden])')) popup($(`[aria-controls="${p.id}"]`), p, false); };
 
+/* a page as a small tile in the colour of that page, with its picture */
+const HUE = { words: 'words', tables: 'tables', me: 'me', level: 'level', tafheem: 'tafheem', review: 'review' };
+const tile = (k, t) => { const h = k.split('/')[0]; return `<a href="${to(k)}"${HUE[h] ? ` data-k="${h}"` : h == 'abc' || h == 'lessons' ? ' data-bk="1"' : ''}${nowIn(k, cur)}><i>${icon((PAGE[k] || PAGE[h])[2])}</i>${t}</a>`; };
+
 /* the whole menu, for phones */
 function menu() {
-  const d = $('#menu');
-  d.innerHTML = `<div class="dl"><div class="sh"><b class="mn1">${siteName()}</b>${closeBtn()}</div><nav class="fg" ${lab('সব পাতা', 'All pages')}>${groupList()}</nav><div class="ml1"><h2>${solo('ভাষা', 'Language')}</h2><div class="chips">${LANGS.map(x => `<button data-lang="${x[0]}" lang="${x[0] == 'en' ? 'en' : 'bn'}" aria-pressed="${x[0] == mode}">${x[1]}</button>`).join('')}</div><button class="btn" id="mset">${icon(I.gear)}${solo('সেটিং', 'Settings')}</button></div></div>`;
+  const d = $('#menu'), dark = DOC.dataset.theme == 'dark', G = GROUP();
+  d.innerHTML = `<div class="dl"><div class="sh"><b class="mn1">${$('.logo svg').outerHTML}${siteName()}</b>${closeBtn()}</div>
+<nav class="mt0" ${lab('সব পাতা', 'All pages')}>${G.slice(0, 3).map(g => `<h2>${solo(...g[0])}</h2><div class="mtl">${g[1].map(k => tile(k, `<span>${name1(k)}</span>`)).join('')}</div>`).join('')}</nav>
+<div class="ml1"><h2>${solo('ভাষা', 'Language')}</h2><div class="chips">${LANGS.map(x => `<button data-lang="${x[0]}" lang="${x[0] == 'en' ? 'en' : 'bn'}" aria-pressed="${x[0] == mode}">${x[1]}</button>`).join('')}</div>
+<div class="mb2"><button class="btn" id="mdk">${icon(dark ? I.sun : I.moon)}${dark ? solo('আলো করুন', 'Light mode') : solo('অন্ধকার করুন', 'Dark mode')}</button><button class="btn" id="mset">${icon(I.gear)}${solo('সেটিং', 'Settings')}</button></div>${installBox()}</div>
+<nav class="mi1" ${lab('সাইটের তথ্য', 'About this site')}>${G[3][1].map(k => `<a href="${to(k)}">${name1(k)}</a>`).join('')}</nav>${madeBy('inm')}</div>`;
   $('#mset').onclick = () => { d.close(); settings(); };
+  $('#mdk').onclick = () => { store.set('dark', !dark); setTheme(); menu(); $('#mdk').focus(); };
   openDialog(d);
 }
 
@@ -107,6 +118,7 @@ function settings() {
 <div class="fd"><label for="sr">${solo('শব্দের উচ্চারণের গতি', 'Speed of spoken words')}</label><input type="range" id="sr" min=".5" max="1.1" step=".1" value="${rate}"></div>
 <div class="fd"><label for="sq1">${solo('কুরআনের ক্বারী', 'Qur’an reciter')}</label><select id="sq1">${QARI.map(q => `<option value="${q[0]}"${q == qari() ? ' selected' : ''}>${plain(q[1], q[2])}</option>`).join('')}</select></div>
 <div class="sw"><label for="ptr">${solo('শব্দের নিচে উচ্চারণ দেখান', 'Show pronunciation under words')}</label><input type="checkbox" id="ptr"${document.body.classList.contains('x-tr') ? '' : ' checked'}></div>
+${canPulse() ? `<div class="sw"><label for="vib">${solo('উত্তর দিলে ফোন হালকা কাঁপুক', 'A light vibration when you answer')}</label><input type="checkbox" id="vib"${store.get('vib', true) ? ' checked' : ''}></div>` : ''}
 <button class="btn" id="rs">${solo('সব অগ্রগতি মুছুন', 'Delete all progress')}</button></div>`;
   $('#sl').onclick = e => {
     const b = e.target.closest('[data-v]');
@@ -125,6 +137,7 @@ function settings() {
   $('#sr').onchange = e => { rate = +e.target.value; store.set('rate', rate); speak('السَّلَامُ عَلَيْكُمْ'); };
   $('#sq1').onchange = e => store.set('qari', e.target.value);
   $('#ptr').onchange = e => { document.body.classList.toggle('x-tr', !e.target.checked); store.set('notr', !e.target.checked); };
+  if ($('#vib')) $('#vib').onchange = e => { store.set('vib', e.target.checked); pulse('ok'); };
   let sure = false;
   $('#rs').onclick = () => {
     if (!sure) { sure = true; $('#rs').innerHTML = solo('নিশ্চিত? আবার চাপ দিন', 'Are you sure? Tap again'); return; }
@@ -145,8 +158,8 @@ function otherLanguage() {
 
 /* keep the site on the phone like an app */
 let installer = null;
-const installBox = () => (SITE && !HASH ? `<div class="inst" id="inst"${installer ? '' : ' hidden'}>${icon(I.down)}<span><b>${solo('ফোনে অ্যাপ হিসেবে রাখুন', 'Keep it on your phone')}</b><small>${solo('ইন্টারনেট ছাড়াও খুলবে।', 'It opens even without the internet.')}</small></span><button class="btn p" id="ib">${solo('রাখুন', 'Install')}</button></div>` : '');
-const showInstall = () => { const p = $('#inst'); if (p) p.hidden = !installer; };
+const installBox = () => (SITE && !HASH ? `<div class="inst"${installer ? '' : ' hidden'}>${icon(I.down)}<span><b>${solo('ফোনে অ্যাপ হিসেবে রাখুন', 'Keep it on your phone')}</b><small>${solo('ইন্টারনেট ছাড়াও খুলবে।', 'It opens even without the internet.')}</small></span><button class="btn p" data-ib>${solo('রাখুন', 'Install')}</button></div>` : '');
+const showInstall = () => { for (const p of $$('.inst:not(#ofl)')) p.hidden = !installer; };
 
 /* Save what is not on the device yet: every picture, the Arabic text and the translations the reader has chosen. Lessons and
    code are kept by the service worker already. Same place as KEPT in sw.js. */

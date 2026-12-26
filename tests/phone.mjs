@@ -67,6 +67,8 @@ for (const [u, lit, up] of KINDS)
       await p.evaluate(() => scrollBy(0, 1));
       await p.waitForTimeout(300);
       check(name + 'is drawn in few layers', layers.length && layers.length <= 7, layers.map(l => `${Math.round(l.width)}x${Math.round(l.height)}`));
+      const big = layers.filter(l => l.height > 2 * PHONE.height);                  // the background, one sheet with everything on it, and the site inside the Tafheem page
+      check(name + 'is drawn on one sheet', big.length <= (/tafheem/.test(u) ? 3 : 2), big.map(l => `${Math.round(l.width)}x${Math.round(l.height)}`));
 
       /* the hour changes the sky on the home page and nothing else */
       if (up != null) {

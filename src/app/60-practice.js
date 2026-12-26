@@ -94,6 +94,7 @@ function sprint(h, W, back) {
     B.forEach((b, i) => (b.onclick = () => {
       const ok = o[i] == v;
       grade(v.a, ok);
+      pulse(ok ? 'ok' : 'no');
       if (ok) n++;
       $('#sn').innerHTML = N(n);
       b.classList.add(ok ? 'ok' : 'no');
@@ -146,6 +147,7 @@ function pairs(h, W, back) {
     }
     setTimeout(() => two1.forEach(x => x.classList.add('ok')), 300);
     grade(c.v.a, true);
+    pulse('ok');
     open = [];
     if (++ok < six.length) return;
     party();

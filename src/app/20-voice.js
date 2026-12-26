@@ -45,6 +45,7 @@ function bump() {
     toast('আজকের লক্ষ্য পূরণ!', 'Today’s goal reached!');
     party();
   }
+  freshWeek();
 }
 function party() {
   if (calm.matches || document.hidden) return;

@@ -11,6 +11,7 @@ document.addEventListener('click', e => {
   if ((b = at('dialog')) && (e.target == b || at('[data-x]'))) return b.close();
   if ((b = at('#mo, #lg'))) return popup(b, document.getElementById(b.getAttribute('aria-controls')));
   if ((b = at('.panel a'))) shutPopups();
+  if (at('#ttl')) return toTop();
   if (at('#fb')) return finder();
   if (at('#gr')) return settings();
   if (at('#mb')) return menu();
@@ -18,7 +19,7 @@ document.addEventListener('click', e => {
   if (at('.skip')) { e.preventDefault(); return main.focus(); }
   if (at('[data-print]')) return print();
   if ((b = at('[data-share]'))) return share(document.title, to(b.dataset.share));
-  if (at('#ib')) { const x = installer; installer = null; x?.prompt(); return showInstall(); }
+  if (at('[data-ib]')) { const x = installer; installer = null; x?.prompt(); return showInstall(); }
 
   if ((b = at('[data-taf]')) && canFrame() && navigator.onLine && !e.ctrlKey && !e.metaKey) { e.preventDefault(); return tafPeek(b.dataset.taf); }
   if ((b = at('[data-open]'))) return topSheet(+b.dataset.open);
@@ -39,7 +40,11 @@ document.addEventListener('click', e => {
   }
   if ((b = at('[data-r]')) && at('#rb'))
     return { t: rtoggle, p: () => rstep(-1), n: () => rstep(1), x: rstop, r: () => { RE.rep = RE.rep ? 0 : 1; store.set('rep', RE.rep); rbar(); } }[b.dataset.r]();
-  if ((b = at('[data-say]'))) speak(b.dataset.say);
+  if ((b = at('[data-say]'))) {
+    const off = () => b.classList.remove('saying');
+    for (const x of $$('.saying')) x.classList.remove('saying');
+    if (speak(b.dataset.say, off)) { b.classList.add('saying'); setTimeout(off, 5000); }
+  }
 });
 document.addEventListener('keydown', e => {
   const typing = /INPUT|TEXTAREA|SELECT/.test(e.target.tagName);
