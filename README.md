@@ -3,6 +3,8 @@
 **Madina Arabic Learning App by Md Eyah Eya**
 MSc, Department of Statistics and Data Science, Jahangirnagar University
 
+**Website: https://eyaheyastu-cmyk.github.io/madinah-arabic-book-1-html/** · বাংলা: https://eyaheyastu-cmyk.github.io/madinah-arabic-book-1-html/bn/
+
 A free website for learning Arabic to understand the Qur’an, in English and Bangla.
 
 - 123 lessons that follow the order of the Madinah Arabic Reader, books 1 to 8: words, grammar, conversations, verses, practice

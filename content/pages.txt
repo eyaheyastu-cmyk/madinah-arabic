@@ -114,12 +114,12 @@ L Cookie, বিজ্ঞাপন বা ভিজিটর গোনার ট
 L বাইরের ফন্ট বা স্ক্রিপ্ট, সব কিছু এই সাইট থেকেই আসে | Outside fonts or scripts; everything comes from this site
 H কখন অন্য সাইটে যোগাযোগ হয় | When another site is contacted
 L তিলাওয়াতে চাপ দিলে অডিও আসে everyayah.com থেকে | When you play a recitation, the audio comes from everyayah.com
-L তাফহীম খুললে পাতা আসে amartafheem.com থেকে | When you open Tafheem, the page comes from amartafheem.com
-P তখন সেই সাইট আপনার IP address দেখতে পায়, যেকোনো ওয়েবসাইটে গেলে যেমন হয়। আপনি চাপ না দিলে এসব সাইটে কিছুই যায় না। | Those sites then see your IP address, as any website you visit does. Nothing is sent to them until you press the button.
+L তাফহীম খুললে পাতা আসে amartafheem.com থেকে। সেটা আলাদা সাইট, দর্শক গোনার জন্য তারা Google Analytics ব্যবহার করে | When you open Tafheem, the page comes from amartafheem.com, a separate site that uses Google Analytics to count its visitors
+P তখন সেই সাইট আপনার IP address দেখতে পায়, আর সেখানে তাদের নিজের নিয়ম চলে, যেকোনো ওয়েবসাইটে গেলে যেমন হয়। তিলাওয়াত না চালালে আর তাফহীম না খুললে এসব সাইটে কিছুই যায় না। | Those sites then see your IP address and follow their own rules, as any website you visit does. If you play no recitation and do not open Tafheem, nothing is sent to them.
 H আমাদের লিখলে বা ফোন করলে | When you write or call
 P তখন আপনার ইমেইল বা ফোন নম্বর আমরা দেখতে পাই। সেটা শুধু আপনাকে উত্তর দেওয়ার জন্য। | We then see your email address or phone number. We use it only to answer you.
 H সাইটের হোস্ট | Our host
-P যে কোম্পানির সার্ভারে সাইটটা রাখা, তারা নিরাপত্তার জন্য সাধারণ সার্ভার লগ (যেমন IP address) রাখতে পারে। আমরা সেগুলো দিয়ে কাউকে চিনি না। | The company whose servers hold this site may keep ordinary server logs, such as IP addresses, for security. We do not use them to identify anyone.
+P সাইটটা রাখা আছে GitHub Pages এ। নিরাপত্তার জন্য GitHub দর্শকদের IP address রেখে দেয়, [তাদের নিজের নিয়মে](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)। সেই তালিকা আমরা দেখতে পাই না। | This site is hosted on GitHub Pages. For security, GitHub keeps the IP addresses of visitors, under [its own privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). We cannot see that list.
 H শিশুরা | Children
 P শিশুদের জন্যও একই কথা: কোনো তথ্য নেওয়া হয় না। | The same is true for children: no data is collected.
 P শেষ বদল: ডিসেম্বর ২০২৬ | Last changed: December 2026
