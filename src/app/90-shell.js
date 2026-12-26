@@ -63,7 +63,7 @@ function menu() {
   const d = $('#menu');
   d.innerHTML = `<div class="dl"><div class="sh"><b class="mn1">${siteName()}</b>${closeBtn()}</div><nav class="fg" ${lab('সব পাতা', 'All pages')}>${groupList()}</nav><div class="ml1"><h2>${solo('ভাষা', 'Language')}</h2><div class="chips">${LANGS.map(x => `<button data-lang="${x[0]}" lang="${x[0] == 'en' ? 'en' : 'bn'}" aria-pressed="${x[0] == mode}">${x[1]}</button>`).join('')}</div><button class="btn" id="mset">${icon(I.gear)}${solo('সেটিং', 'Settings')}</button></div></div>`;
   $('#mset').onclick = () => { d.close(); settings(); };
-  d.showModal();
+  openDialog(d);
 }
 
 /* light, dark, or whatever the device uses */
@@ -72,7 +72,7 @@ const setTheme = () => { DOC.dataset.theme = store.get('dark', night.matches) ? 
 night.addEventListener?.('change', setTheme);
 
 function settings() {
-  const d = $('#set'), dk = store.get('dark', null);
+  const d = $('#set'), dk = store.get('dark', null), from = d.open && document.activeElement?.closest('.seg')?.id;      // redrawn after a choice
   d.innerHTML = `<div class="dl"><div class="sh"><h2>${solo('সেটিং', 'Settings')}</h2>${closeBtn()}</div>
 <div class="fd"><span>${solo('ভাষা', 'Language')}</span>${seg('sl', LANGS.map(x => [x[0], x[1]]), mode, ['ভাষা', 'Language'])}</div>
 <div class="fd"><span>${solo('রং', 'Theme')}</span>${seg('sth', [['', solo('ডিভাইসের মতো', 'Same as device')], ['false', solo('আলো', 'Light')], ['true', solo('অন্ধকার', 'Dark')]], dk == null ? '' : String(dk), ['রং', 'Theme'])}</div>
@@ -106,7 +106,7 @@ function settings() {
     if (cur == 'home') route(true); else nav('home');
     toast('সব অগ্রগতি মুছে গেছে।', 'All progress has been deleted.');
   };
-  if (!d.open) d.showModal();
+  if (from) $(`#${from} [aria-pressed="true"]`).focus(); else openDialog(d);
 }
 
 /* tell a visitor once that the site also speaks their language */

@@ -53,7 +53,7 @@ function partner(l) {
 const bubble = (x, first) => `<div class="bub ${x.w == first ? '' : 'r'}"><span class="av" aria-hidden="true">${x.w.replace(/^الْ?/, '')[0]}</span><div class="bb" data-h="${plain('চাপ দিয়ে অর্থ দেখুন', 'Tap to see the meaning')}">${ar(x.w, 'who')}${ar(x.a, 'big')}<div class="bm">${say(x.a)}${mean(x)}</div></div></div>`;
 
 /* the exercises on paper: shown when printed, or without JavaScript */
-const worksheet = l => `<div class="wsp"><h3>${solo('ঠিক উত্তরে দাগ দিন', 'Choose the right answer')}</h3><ol>${l.p.map(p => `<li>${solo(p.q, p.qe)}<span>${p.o.map((o, i) => `<i></i>${solo(o, p.oe[i] || o)}`).join(' ')}</span></li>`).join('')}</ol>${l.w.length ? `<h3>${solo('আরবিতে লিখুন', 'Write in Arabic')}</h3><ol>${l.w.map(w => `<li>${solo(w.q, w.qe)}<u></u></li>`).join('')}</ol>` : ''}</div>`;
+const worksheet = l => `<div class="wsp"><h3>${solo('ঠিক উত্তরে দাগ দিন', 'Choose the right answer')}</h3><ol>${l.p.map(p => `<li>${solo(p.q, p.qe)}<span class="wo">${p.o.map((o, i) => `<i></i>${solo(o, p.oe[i] || o)}`).join(' ')}</span></li>`).join('')}</ol>${l.w.length ? `<h3>${solo('আরবিতে লিখুন', 'Write in Arabic')}</h3><ol>${l.w.map(w => `<li>${solo(w.q, w.qe)}<u></u></li>`).join('')}</ol>` : ''}</div>`;
 
 let LN = 0;                                                                       // the lesson on the page
 function lesson(n, s) {

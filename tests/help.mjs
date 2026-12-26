@@ -33,8 +33,8 @@ export const browser = () => chromium.launch();
 /* a visitor: saved values, screen, and nothing from other sites */
 export async function visitor(b, { store = {}, width = 1280, height = 800, outside, ...more } = {}) {
   const c = await b.newContext({ viewport: { width, height }, serviceWorkers: 'block', ...more });
-  await c.addInitScript(s => { for (const [k, v] of Object.entries(s)) if (localStorage.getItem('mdn_' + k) == null) localStorage.setItem('mdn_' + k, JSON.stringify(v)); }, store);
-  await c.route(u => !/^(localhost|127\.)/.test(u.hostname) && !/^(data|blob|file):/.test(u.protocol), r => (outside ? outside(r) : r.abort()));
+  await c.addInitScript(s => { try { for (const [k, v] of Object.entries(s)) if (localStorage.getItem('mdn_' + k) == null) localStorage.setItem('mdn_' + k, JSON.stringify(v)); } catch {} }, store);   // a blocked frame has no storage
+  await c.route(u => !/^(localhost|127\.)/.test(u.hostname) && !/^(data|blob|file):/.test(u.protocol), r => (/amartafheem/.test(r.request().url()) ? r.fulfill({ contentType: 'text/html', body: fs.readFileSync(new URL('tafheem.html', import.meta.url)) }) : outside ? outside(r) : r.abort()));
   const p = await c.newPage();
   p.problems = [];
   p.on('pageerror', e => p.problems.push(e.stack?.split('\n').slice(0, 3).join(' ') || e.message));
@@ -48,4 +48,13 @@ export async function many(list, n, worker) {
     while (i < list.length) await go(list[i++]);
   }));
 }
+/* the app has taken over from the saved page */
+export const ready = p => p.waitForFunction(() => document.documentElement.classList.contains('on'), null, { timeout: 8000 });
+/* what sticks out on the right, if anything */
+export const wide = p => p.evaluate(() => {
+  const w = innerWidth, d = document.documentElement;
+  if (d.scrollWidth <= w) return '';
+  const x = [...document.querySelectorAll('body *')].find(e => e.getBoundingClientRect().right > w + 1 && getComputedStyle(e).position != 'fixed' && !e.closest('[hidden]'));
+  return `${d.scrollWidth} > ${w} ${x ? x.tagName + '.' + x.className : ''}`;
+});
 export const wait = ms => new Promise(r => setTimeout(r, ms));

@@ -60,4 +60,6 @@ const crumbs = c => (c.length ? `<nav class="crumb" ${lab('আপনি এখ�
 const head = ({ k = '', bk, star = 8, up = [], t, p = '', side = '', c = '' }) =>
   `<header class="ph ${c}" data-k="${k}"${bk ? ` data-bk="${bk}"` : ''}><div class="wrap">${star ? rosette(star) : ''}<div class="pt">${crumbs(up)}<h1>${t}</h1>${p ? `<div class="pp rich">${p}</div>` : ''}</div>${side}</div></header>`;
 const sec = (html, c = '') => `<section class="sec ${c}"><div class="wrap">${html}</div></section>`;
+/* an Arabic word or sentence with its reading beside or below it */
+const beside = (...x) => `<span class="bes">${x.join('')}</span>`;
 const seg = (id, o, v, label) => `<div class="seg" id="${id}" role="group" ${label ? lab(...label) : ''}>${o.map(x => `<button data-v="${x[0]}" aria-pressed="${x[0] == v}">${x[1]}</button>`).join('')}</div>`;

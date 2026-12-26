@@ -267,8 +267,8 @@ assert len(PG['books']) == 8 and all(b['d'] and len(b['can']) > 1 for b in PG['b
 # ---------- translations of the Qur'an ----------
 ML = []
 for ln in lines('translations.txt'):
-    c, native, b, e, by = ln.split('|')
-    ML.append(dict(c=c, n=native, b=b, e=e, w=by, v=translation(c)[54, 17]))
+    c, native, b, e, by, by_bn = ln.split('|')
+    ML.append(dict(c=c, n=native, b=b, e=e, w=by, wb=by_bn, v=translation(c)[54, 17]))
 ML[0]['ar'] = arabic(54, 17)
 
 QN = [[bn, en, n, ar, int(p == 'medinan')] for _, bn, en, ar, n, p in SURAHS]

@@ -59,6 +59,18 @@ document.addEventListener('keydown', e => {
 $('header.top').addEventListener('focusout', e => { if (e.relatedTarget && !e.relatedTarget.closest('.pop')) shutPopups(); });
 addEventListener('scroll', () => window.rscroll?.(), { passive: true });
 
+/* paper is white, and nothing can be unfolded on it */
+let folded = [];
+addEventListener('beforeprint', () => {
+  DOC.dataset.theme = 'light';
+  folded = $$('main details:not([open])');
+  for (const d of folded) d.open = true;
+});
+addEventListener('afterprint', () => {
+  setTheme();
+  for (const d of folded) d.open = false;
+});
+
 setMode(mode);
 if (BUILD) window.APP = { route, path, L, SU, meta: () => META, ready: () => Promise.all(wanted().map(loadAll)), sky, rosette, petals: PETALS, books: BOOKS };
 else {

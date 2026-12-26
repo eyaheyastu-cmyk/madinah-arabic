@@ -29,8 +29,8 @@ kbd { font: 600 13px/1 var(--body); padding: 5px 8px; border-radius: 6px; border
   small { color: var(--mut); }
 }
 #mm { top: calc(100% - 6px); inset-inline: -120px auto; width: 580px; display: grid; grid-template-columns: 1fr 1fr; gap: 2px; }
-#lgm { width: 270px; }
-#lgm button b { flex: 1; }
+#lgm { width: 300px; }
+#lgm button b { flex: 1; white-space: nowrap; }
 #lgm [aria-pressed="true"] { background: var(--as); color: var(--a); }
 #mb { display: none; }
 

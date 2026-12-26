@@ -50,6 +50,6 @@ function finder() {
     (F[i] || $('#fq')).focus();
   };
   find();
-  d.showModal();
+  openDialog(d, plain('খুঁজুন', 'Search'));
   $('#fq').focus();
 }

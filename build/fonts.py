@@ -34,6 +34,19 @@ FONTS = [
 ]
 
 
+def upright_digits(f):
+    """Alegreya's usual digits are old-style: "60" looks like "6o". Its full-height ones become the usual ones."""
+    gsub = f['GSUB'].table
+    full = {}
+    for r in gsub.FeatureList.FeatureRecord:
+        if r.FeatureTag == 'lnum':
+            for i in r.Feature.LookupListIndex:
+                for s in gsub.LookupList.Lookup[i].SubTable: full.update(getattr(s, 'ExtSubTable', s).mapping)
+    for t in f['cmap'].tables:
+        for c in range(0x30, 0x3a):
+            if c in t.cmap: t.cmap[c] = full.get(t.cmap[c], t.cmap[c])
+
+
 def cut(i):
     family, path, weight, span, *only = FONTS[i]
     out = at(f'build/out/fonts/f{i}.woff2')
@@ -42,6 +55,7 @@ def cut(i):
     open(want, 'w', encoding='utf-8').write(only[0] if only else ''.join(sorted(chars)))
     if ' ' in weight:                                           # a variable font: keep only the weights we use
         f = instantiateVariableFont(TTFont(src), {'wght': tuple(map(int, weight.split()))})
+        if family == 'Alegreya': upright_digits(f)
         src = at(f'build/out/fonts/v{i}.ttf')
         f.flavor = None
         f.save(src)

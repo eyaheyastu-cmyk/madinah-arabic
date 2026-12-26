@@ -165,6 +165,7 @@ function readOptions(changed) {
       if (!b) return;
       store.set('mus', b.dataset.v == '1');
       draw();
+      $('#rm [aria-pressed="true"]').focus();
       changed('layout');
     };
     $('.tls').onchange = () => {

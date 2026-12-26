@@ -1,10 +1,10 @@
-en|English|ইংরেজি|English|Saheeh International
-bn|বাংলা|বাংলা|Bangla|Muhiuddin Khan
-ur|اردو|উর্দু|Urdu|Abul A’la Maududi
-id|Bahasa Indonesia|ইন্দোনেশীয়|Indonesian|Ministry of Religious Affairs, Indonesia
-tr|Türkçe|তুর্কি|Turkish|Diyanet İşleri
-fr|Français|ফরাসি|French|Muhammad Hamidullah
-es|Español|স্প্যানিশ|Spanish|Muhammad Isa García
-ru|Русский|রুশ|Russian|Elmir Kuliev
-zh|中文|চীনা|Chinese|Ma Jian
-sv|Svenska|সুইডিশ|Swedish|Knut Bernström
+en|English|ইংরেজি|English|Saheeh International|সহীহ ইন্টারন্যাশনাল
+bn|বাংলা|বাংলা|Bangla|Muhiuddin Khan|মুহিউদ্দীন খান
+ur|اردو|উর্দু|Urdu|Abul A’la Maududi|আবুল আ’লা মওদূদী
+id|Bahasa Indonesia|ইন্দোনেশীয়|Indonesian|Ministry of Religious Affairs, Indonesia|ইন্দোনেশিয়ার ধর্ম মন্ত্রণালয়
+tr|Türkçe|তুর্কি|Turkish|Diyanet İşleri|তুরস্কের ধর্ম বিষয়ক দপ্তর (দিয়ানেত)
+fr|Français|ফরাসি|French|Muhammad Hamidullah|মুহাম্মদ হামিদুল্লাহ
+es|Español|স্প্যানিশ|Spanish|Muhammad Isa García|মুহাম্মদ ঈসা গার্সিয়া
+ru|Русский|রুশ|Russian|Elmir Kuliev|এলমির কুলিয়েভ
+zh|中文|চীনা|Chinese|Ma Jian|মা জিয়ান
+sv|Svenska|সুইডিশ|Swedish|Knut Bernström|ক্নুট বার্নস্ট্রম

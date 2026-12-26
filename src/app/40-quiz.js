@@ -22,8 +22,8 @@ function others(v, n) {
 function qWord(v) {
   const o = shuf([v, ...others(v, 3)]), c = o.indexOf(v);
   if (!(v.i && Math.random() < 0.5) && Math.random() < 0.5)
-    return { w: v.a, ask: ar(v.a, 'big', ` data-say="${v.a}"`) + MEANS(), ops: o.map(x => st(x.b, x.e)), c, x: tr(v) + inl(v.b, v.e) };
-  return { w: v.a, ask: (v.i ? pic(v.i) : quote(v.b, v.e)) + WHICH(), ops: o.map(x => ar(x.a)), c, x: ar(v.a) + tr(v) };
+    return { w: v.a, ask: ar(v.a, 'big', ` data-say="${v.a}"`) + MEANS(), ops: o.map(x => st(x.b, x.e)), c, x: beside(tr(v), `<span>${inl(v.b, v.e)}</span>`) };
+  return { w: v.a, ask: (v.i ? pic(v.i) : quote(v.b, v.e)) + WHICH(), ops: o.map(x => ar(x.a)), c, x: beside(ar(v.a), tr(v)) };
 }
 function qGrammar(p) {
   const o = shuf(p.o.map((b, i) => ({ b, e: p.oe[i], i })));
@@ -74,7 +74,9 @@ function lessonQs(l) {
 function quiz(host, qs, end) {
   let i = 0, score = 0;
   const miss = [];
-  const next = () => { i++; draw(); host.scrollIntoView({ block: 'nearest' }); };
+  /* questions differ in height: bring the top back when it has left the screen */
+  const bring = () => { const y = host.getBoundingClientRect().top; if (y < 60 || y > innerHeight * 0.6) host.scrollIntoView(); };
+  const next = () => { i++; draw(); bring(); };
   function answer(ok, q, extra = '') {
     if (ok) score++; else miss.push(q);
     if (q.w) grade(q.w, ok); else bump();
@@ -132,7 +134,7 @@ function quiz(host, qs, end) {
         qa.onclick = null;
         $$('.tile,#ck', qa).forEach(x => (x.disabled = true));
         $('.tiles', qa).hidden = $('#ck', qa).hidden = true;
-        answer(pick.map(x => x.w).join(' ') == q.build.join(' '), q, ar(q.full, 'big') + q.x);
+        answer(pick.map(x => x.w).join(' ') == q.build.join(' '), q, beside(ar(q.full, 'big'), q.x));
       }
     };
   }

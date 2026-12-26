@@ -92,7 +92,7 @@ dialog:has(.tpk) { width: min(1240px, calc(100vw - 32px)); }
 @media (max-width: 720px) {
   .tabsb, .rtb { top: 60px; }
   .tabsb a { padding: 13px 13px 10px; }
-  .rtb { .btn span { display: none; } .btn { padding-inline: 13px; } label:first-child { flex: 1 1 130px; } label { flex: 1 1 96px; } .wrap { flex-wrap: nowrap; gap: 7px; } select { padding-inline: 12px 30px; background-position: right 8px center; } }
+  .rtb { .btn span { display: none; } .btn { padding-inline: 13px; } label:first-child { flex: 1 1 100px; } label { flex: 0 0 114px; } .wrap { flex-wrap: nowrap; gap: 7px; } select { padding-inline: 11px 27px; background-position: right 7px center; } }
   .rv { gap: 0; flex-direction: column; padding: 20px 0 8px; > .num { margin: 0 0 4px; } .txt { font-size: calc(30px * var(--arz)) !important; } }
   .rv { scroll-margin-top: 44px; }
   .mus { font-size: calc(28px * var(--arz)) !important; }
@@ -100,7 +100,8 @@ dialog:has(.tpk) { width: min(1240px, calc(100vw - 32px)); }
   .vs .vsh { margin-inline: -18px; }
   .vb .btn { flex: 1 1 44%; }
   .tfg { padding-inline: 0; }
-  .tz .btn { padding-inline: 12px; }
+  .tbr { gap: 8px; .pick { flex: 1 1 0; min-width: 0; } .tfn { order: 3; flex: 1 0 100%; } .tz { margin: 0; gap: 8px; flex-wrap: nowrap; } #tfu { padding-inline: 12px; span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } } }
+  #tsb { width: 100%; justify-content: flex-start; .i:last-child { margin-inline-start: auto; } }
   .tfr { height: max(520px, calc(100dvh - 190px)); }
   dialog:has(.tpk) { width: 100vw; }
   .sc1 { padding: 10px 14px; gap: 12px; }

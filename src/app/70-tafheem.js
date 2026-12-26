@@ -111,7 +111,7 @@ function tafheem(p = '') {
     k: 'tafheem', star: 0, c: 'tfh', up: [['quran', 'কুরআন', 'The Qur’an'], ['', 'তাফহীম', 'Tafheem']], t: st('তাফহীমুল কুরআন', 'Tafheemul Quran'),
     p: solo('সাইয়েদ আবুল আ’লা মওদূদী রহ. এর অনুবাদ ও তাফসীর, আমার তাফহীম (amartafheem.com) থেকে', 'Translation and commentary by Sayyid Abul A’la Maududi, from Amar Tafheem (amartafheem.com). In Bangla.'),
     side: `<div class="row"><a class="btn gl" href="${TW}/search" target="_blank" rel="noopener">${icon(I.find)}${solo('বিষয় খুঁজুন', 'Search topics')}</a><a class="btn gl" href="${TW}/audio-quran" target="_blank" rel="noopener">${icon(I.say)}${solo('অডিও কুরআন', 'Audio Qur’an')}</a></div>`,
-  }) + `<div class="wrap tfg"><div class="tfm"><div class="tbr"><div class="pick"><button class="btn" id="tsb" aria-expanded="false" aria-controls="tsl"></button><div id="tsl"><input type="search" id="tsi" autocomplete="off" ${lab('সূরা খুঁজুন', 'Find a surah')} placeholder="${plain('সূরার নাম বা নম্বর', 'Surah name or number')}"><div id="tss"></div></div></div><div class="tfn" id="tfn"></div><div class="row tz">${canFrame() ? zoomBtns() + `<button class="btn" id="tfu" aria-pressed="false">${icon(I.full)}${solo('পুরো পর্দা', 'Full screen')}</button>` : ''}</div></div>
+  }) + `<div class="wrap tfg"><div class="tfm"><div class="tbr"><div class="pick"><button class="btn" id="tsb" aria-expanded="false" aria-controls="tsl"></button><div id="tsl"><input type="search" id="tsi" autocomplete="off" ${lab('সূরা খুঁজুন', 'Find a surah')} placeholder="${plain('সূরার নাম বা নম্বর', 'Surah name or number')}"><div id="tss"></div></div></div><div class="tfn" id="tfn"></div><div class="row tz">${canFrame() ? zoomBtns() + `<button class="btn" id="tfu" aria-pressed="false">${icon(I.full)}<span>${solo('পুরো পর্দা', 'Full screen')}</span></button>` : ''}</div></div>
 <div class="chips" id="tvs" role="group" ${lab('কী দেখবেন', 'What to show')}>${TV.map(x => `<button data-v1="${x[0]}">${solo(x[1], x[2])}</button>`).join('')}</div><div class="tfr" id="tfr"></div><p class="src">${solo('এই অংশের সব লেখা amartafheem.com এর, সরাসরি সেখান থেকে দেখানো হয়।', 'Everything in this panel belongs to amartafheem.com and is shown live from there.')} <a id="tou" target="_blank" rel="noopener">${solo('মূল সাইটে খুলুন', 'Open the original')}</a></p></div><div id="tfx"></div></div>`;
   const list = () => {
     const q = norm(undigit($('#tsi').value.trim())), R = QN.map((n, i) => [n, i + 1]).filter(([n, i]) => !q || String(i) == q || norm(n[0] + ' ' + n[1]).includes(q));
@@ -161,7 +161,7 @@ function tafheem(p = '') {
     const full = o => {
       $('.tfm').classList.toggle('full', o);
       $('#tfu').setAttribute('aria-pressed', o);
-      $('#tfu').innerHTML = icon(o ? I.x : I.full) + (o ? solo('ছোট করুন', 'Exit') : solo('পুরো পর্দা', 'Full screen'));
+      $('#tfu').innerHTML = `${icon(o ? I.x : I.full)}<span>${o ? solo('ছোট করুন', 'Exit') : solo('পুরো পর্দা', 'Full screen')}</span>`;
       if (!o) up();
     };
     $('#tfu').onclick = () => full(!$('.tfm').classList.contains('full'));

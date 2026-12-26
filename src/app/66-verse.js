@@ -13,15 +13,18 @@ const verseHead = q => {
   return `<header class="ch"><span class="num">${N(s)}</span><a class="cn" href="${to('read/' + s + ':' + a)}"><b>${solo(`সূরা ${QN[s - 1][0]} ${bd(q.r)}`, `Surah ${QN[s - 1][1]} ${q.r}`)}</b><small>${solo(
     `আয়াত ${bd(a)}, পারা ${bd(juz(s, a))}, ${city(s)[0]}`, `Verse ${a}, juz ${juz(s, a)}, ${city(s)[1]}`)}${q.o ? `<i>${solo('আয়াতের অংশ', 'part of the verse')}</i>` : ''}</small></a>${ar(QN[s - 1][3], 'qr')}</header>`;
 };
-const verseActs = k => `<div class="ac"><button data-rec="${k}">${icon(I.play)}${solo('শুনুন', 'Listen')}</button><button data-cite="${k}">${icon(I.cite)}${solo('সূত্র ও পুরো আয়াত', 'Full verse and source')}</button>${tafLink(k)}${star(k)}</div>`;
+const verseActs = k => `<div class="ac"><button data-rec="${k}">${icon(I.play)}${solo('শুনুন', 'Listen')}</button><button data-cite="${k}">${icon(I.cite)}<span>${solo('পুরো আয়াত<span class="wide"> ও সূত্র</span>', 'Full verse<span class="wide"> and source</span>')}</span></button>${tafLink(k)}${star(k)}</div>`;
 
 const closeBtn = () => `<button class="ico" data-x ${lab('বন্ধ করুন', 'Close')}>${icon(I.x)}</button>`;
-const openSheet = () => {
-  const d = $('#sheet');
+/* every dialog has a name and is read from its beginning */
+const openDialog = (d, name = $('h2, .mn1', d)?.textContent.trim()) => {
+  if (name) d.setAttribute('aria-label', name);
   if (!d.open) d.showModal();
   d.scrollTop = 0;
+  d.focus();
 };
-const translator = c => (c == 'bn' && mode != 'en' ? 'মুহিউদ্দীন খান' : langOf(c).w);
+const openSheet = name => openDialog($('#sheet'), name);
+const translator = c => (mode == 'bn' || (mode == 'both' && c == 'bn') ? langOf(c).wb : langOf(c).w);
 const surahLine = (k, c) => {
   const s = k.split(':')[0];
   return c == 'bn' ? `সূরা ${QN[s - 1][0]} ${bd(k)}, অনুবাদ: মুহিউদ্দীন খান` : `Qur’an ${k}, Surah ${QN[s - 1][1]}, ${langOf(c).w}`;
@@ -48,7 +51,7 @@ const trLine = (s, a, c, tag = 'p') => `<${tag} class="trn" data-t="${c}" lang="
 async function openVerse(k, q) {
   const d = $('#sheet'), [s, a] = k.split(':').map(Number), n = QN[s - 1][2];
   if (!hasText('ar', s) || !chosen().every(c => hasText(c, s))) d.innerHTML = `<div class="dl"><p>${solo('আসছে...', 'Loading…')}</p></div>`;
-  if (!d.open) d.showModal();
+  openSheet(verseName(k));
   try { await need(s, wanted()); } catch {
     d.innerHTML = `<div class="dl">${textFailed()}<button class="btn" data-x>${solo('বন্ধ করুন', 'Close')}</button></div>`;
     return;
