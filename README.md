@@ -46,7 +46,7 @@ SITE_URL=https://example.org/ ./build.sh
 
 The same address can be written into `site.config.json`, together with the site’s name, who made it, and the email address and phone number shown on the contact page.
 
-- **GitHub Pages:** in the repository’s settings open *Pages* and choose *GitHub Actions* as the source. From then on every push to `main` builds, tests and publishes the site (`.github/workflows/site.yml`). Until then the same workflow only builds and tests.
+- **GitHub Pages:** in the repository’s settings open *Pages* and choose *GitHub Actions* as the source, not *Deploy from a branch*, which would show this README instead of the site. From then on every push to `main` builds, tests and publishes the site (`.github/workflows/site.yml`). Until then the same workflow only builds and tests.
 - **Netlify, Cloudflare Pages:** build command `pip install -r requirements.txt && npx playwright install chromium && ./build.sh`, folder `dist/website`. `_headers` in that folder sets caching and security rules there.
 - **Any other host:** upload the contents of `dist/website/`.
 

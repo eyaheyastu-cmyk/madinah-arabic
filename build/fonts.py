@@ -54,7 +54,8 @@ def cut(i):
     want = at(f'build/out/fonts/f{i}.txt')
     open(want, 'w', encoding='utf-8').write(only[0] if only else ''.join(sorted(chars)))
     if ' ' in weight:                                           # a variable font: keep only the weights we use
-        f = instantiateVariableFont(TTFont(src), {'wght': tuple(map(int, weight.split()))})
+        f = TTFont(src, recalcTimestamp=False)                  # no new date inside, so an unchanged font keeps its file name
+        f = instantiateVariableFont(f, {'wght': tuple(map(int, weight.split()))})
         if family == 'Alegreya': upright_digits(f)
         src = at(f'build/out/fonts/v{i}.ttf')
         f.flavor = None
