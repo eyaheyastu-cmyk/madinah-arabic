@@ -100,9 +100,9 @@
   .chips { justify-content: center; gap: 6px; button { min-height: 40px; padding: 4px 13px; line-height: 1.4; } }
 }
 .tfb { background: linear-gradient(110deg, #1d4d2b, #0c2c18); padding-block: 44px; > .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; } .row { margin: 0; } p { margin-top: 8px; } }
-.gm { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; }
+.gm { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 16px; }
 /* five games: three, then two wider ones */
-@media (min-width: 981px) { .gm:has(> :nth-child(5):last-child) { grid-template-columns: repeat(6, 1fr); > * { grid-column: span 2; } > :nth-child(n + 4) { grid-column: span 3; } } }
+@media (min-width: 981px) { .gm.g5 { grid-template-columns: repeat(6, 1fr); > * { grid-column: span 2; } > :nth-child(n + 4) { grid-column: span 3; } } }
 @media (min-width: 600px) and (max-width: 980px) { .gm { grid-template-columns: 1fr 1fr; > :nth-child(5) { grid-column: 1 / -1; } } }
 .gc { display: flex; align-items: center; gap: 16px; padding: 20px; border-radius: 20px; background: var(--pan); border: 1px solid var(--line); color: var(--ink); text-decoration: none; box-shadow: var(--sh); transition: translate .2s, border-color .2s; b { display: block; font: 700 20px/1.3 var(--head); } small { display: block; color: var(--mut); font-size: 15.5px; line-height: 1.4; margin-top: 2px; } &:hover { translate: 0 -3px; border-color: var(--a); } }
 .four { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; li { display: grid; gap: 4px; align-content: start; } .i { width: 30px; height: 30px; color: var(--a); margin-bottom: 6px; } b { font: 700 20px/1.3 var(--head); } span { color: var(--mut); } }

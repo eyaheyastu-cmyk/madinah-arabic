@@ -19,7 +19,7 @@ function review(s = '') {
   const G = GAMES.find(g => g[0] == s), d = due(), home0 = ['home', 'হোম', 'Home'];
   if (!G) {
     main.innerHTML = head({ k: 'review', star: 14, up: [home0, ['', 'প্র্যাকটিস', 'Practice']], t: st('প্র্যাকটিস', 'Practice'), p: st('যে লেসনগুলো পড়েছেন, খেলা হবে সেই শব্দ দিয়ে। দিনে ৫ মিনিটই যথেষ্ট।', 'Games use the words from lessons you have opened. Five minutes a day is enough.') })
-      + sec(`<a class="due" href="${to('review/cards')}">${em('books')}<span><b>${d.length ? st(`আজ দেখার শব্দ: ${bd(d.length)}টা`, `${d.length} words to review today`) : st('আজ আর কোনো শব্দ বাকি নেই', 'No words due today')}</b><small>${solo('যে শব্দ ভুল হয় সেটা তাড়াতাড়ি ফিরে আসে, যেটা জানেন সেটা কয়েক দিন পরে।', 'Words you miss come back soon; words you know return days later.')}</small></span>${icon(I.right)}</a><div class="gm">${GAMES.slice(1).map(gameCard).join('')}</div>`, 'und');
+      + sec(`<a class="due" href="${to('review/cards')}">${em('books')}<span><b>${d.length ? st(`আজ দেখার শব্দ: ${bd(d.length)}টা`, `${d.length} words to review today`) : st('আজ আর কোনো শব্দ বাকি নেই', 'No words due today')}</b><small>${solo('যে শব্দ ভুল হয় সেটা তাড়াতাড়ি ফিরে আসে, যেটা জানেন সেটা কয়েক দিন পরে।', 'Words you miss come back soon; words you know return days later.')}</small></span>${icon(I.right)}</a><div class="gm g5">${GAMES.slice(1).map(gameCard).join('')}</div>`, 'und');
     return {
       t: ['আরবি শব্দের খেলা আর কুইজ', 'Arabic practice games and quizzes'],
       d: ['ছবি মেলানো, ৬০ সেকেন্ডের খেলা, আয়াতের ফাঁকা শব্দ, শুনে বলা আর মিশ্র কুইজ: খেলতে খেলতে আরবি শব্দ মনে রাখুন।', 'Picture pairs, a 60-second sprint, missing words in verses, listening and mixed quizzes: remember Arabic words by playing.'],

@@ -66,6 +66,7 @@ node tests/run.mjs quran       # one of them
 | `quran` | reading, searching, translations, recitation, saved verses |
 | `shell` | menus, search, settings, languages, addresses, progress, backup |
 | `first-view` | the first page of a visit: nothing jumps, and it ends up exactly as the app draws it |
+| `pieces` | a page that arrives in pieces over a slow connection: nothing on the screen moves |
 | `offline` | the site without the internet, and a new version arriving |
 | `copies` | the one-file copy, and the copy inside another page |
 | `tafheem` | the Tafheem pages fill the screen |
