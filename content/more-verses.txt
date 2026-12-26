@@ -1,0 +1,213 @@
+1.1|3:138|هذا بيان للناس|0|এটা মানুষের জন্য স্পষ্ট বর্ণনা।|This is a clear statement for people.|هٰذَا এর পরে তানউইন: بَيَانٌ = একটা বর্ণনা। “হলো” বলতে হয়নি।|After هٰذَا comes a noun with tanwīn: بَيَانٌ. No word for “is”.
+1.1|44:11|هذا عذاب أليم|0,1|এটা যন্ত্রণার শাস্তি।|This is a painful punishment.|هٰذَا + নাম = পুরো একটা বাক্য।|هٰذَا plus a noun is already a full sentence.
+1.1|21:59|من فعل هذا بآلهتنا|0,2|আমাদের দেবতাদের সাথে এটা কে করল?|Who did this to our gods?|مَنْ = কে? هٰذَا = এটা। দুটোই এই লেসনের শব্দ।|مَنْ = who? هٰذَا = this. Both are from this lesson.
+1.2|50:3|ذلك رجع بعيد|0|সে ফিরে আসা তো অনেক দূরের কথা।|That is a far-off return.|ذٰلِكَ = ওটা, দূরের বা বড় বিষয় বোঝাতে।|ذٰلِكَ = that, for something far or weighty.
+1.2|5:119|ذلك الفوز العظيم|0|ওটাই মহা সফলতা।|That is the great success.|কুরআনে এই বাক্যটা বারবার আসে।|This sentence comes back many times in the Qur’an.
+1.2|9:36|ذلك الدين القيم|0|ওটাই সঠিক দ্বীন।|That is the upright religion.|সম্মান বোঝাতেও “ওটা” বলা হয়।|“That” can also show honour.
+1.3|59:24|هو الله الخالق البارئ المصور|2,3,4|তিনিই আল্লাহ: স্রষ্টা, উদ্ভাবক, রূপদাতা।|He is Allah: the Creator, the Maker, the Fashioner.|الْخَالِقُ এ ل পরিষ্কার শোনা যায়, কারণ خ চাঁদের অক্ষর।|In الْخَالِقُ you hear the ل clearly: خ is a moon letter.
+1.3|85:14|*|1,2|তিনি ক্ষমাশীল, স্নেহময়।|He is the Forgiving, the Loving.|আল্লাহর নামগুলোতে ال থাকে, তাই তানউইন নেই।|Allah’s names carry ال, so there is no tanwīn.
+1.3|97:5|هي حتى مطلع الفجر|3|তা থাকে ফজর হওয়া পর্যন্ত।|It lasts until the rise of dawn.|الْفَجْرُ : ف চাঁদের অক্ষর, তাই “আল” পড়া হয়।|ف is a moon letter, so you say “al-”.
+1.4|2:156|إنا لله وإنا إليه راجعون|1,3|আমরা আল্লাহরই, আর তাঁর কাছেই ফিরে যাব।|We belong to Allah, and to Him we return.|لِ = জন্য, إِلَى = দিকে। এক দোয়ায় দুটো অব্যয়।|لِ = for, إِلَى = to. Two prepositions in one phrase you know.
+1.4|89:28|ارجعي إلى ربك|1,2|তোমার রবের কাছে ফিরে যাও।|Return to your Lord.|إِلَى এর পরে জের: رَبِّكِ।|After إِلَى the word takes -i: رَبِّكِ.
+1.4|67:1|تبارك الذي بيده الملك وهو على كل شيء قدير|5,6|বরকতময় তিনি যাঁর হাতে রাজত্ব, তিনি সব কিছুর উপর ক্ষমতাবান।|Blessed is He in whose hand is the dominion; He has power over all things.|عَلَى এর পরে জের: كُلِّ।|After عَلَى comes -i: كُلِّ.
+1.5|1:4|*|0,1,2|বিচার দিনের মালিক।|Master of the Day of Judgement.|দুইবার “এর”: দিনের মালিক, বিচারের দিন।|Two “of”s in a row: Master of the Day of Judgement.
+1.5|97:3|ليلة القدر خير|0,1|কদরের রাত উত্তম।|The Night of Decree is better.|لَيْلَةُ (এক পেশ) + الْقَدْرِ (জের)।|لَيْلَةُ (-u) + الْقَدْرِ (-i).
+1.5|91:13|فقال لهم رسول الله ناقة الله وسقياها|2,3,4,5|আল্লাহর রাসূল তাদের বললেন: আল্লাহর উটনী ও তার পানি পান!|The messenger of Allah told them: the she-camel of Allah, and her drink!|رَسُولُ اللَّهِ আর نَاقَةَ اللَّهِ : দুটোতেই শেষ শব্দে জের।|Both رَسُولُ اللَّهِ and نَاقَةَ اللَّهِ end in -i.
+1.6|12:108|قل هذه سبيلي|1|বলুন, এটা আমার পথ।|Say: this is my way.|سَبِيل শব্দটা এখানে স্ত্রীলিঙ্গ, তাই هٰذِهِ।|سَبِيل is feminine here, so هٰذِهِ.
+1.6|21:92|إن هذه أمتكم أمة واحدة|1,3,4|এই তোমাদের উম্মাহ, একটাই উম্মাহ।|This nation of yours is one nation.|أُمَّةٌ তে ة আছে, তাই هٰذِهِ আর وَاحِدَةً।|أُمَّةٌ ends in ة, so هٰذِهِ and وَاحِدَةً.
+1.6|73:19|إن هذه تذكرة|1,2|এটা তো একটা উপদেশ।|This is a reminder.|تَذْكِرَةٌ এর শেষে ة = স্ত্রীলিঙ্গ।|The ة at the end makes تَذْكِرَةٌ feminine.
+1.7|2:141|تلك أمة قد خلت|0,1|ওটা এমন এক জাতি যারা চলে গেছে।|That is a nation that has passed away.|أُمَّةٌ স্ত্রীলিঙ্গ, তাই تِلْكَ।|أُمَّةٌ is feminine, so تِلْكَ.
+1.7|2:111|تلك أمانيهم|0|ওগুলো তাদের মনগড়া আশা।|Those are only their wishes.|জিনিসের বহুবচনেও تِلْكَ বসে।|تِلْكَ is also used for plurals of things.
+1.7|10:1|تلك آيات الكتاب الحكيم|0,1|ওগুলো জ্ঞানময় কিতাবের আয়াত।|Those are the verses of the wise Book.|آيَاتٌ = آيَةٌ এর বহুবচন, তাই تِلْكَ।|آيَاتٌ is the plural of آيَةٌ, so تِلْكَ.
+1.8|14:35|رب اجعل هذا البلد آمنا|2,3|হে রব, এই শহরকে নিরাপদ করুন।|My Lord, make this city safe.|هٰذَا + ال = “এই শহর”। বাক্য শেষ হয়নি, শুধু নাম।|هٰذَا + ال = “this city”, a phrase, not a full sentence.
+1.8|90:1|*|2,3|আমি এই শহরের কসম করছি।|I swear by this city.|بِهٰذَا الْبَلَدِ : بِ এর কারণে الْبَلَدِ তে জের।|بِ gives the -i in الْبَلَدِ.
+1.8|7:19|ولا تقربا هذه الشجرة|2,3|তোমরা দুজন এই গাছের কাছে যেয়ো না।|Do not come near this tree, you two.|স্ত্রীলিঙ্গে هٰذِهِ + ال।|For a feminine noun: هٰذِهِ + ال.
+1.9|85:21|بل هو قرآن مجيد|2,3|বরং এটা মর্যাদাবান কুরআন।|Rather, it is a glorious Qur’an.|নাম আগে, বিশেষণ পরে। দুটোতেই তানউইন।|Noun first, adjective second, both with tanwīn.
+1.9|88:10|في جنة عالية|1,2|উঁচু এক জান্নাতে।|In a high garden.|جَنَّةٍ স্ত্রীলিঙ্গ + জের, তাই عَالِيَةٍ ও তাই।|جَنَّةٍ is feminine with -in, and عَالِيَةٍ copies it.
+1.9|7:150|رجع موسى إلى قومه غضبان أسفا|4|মূসা রাগ ও দুঃখ নিয়ে তাঁর জাতির কাছে ফিরলেন।|Moses returned to his people angry and grieved.|غَضْبَانَ : -ān ছাঁচের বিশেষণ, তাই তানউইন নেই।|غَضْبَانَ is an -ān adjective, so no tanwīn.
+1.10|19:36|وإن الله ربي وربكم|2,3|আল্লাহ আমার রব এবং তোমাদেরও রব।|Allah is my Lord and your Lord.|رَبِّي = আমার রব, رَبُّكُمْ = তোমাদের রব।|رَبِّي = my Lord, رَبُّكُمْ = your Lord.
+1.10|2:139|ولنا أعمالنا ولكم أعمالكم|0,1,2,3|আমাদের কাজ আমাদের, তোমাদের কাজ তোমাদের।|Our deeds are ours, and your deeds are yours.|ـنَا = আমাদের, ـكُمْ = তোমাদের।|ـنَا = our, ـكُمْ = your.
+1.10|26:62|قال كلا إن معي ربي سيهدين|3,4|তিনি বললেন, কখনো না! আমার সাথে আমার রব আছেন, তিনি পথ দেখাবেন।|He said: No! My Lord is with me; He will guide me.|مَعِي = আমার সাথে। শেষের ي মানে “আমার”।|مَعِي = with me. The final ي means “my / me”.
+1.11|55:11|فيها فاكهة|0,1|তাতে আছে ফল।|In it there is fruit.|فِيهَا আগে, জিনিস পরে: “তাতে … আছে”।|فِيهَا first, then the thing: “in it there is …”.
+1.11|47:15|فيها أنهار من ماء غير آسن|0,1|সেখানে আছে নির্মল পানির নদী।|In it are rivers of water that never goes stale.|জান্নাতের বর্ণনা, ঠিক আপনার ঘরের বর্ণনার মতো বাক্য।|A description of Paradise, built like your description of a house.
+1.11|3:31|إن كنتم تحبون الله|2,3|যদি তোমরা আল্লাহকে ভালোবাস।|If you love Allah.|ভালোবাসার পরে যাকে ভালোবাসি তার শেষে যবর: اللَّهَ।|The one who is loved takes -a: اللَّهَ.
+1.12|19:26|فكلي واشربي وقري عينا|0,1,2|খাও, পান করো আর চোখ জুড়াও।|Eat, drink and be at peace.|মারইয়াম (আ.) কে বলা। একজন মেয়েকে বললে শেষে ي।|Said to Mary. Speaking to one woman adds ي.
+1.12|3:42|يا مريم إن الله اصطفاك وطهرك|1,4,5|হে মারইয়াম, আল্লাহ তোমাকে বেছে নিয়েছেন ও পবিত্র করেছেন।|Mary, Allah has chosen you and purified you.|মেয়েদের জন্য ـكِ (কি)।|For a woman the ending is ـكِ (-ki).
+1.12|104:7|*|0|যা অন্তর পর্যন্ত পৌঁছায়।|Which reaches the hearts.|الَّتِي = الَّذِي এর স্ত্রীলিঙ্গ। نَارٌ (আগুন) স্ত্রীলিঙ্গ।|الَّتِي is the feminine of الَّذِي. نَارٌ (fire) is feminine.
+1.13|23:1|*|2|মুমিনরা সফল হয়েছে।|The believers have succeeded.|مُؤْمِنٌ থেকে مُؤْمِنُونَ : শেষে ـُونَ।|مُؤْمِنٌ becomes مُؤْمِنُونَ, adding ـُونَ.
+1.13|33:23|من المؤمنين رجال صدقوا|2|মুমিনদের মধ্যে এমন পুরুষ আছে যারা সত্য করে দেখিয়েছে।|Among the believers are men who were true.|رَجُلٌ থেকে رِجَالٌ : ভাঙা বহুবচন।|رَجُلٌ becomes رِجَالٌ, a broken plural.
+1.13|9:71|والمؤمنون والمؤمنات بعضهم أولياء بعض|0,1|মুমিন পুরুষ ও মুমিন নারী একে অপরের বন্ধু।|Believing men and believing women are allies of one another.|ـُونَ পুরুষ, ـَاتُ নারী, পাশাপাশি।|ـُونَ for men and ـَاتُ for women, side by side.
+1.14|47:38|والله الغني وأنتم الفقراء|2,3|আল্লাহ অভাবহীন, আর তোমরা অভাবী।|Allah is the Rich, and you are the poor.|أَنْتُمْ = তোমরা (বহুবচন)।|أَنْتُمْ = you all.
+1.14|56:64|*|0,2,3|তোমরা কি তা ফলাও, না আমরাই ফলাই?|Is it you who make it grow, or are We the growers?|أَنْتُمْ আর نَحْنُ এক আয়াতে।|أَنْتُمْ and نَحْنُ in one verse.
+1.14|31:34|وما تدري نفس بأي أرض تموت|3,4|কেউ জানে না কোন জায়গায় সে মারা যাবে।|No soul knows in which land it will die.|أَيُّ = কোন? পরের শব্দে জের: أَرْضٍ।|أَيُّ = which? The next word takes -i: أَرْضٍ.
+1.15|2:187|هن لباس لكم وأنتم لباس لهن|0,2,3,5|তারা তোমাদের পোশাক, তোমরাও তাদের পোশাক।|They are a garment for you, and you are a garment for them.|هُنَّ = তারা (নারী), لَهُنَّ = তাদের জন্য (নারী)।|هُنَّ = they (women), لَهُنَّ = for them (women).
+1.15|33:32|يا نساء النبي لستن كأحد من النساء|3|হে নবীর স্ত্রীরা, তোমরা অন্য নারীদের মতো নও।|Wives of the Prophet, you are not like other women.|ـتُنَّ = তোমরা (নারীরা)।|ـتُنَّ = you all (women).
+1.15|20:130|قبل طلوع الشمس وقبل غروبها|0,1,3,4|সূর্য ওঠার আগে ও ডোবার আগে।|Before the sun rises and before it sets.|قَبْلَ এর পরে জের: طُلُوعِ, غُرُوبِ।|After قَبْلَ comes -i: طُلُوعِ, غُرُوبِ.
+1.16|81:2|*|1,2|যখন তারাগুলো খসে পড়বে।|When the stars fall.|النُّجُومُ জিনিসের বহুবচন, তাই ক্রিয়ায় একবচন স্ত্রীলিঙ্গের تْ।|النُّجُومُ is a plural of things, so the verb ends in the feminine تْ.
+1.16|81:3|*|1,2|যখন পাহাড়গুলো চালিয়ে দেওয়া হবে।|When the mountains are set moving.|جَبَلٌ থেকে جِبَالٌ।|جَبَلٌ becomes جِبَالٌ.
+1.16|82:3|*|1,2|যখন সাগরগুলো ফেটে একাকার হবে।|When the seas burst forth.|بَحْرٌ থেকে بِحَارٌ, একই ছাঁচ।|بَحْرٌ becomes بِحَارٌ, the same pattern.
+1.17|88:8|وجوه يومئذ ناعمة|0,2|সেদিন কিছু মুখ হবে সতেজ।|Faces that day will be glowing.|وُجُوهٌ (জিনিস, বহুবচন) এর সাথে نَاعِمَةٌ একবচন স্ত্রীলিঙ্গ।|وُجُوهٌ is plural, yet نَاعِمَةٌ is feminine singular.
+1.17|80:38|وجوه يومئذ مسفرة|0,2|সেদিন কিছু মুখ হবে উজ্জ্বল।|Faces that day will be bright.|একই নিয়ম আবার: مُسْفِرَةٌ।|The same rule again: مُسْفِرَةٌ.
+1.17|101:5|*|0,1|আর পাহাড় হবে ধোনা পশমের মতো।|And the mountains will be like fluffed wool.|الْجِبَالُ বহুবচন, কিন্তু تَكُونُ একবচন স্ত্রীলিঙ্গ।|الْجِبَالُ is plural but تَكُونُ is feminine singular.
+1.18|55:66|*|1,2|সে দুটোতে আছে উথলে ওঠা দুই ঝরনা।|In both are two gushing springs.|ـَانِ = দুইটা। বিশেষণেও ـَانِ।|ـَانِ = two, and the adjective copies it.
+1.18|55:52|*|4|সে দুটোতে প্রতিটা ফল আছে দুই রকম।|In both, every fruit comes in two kinds.|زَوْجٌ থেকে زَوْجَانِ = দুই জোড়া বা দুই রকম।|زَوْجٌ becomes زَوْجَانِ, two kinds.
+1.18|2:259|قال كم لبثت|1|তিনি বললেন, কতক্ষণ ছিলে?|He said: how long did you stay?|كَمْ = কত?|كَمْ = how many / how long?
+1.19|18:22|سيقولون ثلاثة رابعهم كلبهم|1,2|তারা বলবে, তিনজন, চতুর্থটা তাদের কুকুর।|They will say: three, their dog the fourth.|ثَلَاثَةٌ = তিন, رَابِعٌ = চতুর্থ।|ثَلَاثَةٌ = three, رَابِعٌ = fourth.
+1.19|5:89|إطعام عشرة مساكين|1,2|দশজন গরিবকে খাওয়ানো।|Feeding ten poor people.|পুরুষবাচক শব্দের সাথে সংখ্যায় ة: عَشَرَةِ।|With a masculine noun the number takes ة: عَشَرَةِ.
+1.19|2:196|فصيام ثلاثة أيام|1,2|তাহলে তিন দিন রোজা।|Then a fast of three days.|ثَلَاثَةُ + বহুবচন أَيَّامٍ (জের)।|ثَلَاثَةُ + the plural أَيَّامٍ with -in.
+1.20|12:46|في سبع بقرات سمان|1,2|সাতটা মোটা গরুর ব্যাপারে।|About seven fat cows.|بَقَرَةٌ স্ত্রীলিঙ্গ, তাই سَبْعِ তে ة নেই।|بَقَرَةٌ is feminine, so سَبْعِ has no ة.
+1.20|24:58|ثلاث مرات|0,1|তিনবার।|Three times.|مَرَّةٌ স্ত্রীলিঙ্গ: ثَلَاثَ, ة ছাড়া।|مَرَّةٌ is feminine: ثَلَاثَ without ة.
+1.20|28:27|على أن تأجرني ثماني حجج|3,4|এই শর্তে যে তুমি আট বছর আমার কাজ করবে।|On condition that you work for me eight years.|حِجَّةٌ (বছর) স্ত্রীলিঙ্গ, তাই ثَمَانِيَ।|حِجَّةٌ (year) is feminine, so ثَمَانِيَ.
+1.21|20:114|وقل رب زدني علما|1,3|বলুন, হে আমার রব, আমার জ্ঞান বাড়িয়ে দিন।|And say: my Lord, increase me in knowledge.|পড়তে বসার আগে এই দোয়াটা পড়ুন।|A good prayer before you study.
+1.21|39:9|هل يستوي الذين يعلمون والذين لا يعلمون|3,6|যারা জানে আর যারা জানে না, তারা কি সমান?|Are those who know equal to those who do not know?|عِلْمٌ (জ্ঞান) থেকে يَعْلَمُونَ = তারা জানে।|From عِلْمٌ (knowledge): يَعْلَمُونَ = they know.
+1.21|58:11|والذين أوتوا العلم درجات|2|আর যাদের জ্ঞান দেওয়া হয়েছে, তাদের মর্যাদা অনেক।|And those given knowledge, by degrees.|دَرَجَاتٍ = دَرَجَةٌ এর বহুবচন।|دَرَجَاتٍ is the plural of دَرَجَةٌ.
+1.22|19:41|واذكر في الكتاب إبراهيم|3|কিতাবে ইবরাহীমের কথা স্মরণ করুন।|Mention Abraham in the Book.|إِبْرَاهِيمَ বিদেশি নাম, তাই তানউইন নেই।|إِبْرَاهِيمَ is a foreign name, so no tanwīn.
+1.22|27:16|وورث سليمان داوود|1,2|সুলাইমান দাউদের উত্তরাধিকারী হলেন।|Solomon succeeded David.|سُلَيْمَانُ পেশ, دَاوُودَ যবর, কোনোটাতেই তানউইন নেই।|سُلَيْمَانُ ends in -u and دَاوُودَ in -a, neither with tanwīn.
+1.22|2:125|وعهدنا إلى إبراهيم وإسماعيل|2,3|আমি ইবরাহীম ও ইসমাঈলকে নির্দেশ দিলাম।|We commanded Abraham and Ishmael.|দুটোই বিদেশি নাম।|Both are foreign names.
+1.23|27:30|إنه من سليمان|1,2|এটা সুলাইমানের কাছ থেকে।|It is from Solomon.|مِنْ এর পরেও জের নয়, যবর: سُلَيْمَانَ।|Even after مِنْ it takes -a, not -i: سُلَيْمَانَ.
+1.23|95:4|لقد خلقنا الإنسان في أحسن تقويم|3,4|আমি মানুষকে সবচেয়ে সুন্দর গড়নে সৃষ্টি করেছি।|We created man in the best form.|أَحْسَن মুদাফ হলে জের ফিরে আসে: أَحْسَنِ।|When أَحْسَن is a muḍāf, the -i comes back: أَحْسَنِ.
+1.23|4:86|فحيوا بأحسن منها|1|তার চেয়ে সুন্দরভাবে জবাব দাও।|Greet back with something better than it.|মুদাফ নয়, ال ও নেই, তাই بِأَحْسَنَ যবর।|No ال and not a muḍāf, so بِأَحْسَنَ with -a.
+2.1|2:173|إن الله غفور رحيم|0,1|নিশ্চয় আল্লাহ ক্ষমাশীল, দয়ালু।|Allah is forgiving, merciful.|إِنَّ এর পরে যবর اللَّهَ, খবরে পেশ غَفُورٌ।|After إِنَّ: اللَّهَ with -a, then غَفُورٌ with -un.
+2.1|51:58|إن الله هو الرزاق ذو القوة المتين|0,1,4,5|আল্লাহই রিজিকদাতা, শক্তির অধিকারী।|Allah is the Provider, the Possessor of strength.|إِنَّ আর ذُو দুটোই এক আয়াতে।|Both إِنَّ and ذُو in one verse.
+2.1|2:189|واتقوا الله لعلكم تفلحون|2|আল্লাহকে ভয় করো, যাতে তোমরা সফল হও।|Be mindful of Allah so that you may succeed.|لَعَلَّ + كُمْ = لَعَلَّكُمْ।|لَعَلَّ + كُمْ = لَعَلَّكُمْ.
+2.2|36:81|أوليس الذي خلق السماوات والأرض بقادر|0,5|যিনি আসমান-জমিন সৃষ্টি করেছেন তিনি কি সক্ষম নন?|Is not He who created the heavens and the earth able?|لَيْسَ … بِـ : بِ এর কারণে قَادِرٍ জের।|لَيْسَ … بِـ : the بِ gives قَادِرٍ its -in.
+2.2|4:94|لست مؤمنا|0,1|তুমি মুমিন নও।|You are not a believer.|بِ না থাকলে যবর: مُؤْمِنًا।|Without بِ it takes -an: مُؤْمِنًا.
+2.2|2:177|ليس البر أن تولوا وجوهكم|0|মুখ ফেরানোর মধ্যেই পুণ্য নয়।|Goodness is not just turning your faces.|لَيْسَ = নয়।|لَيْسَ = is not.
+2.3|2:219|وإثمهما أكبر من نفعهما|1,2|দুটোর ক্ষতি লাভের চেয়ে বড়।|Their harm is greater than their benefit.|أَكْبَرُ مِنْ = … এর চেয়ে বড়।|أَكْبَرُ مِنْ = greater than.
+2.3|87:17|*|1,2|আখিরাত উত্তম আর বেশি স্থায়ী।|The Hereafter is better and more lasting.|خَيْرٌ = উত্তম (أَخْيَرُ বলা হয় না), أَبْقَى = বেশি স্থায়ী।|خَيْرٌ = better (not أَخْيَرُ), أَبْقَى = more lasting.
+2.3|16:125|وجادلهم بالتي هي أحسن|3|তাদের সাথে সবচেয়ে সুন্দরভাবে আলোচনা করুন।|Reason with them in the best way.|حَسَنٌ থেকে أَحْسَنُ।|حَسَنٌ becomes أَحْسَنُ.
+2.4|93:3|*|0,3|আপনার রব আপনাকে ছেড়ে যাননি, অসন্তুষ্টও হননি।|Your Lord has not left you, nor is He displeased.|অতীতকে “না” করতে مَا।|مَا makes a past verb negative.
+2.4|53:2|*|0,3|তোমাদের সঙ্গী পথ হারাননি, ভুলও করেননি।|Your companion has not strayed, nor has he erred.|مَا ضَلَّ, مَا غَوَى : দুটোই অতীত।|مَا ضَلَّ, مَا غَوَى : both past.
+2.4|67:9|قالوا بلى قد جاءنا نذير|1|তারা বলবে, হ্যাঁ, সতর্ককারী তো এসেছিলেন।|They will say: Yes indeed, a warner did come to us.|“আসেনি কি?” এর উত্তরে نَعَمْ নয়, بَلَى।|To “did he not come?” the answer is بَلَى, not نَعَمْ.
+2.5|96:2|*|1|তিনি মানুষকে জমাট রক্ত থেকে সৃষ্টি করেছেন।|He created man from a clinging clot.|যাকে সৃষ্টি করা হলো, তার শেষে যবর: الْإِنْسَانَ।|The one created takes -a: الْإِنْسَانَ.
+2.5|48:27|لقد صدق الله رسوله|2,3|আল্লাহ তাঁর রাসূলকে সত্য করে দেখিয়েছেন।|Allah has fulfilled for His Messenger.|اللَّهُ পেশ = যিনি করেন, رَسُولَهُ যবর = যাঁর জন্য।|اللَّهُ with -u is the doer, رَسُولَهُ with -a the receiver.
+2.5|80:19|خلقه فقدره|0,1|তাকে সৃষ্টি করলেন, তারপর পরিমিত করলেন।|He created him and proportioned him.|ـهُ = তাকে। সর্বনামটাই কর্ম।|ـهُ = him. The pronoun is the object.
+2.6|74:30|*|1,2|তার উপর আছে উনিশজন।|Over it are nineteen.|تِسْعَةَ عَشَرَ : দুই অংশেই সবসময় যবর।|تِسْعَةَ عَشَرَ : both parts always end in -a.
+2.6|12:29|واستغفري لذنبك إنك كنت من الخاطئين|0,3|তোমার গুনাহের জন্য ক্ষমা চাও, তুমিই তো দোষী ছিলে।|Ask forgiveness for your sin; you were at fault.|كُنْتِ (তি) = তুমি ছিলে, একজন নারীকে।|كُنْتِ (-ti) = you were, to a woman.
+2.6|18:35|ما أظن أن تبيد هذه أبدا|1|আমি মনে করি না এটা কখনো ধ্বংস হবে।|I do not think this will ever perish.|أَظُنُّ = আমি মনে করি।|أَظُنُّ = I think.
+2.7|4:17|وكان الله عليما حكيما|0,2,3|আল্লাহ সর্বজ্ঞ, প্রজ্ঞাময়।|Allah is All-Knowing, All-Wise.|كَانَ এর পরে বিশেষণে যবর। আল্লাহর ক্ষেত্রে অর্থ “সবসময়”।|After كَانَ the description takes -a. For Allah it means “always”.
+2.7|33:40|ما كان محمد أبا أحد من رجالكم|1,3|মুহাম্মদ তোমাদের কোনো পুরুষের বাবা নন।|Muhammad is not the father of any of your men.|كَانَ এর পরে أَبُو হয়ে যায় أَبَا।|After كَانَ, أَبُو becomes أَبَا.
+2.7|15:22|فأسقيناكموه|0|তারপর তা তোমাদের পান করালাম।|And We gave it to you to drink.|كُمْ + هُ এর মাঝে و এসেছে: كُمُوهُ।|A و appears between كُمْ and هُ: كُمُوهُ.
+2.8|3:53|ربنا آمنا بما أنزلت واتبعنا الرسول|1,3,4|হে রব, আপনি যা নাজিল করেছেন তাতে ঈমান এনেছি, রাসূলকে মেনেছি।|Our Lord, we believe in what You sent down and we follow the Messenger.|ـنَا = আমরা করেছি, ـتَ = আপনি করেছেন।|ـنَا = we did, ـتَ = You did.
+2.8|2:286|لها ما كسبت وعليها ما اكتسبت|2,5|সে যা ভালো করেছে তা তার, যা মন্দ করেছে তাও তার উপর।|It has what it earned, and against it is what it earned.|ـَتْ = সে (নারী বা نَفْسٌ) করেছে।|ـَتْ = she did (here نَفْسٌ, a soul).
+2.8|54:1|*|0,2|কিয়ামত কাছে এসেছে, চাঁদ ফেটে গেছে।|The Hour has drawn near and the moon has split.|السَّاعَةُ স্ত্রীলিঙ্গ: ـَتْ। الْقَمَرُ পুংলিঙ্গ: কিছু লাগে না।|السَّاعَةُ is feminine: ـَتْ. الْقَمَرُ is masculine: no ending.
+2.9|2:175|فما أصبرهم على النار|0,1|আগুনের উপর তাদের কী ধৈর্য!|How patient they are with the Fire!|مَا أَفْعَلَ = কী … ! অবাক হওয়ার ছাঁচ।|مَا أَفْعَلَ = how …! the pattern of wonder.
+2.9|23:2|*|0|যারা নামাজে বিনয়ী।|Those who are humble in their prayer.|الَّذِينَ = যারা।|الَّذِينَ = those who.
+2.9|6:1|الحمد لله الذي خلق السماوات والأرض|2,4|সব প্রশংসা আল্লাহর, যিনি আসমান ও জমিন সৃষ্টি করেছেন।|Praise be to Allah, who created the heavens and the earth.|السَّمَاوَاتِ কর্ম, তবু যবর নয়, জের।|السَّمَاوَاتِ is the object, yet it takes -i, not -a.
+2.10|13:26|الله يبسط الرزق لمن يشاء ويقدر|1,4,5|আল্লাহ যাকে চান রিজিক বাড়িয়ে দেন, আবার মেপে দেন।|Allah extends provision to whom He wills, and measures it.|তিনটা বর্তমান ক্রিয়া, সব يَ দিয়ে শুরু।|Three present verbs, all starting with يَ.
+2.10|2:245|والله يقبض ويبسط وإليه ترجعون|1,2|আল্লাহ কমান ও বাড়ান, আর তাঁর কাছেই তোমরা ফিরবে।|Allah withholds and gives freely, and to Him you will return.|মাঝের স্বর আলাদা: يَقْبِضُ (ই), يَبْسُطُ (উ)।|Different middle vowels: يَقْبِضُ (i), يَبْسُطُ (u).
+2.10|7:142|وواعدنا موسى ثلاثين ليلة|2,3|আমি মূসার সাথে ত্রিশ রাতের ওয়াদা করলাম।|We appointed for Moses thirty nights.|ثَلَاثِينَ এর পরে একবচন + যবর: لَيْلَةً।|After ثَلَاثِينَ: singular with -an, لَيْلَةً.
+2.11|93:5|*|0,1|শিগগিরই আপনার রব আপনাকে দেবেন, আপনি খুশি হয়ে যাবেন।|Your Lord will give you, and you will be pleased.|سَوْفَ ও سَ এর মতো ভবিষ্যৎ বানায়।|سَوْفَ makes the future, just like سَ.
+2.11|111:3|*|0|সে শিগগিরই শিখাময় আগুনে ঢুকবে।|He will enter a blazing fire.|سَـ + يَصْلَى = ঢুকবে।|سَـ + يَصْلَى = he will enter.
+2.11|110:2|ورأيت الناس يدخلون في دين الله أفواجا|2|আর দেখবেন মানুষ দলে দলে আল্লাহর দ্বীনে ঢুকছে।|And you see people entering Allah’s religion in crowds.|يَدْخُلُونَ = তারা ঢোকে: শেষে ـُونَ।|يَدْخُلُونَ = they enter, ending in ـُونَ.
+2.12|27:33|فانظري ماذا تأمرين|0,2|তাহলে আপনি দেখুন কী আদেশ দেবেন।|So consider what you will command.|রানিকে বলা: تَأْمُرِينَ, সামনে تَ শেষে ـِينَ।|Said to a queen: تَأْمُرِينَ, with تَ in front and ـِينَ at the end.
+2.12|2:30|قال إني أعلم ما لا تعلمون|0,1|তিনি বললেন, আমি যা জানি তোমরা তা জানো না।|He said: I know what you do not know.|قَالَ এর পরে إِنَّ (জের দিয়ে)।|After قَالَ use إِنَّ with -i.
+2.12|7:163|إذ تأتيهم حيتانهم يوم سبتهم|3,4|যখন শনিবারে তাদের মাছ তাদের কাছে আসত।|When their fish came to them on their Sabbath day.|يَوْمُ السَّبْتِ = শনিবার।|يَوْمُ السَّبْتِ = Saturday.
+2.13|2:30|ونحن نسبح بحمدك ونقدس لك|1,3|আমরা আপনার প্রশংসা সহ তাসবীহ পড়ি, আপনার পবিত্রতা বলি।|We glorify You with praise and declare You holy.|نَـ / نُـ = আমরা করি।|نَـ / نُـ = we do.
+2.13|3:26|تؤتي الملك من تشاء وتنزع الملك ممن تشاء|0,3,4,7|আপনি যাকে চান রাজত্ব দেন, যার থেকে চান কেড়ে নেন।|You give kingship to whom You will and take it from whom You will.|تَـ / تُـ = আপনি করেন।|تَـ / تُـ = You do.
+2.13|14:38|إنك تعلم ما نخفي وما نعلن|1,3,5|আপনি জানেন আমরা যা লুকাই আর যা প্রকাশ করি।|You know what we hide and what we show.|تَعْلَمُ = আপনি জানেন, نُخْفِي = আমরা লুকাই।|تَعْلَمُ = You know, نُخْفِي = we hide.
+2.14|22:77|اركعوا واسجدوا واعبدوا ربكم|0,1,2|রুকু করো, সিজদা করো, তোমাদের রবের ইবাদত করো।|Bow, prostrate, and worship your Lord.|সবাইকে আদেশ: শেষে وا।|Commands to a group end in وا.
+2.14|7:31|وكلوا واشربوا ولا تسرفوا|0,1|খাও, পান করো, কিন্তু অপচয় কোরো না।|Eat and drink, but do not waste.|كُلْ থেকে كُلُوا। এর শুরুর হামযা পড়ে গেছে।|From كُلْ: كُلُوا. Its first hamza has dropped.
+2.14|89:29|*|0|আমার বান্দাদের মধ্যে ঢুকে যাও।|Enter among My servants.|اُدْخُلِي : একজন নারী বা نَفْسٌ কে আদেশ।|اُدْخُلِي : a command to a woman or to a نَفْسٌ.
+2.15|39:53|لا تقنطوا من رحمة الله|0,1|আল্লাহর রহমত থেকে নিরাশ হয়ো না।|Do not lose hope in Allah’s mercy.|নিষেধ: ن পড়ে গেছে, تَقْنَطُونَ থেকে تَقْنَطُوا।|Prohibition: the ن drops, تَقْنَطُونَ becomes تَقْنَطُوا.
+2.15|2:11|لا تفسدوا في الأرض|0,1|পৃথিবীতে অশান্তি কোরো না।|Do not spread corruption on earth.|لَا + বর্তমান, শেষের ن নেই।|لَا + present, with no final ن.
+2.15|24:35|يكاد زيتها يضيء|0,2|তার তেল যেন নিজেই জ্বলে ওঠে।|Its oil almost glows.|يَكَادُ + বর্তমান = প্রায় … করে।|يَكَادُ + present = almost does.
+2.16|85:16|*|2|তিনি যা চান তা-ই করেন।|He does whatever He wants.|يُرِيدُ = তিনি চান।|يُرِيدُ = He wants.
+2.16|35:27|ومن الجبال جدد بيض وحمر مختلف ألوانها|3,4,6|পাহাড়ে আছে সাদা ও লাল পথ, নানা রঙের।|In the mountains are white and red streaks of different colours.|بِيضٌ = أَبْيَضُ এর বহুবচন, حُمْرٌ = أَحْمَرُ এর।|بِيضٌ is the plural of أَبْيَضُ, حُمْرٌ of أَحْمَرُ.
+2.16|2:110|وما تقدموا لأنفسكم من خير تجدوه عند الله|0|নিজেদের জন্য যে ভালো কাজ আগে পাঠাও, আল্লাহর কাছে তা পাবে।|Whatever good you send ahead, you will find it with Allah.|এখানে مَا = যা কিছু।|Here مَا = whatever.
+2.17|51:56|*|5|জিন ও মানুষকে আমি শুধু আমার ইবাদতের জন্যই সৃষ্টি করেছি।|I created jinn and mankind only to worship Me.|لِ = যাতে, উদ্দেশ্য বোঝায়।|لِ = in order to.
+2.17|4:58|إن الله يأمركم أن تؤدوا الأمانات إلى أهلها|3,4|আল্লাহ তোমাদের আদেশ দেন আমানত মালিককে ফিরিয়ে দিতে।|Allah commands you to return trusts to their owners.|أَنْ এর পরে শেষ বদলায়: تُؤَدُّونَ থেকে تُؤَدُّوا।|After أَنْ the ending changes: تُؤَدُّونَ to تُؤَدُّوا.
+2.17|57:16|ألم يأن للذين آمنوا أن تخشع قلوبهم|4,5|মুমিনদের কি সময় হয়নি যে তাদের অন্তর নরম হবে?|Has the time not come for the believers’ hearts to soften?|أَنْ تَخْشَعَ : শেষে যবর।|أَنْ تَخْشَعَ ends in -a.
+2.18|41:30|ألا تخافوا ولا تحزنوا|0,1,3|তোমরা ভয় কোরো না, দুঃখ কোরো না।|Do not fear and do not grieve.|أَلَّا = أَنْ + لَا। শেষের ن দুটোতেই নেই।|أَلَّا = أَنْ + لَا. The final ن is gone in both verbs.
+2.18|7:179|أولئك كالأنعام|1|তারা পশুর মতো।|They are like cattle.|كَ = মতো, পরে জের।|كَ = like, followed by -i.
+2.18|105:5|*|1|তারপর তাদের করে দিলেন চিবানো খড়ের মতো।|He made them like chewed-up straw.|كَعَصْفٍ : كَ + জের।|كَعَصْفٍ : كَ + -in.
+2.19|72:2|ولن نشرك بربنا أحدا|0,1|আমরা কখনো আমাদের রবের সাথে কাউকে শরিক করব না।|We will never associate anyone with our Lord.|لَنْ + যবর: نُشْرِكَ।|لَنْ + -a: نُشْرِكَ.
+2.19|48:23|ولن تجد لسنة الله تبديلا|0,1|আল্লাহর নিয়মে আপনি কখনো বদল পাবেন না।|You will never find any change in Allah’s way.|لَنْ تَجِدَ = কখনো পাবেন না।|لَنْ تَجِدَ = you will never find.
+2.19|22:37|لن ينال الله لحومها ولا دماؤها|0,1|তার গোশত বা রক্ত আল্লাহর কাছে পৌঁছায় না।|Neither their meat nor their blood reaches Allah.|لَنْ يَنَالَ : শেষে যবর।|لَنْ يَنَالَ ends in -a.
+2.20|90:10|*|1|আর তাকে দুইটা পথ দেখালাম।|And We showed him the two ways.|কর্ম হলে ـَيْنِ : النَّجْدَيْنِ।|As an object the dual is ـَيْنِ : النَّجْدَيْنِ.
+2.20|55:17|رب المشرقين ورب المغربين|1,3|দুই পূর্ব ও দুই পশ্চিমের রব।|Lord of the two easts and the two wests.|জেরের জায়গাতেও ـَيْنِ।|ـَيْنِ is also used where -i is needed.
+2.20|17:12|وجعلنا الليل والنهار آيتين|3|আমি রাত ও দিনকে করেছি দুইটা নিদর্শন।|We made the night and the day two signs.|آيَةٌ থেকে آيَتَيْنِ : ة হয়ে গেল ت।|آيَةٌ becomes آيَتَيْنِ : the ة opens into ت.
+2.21|96:5|*|3,4|মানুষকে শিখিয়েছেন যা সে জানত না।|He taught man what he did not know.|لَمْ يَعْلَمْ : বর্তমানের রূপ, অতীতের অর্থ।|لَمْ يَعْلَمْ : present form, past meaning.
+2.21|96:14|*|0,1|সে কি জানে না যে আল্লাহ দেখছেন?|Does he not know that Allah sees?|لَمْ এর পরে সাকিন: يَعْلَمْ।|After لَمْ comes sukūn: يَعْلَمْ.
+2.21|80:23|كلا لما يقض ما أمره|1,2|না! তাকে যা আদেশ করা হয়েছে তা এখনো করেনি।|No! He has not yet done what He commanded him.|لَمَّا + সাকিন = এখনো … নি।|لَمَّا + sukūn = not yet.
+2.22|61:3|أن تقولوا ما لا تفعلون|0,1,4|তোমরা যা করো না তা বলা।|That you say what you do not do.|أَنْ এর পরে ن নেই (تَقُولُوا), পরেরটায় আছে (تَفْعَلُونَ)।|After أَنْ no ن (تَقُولُوا), but the free verb keeps it (تَفْعَلُونَ).
+2.22|49:12|ولا يغتب بعضكم بعضا|0,1|তোমরা একে অন্যের গীবত কোরো না।|Do not backbite one another.|নিষেধের لَا + সাকিন: يَغْتَبْ।|The لَا of prohibition + sukūn: يَغْتَبْ.
+2.22|2:216|وعسى أن تكرهوا شيئا وهو خير لكم|1,2|হতে পারে তোমরা কিছু অপছন্দ করো, অথচ তা তোমাদের জন্য ভালো।|You may dislike something while it is good for you.|أَنْ + تَكْرَهُوا : ن পড়ে গেছে।|أَنْ + تَكْرَهُوا : the ن has dropped.
+2.23|3:146|والله يحب الصابرين|2|আল্লাহ ধৈর্যশীলদের ভালোবাসেন।|Allah loves the patient.|কর্ম হলে ـُونَ হয়ে যায় ـِينَ।|As an object ـُونَ becomes ـِينَ.
+2.23|9:119|وكونوا مع الصادقين|2|তোমরা সত্যবাদীদের সাথে থাকো।|Be with the truthful.|مَعَ এর পরেও ـِينَ।|After مَعَ it is also ـِينَ.
+2.23|58:4|فإطعام ستين مسكينا|1,2|তাহলে ষাটজন গরিবকে খাওয়ানো।|Then feeding sixty poor people.|سِتِّينَ এর পরে একবচন + যবর: مِسْكِينًا।|After سِتِّينَ: singular with -an, مِسْكِينًا.
+2.24|2:259|فأماته الله مائة عام|2,3|আল্লাহ তাকে একশ বছর মৃত রাখলেন।|Allah caused him to die for a hundred years.|مِائَةٌ এর পরে একবচন + জের: عَامٍ।|After مِائَةٌ: singular with -in, عَامٍ.
+2.24|29:14|فلبث فيهم ألف سنة إلا خمسين عاما|2,3,5,6|তিনি তাদের মাঝে ছিলেন এক হাজার বছর, পঞ্চাশ বছর কম।|He stayed among them a thousand years less fifty.|أَلْفٌ এর পরে জের (سَنَةٍ), خَمْسِينَ এর পরে যবর (عَامًا)।|After أَلْفٌ -in (سَنَةٍ), after خَمْسِينَ -an (عَامًا).
+2.24|24:2|مائة جلدة|0,1|একশ বেত্রাঘাত।|A hundred lashes.|مِائَةَ + একবচন + জের।|مِائَةَ + singular + -in.
+2.25|20:42|اذهب أنت وأخوك بآياتي|2|তুমি ও তোমার ভাই আমার নিদর্শন নিয়ে যাও।|Go, you and your brother, with My signs.|কর্তা, তাই أَخُوكَ (و)।|It is a doer, so أَخُوكَ with و.
+2.25|12:78|إن له أبا شيخا كبيرا|0,2|তার একজন অতি বৃদ্ধ বাবা আছেন।|He has a father, a very old man.|إِنَّ এর পরে যবর: أَبًا।|After إِنَّ comes -an: أَبًا.
+2.25|19:28|ما كان أبوك امرأ سوء|1,2,3|তোমার বাবা খারাপ লোক ছিলেন না।|Your father was not a bad man.|كَانَ এর নামে পেশ (أَبُوكِ), খবরে যবর (امْرَأَ)।|With كَانَ: the name takes -u (أَبُوكِ), the description -a (امْرَأَ).
+2.26|6:164|ولا تزر وازرة وزر أخرى|1,2,3|কেউ অন্যের বোঝা বইবে না।|No bearer will bear another’s burden.|وَزَرَ থেকে تَزِرُ : و পড়ে গেছে।|From وَزَرَ: تَزِرُ, with the و dropped.
+2.26|3:38|رب هب لي من لدنك ذرية طيبة|1|হে রব, আপনার কাছ থেকে আমাকে ভালো সন্তান দান করুন।|My Lord, grant me from Yourself good offspring.|وَهَبَ এর আদেশ هَبْ, মাত্র দুই অক্ষর।|The command of وَهَبَ is هَبْ, just two letters.
+2.26|11:42|يا بني اركب معنا|1|হে আমার ছোট ছেলে, আমাদের সাথে ওঠো।|My dear son, come aboard with us.|بُنَيَّ = اِبْنٌ এর আদরের রূপ।|بُنَيَّ is the affectionate small form of اِبْنٌ.
+2.27|33:70|وقولوا قولا سديدا|0|সঠিক কথা বলো।|Speak words that are right.|قَالَ, يَقُولُ, আদেশ: قُولُوا।|قَالَ, يَقُولُ, command: قُولُوا.
+2.27|78:38|يوم يقوم الروح والملائكة صفا|1|যেদিন রূহ ও ফেরেশতারা সারি বেঁধে দাঁড়াবে।|The day the Spirit and the angels stand in rows.|قَامَ থেকে يَقُومُ : আলিফ হলো و।|قَامَ becomes يَقُومُ : the alif turns into و.
+2.27|25:71|ومن تاب وعمل صالحا|1|যে তওবা করে ও ভালো কাজ করে।|Whoever repents and does good.|تَابَ, يَتُوبُ : قَالَ এর মতো।|تَابَ, يَتُوبُ : like قَالَ.
+2.28|25:63|وعباد الرحمن الذين يمشون على الأرض هونا|3|রহমানের বান্দারা পৃথিবীতে বিনয়ের সাথে হাঁটে।|The servants of the Most Merciful walk humbly on the earth.|مَشَى থেকে يَمْشُونَ : ي পড়ে গেছে।|From مَشَى: يَمْشُونَ, with the ي dropped.
+2.28|16:125|ادع إلى سبيل ربك بالحكمة|0|প্রজ্ঞার সাথে আপনার রবের পথে ডাকুন।|Call to the way of your Lord with wisdom.|دَعَا, يَدْعُو, আদেশ: اُدْعُ, শেষের و নেই।|دَعَا, يَدْعُو, command: اُدْعُ without the و.
+2.28|13:39|يمحو الله ما يشاء ويثبت|0|আল্লাহ যা চান মুছে দেন, যা চান রাখেন।|Allah erases what He wills, and confirms.|يَمْحُو : শেষে দুর্বল و।|يَمْحُو ends in a weak و.
+2.29|80:34|*|1|যেদিন মানুষ তার ভাই থেকে পালাবে।|The day a man will flee from his brother.|فَرَّ, يَفِرُّ : দুই ر মিলে এক।|فَرَّ, يَفِرُّ : two ر merged into one.
+2.29|3:31|فاتبعوني يحببكم الله|1|তাহলে আমাকে মানো, আল্লাহ তোমাদের ভালোবাসবেন।|Then follow me, and Allah will love you.|يُحِبُّ তে সাকিন লাগলে খুলে যায়: يُحْبِبْ।|With sukūn, يُحِبُّ opens up: يُحْبِبْ.
+2.29|49:17|يمنون عليك أن أسلموا|0|তারা ইসলাম গ্রহণ করে আপনাকে ধন্য করেছে মনে করে।|They count it a favour to you that they accepted Islam.|مَنَّ, يَمُنُّ : তাশদীদ থেকেই যায়।|مَنَّ, يَمُنُّ : the shaddah stays.
+2.30|20:44|فقولا له قولا لينا|0|তোমরা দুজন তার সাথে নরম কথা বলো।|Speak to him gently, both of you.|قُولَا : দুজনকে আদেশ, শেষে আলিফ।|قُولَا : a command to two, ending in alif.
+2.30|20:121|فأكلا منها|0|তারা দুজন তা থেকে খেল।|So the two of them ate from it.|أَكَلَ + ا = দুজন খেল।|أَكَلَ + ا = the two ate.
+2.30|55:19|*|1,2|তিনি দুই সাগরকে মিলতে দিয়েছেন।|He let the two seas meet.|يَلْتَقِيَانِ = দুজন মেলে, শেষে ـَانِ।|يَلْتَقِيَانِ = the two meet, ending in ـَانِ.
+2.31|33:41|اذكروا الله ذكرا كثيرا|2,3|আল্লাহকে বেশি বেশি স্মরণ করো।|Remember Allah with much remembrance.|ذِكْرًا যবর ও তানউইন, كَثِيرًا ও তাই।|ذِكْرًا has -an, and كَثِيرًا matches it.
+2.31|18:46|والباقيات الصالحات خير|0,1|টিকে থাকা ভালো কাজগুলোই উত্তম।|The lasting good deeds are better.|দুটোতেই ال ও ـَاتُ।|Both have ال and ـَاتُ.
+2.31|9:72|ومساكن طيبة في جنات عدن|0,1|আর চিরস্থায়ী জান্নাতে সুন্দর বাসস্থান।|And good homes in gardens of eternity.|مَسَاكِنُ জিনিসের বহুবচন, তাই طَيِّبَةً একবচন স্ত্রীলিঙ্গ।|مَسَاكِنُ is a plural of things, so طَيِّبَةً is feminine singular.
+3.1|63:1|إذا جاءك المنافقون|2|যখন মুনাফিকরা আপনার কাছে আসে।|When the hypocrites come to you.|কর্তা: পেশের বদলে و, الْمُنَافِقُونَ।|A doer: و instead of -u, الْمُنَافِقُونَ.
+3.1|4:145|إن المنافقين في الدرك الأسفل|1|মুনাফিকরা থাকবে সবচেয়ে নিচের স্তরে।|The hypocrites are in the lowest depth.|إِنَّ এর পরে একই শব্দ الْمُنَافِقِينَ (ي)।|After إِنَّ the same word is الْمُنَافِقِينَ with ي.
+3.1|28:37|وقال موسى ربي أعلم|1,2|মূসা বললেন, আমার রব ভালো জানেন।|Moses said: My Lord knows best.|مُوسَى কর্তা, কিন্তু পেশ দেখা যায় না। লুকানো চিহ্ন।|مُوسَى is the doer, but its -u is hidden.
+3.2|3:102|ولا تموتن إلا وأنتم مسلمون|3,4|মুসলিম না হয়ে মরো না।|Do not die except as Muslims.|وَأَنْتُمْ = “এমন অবস্থায় যে তোমরা …”।|وَأَنْتُمْ = “while you are …”.
+3.2|18:34|فقال لصاحبه وهو يحاوره|2,3|কথা বলতে বলতে সে তার সঙ্গীকে বলল।|He said to his companion while talking with him.|وَهُوَ = এমন অবস্থায় যে সে।|وَهُوَ = while he.
+3.2|2:42|وتكتموا الحق وأنتم تعلمون|2,3|জেনেশুনে সত্য লুকিও না।|Do not hide the truth while you know it.|অবস্থার و : “তোমরা জানো, এমন অবস্থায়”।|The و of circumstance: “while you know”.
+3.3|99:1|*|1|যখন পৃথিবীকে কাঁপিয়ে দেওয়া হবে।|When the earth is shaken.|زُلْزِلَتْ : উ-ই স্বর মানে “করা হলো”।|زُلْزِلَتْ : the u-i vowels mean “was done”.
+3.3|81:8|وإذا الموءودة سئلت|2|যখন জীবন্ত কবর দেওয়া মেয়েকে জিজ্ঞেস করা হবে।|When the girl buried alive is asked.|سَأَلَ = জিজ্ঞেস করল, سُئِلَ = জিজ্ঞেস করা হলো।|سَأَلَ = asked, سُئِلَ = was asked.
+3.3|16:103|وهذا لسان عربي مبين|2|এটা স্পষ্ট আরবি ভাষা।|This is a clear Arabic tongue.|عَرَبٌ + ـِيٌّ = عَرَبِيٌّ।|عَرَبٌ + ـِيٌّ = عَرَبِيٌّ.
+3.4|39:62|الله خالق كل شيء|1|আল্লাহ সব কিছুর স্রষ্টা।|Allah is the Creator of all things.|خَلَقَ থেকে خَالِقٌ = যিনি সৃষ্টি করেন।|From خَلَقَ: خَالِقٌ = one who creates.
+3.4|85:22|في لوح محفوظ|2|সংরক্ষিত ফলকে।|In a preserved tablet.|حَفِظَ থেকে مَحْفُوظٌ = যা রক্ষা করা হয়েছে।|From حَفِظَ: مَحْفُوظٌ = preserved.
+3.4|6:132|وما ربك بغافل عما يعملون|0,2|আপনার রব তারা যা করে সে বিষয়ে বেখবর নন।|Your Lord is not unaware of what they do.|مَا … بِـ : لَيْسَ এর মতো “নন”। غَافِلٌ = কর্তা-নাম।|مَا … بِـ works like لَيْسَ. غَافِلٌ is a doer noun.
+3.5|55:26|*|3|পৃথিবীর উপর সবকিছু শেষ হয়ে যাবে।|Everyone upon it will pass away.|فَانٍ : শেষের ي পড়ে গেছে, আসলে فَانِي।|فَانٍ : the final ي has dropped, from فَانِي.
+3.5|20:72|فاقض ما أنت قاض|3|তোমার যা করার তা করো।|So decide whatever you will decide.|قَضَى থেকে قَاضٍ, একই নিয়ম।|From قَضَى: قَاضٍ, the same rule.
+3.5|36:26|قيل ادخل الجنة|0|বলা হলো, জান্নাতে ঢোকো।|It was said: enter Paradise.|قَالَ = বলল, قِيلَ = বলা হলো।|قَالَ = he said, قِيلَ = it was said.
+3.6|18:86|حتى إذا بلغ مغرب الشمس|3|শেষে যখন সূর্য ডোবার জায়গায় পৌঁছালেন।|Until he reached the setting place of the sun.|غَرَبَ থেকে مَغْرِبٌ = ডোবার জায়গা বা সময়।|From غَرَبَ: مَغْرِبٌ = the place or time of setting.
+3.6|2:125|واتخذوا من مقام إبراهيم مصلى|2,4|মাকামে ইবরাহীমকে নামাজের জায়গা বানাও।|Take the standing place of Abraham as a place of prayer.|مَقَامٌ = দাঁড়ানোর জায়গা, مُصَلًّى = নামাজের জায়গা।|مَقَامٌ = standing place, مُصَلًّى = place of prayer.
+3.6|18:60|حتى أبلغ مجمع البحرين|2|দুই সাগরের মিলনস্থলে পৌঁছানো পর্যন্ত।|Until I reach the meeting place of the two seas.|جَمَعَ থেকে مَجْمَعٌ = মেলার জায়গা।|From جَمَعَ: مَجْمَعٌ = meeting place.
+3.7|6:59|وعنده مفاتح الغيب|1|তাঁর কাছেই গায়েবের চাবি।|With Him are the keys of the unseen.|مِفْتَاحٌ = চাবি (খোলার জিনিস)। এখানে বহুবচন مَفَاتِحُ।|مِفْتَاحٌ = key, a tool for opening. Here the plural مَفَاتِحُ.
+3.7|57:25|وأنزلنا معهم الكتاب والميزان|3|আমি তাদের সাথে কিতাব ও দাঁড়িপাল্লা নাজিল করেছি।|We sent down with them the Book and the balance.|وَزَنَ থেকে مِيزَانٌ = মাপার যন্ত্র।|From وَزَنَ: مِيزَانٌ = a tool for weighing.
+3.7|34:14|تأكل منسأته|1|সেটা তাঁর লাঠি খাচ্ছিল।|It was eating his staff.|مِنْسَأَةٌ : مِفْعَلَةٌ ছাঁচ = যন্ত্র।|مِنْسَأَةٌ : the مِفْعَلَةٌ pattern for tools.
+3.8|24:35|المصباح في زجاجة الزجاجة كأنها كوكب دري|2,3|প্রদীপটা একটা কাচের মধ্যে। কাচটা যেন উজ্জ্বল তারা।|The lamp is in a glass; the glass is like a shining star.|প্রথমবার زُجَاجَةٍ (একটা), পরেরবার الزُّجَاجَةُ (সেই কাচটা)।|First زُجَاجَةٍ (a glass), then الزُّجَاجَةُ (the glass).
+3.8|35:15|يا أيها الناس أنتم الفقراء إلى الله|2,3,4|হে মানুষ, তোমরাই আল্লাহর মুখাপেক্ষী।|O people, you are the ones in need of Allah.|তিন রকম নির্দিষ্ট: ডাকা নাম, সর্বনাম, ال।|Three definite types: the one called, a pronoun, and ال.
+3.8|43:84|وهو الذي في السماء إله وفي الأرض إله|0,1,3,5,6|তিনিই আসমানে ইলাহ, জমিনেও ইলাহ।|He is God in heaven and God on earth.|هُوَ, الَّذِي, ال : নির্দিষ্ট। إِلَٰهٌ : অনির্দিষ্ট।|هُوَ, الَّذِي and ال are definite; إِلَٰهٌ is indefinite.
+3.9|111:1|تبت يدا أبي لهب|1|আবু লাহাবের দুই হাত ধ্বংস হোক।|May the two hands of Abū Lahab perish.|يَدَانِ থেকে يَدَا : মালিক এলে ن পড়ে যায়।|يَدَانِ becomes يَدَا : the ن drops before an owner.
+3.9|54:27|إنا مرسلو الناقة|1|আমি উটনী পাঠাচ্ছি।|We are sending the she-camel.|مُرْسِلُونَ থেকে مُرْسِلُو।|مُرْسِلُونَ becomes مُرْسِلُو.
+3.9|18:33|كلتا الجنتين آتت أكلها|0,1|দুটো বাগানই ফল দিল।|Both gardens gave their fruit.|كِلْتَا = দুটোই (স্ত্রীলিঙ্গ)।|كِلْتَا = both (feminine).
+3.10|4:25|وأن تصبروا خير لكم|0,1|ধৈর্য ধরা তোমাদের জন্য ভালো।|To be patient is better for you.|أَنْ تَصْبِرُوا = “ধৈর্য ধরা”, একটা নামের কাজ করছে।|أَنْ تَصْبِرُوا = “being patient”, acting as a noun.
+3.10|17:81|جاء الحق وزهق الباطل|0,2|সত্য এসেছে, মিথ্যা চলে গেছে।|Truth has come and falsehood has vanished.|ক্রিয়া দিয়ে শুরু = ক্রিয়াবাচক বাক্য, দুইবার।|It starts with a verb, so a verbal sentence, twice.
+3.10|38:33|فطفق مسحا بالسوق والأعناق|0|তিনি তাদের পা ও গলা মুছতে শুরু করলেন।|He began to stroke their legs and necks.|طَفِقَ = শুরু করল।|طَفِقَ = started doing.
+3.11|12:18|فصبر جميل|0,1|তাহলে সুন্দর ধৈর্যই ভালো।|So, a beautiful patience.|একটা অংশ উহ্য: “আমার কাজ হলো সুন্দর ধৈর্য”।|One part is left out: “my way is beautiful patience”.
+3.11|50:35|ولدينا مزيد|0,1|আর আমার কাছে আছে আরও বেশি।|And with Us there is more.|অনির্দিষ্ট নাম পরে, খবর لَدَيْنَا আগে।|The indefinite noun comes last, its khabar لَدَيْنَا first.
+3.11|39:42|الله يتوفى الأنفس حين موتها|0,1|আল্লাহ মৃত্যুর সময় প্রাণ নিয়ে নেন।|Allah takes the souls at the time of their death.|এখানে খবরটা নিজেই একটা বাক্য: يَتَوَفَّى الْأَنْفُسَ।|Here the khabar is itself a sentence: يَتَوَفَّى الْأَنْفُسَ.
+3.12|67:10|لو كنا نسمع أو نعقل ما كنا في أصحاب السعير|0,1,5|যদি শুনতাম বা বুঝতাম, তাহলে আগুনবাসীদের মধ্যে থাকতাম না।|If only we had listened or reasoned, we would not be among the people of the Blaze.|لَوْ = যদি (যা হয়নি)।|لَوْ = if, for what did not happen.
+3.12|3:159|ولو كنت فظا غليظ القلب لانفضوا من حولك|0,5|আপনি কঠোর মনের হলে তারা আপনার পাশ থেকে সরে যেত।|Had you been harsh, they would have left you.|لَوْ এর উত্তরে لَـ : لَانْفَضُّوا।|The answer to لَوْ takes لَـ : لَانْفَضُّوا.
+3.12|76:25|واذكر اسم ربك بكرة وأصيلا|3,4|সকাল-সন্ধ্যায় আপনার রবের নাম স্মরণ করুন।|Remember the name of your Lord morning and evening.|সময়ের শব্দে যবর: بُكْرَةً, أَصِيلًا।|Words of time take -a: بُكْرَةً, أَصِيلًا.
+3.13|106:3|فليعبدوا رب هذا البيت|0|তারা যেন এই ঘরের রবের ইবাদত করে।|Let them worship the Lord of this House.|لِ (আদেশ) فَ এর পরে সাকিন হয়: فَلْـ।|The لِ of command goes silent after فَ : فَلْـ.
+3.13|2:40|وأوفوا بعهدي أوف بعهدكم|0,2|আমার ওয়াদা রাখো, আমি তোমাদের ওয়াদা রাখব।|Keep My covenant and I will keep yours.|আদেশের উত্তরে সাকিন বা ছোট রূপ: أُوفِ।|The answer to a command is shortened: أُوفِ.
+3.13|14:11|وعلى الله فليتوكل المؤمنون|2|মুমিনরা যেন আল্লাহর উপরই ভরসা করে।|Let the believers put their trust in Allah.|فَلْيَتَوَكَّلْ = সে যেন ভরসা করে।|فَلْيَتَوَكَّلْ = let him trust.
+3.14|62:10|فإذا قضيت الصلاة فانتشروا في الأرض|0,1,3|নামাজ শেষ হলে জমিনে ছড়িয়ে পড়ো।|When the prayer is finished, spread out in the land.|উত্তরটা আদেশ, তাই فَ।|The answer is a command, so it takes فَ.
+3.14|3:159|فإذا عزمت فتوكل على الله|0,1,2|সিদ্ধান্ত নিলে আল্লাহর উপর ভরসা করুন।|Once you have decided, put your trust in Allah.|عَزَمْتَ অতীতের রূপ, অর্থ সামনের।|عَزَمْتَ is past in form, future in meaning.
+3.14|16:98|فإذا قرأت القرآن فاستعذ بالله|0,1,3|কুরআন পড়লে আল্লাহর কাছে আশ্রয় চান।|When you recite the Qur’an, seek refuge in Allah.|এজন্যই পড়ার আগে আমরা “আউযু বিল্লাহ” বলি।|This is why we say “aʿūdhu billāh” before reciting.
+3.15|65:2|ومن يتق الله يجعل له مخرجا|0,1,3|যে আল্লাহকে ভয় করে, তিনি তার জন্য বের হওয়ার পথ করে দেন।|Whoever is mindful of Allah, He makes a way out for him.|দুই ক্রিয়াই বদলেছে: يَتَّقِ (ي নেই), يَجْعَلْ (সাকিন)।|Both verbs change: يَتَّقِ (no ي), يَجْعَلْ (sukūn).
+3.15|65:3|ومن يتوكل على الله فهو حسبه|0,1,4|যে আল্লাহর উপর ভরসা করে, তিনিই তার জন্য যথেষ্ট।|Whoever trusts in Allah, He is enough for him.|উত্তরটা নামবাচক বাক্য, তাই فَهُوَ।|The answer is a nominal sentence, so فَهُوَ.
+3.15|17:7|إن أحسنتم أحسنتم لأنفسكم|0,1,2|ভালো করলে নিজেদের জন্যই ভালো করলে।|If you do good, you do good for yourselves.|إِنْ = যদি। অতীতের রূপেও আসে।|إِنْ = if. It can also take past verbs.
+3.16|73:4|ورتل القرآن ترتيلا|0,2|কুরআন ধীরে ধীরে সুন্দর করে পড়ুন।|Recite the Qur’an slowly and clearly.|رَتَّلَ, আদেশ رَتِّلْ, কাজের নাম تَرْتِيلٌ।|رَتَّلَ, command رَتِّلْ, verbal noun تَرْتِيلٌ.
+3.16|2:31|وعلم آدم الأسماء كلها|0|তিনি আদমকে সব নাম শেখালেন।|He taught Adam all the names.|عَلِمَ = জানল, عَلَّمَ = শেখাল।|عَلِمَ = knew, عَلَّمَ = taught.
+3.16|54:17|ولقد يسرنا القرآن للذكر|1|আমি কুরআনকে মনে রাখার জন্য সহজ করেছি।|We have made the Qur’an easy to remember.|يَسِيرٌ (সহজ) থেকে يَسَّرَ = সহজ করল।|From يَسِيرٌ (easy): يَسَّرَ = made easy.
+3.17|97:1|إنا أنزلناه في ليلة القدر|1|আমি এটা কদরের রাতে নাজিল করেছি।|We sent it down on the Night of Decree.|نَزَلَ = নামল, أَنْزَلَ = নামাল।|نَزَلَ = came down, أَنْزَلَ = sent down.
+3.17|28:77|وأحسن كما أحسن الله إليك|0,2|ভালো করো, যেমন আল্লাহ তোমার সাথে ভালো করেছেন।|Do good, as Allah has done good to you.|أَحْسِنْ আদেশ, أَحْسَنَ অতীত। শুধু একটা স্বরে তফাত।|أَحْسِنْ is a command, أَحْسَنَ is past: one vowel apart.
+3.17|106:4|الذي أطعمهم من جوع|1|যিনি তাদের ক্ষুধায় খাইয়েছেন।|Who fed them against hunger.|طَعِمَ = খেল, أَطْعَمَ = খাওয়াল।|طَعِمَ = ate, أَطْعَمَ = fed.

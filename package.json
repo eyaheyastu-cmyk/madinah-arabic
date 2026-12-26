@@ -1,0 +1,16 @@
+{
+  "name": "madinah-arabic",
+  "private": true,
+  "description": "Learn Arabic and understand the Qur'an: a free course in English and Bangla",
+  "type": "module",
+  "scripts": {
+    "build": "./build.sh",
+    "test": "tests/run.sh",
+    "serve": "node build/serve.mjs"
+  },
+  "devDependencies": {
+    "axe-core": "4.14.1",
+    "esbuild": "0.28.2",
+    "playwright": "1.63.0"
+  }
+}

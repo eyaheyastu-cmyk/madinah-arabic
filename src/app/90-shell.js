@@ -1,0 +1,125 @@
+/* ---------- around the page: header, menus, footer, settings ---------- */
+const PAGE = {                                                                    // [Bangla, English, icon, what it is for]
+  home: ['হোম', 'Home', I.home], lessons: ['লেসন', 'Lessons', I.book, 'আট বই, ১২৩টা লেসন', 'Eight books, 123 lessons'],
+  quran: ['কুরআন', 'Qur’an', I.moon, 'পড়ুন, শুনুন, খুঁজুন', 'Read, listen and search'], top: ['১২৫ শব্দ', '125 words', I.star, 'কুরআনের প্রায় অর্ধেক', 'Almost half of the Qur’an'],
+  review: ['প্র্যাকটিস', 'Practice', I.pen, 'খেলা আর রিভিশন', 'Games and review'], tafheem: ['তাফহীম', 'Tafheem', I.book, 'আয়াতের তাফসীর', 'Commentary in Bangla'],
+  abc: ['অক্ষর ও হরকত', 'Alphabet', I.pen, 'একদম শুরু থেকে', 'From the very start'], level: ['আমার লেভেল', 'Find your level', I.aim, 'কোথা থেকে শুরু করবেন', 'Know where to start'],
+  tables: ['দরকারি ছক', 'Grammar tables', I.grid, 'সব নিয়ম এক পাতায়', 'Every rule on one page'], words: ['সব শব্দ', 'Dictionary', I.find, 'লেসনের শব্দ খুঁজুন', 'Find any word you met'],
+  'quran/words': ['শব্দে শব্দে', 'Word by word', I.eye, 'ছোট সূরার প্রতিটা শব্দ', 'Short surahs, every word'], 'quran/dua': ['কুরআনের দোয়া', 'Prayers', I.moon, 'কখন পড়বেন সহ', 'And when to use them'],
+  'quran/saved': ['সেভ করা আয়াত', 'Saved verses', I.star], me: ['আমার অগ্রগতি', 'My progress', I.chart, 'ব্যাজ, দিন, ব্যাকআপ', 'Badges, days, backup'],
+};
+for (const k of INFOPAGES) PAGE[k] = [...PG[k].t, I.info];
+const MORE = ['abc', 'level', 'tables', 'words', 'quran/words', 'quran/dua', 'me', 'tafheem', ...INFOPAGES].map(k => [k, PAGE[k][2], PAGE[k][0], PAGE[k][1]]);
+const mainNav = () => ['lessons', 'quran', 'top', 'review', ...(mode == 'en' ? [] : ['tafheem'])];
+const moreNav = ['abc', 'level', 'tables', 'words', 'quran/words', 'quran/dua', 'me', 'faq'];
+const GROUP = () => [
+  [['শেখা', 'Learn'], ['lessons', 'abc', 'top', 'level']],
+  [['কুরআন', 'The Qur’an'], ['quran', 'quran/words', 'quran/dua', ...(mode == 'en' ? [] : ['tafheem']), 'quran/saved']],
+  [['চর্চা', 'Practise'], ['review', 'tables', 'words', 'me']],
+  [['তথ্য', 'About'], INFOPAGES],
+];
+const name1 = k => solo(PAGE[k][0], PAGE[k][1]);
+const section = h => (/^\d+$|^abc$|^level$/.test(h) ? 'lessons' : h == 'read' ? 'quran' : h);
+const siteName = () => plain(CFG.name.bn, CFG.name.en);
+const nowIn = (k, on) => (k == on ? ' aria-current="page"' : '');
+
+let drawn = '';                                                                   // the language the footer was drawn in
+function shell(h) {
+  const on = section(h);
+  $('.logo').href = to('home');
+  $('.logo b').textContent = siteName();
+  $('#nv').innerHTML = mainNav().map(k => `<a href="${to(k)}"${nowIn(k, on)}>${name1(k)}</a>`).join('')
+    + `<div class="pop"><button id="mo" aria-expanded="false" aria-controls="mm">${solo('আরও', 'More')}${icon(I.chev)}</button><div class="panel" id="mm" hidden>${moreNav.map(k => `<a href="${to(k)}">${icon(PAGE[k][2])}<span><b>${name1(k)}</b><small>${PAGE[k][3] ? solo(PAGE[k][3], PAGE[k][4]) : solo('সবচেয়ে বেশি জানতে চাওয়া', 'What people ask most')}</small></span></a>`).join('')}</div></div>`;
+  $('#tb').innerHTML = ['home', 'lessons', 'quran', 'top', 'review'].map(k => `<a href="${to(k)}"${nowIn(k, on)}>${icon(PAGE[k][2])}<span>${name1(k)}</span></a>`).join('');
+  $('#fb').innerHTML = `${icon(I.find)}<span>${solo('খুঁজুন', 'Search')}</span><kbd aria-hidden="true">/</kbd>`;
+  $('#lg').innerHTML = `${icon(I.globe)}<span>${LANGS.find(x => x[0] == mode)[1]}</span>${icon(I.chev)}`;
+  $('#lgm').innerHTML = LANGS.map(x => `<button data-lang="${x[0]}" lang="${x[0] == 'en' ? 'en' : 'bn'}" aria-pressed="${x[0] == mode}"><b>${x[1]}</b><small>${x[2]}</small>${x[0] == mode ? icon(I.tick) : ''}</button>`).join('');
+  $('#mr1').href = to('me');
+  $('#mr1').innerHTML = ring(BUILD ? 0 : todayN() / goal, icon(I.chart), 'sm');
+  for (const [q, b, e] of [['#fb', 'খুঁজুন', 'Search'], ['#lg', 'ভাষা বদলান', 'Change language'], ['#mr1', 'আমার অগ্রগতি', 'My progress'], ['#gr', 'সেটিং', 'Settings'], ['#mb', 'মেনু', 'Menu']])
+    $(q).setAttribute('aria-label', plain(b, e));
+  $('#nv').setAttribute('aria-label', plain('প্রধান মেনু', 'Main'));
+  $('#tb').setAttribute('aria-label', plain('নিচের মেনু', 'Quick'));
+  $('.skip').textContent = plain('মূল লেখায় যান', 'Skip to the content');
+  if (drawn != mode) { drawn = mode; footer(); }
+  for (const a of $$('#ft [data-lang]')) if (a.href) a.href = other(a.dataset.lang);
+}
+const groupList = () => GROUP().map(g => `<div><h2>${solo(...g[0])}</h2><ul>${g[1].map(k => `<li><a href="${to(k)}">${name1(k)}</a></li>`).join('')}</ul></div>`).join('');
+function footer() {
+  $('#ft').innerHTML = `<div class="wrap"><div class="fg"><div class="fa"><a class="logo2" href="${to('home')}">${$('.logo svg').outerHTML}<b>${siteName()}</b></a><p>${solo('কুরআন বোঝার জন্য আরবি শেখার সঙ্গী। ফ্রি, সবার জন্য।', 'A companion for learning Arabic to understand the Qur’an. Free, for everyone.')}</p>${SITE ? `<p class="fl">${icon(I.globe)}<a data-lang="en" href="${other('en')}" hreflang="en" lang="en">English</a><a data-lang="bn" href="${other('bn')}" hreflang="bn" lang="bn">বাংলা</a></p>` : ''}</div>${groupList()}</div>
+<div class="fz"><p>${solo('আরবি লেখা: Tanzil। তিলাওয়াত: EveryAyah। এই সাইট মূল বইগুলোর লেখক বা প্রকাশকের সাথে যুক্ত নয়।', 'Arabic text: Tanzil. Recitation: EveryAyah. This site is not affiliated with the authors or publishers of the books it follows.')} <a href="${to('sources')}">${solo('সব সূত্র', 'All sources')}</a></p></div></div>`;
+}
+
+/* panels that open under a header button */
+function popup(btn, panel, open = panel.hidden) {
+  for (const p of $$('.panel')) if (p != panel) { p.hidden = true; $(`[aria-controls="${p.id}"]`)?.setAttribute('aria-expanded', false); }
+  panel.hidden = !open;
+  btn.setAttribute('aria-expanded', open);
+}
+const shutPopups = () => { for (const p of $$('.panel:not([hidden])')) popup($(`[aria-controls="${p.id}"]`), p, false); };
+
+/* the whole menu, for phones */
+function menu() {
+  const d = $('#menu');
+  d.innerHTML = `<div class="dl"><div class="sh"><b class="mn1">${siteName()}</b>${closeBtn()}</div><nav class="fg" ${lab('সব পাতা', 'All pages')}>${groupList()}</nav><div class="ml1"><h2>${solo('ভাষা', 'Language')}</h2><div class="chips">${LANGS.map(x => `<button data-lang="${x[0]}" lang="${x[0] == 'en' ? 'en' : 'bn'}" aria-pressed="${x[0] == mode}">${x[1]}</button>`).join('')}</div><button class="btn" id="mset">${icon(I.gear)}${solo('সেটিং', 'Settings')}</button></div></div>`;
+  $('#mset').onclick = () => { d.close(); settings(); };
+  d.showModal();
+}
+
+/* light, dark, or whatever the device uses */
+const night = matchMedia('(prefers-color-scheme:dark)');
+const setTheme = () => { DOC.dataset.theme = store.get('dark', night.matches) ? 'dark' : 'light'; };
+night.addEventListener?.('change', setTheme);
+
+function settings() {
+  const d = $('#set'), dk = store.get('dark', null);
+  d.innerHTML = `<div class="dl"><div class="sh"><h2>${solo('সেটিং', 'Settings')}</h2>${closeBtn()}</div>
+<div class="fd"><span>${solo('ভাষা', 'Language')}</span>${seg('sl', LANGS.map(x => [x[0], x[1]]), mode, ['ভাষা', 'Language'])}</div>
+<div class="fd"><span>${solo('রং', 'Theme')}</span>${seg('sth', [['', solo('ডিভাইসের মতো', 'Same as device')], ['false', solo('আলো', 'Light')], ['true', solo('অন্ধকার', 'Dark')]], dk == null ? '' : String(dk), ['রং', 'Theme'])}</div>
+<div class="fd"><label for="az">${solo('আরবি লেখার আকার', 'Arabic text size')}</label>${sizeInput('az')}</div>
+<div class="fd"><label for="sr">${solo('শব্দের উচ্চারণের গতি', 'Speed of spoken words')}</label><input type="range" id="sr" min=".5" max="1.1" step=".1" value="${rate}"></div>
+<div class="fd"><label for="sq1">${solo('কুরআনের ক্বারী', 'Qur’an reciter')}</label><select id="sq1">${QARI.map(q => `<option value="${q[0]}"${q == qari() ? ' selected' : ''}>${plain(q[1], q[2])}</option>`).join('')}</select></div>
+<div class="sw"><label for="ptr">${solo('শব্দের নিচে উচ্চারণ দেখান', 'Show pronunciation under words')}</label><input type="checkbox" id="ptr"${document.body.classList.contains('x-tr') ? '' : ' checked'}></div>
+<button class="btn" id="rs">${solo('সব অগ্রগতি মুছুন', 'Delete all progress')}</button></div>`;
+  $('#sl').onclick = e => {
+    const b = e.target.closest('[data-v]');
+    if (!b) return;
+    choose(b.dataset.v);
+    settings();
+  };
+  $('#sth').onclick = e => {
+    const b = e.target.closest('[data-v]');
+    if (!b) return;
+    if (b.dataset.v) store.set('dark', b.dataset.v == 'true'); else try { localStorage.removeItem('mdn_dark'); } catch {}
+    setTheme();
+    settings();
+  };
+  wireSize('az');
+  $('#sr').onchange = e => { rate = +e.target.value; store.set('rate', rate); speak('السَّلَامُ عَلَيْكُمْ'); };
+  $('#sq1').onchange = e => store.set('qari', e.target.value);
+  $('#ptr').onchange = e => { document.body.classList.toggle('x-tr', !e.target.checked); store.set('notr', !e.target.checked); };
+  let sure = false;
+  $('#rs').onclick = () => {
+    if (!sure) { sure = true; $('#rs').innerHTML = solo('নিশ্চিত? আবার চাপ দিন', 'Are you sure? Tap again'); return; }
+    forget();
+    d.close();
+    if (cur == 'home') route(true); else nav('home');
+    toast('সব অগ্রগতি মুছে গেছে।', 'All progress has been deleted.');
+  };
+  if (!d.open) d.showModal();
+}
+
+/* tell a visitor once that the site also speaks their language */
+function suggest() {
+  if (!SITE || store.get('mode') || store.get('lb')) return;
+  const bn = fromBangladesh(), b = $('#bar');
+  if (bn == (DOC.lang == 'bn')) return;
+  b.innerHTML = `<div class="wrap" lang="${bn ? 'bn' : 'en'}"><span>${bn ? 'এই সাইট বাংলায়ও আছে।' : 'This site is also available in English.'}</span><a class="btn sm g" data-lang="${bn ? 'bn' : 'en'}" href="${other(bn ? 'bn' : 'en')}">${bn ? 'বাংলায় দেখুন' : 'Switch to English'}</a><button class="ico" id="bx" aria-label="${bn ? 'বন্ধ করুন' : 'Close'}">${icon(I.x)}</button></div>`;
+  b.hidden = false;
+  $('#bx').onclick = () => { b.hidden = true; store.set('lb', 1); };
+}
+
+/* keep the site on the phone like an app */
+let installer = null;
+const installBox = () => (SITE && !HASH ? `<div class="inst" id="inst"${installer ? '' : ' hidden'}>${icon(I.down)}<span><b>${solo('ফোনে অ্যাপ হিসেবে রাখুন', 'Keep it on your phone')}</b><small>${solo('ইন্টারনেট ছাড়াও খুলবে।', 'It opens even without the internet.')}</small></span><button class="btn p" id="ib">${solo('রাখুন', 'Install')}</button></div>` : '');
+const showInstall = () => { const p = $('#inst'); if (p) p.hidden = !installer; };

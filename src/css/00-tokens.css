@@ -1,0 +1,76 @@
+/* ---------- colours, type, depth ---------- */
+:root {
+  color-scheme: light;
+  --bg: #f6f8f5;
+  --pan: #fff;
+  --soft: #ecf2ed;
+  --ink: #12231c;
+  --mut: #4c6056;
+  --line: #d7e1d9;
+  --edge: #82958a;                     /* borders of things you can press */
+  /* the site, then the eight books */
+  --c0: #0b6b4a; --c0s: #dff1e7;
+  --c1: #1c4587; --c1s: #e6eefb; --c1k: #1a3f7c;
+  --c2: #17714c; --c2s: #e0f3e9; --c2k: #115a42;
+  --c3: #8a2a66; --c3s: #f9e8f2; --c3k: #702353;
+  --c4: #a04410; --c4s: #fdeee3; --c4k: #8c3f16;
+  --c5: #0b6c7d; --c5s: #dcf2f6; --c5k: #0b5866;
+  --c6: #4b3fa8; --c6s: #ecebfb; --c6k: #3e3687;
+  --c7: #5c6210; --c7s: #f1f2d8; --c7k: #545a16;
+  --c8: #a81d38; --c8s: #fce8ea; --c8k: #8b1a31;
+  --gold: #f4b740;
+  --goldink: #3d2b00;
+  --gilt: #c99a3c;
+  --leaf: #e9c069;                     /* gold on dark grounds */
+  --deep: #0b4634;
+  --deep2: #072f23;
+  --ok: #17714c; --oks: #e0f5ea;
+  --bad: #b3202a; --bads: #fdebec;
+  --on: #fff;                          /* text on an accent colour */
+  --a: var(--c0);
+  --as: var(--c0s);
+  --ak: var(--deep);
+  --sh: 0 1px 2px #0b2c1f0d, 0 10px 24px -18px #0b2c1f40;
+  --shh: 0 2px 4px #0b2c1f12, 0 26px 40px -22px #0b2c1f66;
+  --body: Commissioner, NSn, system-ui, sans-serif;
+  --head: Alegreya, NSB, Georgia, serif;
+  --ar: Amiri, "Traditional Arabic", serif;
+  --qr: Quran, Amiri, serif;
+  --arz: 1;                            /* the reader's own size for Arabic */
+  --pat: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72' fill='none' stroke='%23fff'%3E%3Cpath d='M36 8l8.2 8.2h11.6v11.6L64 36l-8.2 8.2v11.6H44.2L36 64l-8.2-8.2H16.2V44.2L8 36l8.2-8.2V16.2h11.6zM36 0v8M36 64v8M0 36h8M64 36h8M16.2 16.2L0 0M55.8 16.2L72 0M16.2 55.8L0 72M55.8 55.8L72 72'/%3E%3C/svg%3E");
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0c1512;
+  --pan: #14201b;
+  --soft: #101a16;
+  --ink: #e8f2ec;
+  --mut: #a4b8ae;
+  --line: #2a3b33;
+  --edge: #64796f;
+  --c0: #69d6a5; --c0s: #163a2b;
+  --c1: #8db4ff; --c1s: #1b2c4d;
+  --c2: #6fd3a5; --c2s: #143a2c;
+  --c3: #f29ad0; --c3s: #42203a;
+  --c4: #f5ac7d; --c4s: #44291b;
+  --c5: #6fd0e2; --c5s: #133a43;
+  --c6: #b9b0ff; --c6s: #2d2a55;
+  --c7: #cfd678; --c7s: #33371b;
+  --c8: #ff9dab; --c8s: #471f28;
+  --gilt: #a8843f;
+  --deep: #0d3527;
+  --deep2: #08221a;
+  --ok: #6fd3a5; --oks: #153b2c;
+  --bad: #ff9a9a; --bads: #46222a;
+  --on: #0c1512;
+  --sh: 0 1px 2px #0006;
+  --shh: 0 18px 34px -18px #000;
+}
+[data-bk="1"] { --ak: var(--c1k); --a: var(--c1); --as: var(--c1s); }
+[data-bk="2"] { --ak: var(--c2k); --a: var(--c2); --as: var(--c2s); }
+[data-bk="3"] { --ak: var(--c3k); --a: var(--c3); --as: var(--c3s); }
+[data-bk="4"] { --ak: var(--c4k); --a: var(--c4); --as: var(--c4s); }
+[data-bk="5"] { --ak: var(--c5k); --a: var(--c5); --as: var(--c5s); }
+[data-bk="6"] { --ak: var(--c6k); --a: var(--c6); --as: var(--c6s); }
+[data-bk="7"] { --ak: var(--c7k); --a: var(--c7); --as: var(--c7s); }
+[data-bk="8"] { --ak: var(--c8k); --a: var(--c8); --as: var(--c8s); }

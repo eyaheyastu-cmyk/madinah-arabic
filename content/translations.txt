@@ -1,0 +1,10 @@
+en|English|ইংরেজি|English|Saheeh International
+bn|বাংলা|বাংলা|Bangla|Muhiuddin Khan
+ur|اردو|উর্দু|Urdu|Abul A’la Maududi
+id|Bahasa Indonesia|ইন্দোনেশীয়|Indonesian|Ministry of Religious Affairs, Indonesia
+tr|Türkçe|তুর্কি|Turkish|Diyanet İşleri
+fr|Français|ফরাসি|French|Muhammad Hamidullah
+es|Español|স্প্যানিশ|Spanish|Muhammad Isa García
+ru|Русский|রুশ|Russian|Elmir Kuliev
+zh|中文|চীনা|Chinese|Ma Jian
+sv|Svenska|সুইডিশ|Swedish|Knut Bernström

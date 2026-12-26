@@ -1,0 +1,148 @@
+/* ---------- addresses ----------
+   Inside the app a page is a short route: "home", "12/r", "read/2:255".
+   to(route) gives the link for it, nav(route) goes there. */
+const PAGES = {
+  home: '', lessons: 'lessons/', abc: 'alphabet/', top: '125-words/', quran: 'quran/', review: 'practice/', tables: 'grammar-tables/',
+  words: 'dictionary/', me: 'progress/', tafheem: 'tafheem/', level: 'find-your-level/', about: 'about/', faq: 'faq/', sources: 'sources/',
+  privacy: 'privacy/', terms: 'terms/', contact: 'contact/', accessibility: 'accessibility/',
+};
+const QSUB = { words: 'word-by-word', dua: 'prayers', all: 'examples', saved: 'saved' };
+const GSUB = { cards: 'today', pairs: 'pairs', sprint: 'sprint', gap: 'missing-word', listen: 'listen', mix: 'mixed' };
+const SSUB = { w: 'words', r: 'rules', d: 'dialogue', q: 'quran', p: 'practice' };
+const flip = o => Object.fromEntries(Object.entries(o).map(([a, b]) => [b, a]));
+const slug = t => norm(t.replace(/-/g, ' ')).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const rslug = s => s + '-' + slug(QN[s - 1][1]);                     // 2-al-baqarah
+const wslug = k => (SU[k].k ? 'ayat-al-kursi' : slug(QN[SU[k].s - 1][1]));
+
+function path(r) {
+  const [h, s = ''] = r.split('/');
+  if (+h) return `lessons/book-${L[h - 1].bk}/lesson-${L[h - 1].no}/` + (s && s != 'w' ? '#' + SSUB[s] : '');
+  if (h == 'lessons') return 'lessons/' + (+s ? `book-${s}/` : '');
+  if (h == 'quran') return 'quran/' + (!s ? '' : QSUB[s] ? QSUB[s] + '/' : `word-by-word/${wslug(+s)}/`);
+  if (h == 'read') { const [a, b] = s.split(':'); return `quran/${rslug(a)}/` + (b ? '#' + b : ''); }
+  if (h == 'review') return 'practice/' + (s ? GSUB[s] + '/' : '');
+  return PAGES[h] + (s ? '#' + s : '');
+}
+/* the other way round; null when the address is not one of ours */
+function unpath(p, hash = '') {
+  const [a, b, c] = p.replace(/index\.html$/, '').replace(/^\/|\/$/g, '').split('/');
+  hash = decodeURIComponent(hash.replace(/^#/, ''));
+  if (!a) return hash && (P[hash.split('/')[0]] || L[parseInt(hash) - 1]) ? hash : 'home';      // old links: index.html#top
+  if (a == 'lessons') {
+    const bk = b && +b.replace('book-', ''), no = c && +c.replace('lesson-', '');
+    if (!b) return 'lessons';
+    if (!no) return bk >= 1 && bk <= 8 ? 'lessons/' + bk : null;
+    const i = L.findIndex(l => l.bk == bk && l.no == no), x = flip(SSUB)[hash];
+    return i < 0 ? null : i + 1 + (x && x != 'w' ? '/' + x : '');
+  }
+  if (a == 'quran') {
+    if (!b) return 'quran';
+    if (b == 'word-by-word' && c) { const k = SU.findIndex((_, k) => wslug(k) == c); return k < 0 ? null : 'quran/' + k; }
+    if (flip(QSUB)[b]) return 'quran/' + flip(QSUB)[b];
+    const s = parseInt(b), v = parseInt(hash);
+    return QN[s - 1] ? 'read/' + s + (v > 0 && v <= QN[s - 1][2] ? ':' + v : '') : null;
+  }
+  if (a == 'practice') return b ? (flip(GSUB)[b] ? 'review/' + flip(GSUB)[b] : null) : 'review';
+  const k = flip(PAGES)[a + '/'];
+  return k ? k + (k == 'tafheem' && hash ? '/' + hash : '') : null;
+}
+const langRoot = (l = DOC.lang) => ROOT + (l == 'bn' ? 'bn/' : '');
+const to = r => (!HASH ? langRoot() + path(r) : (SITE ? langRoot() + 'index.html' : '') + '#' + r);
+/* this page in the other language; the Tafheem pages are Bangla only, so from there English opens the Qur'an */
+const other = l => {
+  const r = l == 'en' && cur.startsWith('tafheem') ? 'quran' : cur;
+  return langRoot(l) + (HASH ? 'index.html#' + r : path(r));
+};
+const here = () => {
+  if (HASH) return location.hash.slice(1) || DOC.dataset.route || 'home';
+  const base = langRoot(), u = location.origin + location.pathname;
+  return u.startsWith(base) ? unpath(u.slice(base.length), location.hash) ?? (DOC.dataset.route || 'home') : DOC.dataset.route || 'home';
+};
+function nav(r) {
+  if (HASH) {
+    if (SITE && !/\/(bn\/)?(index\.html)?$/.test(location.href.split('#')[0].slice(ROOT.length - 1))) location.href = to(r);
+    else location.hash = r;
+    return;
+  }
+  history.scrollRestoration = 'manual';
+  if (to(r) != location.href) history.pushState(null, '', to(r));
+  route();
+}
+
+let cur = '', shown = 0, lastY = 0, popped = false;
+const pos = {};
+addEventListener('scroll', () => { lastY = scrollY; }, { passive: true });
+addEventListener('popstate', () => {
+  popped = true;
+  if (!HASH) route();
+});
+addEventListener('hashchange', () => { if (HASH) { route(); popped = false; } });
+
+/* our own links change the page without loading it again */
+document.addEventListener('click', e => {
+  const a = e.target.closest('a[href]');
+  if (!a || e.defaultPrevented || e.button || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey || a.target || a.hasAttribute('download')) return;
+  popped = false;
+  if (HASH) return;
+  const u = new URL(a.href), base = langRoot(), p = u.origin + u.pathname;
+  if (a.getAttribute('href')[0] == '#' || !p.startsWith(base) || (DOC.lang == 'en' && p.startsWith(ROOT + 'bn/'))) return;
+  const r = unpath(p.slice(base.length), u.hash);
+  if (r == null) return;
+  e.preventDefault();
+  nav(r);
+});
+
+let fkey = null, keyer = null;                                        // keys the open card or question listens to
+function route(force) {
+  const r = here();
+  let [h, s] = r.split('/');
+  if (!P[h] && !L[h - 1]) h = 'home';
+  const key = h + (s ? '/' + s : '');
+  if (key == cur && !force) return;
+  const was = cur, same = +h && was.split('/')[0] == h, back = popped, first = !shown;
+  /* another verse of the surah that is already open */
+  if (!force && !back && h == 'read' && s?.includes(':') && was.split(':')[0] == 'read/' + s.split(':')[0] && window.readTo) { cur = key; return window.readTo(s); }
+  popped = false;
+  if (was && !force) pos[was] = lastY;
+  cur = key;
+  keyer = fkey = main.onclick = null;
+  document.body.classList.remove('inq');
+  for (const d of $$('dialog[open]')) d.close();
+  window.topSync = window.readTo = window.rscroll = null;
+  if (RE.k && !RE.flow) rstop();
+  if (window.speechSynthesis && !BUILD) speechSynthesis.cancel();
+  const stay = same && !force && $('#lesson');
+  const m = stay ? step(s) : P[h] ? P[h](s || '') : lesson(+h, s);
+  shown++;
+  meta(m);
+  shell(h);
+  if (first && !BUILD) { if (s && !DOC.dataset.route?.includes('/' + s)) land(h, s); return m; }
+  if (force) return m;
+  if (!stay) { main.classList.remove('go'); void main.offsetWidth; main.classList.add('go'); }
+  if (stay) scrollTo(0, back ? pos[key] || 0 : $('.steps').offsetTop - 62);
+  else if (!(h == 'read' && s && !back)) scrollTo(0, back ? pos[key] || 0 : 0);
+  if (!BUILD) main.focus({ preventScroll: true });
+  return m;
+}
+/* a link straight to a step of a lesson */
+const land = (h, s) => { if (+h && s != 'w') scrollTo(0, $('.steps').offsetTop - 62); };
+
+/* title, description and the addresses search engines read */
+let META = {};
+function meta(m = {}) {
+  META = m;
+  const name = siteName();
+  const t = m.t ? plain(...m.t) : '';
+  document.title = t ? `${t} | ${name}` : m.full ? plain(...m.full) : name;
+  if (HASH || BUILD) return;
+  const set = (q, a, v) => $(q)?.setAttribute(a, v);
+  if (m.d) set('meta[name="description"]', 'content', plain(...m.d));
+  const at = l => (CFG.url && !location.href.startsWith(CFG.url) ? location.href.split('#')[0] : langRoot(l) + path(cur).split('#')[0]);
+  const link = (rel, l, href) => {
+    let x = $(`link[rel="${rel}"]${l ? `[hreflang="${l}"]` : ''}`);
+    if (!x) { x = document.createElement('link'); x.rel = rel; if (l) x.hreflang = l; document.head.append(x); }
+    x.href = href;
+  };
+  link('canonical', '', at(DOC.lang));
+  if (!m.one) { link('alternate', 'en', at('en')); link('alternate', 'bn', at('bn')); link('alternate', 'x-default', at('en')); }
+}

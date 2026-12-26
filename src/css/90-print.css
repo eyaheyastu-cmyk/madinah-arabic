@@ -1,0 +1,18 @@
+/* ---------- on paper: a lesson becomes a worksheet ---------- */
+@media print {
+  @page { margin: 14mm; }
+  :root { --bg: #fff; --soft: #fff; --sh: none; --shh: none; --ink: #000; --mut: #333; --line: #bbb; --as: #f2f2f2; }
+  body { font-size: 11.5pt; padding: 0 !important; }
+  .top, #ft, .tabs, #bar, .steps, .rtb, .tabsb, .foot, .btn, .seg, .ac, .sp, .qb, #rb, #toast, .crumb, .ros, .lsd, #pz, .f, .skyb, .nojs, .chips, .lk { display: none !important; }
+  .ph, .band { color: #000; background: none !important; border-bottom: 2px solid #000; * { color: #000 !important; } &::before, &::after { display: none; } > .wrap { padding-block: 0 8mm; } }
+  .stp { display: block !important; & + .stp { margin-top: 9mm !important; } }
+  .wsp { display: block !important; }
+  .wrap { max-width: none !important; padding-inline: 0 !important; }
+  .rule, .ay, .va, .rv, .bub, .vc, .vr, tr, li { break-inside: avoid; }
+  h2, h3 { break-after: avoid; }
+  .vg { grid-template-columns: repeat(4, 1fr); }
+  .vl { grid-template-columns: 1fr 1fr; }
+  .rv { content-visibility: visible; }
+  a { color: inherit; text-decoration: none; }
+  .tbk details > div { display: block; }
+}

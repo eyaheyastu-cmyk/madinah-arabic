@@ -1,0 +1,628 @@
+# 1|مَتَى وَأَيْنَ؟|কখন আর কোথায়: ظَرْفٌ|When and where: the ẓarf|৩–১৪|calendar+world-map|airplane+mantelpiece-clock+world-map
+> “রাতে গেল”, “গাছের নিচে বসল”, “এক মাইল হাঁটল”। বাংলায় “এ” বা “তে” লাগে, আরবিতে শুধু শেষে যবর দিলেই হয়।|“He travelled at night”, “he sat under the tree”, “he walked a mile”. Arabic needs no extra word: the final -a does the job.
+V فَوْقَ|উপরে|above|up-arrow|
+V تُجَاهَ|দিকে মুখ করে, সামনে|facing, towards|compass|
+V شِمَالٌ|উত্তর দিক; বাম|north; left||
+V جَنُوبٌ|দক্ষিণ দিক|south||
+V فَجْرٌ|ভোর, ফজর|dawn|sunrise-over-mountains|
+V ضُحًى|সকাল বেলা, রোদ উঠার পর|forenoon|sun-with-face|
+V حِينٌ|সময়, কোনো এক সময়|a time, while|hourglass-done|أَحْيَانٌ
+V مِيلٌ|মাইল|mile|motorway|أَمْيَالٌ
+V بِدَايَةٌ|শুরু|beginning||بِدَايَاتٌ
+V غَادَرَ|সে (জায়গা) ছেড়ে গেল|he left (a place)|airplane-departure|~يُغَادِرُ
+V اِسْتَغْرَقَ|(এত) সময় লাগল|it took (time)|stopwatch|~يَسْتَغْرِقُ
+V مُضِرٌّ|ক্ষতিকর|harmful|warning|
+R সময় আর জায়গা: শেষে যবর|Time and place take -a
+T “কখন” বা “কোথায়”-এর উত্তর দেয় যে শব্দ, তার শেষে যবর। আলাদা করে “এ” বা “তে” বলতে হয় না।
+t A word that answers “when?” or “where?” ends in -a. No separate word for “in” or “at” is needed.
+B কখন‖When|কোথায়‖Where
+B لَيْل[ًا] : রাতে‖at night|تَحْت[َ] الشَّجَرَةِ : গাছের নিচে‖under the tree
+B غَد[ًا] : কাল‖tomorrow|فَوْق[َ] الْبَيْتِ : বাড়ির উপরে‖above the house
+B صَبَاح[ًا] : সকালে‖in the morning|عِنْد[َ] الْبَابِ : দরজার কাছে‖at the door
+X وَصَلْنَا فَجْرًا وَمَشَيْنَا مِيلًا.|আমরা ভোরে পৌঁছলাম আর এক মাইল হাঁটলাম।|We arrived at dawn and walked a mile.
+R যে শব্দগুলো কখনো বদলায় না|The ones that never change
+B শব্দ‖Word|অর্থ‖Meaning
+B مَتَى، أَيْنَ|কখন, কোথায়‖when, where
+B هُنَا، الْآنَ|এখানে, এখন‖here, now
+B أَمْسِ|গতকাল‖yesterday
+B حَيْثُ|যেখানে‖where
+B قَطُّ|কখনো (না)‖(never) ever
+N قَطُّ শুধু অতীতের “না” এর সাথে বসে: مَا رَأَيْتُهُ قَطُّ (তাকে কখনো দেখিনি)। ভবিষ্যতের জন্য أَبَدًا।‖قَطُّ only goes with a negative past: مَا رَأَيْتُهُ قَطُّ (I have never seen him). For the future use أَبَدًا.
+R অন্য শব্দও সময়ের কাজ করে|Other words can stand in for time
+T كُلَّ, بَعْضَ, نِصْفَ বা কোনো সংখ্যা সময়ের শব্দের আগে বসলে যবরটা তাদের গায়ে চলে যায়।
+t When كُلَّ, بَعْضَ, نِصْفَ or a number comes before a time word, it takes the -a itself.
+X أَقْرَأُ الْقُرْآنَ كُلَّ يَوْمٍ.|আমি প্রতিদিন কুরআন পড়ি।|I read the Qur’an every day.
+X اِنْتَظَرْتُكَ نِصْفَ سَاعَةٍ.|তোমার জন্য আধা ঘণ্টা অপেক্ষা করেছি।|I waited for you half an hour.
+X مَكَثْنَا ثَلَاثَةَ أَيَّامٍ.|আমরা তিন দিন ছিলাম।|We stayed three days.
+D سَلْمَانُ|أَهْلًا يَا زَيْدُ! مَتَى رَجَعْتَ مِنْ مَالِيزِيَا؟|আরে যায়েদ! মালয়েশিয়া থেকে কবে ফিরলে?|Hello, Zayd! When did you come back from Malaysia?
+D زَيْدٌ|رَجَعْتُ أَمْسِ لَيْلًا.|গতকাল রাতে।|Last night.
+D سَلْمَانُ|كَمْ سَاعَةً اسْتَغْرَقَتِ الرِّحْلَةُ؟|যাত্রায় কত ঘণ্টা লাগল?|How many hours did the journey take?
+D زَيْدٌ|غَادَرْنَا الْفُنْدُقَ فَجْرًا، وَوَصَلْنَا بَعْدَ الْعِشَاءِ.|ভোরে হোটেল ছেড়েছি, পৌঁছেছি এশার পরে।|We left the hotel at dawn and arrived after ʿishā.
+D سَلْمَانُ|هَلْ زُرْتَ مَالِيزِيَا مِنْ قَبْلُ؟|আগে কখনো মালয়েশিয়া গিয়েছিলে?|Had you visited Malaysia before?
+D زَيْدٌ|لَا، مَا زُرْتُهَا قَطُّ. اِجْلِسْ هُنَا تَحْتَ الْمِرْوَحَةِ وَأُخْبِرُكَ بِكُلِّ شَيْءٍ.|না, কখনো যাইনি। এখানে ফ্যানের নিচে বসো, সব বলছি।|No, never. Sit here under the fan and I will tell you everything.
+Q 12:16|وجاءوا اباهم عشاء يبكون|2|তারা রাতের বেলা কাঁদতে কাঁদতে বাবার কাছে এল।|They came to their father at night, weeping.|عِشَاءً শেষে যবর: কখন এল? রাতে।‖عِشَاءً ends in -an: when did they come? At night.
+Q 78:12|وبنينا فوقكم سبعا شدادا|1|আর তোমাদের উপরে বানিয়েছি সাতটা মজবুত আকাশ।|And We built above you seven strong heavens.|فَوْقَ + كُمْ : “তোমাদের উপরে”। যবর ঠিকই আছে।‖فَوْقَ + كُمْ: “above you”. The -a stays.
+Q 31:34|وما تدري نفس ماذا تكسب غدا|5|কেউ জানে না কাল সে কী আয় করবে।|No soul knows what it will earn tomorrow.|غَدًا : কাল। শুধু যবরেই “কাল-কে” বোঝায়।‖غَدًا: tomorrow, marked only by the ending.
+Q 76:26|وسبحه ليلا طويلا|1,2|রাতের লম্বা সময় ধরে তাঁর তাসবীহ পড়ুন।|And glorify Him through the long night.|لَيْلًا : রাতে, আর طَوِيلًا বলছে কতক্ষণ।‖لَيْلًا: at night, and طَوِيلًا tells how long.
+Q 48:18|اذ يبايعونك تحت الشجرة|2|যখন তারা গাছের নিচে আপনার হাতে শপথ করছিল।|When they pledged to you under the tree.|تَحْتَ জায়গার শব্দ, পরের শব্দে জের।‖تَحْتَ is a place word; the next word takes -i.
+Q 12:76|وفوق كل ذي علم عليم|0|প্রত্যেক জ্ঞানীর উপরে আছেন আরও বড় জ্ঞানী।|Above every person of knowledge is one who knows more.|فَوْقَ এখানে মর্যাদার “উপরে”।‖Here فَوْقَ is “above” in rank.
+Q 45:34|وقيل اليوم ننساكم|1|বলা হবে, আজ আমি তোমাদের ভুলে থাকব।|It will be said, “Today We will forget you.”|الْيَوْمَ : আজ। আল থাকলে এক যবর, তানউইন নেই।‖الْيَوْمَ: today. With al- there is one -a and no tanwīn.
+Q 19:11|ان سبحوا بكرة وعشيا|2,3|তোমরা সকাল-সন্ধ্যা তাঁর তাসবীহ পড়ো।|Glorify Him morning and evening.|দুটোই “কখন”-এর উত্তর, দুটোতেই যবর।‖Both answer “when?”, so both take -an.
+P ঠিক কোনটা: “আমি রাতে সফর করেছি”‖Which is right: “I travelled at night”?|سَافَرْتُ لَيْلٌ;سَافَرْتُ لَيْلًا;سَافَرْتُ لَيْلٍ|1|“কখন”-এর উত্তর, তাই যবর।‖It answers “when?”, so it ends in -an.
+P مَا أَكَلْتُهُ ... (কখনো খাইনি)‖مَا أَكَلْتُهُ ... (I have never eaten it)|أَبَدًا;غَدًا;قَطُّ|2|অতীতের “কখনো না”-তে قَطُّ।‖For “never” in the past, use قَطُّ.
+P كُلَّ يَوْمٍ এ যবর কোথায়?‖Where is the -a in كُلَّ يَوْمٍ?|كُلَّ এর গায়ে‖on كُلَّ;يَوْم এর গায়ে‖on يَوْم;কোথাও না‖nowhere|0|كُلَّ সময়ের কাজটা নিয়ে নেয়, আর يَوْمٍ জের পায়।‖كُلَّ takes over the time job, and يَوْمٍ takes -i.
+P কোন শব্দটা কখনো বদলায় না?‖Which word never changes?|يَوْمٌ;أَيْنَ;شَهْرٌ|1|أَيْنَ সবসময় একই থাকে।‖أَيْنَ always stays the same.
+W আমরা ভোরে পৌঁছলাম।‖We arrived at dawn.|وَصَلْنَا فَجْرًا.
+W সে গাছের নিচে বসল।‖He sat under the tree.|جَلَسَ تَحْتَ الشَّجَرَةِ.
+
+# 2|لَوْ عَرَفْتُ!|لَوْ : যদি জানতাম!|لَوْ: if only I had known!|৩–১৪|thought-balloon+face-holding-back-tears|high-speed-train+man-running+mantelpiece-clock
+> “আগে জানলে আসতাম।” যা হয়নি, তা নিয়ে “যদি” বলতে لَوْ লাগে। সাথে শিখবেন مِنْ قَبْلُ আর مِنْ بَعْدُ।|“If I had known, I would have come.” For an “if” that never happened, Arabic uses لَوْ. You will also learn مِنْ قَبْلُ and مِنْ بَعْدُ.
+V رُبَّمَا|হয়তো|maybe|thinking-face|
+V لَوْلَا|যদি না থাকত|if it were not for||
+V تَمَنَّى|সে আশা করল, চাইল|he wished|thought-balloon|~يَتَمَنَّى
+V نَدِمَ|সে আফসোস করল|he regretted|pensive-face|~يَنْدَمُ
+V نَصِيحَةٌ|উপদেশ|advice|light-bulb|نَصَائِحُ
+V اِسْتَمَعَ|সে মন দিয়ে শুনল|he listened|headphone|~يَسْتَمِعُ
+V اِعْتَذَرَ|সে মাফ চাইল|he apologised|folded-hands|~يَعْتَذِرُ
+V سَابِقٌ|আগের|former, previous||
+V أَدْرَكَ|সে ধরে ফেলল, নাগাল পেল|he caught, he reached|high-speed-train|~يُدْرِكُ
+V تَصَدَّقَ|সে দান করল|he gave charity|palm-up-hand+coin|~يَتَصَدَّقُ
+V خِزَانَةٌ|আলমারি; ধনভান্ডার|cupboard; treasury|file-cabinet|خَزَائِنُ
+V صَدَّقَ|সে সত্য বলে মানল|he believed|check-mark|~يُصَدِّقُ
+R لَوْ ... لَ : যা হয়নি|لَوْ … لَ: what never happened
+T لَوْ এর পরে দুই ভাগেই অতীত ক্রিয়া। দ্বিতীয় ভাগের শুরুতে لَ বসে।
+t After لَوْ both halves use the past tense, and the second half usually begins with لَ.
+B لَوْ যদি‖If|لَ তাহলে‖then
+B لَوْ عَرَفْتُ|[لَ]جِئْتُ
+B জানলে‖had I known|আসতাম‖I would have come
+B لَوِ اجْتَهَدْتَ|[لَ]نَجَحْتَ
+B খাটলে‖had you worked hard|পাস করতে‖you would have passed
+N দ্বিতীয় ভাগে مَا থাকলে لَ সাধারণত বসে না: لَوْ أَسْرَعْتَ مَا فَاتَكَ الْقِطَارُ (তাড়াতাড়ি করলে ট্রেন মিস হতো না)।‖If the second half has مَا, the لَ is usually dropped: لَوْ أَسْرَعْتَ مَا فَاتَكَ الْقِطَارُ (had you hurried, you would not have missed the train).
+R لَوْلَا : যদি না থাকত|لَوْلَا: if it were not for
+T لَوْلَا এর পরে একটা নাম আসে, ক্রিয়া নয়। অর্থ “ও না থাকলে”।
+t لَوْلَا is followed by a noun, not a verb. It means “were it not for”.
+X لَوْلَا الْمَاءُ لَمَا عِشْنَا.|পানি না থাকলে আমরা বাঁচতাম না।|Were it not for water, we would not live.
+X لَوْلَا نَصِيحَتُكَ لَنَدِمْتُ.|তোমার উপদেশ না থাকলে আফসোস করতাম।|Were it not for your advice, I would have regretted it.
+R قَبْلُ আর بَعْدُ : কখন পেশ?|قَبْلُ and بَعْدُ: when is it -u?
+B পরে শব্দ আছে‖Followed by a word|পরে কিছু নেই‖Nothing after it
+B مِنْ قَبْل[ِ] الدَّرْسِ|مِنْ قَبْل[ُ]
+B ক্লাসের আগে‖before the lesson|আগে, এর আগে‖before, earlier
+B مِنْ بَعْد[ِ] الصَّلَاةِ|مِنْ بَعْد[ُ]
+B নামাজের পরে‖after the prayer|পরে, এর পরে‖afterwards
+D مَاجِدٌ|لِمَاذَا تَأَخَّرْتَ يَا هَانِئُ؟ لَقَدْ فَاتَنَا الْقِطَارُ!|দেরি করলে কেন, হানি? আমরা তো ট্রেন মিস করলাম!|Why are you late, Hani? We have missed the train!
+D هَانِئٌ|أَعْتَذِرُ إِلَيْكَ. لَوْ خَرَجْتُ مُبَكِّرًا لَأَدْرَكْنَا الْقِطَارَ.|মাফ চাই। আগে বের হলে আমরা ট্রেনটা পেতাম।|I am sorry. Had I left early, we would have caught it.
+D مَاجِدٌ|لَوِ اسْتَمَعْتَ إِلَى نَصِيحَتِي مَا نَدِمْتَ.|আমার কথা শুনলে আফসোস করতে হতো না।|Had you listened to my advice, you would not be sorry.
+D هَانِئٌ|صَدَقْتَ. لَوْلَا الْمَطَرُ لَوَصَلْتُ فِي الْوَقْتِ.|ঠিক বলেছ। বৃষ্টি না হলে সময়মতো পৌঁছতাম।|You are right. Were it not for the rain, I would have arrived on time.
+D مَاجِدٌ|لَا بَأْسَ. رُبَّمَا نَجِدُ حَافِلَةً بَعْدَ سَاعَةٍ.|অসুবিধা নেই। এক ঘণ্টা পরে হয়তো বাস পাব।|Never mind. Maybe we will find a bus in an hour.
+Q 67:10|لو كنا نسمع او نعقل ما كنا في اصحاب السعير|0,5|আমরা যদি শুনতাম বা বুঝতাম, তাহলে জাহান্নামিদের মধ্যে থাকতাম না।|Had we listened or reasoned, we would not be among the people of the Blaze.|দ্বিতীয় ভাগে مَا, তাই لَ নেই।‖The second half has مَا, so there is no لَ.
+Q 3:159|ولو كنت فظا غليظ القلب لانفضوا من حولك|0,5|আপনি রূঢ় আর কঠিন মনের হলে তারা আপনার পাশ থেকে সরে যেত।|Had you been harsh and hard-hearted, they would have left you.|لَ + انْفَضُّوا : “অবশ্যই সরে যেত”।‖لَ + انْفَضُّوا: “they would surely have dispersed”.
+Q 8:23|ولو علم الله فيهم خيرا لاسمعهم|0,5|আল্লাহ তাদের মধ্যে ভালো কিছু জানলে অবশ্যই তাদের শোনাতেন।|Had Allah known any good in them, He would have made them hear.|لَوْ + অতীত, তারপর لَ + অতীত। পুরো ছাঁচ।‖لَوْ + past, then لَ + past: the full pattern.
+Q 56:65|لو نشاء لجعلناه حطاما|0,2|আমি চাইলে এটাকে (ফসলকে) খড়কুটো করে দিতাম।|If We willed, We could make it (the crop) debris.|এখানে لَ আছে। নিচের আয়াতের সাথে মেলান।‖Here the لَ is present. Compare the next verse.
+Q 56:70|لو نشاء جعلناه اجاجا|0,2|আমি চাইলে এটাকে (পানিকে) লবণাক্ত করে দিতাম।|If We willed, We could make it (the water) bitter.|একই কথা لَ ছাড়া। দুটোই ঠিক।‖The same structure without لَ. Both are correct.
+Q 2:20|ولو شاء الله لذهب بسمعهم وابصارهم|0,3|আল্লাহ চাইলে তাদের শোনার আর দেখার ক্ষমতা নিয়ে যেতেন।|Had Allah willed, He would have taken away their hearing and sight.|لَ + ذَهَبَ بِـ : “নিয়ে যেতেন”।‖لَ + ذَهَبَ بِـ: “He would have taken away”.
+Q 11:118|ولو شاء ربك لجعل الناس امة واحدة|0,3|আপনার রব চাইলে সব মানুষকে এক জাতি বানিয়ে দিতেন।|Had your Lord willed, He would have made mankind one community.|শুরুতে لَوْ, উত্তরে لَ।‖لَوْ at the start, لَ in the answer.
+Q 30:4|لله الامر من قبل ومن بعد|3,5|আগে ও পরে সব সিদ্ধান্ত আল্লাহরই।|The command belongs to Allah, before and after.|পরে কিছু নেই, তাই قَبْلُ আর بَعْدُ পেশ নিয়ে।‖Nothing follows, so both end in -u.
+Q 34:31|لولا انتم لكنا مؤمنين|0,2|তোমরা না থাকলে আমরা মুমিন হতাম।|Were it not for you, we would have been believers.|لَوْلَا + যাকে দায়ী করা হচ্ছে, তারপর لَ।‖لَوْلَا + the one being blamed, then لَ.
+P لَوْ عَرَفْتُ ...‖|آتِي;لَجِئْتُ;سَأَجِيءُ|1|لَوْ এর উত্তরে لَ + অতীত।‖The answer to لَوْ is لَ + past.
+P لَوْ এর অর্থ কোনটা?‖What does لَوْ mean?|যদি হতো (হয়নি)‖if it had been (but it was not);যখন হবে‖when it happens;যেন হয়‖so that it happens|0|যা হয়নি তার জন্য لَوْ।‖لَوْ is for what did not happen.
+P زُرْتُ مَكَّةَ مِنْ ... (আগে)‖زُرْتُ مَكَّةَ مِنْ ... (before)|قَبْلِ;قَبْلَ;قَبْلُ|2|পরে আর শব্দ নেই, তাই পেশ।‖No word follows it, so it ends in -u.
+P لَوْلَا ... لَنَجَحْنَا‖لَوْلَا ... لَنَجَحْنَا|الْكَسَلُ;كَسِلَ;يَكْسَلُ|0|لَوْلَا এর পরে নাম আসে।‖A noun follows لَوْلَا.
+W তুমি জানলে আসতে।‖Had you known, you would have come.|لَوْ عَرَفْتَ لَجِئْتَ.
+W হয়তো আমরা একটা বাস পাব।‖Maybe we will find a bus.|رُبَّمَا نَجِدُ حَافِلَةً.
+
+# 3|لِيَدْخُلْ|لِـ : সে যেন আসে|لِـ: let him come in|১৫–২৬|door+waving-hand|woman-health-worker+syringe+hourglass-not-done
+> সামনের মানুষকে বলি “এসো”। কিন্তু যে সামনে নেই? “ওকে আসতে বলো”, “কেউ যেন না ঢোকে”: এটাই আজকের পাঠ।|To the person in front of you, you say “come”. But what about someone else? “Let him come”, “no one should enter”: that is today’s lesson.
+V اِنْتَظَرَ|সে অপেক্ষা করল|he waited|hourglass-not-done|~يَنْتَظِرُ
+V دَوْرٌ|পালা, সিরিয়াল|turn (in a queue)|ticket|أَدْوَارٌ
+V حُقْنَةٌ|ইনজেকশন|injection|syringe|حُقَنٌ
+V ذِرَاعٌ|বাহু, হাত|arm|flexed-biceps|أَذْرُعٌ
+V أَلَمٌ|ব্যথা|pain|persevering-face|آلَامٌ
+V اِقْتَرَبَ|সে কাছে এল|he came near||~يَقْتَرِبُ
+V اِبْتَعَدَ|সে দূরে সরল|he moved away||~يَبْتَعِدُ
+V تَكَلَّمَ|সে কথা বলল|he spoke|speaking-head|~يَتَكَلَّمُ
+V إِذْنٌ|অনুমতি|permission|ticket+check-mark|
+V نِظَامٌ|নিয়ম, শৃঙ্খলা|order, system|clipboard|أَنْظِمَةٌ
+V أَنْفَقَ|সে খরচ করল|he spent|money-with-wings|~يُنْفِقُ
+V تَوَكَّلَ|সে ভরসা করল|he relied, he trusted|folded-hands|~يَتَوَكَّلُ
+R لِ + সাকিন = “সে যেন করে”|لِ + sukūn = “let him…”
+B সে করে‖He does|সে যেন করে‖Let him do
+B يَدْخُل[ُ]|[لِ]يَدْخُل[ْ]
+B يَكْتُب[ُ]|[لِ]يَكْتُب[ْ]
+B يَكْتُبُو[نَ]|[لِ]يَكْتُبُو[ا]
+B نَجْلِس[ُ]|[لِ]نَجْلِس[ْ] (চলো বসি‖let us sit)
+R وَ আর فَ এর পরে لِ হালকা হয়ে যায়|After وَ and فَ the لِ loses its vowel
+T وَ, فَ বা ثُمَّ এর পরে لِ এর জের পড়ে যায়, হয় لْ।
+t After وَ, فَ or ثُمَّ, the لِ drops its -i and becomes لْ.
+B একা‖Alone|সাথে وَ / فَ‖With وَ / فَ
+B لِيَجْلِسْ|وَ[لْ]يَجْلِسْ
+B لِيَنْتَظِرْ|فَ[لْ]يَنْتَظِرْ
+R “কেউ যেন না করে”|“No one should…”
+T لَا + সাকিন অন্যদের জন্যও চলে। শেষের হরকতেই পার্থক্য ধরা পড়ে।
+t لَا + sukūn also works for other people. Only the ending shows the difference.
+B খবর‖Statement|নিষেধ‖Prohibition
+B لَا يَدْخُل[ُ] أَحَدٌ|لَا يَدْخُل[ْ] أَحَدٌ
+B কেউ ঢোকে না‖no one enters|কেউ যেন না ঢোকে‖no one should enter
+N لَا يَدْخُلْ এর পরে আল এলে সাকিনটা জের হয়: لَا يَدْخُلِ الْأَوْلَادُ।‖If al- follows, the sukūn becomes -i to join the words: لَا يَدْخُلِ الْأَوْلَادُ.
+D الْمُدِيرُ|يَا طُلَّابُ، الْمُمَرِّضَةُ هُنَا الْيَوْمَ. لِيَجْلِسْ كُلُّ طَالِبٍ فِي مَكَانِهِ.|ছাত্ররা, আজ নার্স এসেছেন। সবাই যেন নিজের জায়গায় বসে।|Students, the nurse is here today. Let every student sit in his place.
+D عَدْنَانُ|يَا أُسْتَاذُ، لَا أُحِبُّ الْحُقْنَةَ!|স্যার, আমার ইনজেকশন ভালো লাগে না!|Sir, I do not like injections!
+D الْمُمَرِّضَةُ|لَا تَخَفْ، فَالْأَلَمُ قَلِيلٌ. مَنْ يَبْدَأُ؟|ভয় পেয়ো না, ব্যথা সামান্য। কে আগে?|Do not be afraid, it hurts only a little. Who is first?
+D الْمُدِيرُ|لِيَبْدَأْ أَنَسٌ، ثُمَّ لْيَأْتِ عَدْنَانُ.|আনাস শুরু করুক, তারপর আদনান আসুক।|Let Anas begin, then let Adnan come.
+D الْمُمَرِّضَةُ|وَلْيَنْتَظِرِ الْآخَرُونَ دَوْرَهُمْ. لَا يَخْرُجْ أَحَدٌ بِلَا إِذْنٍ.|বাকিরা যেন নিজের পালার অপেক্ষা করে। অনুমতি ছাড়া কেউ যেন বের না হয়।|And let the others wait their turn. No one should leave without permission.
+D عَدْنَانُ|الْحَمْدُ لِلّٰهِ! لَمْ أَشْعُرْ بِأَلَمٍ.|আলহামদুলিল্লাহ! ব্যথাই টের পেলাম না।|All praise is for Allah! I felt no pain.
+Q 65:7|لينفق ذو سعة من سعته|0|সামর্থ্যবান যেন তার সামর্থ্য অনুযায়ী খরচ করে।|Let a person of means spend from his means.|أَنْفَقَ يُنْفِقُ, لِ এর পরে শেষে সাকিন।‖أَنْفَقَ يُنْفِقُ: after لِ it ends in sukūn.
+Q 14:11|وعلى الله فليتوكل المؤمنون|2|মুমিনরা যেন আল্লাহর উপরেই ভরসা করে।|And upon Allah let the believers rely.|فَ এর পরে لِ হয়ে গেছে لْ।‖After فَ the لِ has become لْ.
+Q 2:185|فمن شهد منكم الشهر فليصمه|4|তোমাদের মধ্যে যে এই মাস পায়, সে যেন রোজা রাখে।|Whoever of you is present in the month, let him fast it.|صَامَ يَصُومُ থেকে فَلْيَصُمْهُ। সাকিনে মাঝের و পড়ে গেছে।‖From صَامَ يَصُومُ: with the sukūn the middle و drops.
+Q 2:282|وليكتب بينكم كاتب بالعدل|0|একজন লেখক যেন তোমাদের মধ্যে ঠিকমতো লিখে দেয়।|And let a scribe write it between you in justice.|ধার-দেনা লিখে রাখার আয়াত।‖From the verse about writing down debts.
+Q 24:22|وليعفوا وليصفحوا|0,1|তারা যেন মাফ করে আর ভুলে যায়।|Let them pardon and overlook.|“তারা” বলে শেষের نَ পড়ে গেছে।‖With “they”, the final نَ drops.
+Q 83:26|وفي ذلك فليتنافس المتنافسون|2|প্রতিযোগিতা করতে হলে এটার জন্যই করুক।|So for this let the competitors compete.|জান্নাতের কথা। পাঁচ অক্ষরের ক্রিয়াতেও একই নিয়ম।‖About Paradise. The rule works for longer verbs too.
+Q 49:12|ولا يغتب بعضكم بعضا|0,1|তোমরা একে অন্যের গীবত কোরো না।|And do not backbite one another.|لَا + সাকিন: “কেউ যেন গীবত না করে”।‖لَا + sukūn: “let none of you backbite”.
+Q 18:110|فليعمل عملا صالحا ولا يشرك بعبادة ربه احدا|0,3,4|সে যেন ভালো কাজ করে আর তার রবের ইবাদতে কাউকে শরিক না করে।|Let him do good work and not associate anyone in the worship of his Lord.|এক আয়াতেই দুটো: “যেন করে” আর “যেন না করে”।‖Both in one verse: “let him do” and “let him not”.
+P “সে যেন লেখে”‖“Let him write”|لِيَكْتُبُ;لِيَكْتُبْ;لِيَكْتُبَ|1|এই لِ এর পরে শেষে সাকিন।‖This لِ gives a sukūn at the end.
+P لِيَجْلِسْ এর আগে فَ বসালে‖Put فَ before لِيَجْلِسْ|فَلِيَجْلِسُ;فَلْيَجْلِسْ;فَالْيَجْلِسْ|1|فَ এর পরে لِ হয় لْ।‖After فَ, لِ becomes لْ.
+P لَا يَخْرُجْ أَحَدٌ এর অর্থ‖What does لَا يَخْرُجْ أَحَدٌ mean?|কেউ বের হয় না‖no one goes out;কেউ যেন বের না হয়‖no one should go out;কেউ বের হয়নি‖no one went out|1|শেষে সাকিন, তাই এটা নিষেধ।‖The sukūn makes it a prohibition.
+W সে যেন এখানে বসে।‖Let him sit here.|لِيَجْلِسْ هُنَا.
+W কেউ যেন কথা না বলে।‖No one should speak.|لَا يَتَكَلَّمْ أَحَدٌ.
+
+# 4|اِقْرَأْ تَفْهَمْ|পড়ো, বুঝবে; আর “হায় আমার মাথা!”|Read and you will understand; “Oh, my head!”|১৫–২৬|open-book+light-bulb|face-with-head-bandage+pill+glass-of-milk
+> “ওষুধ খাও, সেরে যাবে।” প্রথমটা আদেশ, দ্বিতীয়টা তার ফল। আরবিতে ফলের ক্রিয়াতেও সাকিন হয়। আর ব্যথা পেলে কী বলে, সেটাও শিখবেন।|“Take the medicine and you will get well.” First a command, then its result. In Arabic the result takes a sukūn too. You will also learn what to cry out when something hurts.
+V ظَهْرٌ|পিঠ|back||ظُهُورٌ
+V بَطْنٌ|পেট|belly||بُطُونٌ
+V رُكْبَةٌ|হাঁটু|knee|leg|رُكَبٌ
+V وَصْفَةٌ|প্রেসক্রিপশন|prescription|memo+pill|وَصَفَاتٌ
+V اِرْتَاحَ|সে বিশ্রাম নিল|he rested|person-in-bed|~يَرْتَاحُ
+V أَنْصَتَ|সে চুপ করে শুনল|he listened in silence|shushing-face|~يُنْصِتُ
+V اِحْتَرَمَ|সে সম্মান করল|he respected|handshake|~يَحْتَرِمُ
+V سَاعَدَ|সে সাহায্য করল|he helped|open-hands|~يُسَاعِدُ
+V رَحِمَ|সে দয়া করল|he showed mercy|red-heart|~يَرْحَمُ
+V أَطَاعَ|সে মান্য করল|he obeyed||~يُطِيعُ
+V وَاصَلَ|সে চালিয়ে গেল|he continued|right-arrow|~يُوَاصِلُ
+V عَجَّلَ|সে তাড়াহুড়া করল|he hurried|high-voltage|~يُعَجِّلُ
+R আদেশ + সাকিন = ফল|Command + sukūn = result
+B আদেশ‖Command|ফল‖Result
+B اِقْرَأِ الدَّرْسَ|تَفْهَمْ[هُ]
+B পড়াটা পড়ো‖read the lesson|বুঝে যাবে‖you will understand it
+B زُرْنِي|أُكْرِمْ[كَ]
+B আমার বাসায় এসো‖visit me|খাতির করব‖I will treat you well
+N “না”-এর পরেও একই নিয়ম: لَا تَكْسَلْ تَنْجَحْ (আলসেমি কোরো না, পাস করবে)।‖It also works after “do not”: لَا تَكْسَلْ تَنْجَحْ (do not be lazy and you will pass).
+R এক ক্রিয়ায় সাকিন দেওয়া চার বন্ধু|The four that give one verb a sukūn
+B শব্দ‖Word|উদাহরণ‖Example|অর্থ‖Meaning
+B لَمْ|لَمْ يَذْهَبْ|যায়নি‖he did not go
+B لَمَّا|لَمَّا يَذْهَبْ|এখনো যায়নি‖he has not gone yet
+B لَا|لَا تَذْهَبْ|যেয়ো না‖do not go
+B لِـ|لِيَذْهَبْ|সে যাক‖let him go
+R হায় আমার মাথা!|“Oh, my head!”
+T ব্যথা বা দুঃখে وَا + শব্দ + اهْ বলা হয়। আর শুধু “উফ” হলো آهِ।
+t In pain or grief say وَا + word + اهْ. A simple “ouch” is آهِ.
+B শব্দ‖Word|আহাজারি‖Cry|অর্থ‖Meaning
+B رَأْسٌ|[وَا]رَأْسَ[اهْ]|হায় মাথা!‖oh, my head!
+B ظَهْرٌ|[وَا]ظَهْرَ[اهْ]|হায় পিঠ!‖oh, my back!
+B بَطْنٌ|[وَا]بَطْنَ[اهْ]|হায় পেট!‖oh, my belly!
+D نَبِيلٌ|وَارَأْسَاهْ! وَاظَهْرَاهْ!|হায় মাথা! হায় পিঠ!|Oh, my head! Oh, my back!
+D الطَّبِيبُ|مَا بِكَ يَا نَبِيلُ؟ هَلْ شَرِبْتَ الدَّوَاءَ؟|কী হয়েছে, নাবিল? ওষুধ খেয়েছ?|What is wrong, Nabil? Did you take the medicine?
+D نَبِيلٌ|لَمَّا أَشْرَبْهُ. طَعْمُهُ مُرٌّ!|এখনো খাইনি। তিতা যে!|Not yet. It tastes bitter!
+D الطَّبِيبُ|اِشْرَبْهُ الْآنَ تَسْتَرِحْ. وَخُذْ هٰذِهِ الْوَصْفَةَ.|এখনই খাও, আরাম পাবে। আর এই প্রেসক্রিপশনটা নাও।|Drink it now and you will feel better. And take this prescription.
+D نَبِيلٌ|هَلْ أَذْهَبُ إِلَى الْمَدْرَسَةِ غَدًا؟|কাল কি স্কুলে যাব?|Shall I go to school tomorrow?
+D الطَّبِيبُ|لَا تَعَجَّلْ. نَمْ مُبَكِّرًا تُصْبِحْ نَشِيطًا.|তাড়াহুড়া কোরো না। আগে আগে ঘুমাও, সকালে চাঙ্গা হয়ে উঠবে।|Do not rush. Sleep early and you will wake up fresh.
+Q 3:31|فاتبعوني يحببكم الله|0,1|আমাকে অনুসরণ করো, আল্লাহ তোমাদের ভালোবাসবেন।|Follow me and Allah will love you.|আদেশ, তারপর ফল: يُحْبِبْ শেষে সাকিন।‖A command, then its result with sukūn: يُحْبِبْ.
+Q 2:40|واوفوا بعهدي اوف بعهدكم|0,2|তোমরা আমার অঙ্গীকার রাখো, আমি তোমাদের অঙ্গীকার রাখব।|Fulfil My covenant and I will fulfil yours.|أُوفِي থেকে শেষের ي পড়ে গেছে: أُوفِ।‖The final ي of أُوفِي has dropped: أُوفِ.
+Q 33:71|يصلح لكم اعمالكم ويغفر لكم ذنوبكم|0,3|তিনি তোমাদের কাজ ঠিক করে দেবেন আর গুনাহ মাফ করবেন।|He will put your deeds right and forgive your sins.|আগের আয়াতের আদেশ: “সোজা কথা বলো”। এটা তার ফল।‖The verse before commands “speak the straight word”. This is its result.
+Q 7:143|رب ارني انظر اليك|1,2|হে আমার রব, আমাকে দেখা দিন, আমি আপনাকে দেখি।|My Lord, show me, so I may look at You.|মূসা (আ.) এর কথা। أَرِنِي এর ফল أَنْظُرْ।‖The words of Musa. أَنْظُرْ is the result of أَرِنِي.
+Q 49:14|ولما يدخل الايمان في قلوبكم|0,1|ঈমান এখনো তোমাদের অন্তরে ঢোকেনি।|Faith has not yet entered your hearts.|لَمَّا = এখনো না। সাকিনটা পড়ার সুবিধায় জের হয়েছে।‖لَمَّا = not yet. The sukūn became -i to join the next word.
+Q 9:40|لا تحزن ان الله معنا|0,1|মন খারাপ কোরো না, আল্লাহ আমাদের সাথে আছেন।|Do not grieve; Allah is with us.|গুহায় নবীজি (সা.) তাঁর সঙ্গীকে বলেছিলেন।‖Said by the Prophet (peace be upon him) to his companion in the cave.
+Q 90:8|الم نجعل له عينين|0,1|আমি কি তাকে দুটো চোখ দিইনি?|Have We not given him two eyes?|أَ + لَمْ : প্রশ্ন হলেও সাকিন ঠিক আছে।‖أَ + لَمْ: even in a question the sukūn stays.
+Q 12:84|يا اسفى على يوسف|0,1|হায়, ইউসুফের জন্য আমার কী আফসোস!|Oh, my grief for Yusuf!|ইয়াকুব (আ.) এর আহাজারি।‖The lament of Yaʿqub.
+P اِجْتَهِدْ ... (পাস করবে)‖اِجْتَهِدْ ... (you will pass)|تَنْجَحُ;تَنْجَحَ;تَنْجَحْ|2|আদেশের ফলে সাকিন।‖The result of a command takes a sukūn.
+P لَمَّا يَصِلْ এর অর্থ‖What does لَمَّا يَصِلْ mean?|সে পৌঁছবে না‖he will not arrive;সে এখনো পৌঁছেনি‖he has not arrived yet;সে যেন পৌঁছে‖let him arrive|1|لَمَّا = এখনো না।‖لَمَّا = not yet.
+P পেটব্যথায় কী বলবেন?‖Your belly hurts. What do you cry?|يَا بَطْنُ;وَابَطْنَاهْ;لِلْبَطْنِ|1|وَا সামনে, اهْ শেষে।‖وَا in front, اهْ at the end.
+W এটা পড়ো, বুঝবে।‖Read it and you will understand it.|اِقْرَأْهُ تَفْهَمْهُ.
+W সে এখনো ওষুধ খায়নি।‖He has not taken the medicine yet.|لَمَّا يَشْرَبِ الدَّوَاءَ.
+
+# 5|إِذَا سَأَلْتَ|إِذَا : যখন করবে, তখন فَ|إِذَا: when you…, then فَ|২৭–৩৪|red-question-mark+books|books+magnifying-glass-tilted-left+teacher
+> “ক্লান্ত লাগলে বিশ্রাম নাও।” যা হবেই বা প্রায়ই হয়, তার জন্য إِذَا। আজ শিখবেন উত্তরের আগে কখন فَ লাগে।|“When you are tired, rest.” For things that will happen or often happen, use إِذَا. Today you learn when the answer needs فَ.
+V سَأَلَ|সে জিজ্ঞেস করল|he asked|person-raising-hand|~يَسْأَلُ
+V فَرَغَ|সে কাজ শেষ করল|he finished, he was free|check-mark|~يَفْرُغُ
+V أَسْرَعَ|সে তাড়াতাড়ি করল|he hurried, he sped up|man-running|~يُسْرِعُ
+V اِنْتَبَهَ|সে খেয়াল করল|he paid attention|eyes|~يَنْتَبِهُ
+V دَعْ|ছাড়ো, বাদ দাও|leave it!||
+V ذَرْ|ছেড়ে দাও|leave!||
+V تِجَارَةٌ|ব্যবসা|trade|balance-scale+coin|
+V تِجَارِيٌّ|ব্যবসার, বাণিজ্যিক|commercial||
+V صِنَاعَةٌ|শিল্প|industry|factory|صِنَاعَاتٌ
+V ثَقَافَةٌ|সংস্কৃতি|culture|artist-palette+books|
+V مَكِّيٌّ|মক্কার, মক্কি|Meccan|kaaba|
+V مَدَنِيٌّ|মদিনার, মাদানি|Medinan|mosque|
+R إِذَا + অতীত, কিন্তু অর্থ ভবিষ্যৎ|إِذَا + past form, future meaning
+X إِذَا رَأَيْتَهُ فَسَلِّمْ عَلَيْهِ.|ওকে দেখলে সালাম দিয়ো।|When you see him, greet him.
+X إِذَا رَجَعَ أَبِي أَكَلْنَا.|আব্বু ফিরলে আমরা খাব।|When my father returns, we will eat.
+R উত্তরে কখন فَ|When the answer needs فَ
+B উত্তর যদি হয়‖If the answer is|উদাহরণ‖Example
+B আদেশ‖a command|إِذَا تَعِبْتَ [فَ]اسْتَرِحْ
+B নিষেধ‖a prohibition|إِذَا نَامَ [فَ]لَا تُوقِظْهُ
+B নাম দিয়ে শুরু‖starting with a noun|إِذَا جَاءَ [فَ]هُوَ ضَيْفِي
+B প্রশ্ন‖a question|إِذَا سَأَلَكَ [فَ]مَاذَا تَقُولُ؟
+R ـِيٌّ যোগ করলে ة পড়ে যায়|Before ـِيٌّ the ة drops
+B শব্দ‖Word|সাথে ـِيٌّ‖With ـِيٌّ
+B مَكَّ[ةُ]|مَكِّ[يٌّ]
+B تِجَارَ[ةٌ]|تِجَارِ[يٌّ]
+B صِنَاعَ[ةٌ]|صِنَاعِ[يٌّ]
+B ثَقَافَ[ةٌ]|ثَقَافِ[يٌّ]
+N দুই অক্ষরের আদেশ: دَعْ (وَدَعَ থেকে) আর ذَرْ। অর্থ এক, “ছাড়ো”। এদের অতীত রূপ প্রায় ব্যবহার হয় না।‖Two tiny commands: دَعْ and ذَرْ both mean “leave!”. Their past forms are hardly ever used.
+D فَهْدٌ|أَيْنَ أَجِدُ مَعْنَى هٰذِهِ الْكَلِمَةِ؟|এই শব্দের অর্থ কোথায় পাব?|Where can I find the meaning of this word?
+D الْأُسْتَاذُ|إِذَا لَمْ تَعْرِفْ كَلِمَةً فَابْحَثْ عَنْهَا فِي الْمُعْجَمِ.|কোনো শব্দ না জানলে অভিধানে খোঁজো।|When you do not know a word, look it up in the dictionary.
+D فَهْدٌ|وَإِذَا لَمْ أَجِدْهَا؟|আর না পেলে?|And if I do not find it?
+D الْأُسْتَاذُ|إِذَا لَمْ تَجِدْهَا فَاسْأَلْنِي. مَنْ سَأَلَ تَعَلَّمَ.|না পেলে আমাকে জিজ্ঞেস করো। যে জিজ্ঞেস করে, সে শেখে।|If you do not find it, ask me. Whoever asks, learns.
+D فَهْدٌ|إِذَا فَرَغْتُ مِنَ الْوَاجِبِ فَهَلْ أَذْهَبُ إِلَى الْمَلْعَبِ؟|বাড়ির কাজ শেষ হলে কি মাঠে যেতে পারি?|When I finish my homework, may I go to the playground?
+D الْأُسْتَاذُ|نَعَمْ، وَإِذَا سَمِعْتَ الْأَذَانَ فَدَعِ اللَّعِبَ.|হ্যাঁ, তবে আজান শুনলে খেলা ছেড়ে দিয়ো।|Yes, but when you hear the adhān, leave the game.
+Q 62:9|اذا نودي للصلاة من يوم الجمعة فاسعوا الى ذكر الله وذروا البيع|0,6,10|জুমার দিনে নামাজের ডাক পড়লে আল্লাহর যিকিরের দিকে চলো আর বেচাকেনা ছাড়ো।|When the call is made for the Friday prayer, go to the remembrance of Allah and leave trade.|উত্তরটা আদেশ, তাই فَ। আর ذَرُوا হলো ذَرْ এর বহুবচন।‖The answer is a command, so فَ. ذَرُوا is the plural of ذَرْ.
+Q 62:10|فاذا قضيت الصلاة فانتشروا في الارض|0,3|নামাজ শেষ হলে জমিনে ছড়িয়ে পড়ো।|And when the prayer is finished, spread through the land.|আবার আদেশ, আবার فَ।‖A command again, so فَ again.
+Q 3:159|فاذا عزمت فتوكل على الله|0,2|যখন সিদ্ধান্ত নিয়ে ফেলেন, তখন আল্লাহর উপর ভরসা করুন।|And when you have decided, rely upon Allah.|সিদ্ধান্তের পরে ভরসা।‖First decide, then rely.
+Q 7:204|واذا قري القران فاستمعوا له وانصتوا|0,3,5|কুরআন পড়া হলে মন দিয়ে শোনো আর চুপ থাকো।|When the Qur’an is recited, listen to it and be silent.|اِسْتَمَعَ আর أَنْصَتَ আগের লেসনে শিখেছেন।‖You met اِسْتَمَعَ and أَنْصَتَ in earlier lessons.
+Q 24:61|فاذا دخلتم بيوتا فسلموا على انفسكم|0,3|ঘরে ঢুকলে নিজেদের লোকদের সালাম দাও।|When you enter houses, greet one another.|دَخَلْتُمْ অতীত, কিন্তু অর্থ “ঢুকবে”।‖دَخَلْتُمْ is past in form, future in meaning.
+Q 5:6|اذا قمتم الى الصلاة فاغسلوا وجوهكم|0,4|নামাজে দাঁড়াতে গেলে মুখ ধুয়ে নাও।|When you rise for prayer, wash your faces.|অজুর আয়াত।‖The verse of wuḍūʾ.
+Q 16:61|فاذا جاء اجلهم لا يستاخرون ساعة|0,4|তাদের সময় এসে গেলে এক মুহূর্তও দেরি করতে পারে না।|When their time comes, they cannot delay it for a moment.|উত্তরে সাধারণ বর্তমান ক্রিয়া, তাই فَ নেই।‖The answer is an ordinary present verb, so no فَ.
+Q 33:48|ودع اذاهم وتوكل على الله|0|তাদের কষ্ট দেওয়াকে পাত্তা দেবেন না, আল্লাহর উপর ভরসা রাখুন।|Disregard their harm and rely upon Allah.|دَعْ : ছাড়ুন, গায়ে মাখবেন না।‖دَعْ: leave it, let it go.
+Q 6:91|ثم ذرهم في خوضهم يلعبون|1|তারপর তাদের ছেড়ে দিন, নিজেদের কথাবার্তায় মেতে থাকুক।|Then leave them playing in their empty talk.|ذَرْ + هُمْ = “তাদের ছাড়ুন”।‖ذَرْ + هُمْ = “leave them”.
+P إِذَا تَعِبْتَ ...‖|اِسْتَرِحْ;فَاسْتَرِحْ;لَاسْتَرِحْ|1|উত্তরটা আদেশ, তাই فَ।‖The answer is a command, so it needs فَ.
+P إِذَا رَجَعَ أَبِي এর অর্থ‖What does إِذَا رَجَعَ أَبِي mean?|আব্বু ফিরেছিল‖my father returned;আব্বু ফিরলে‖when my father returns;আব্বু ফেরেনি‖my father did not return|1|إِذَا অতীতকে ভবিষ্যতের অর্থ দেয়।‖إِذَا gives the past form a future meaning.
+P ثَقَافَةٌ + ـِيٌّ‖|ثَقَافَتِيٌّ;ثَقَافِيٌّ;ثَقَافَةِيٌّ|1|ة পড়ে যায়।‖The ة drops.
+W ওকে দেখলে সালাম দিয়ো।‖When you see him, greet him.|إِذَا رَأَيْتَهُ فَسَلِّمْ عَلَيْهِ.
+W আজান শুনলে খেলা ছাড়ো।‖When you hear the adhān, leave the game.|إِذَا سَمِعْتَ الْأَذَانَ فَدَعِ اللَّعِبَ.
+
+# 6|مَنْ يَزْرَعْ يَحْصُدْ|যে বোনে, সে কাটে: إِنْ আর তার দল|He who sows, reaps: إِنْ and its team|৩৫–৫৭|seedling+sheaf-of-rice|trophy+man-student+spiral-notepad
+> “চেষ্টা করলে জিতবে”, “যে বোনে সে কাটে”, “যেখানে যাবে সেখানে যাব”। আটটা শব্দ, একটাই নিয়ম: দুই ক্রিয়াতেই সাকিন।|“If you try, you will win”, “he who sows, reaps”, “where you go, I go”. Several words, one rule: sukūn on both verbs.
+V شَارَكَ|সে অংশ নিল|he took part|raising-hands|~يُشَارِكُ
+V مُتَسَابِقٌ|প্রতিযোগী|contestant|chequered-flag|مُتَسَابِقُونَ
+V فَازَ|সে জিতল|he won|trophy|~يَفُوزُ
+V خَسِرَ|সে হারল|he lost|chart-decreasing|~يَخْسَرُ
+V حَاوَلَ|সে চেষ্টা করল|he tried||~يُحَاوِلُ
+V هَدَفٌ|লক্ষ্য|goal, target|bullseye|أَهْدَافٌ
+V زَرَعَ|সে বুনল|he sowed, he planted|seedling|~يَزْرَعُ
+V حَصَدَ|সে ফসল কাটল|he reaped|sheaf-of-rice|~يَحْصُدُ
+V كَسَبَ|সে আয় করল|he earned|money-bag|~يَكْسِبُ
+V سَعَى|সে চেষ্টায় ছুটল|he strove, he hastened|man-running|~يَسْعَى
+V تَعِبَ|সে ক্লান্ত হলো|he got tired|weary-face|~يَتْعَبُ
+V وَثِقَ بِـ|সে (কারো উপর) আস্থা রাখল|he trusted|handshake|~يَثِقُ
+R এক শব্দ, দুই সাকিন|One word, two sukūns
+B শব্দ‖Word|উদাহরণ‖Example
+B إِنْ যদি‖if|إِنْ تَجْتَهِد[ْ] تَنْجَح[ْ]
+B مَنْ যে‖whoever|مَنْ يَزْرَع[ْ] يَحْصُد[ْ]
+B مَا যা‖whatever|مَا تَزْرَع[ْ] تَحْصُد[ْ]
+B مَتَى যখন‖whenever|مَتَى تَذْهَب[ْ] أَذْهَب[ْ]
+B أَيْنَمَا যেখানে‖wherever|أَيْنَمَا تَجْلِس[ْ] أَجْلِس[ْ]
+B أَيَّ যেটা‖whichever|أَيَّ كِتَابٍ تَقْرَأ[ْ] تَسْتَفِد[ْ]
+B مَهْمَا যাই‖whatever|مَهْمَا تَفْعَل[ْ] تُسْأَل[ْ] عَنْهُ
+R অতীত ক্রিয়াও চলে|The past tense works too
+T দুটোই অতীত হতে পারে, বা একটা অতীত একটা বর্তমান। অর্থ একই থাকে: “যদি করো, তবে হবে”।
+t Both verbs can be past, or one past and one present. The meaning is the same: “if you do, it will happen”.
+B ছাঁচ‖Pattern|উদাহরণ‖Example
+B দুটোই বর্তমান‖both present|إِنْ تَدْرُسْ تَنْجَحْ
+B দুটোই অতীত‖both past|إِنْ دَرَسْتَ نَجَحْتَ
+B অতীত, বর্তমান‖past, present|إِنْ دَرَسْتَ تَنْجَحْ
+R إِلَّا মানে সবসময় “ছাড়া” নয়|إِلَّا is not always “except”
+X إِلَّا تُسْرِعْ تَخْسَرْ.|তাড়াতাড়ি না করলে হারবে।|If you do not hurry, you will lose.
+N এখানে إِلَّا = إِنْ + لَا, “যদি না”। পরে ক্রিয়ায় সাকিন দেখলেই চিনবেন।‖Here إِلَّا = إِنْ + لَا, “if not”. The sukūn on the next verb gives it away.
+D الْمُعَلِّمُ|يَا طُلَّابُ، عِنْدَنَا مُسَابَقَةٌ فِي حِفْظِ الْقُرْآنِ. مَنْ يَفُزْ يَأْخُذْ جَائِزَةً.|ছাত্ররা, আমাদের কুরআন মুখস্থের প্রতিযোগিতা আছে। যে জিতবে, পুরস্কার পাবে।|Students, we have a Qur’an memorising competition. Whoever wins gets a prize.
+D رَامِي|مَتَى نَبْدَأُ؟|আমরা কখন শুরু করব?|When do we start?
+D الْمُعَلِّمُ|بَعْدَ شَهْرٍ. إِنْ تَبْدَؤُوا الْيَوْمَ تَسْتَعِدُّوا جَيِّدًا.|এক মাস পরে। আজ শুরু করলে ভালো প্রস্তুতি হবে।|In a month. If you begin today, you will prepare well.
+D رَامِي|لَا أَحْفَظُ بِسُرْعَةٍ. أَخَافُ أَنْ أَخْسَرَ.|আমার তাড়াতাড়ি মুখস্থ হয় না। হেরে যাওয়ার ভয় লাগে।|I do not memorise quickly. I am afraid of losing.
+D الْمُعَلِّمُ|حَاوِلْ! مَنْ يَزْرَعْ يَحْصُدْ، وَمَا تَفْعَلْ مِنْ خَيْرٍ تَجِدْهُ.|চেষ্টা করো! যে বোনে সে কাটে, আর যা ভালো করবে তা পাবে।|Try! He who sows reaps, and whatever good you do you will find.
+D رَامِي|إِنْ شَاءَ اللهُ أُشَارِكُ. أَيْنَمَا تَجْلِسْ أَجْلِسْ مَعَكَ!|ইনশাআল্লাহ অংশ নেব। আপনি যেখানে বসবেন, আমিও সেখানে বসব!|I will take part, if Allah wills. Wherever you sit, I will sit with you!
+Q 2:197|وما تفعلوا من خير يعلمه الله|0,1,4|তোমরা যা কিছু ভালো করো, আল্লাহ তা জানেন।|Whatever good you do, Allah knows it.|مَا, তারপর দুই ক্রিয়াতেই সাকিনের রূপ।‖مَا, then the sukūn form on both verbs.
+Q 65:2|ومن يتق الله يجعل له مخرجا|0,1,3|যে আল্লাহকে ভয় করে চলে, তিনি তার জন্য পথ বের করে দেন।|Whoever is mindful of Allah, He makes a way out for him.|يَتَّقِي থেকে শেষের ي পড়ে গেছে।‖The final ي of يَتَّقِي has dropped.
+Q 2:148|اين ما تكونوا يات بكم الله جميعا|0,2,3|তোমরা যেখানেই থাকো, আল্লাহ তোমাদের সবাইকে নিয়ে আসবেন।|Wherever you may be, Allah will bring you all together.|تَكُونُونَ থেকে تَكُونُوا, আর يَأْتِي থেকে يَأْتِ।‖تَكُونُونَ became تَكُونُوا, and يَأْتِي became يَأْتِ.
+Q 17:110|ايا ما تدعوا فله الاسماء الحسنى|0,2|যে নামেই ডাকো, সব সুন্দর নাম তাঁরই।|Whichever name you call, to Him belong the best names.|أَيًّا মানে “যেটাই”।‖أَيًّا means “whichever”.
+Q 42:20|من كان يريد حرث الاخرة نزد له في حرثه|0,1,5|যে আখিরাতের ফসল চায়, আমি তার ফসল বাড়িয়ে দিই।|Whoever desires the harvest of the Hereafter, We increase his harvest.|প্রথমটা অতীত (كَانَ), দ্বিতীয়টা বর্তমান (نَزِدْ)।‖The first verb is past (كَانَ), the second present (نَزِدْ).
+Q 17:8|وان عدتم عدنا|0,1,2|তোমরা আবার করলে আমিও আবার করব।|And if you return, We will return.|দুটোই অতীত রূপ, অর্থ ভবিষ্যৎ।‖Both past in form, future in meaning.
+Q 8:19|وان تعودوا نعد|0,1,2|আর তোমরা আবার করলে আমিও আবার করব।|And if you return, We will return.|উপরের কথাটাই, এবার দুই ক্রিয়া বর্তমান। নিজে মিলিয়ে দেখুন!‖The same idea, now with two present verbs. Compare the two!
+Q 11:47|والا تغفر لي وترحمني اكن من الخاسرين|0,1,3,4|আপনি মাফ আর দয়া না করলে আমি ক্ষতিগ্রস্তদের একজন হয়ে যাব।|If You do not forgive me and have mercy on me, I will be among the losers.|নূহ (আ.) এর দোয়া। إِلَّا = إِنْ + لَا।‖The prayer of Nuh. إِلَّا = إِنْ + لَا.
+Q 4:123|من يعمل سوءا يجز به|0,1,3|যে খারাপ কাজ করবে, সে তার ফল পাবে।|Whoever does wrong will be repaid for it.|يُجْزَى থেকে শেষের ى পড়ে গেছে: يُجْزَ।‖The final ى of يُجْزَى has dropped: يُجْزَ.
+P مَنْ يَزْرَعْ ...‖|يَحْصُدُ;يَحْصُدْ;يَحْصُدَ|1|مَنْ দুই ক্রিয়াতেই সাকিন দেয়।‖مَنْ gives both verbs a sukūn.
+P إِلَّا تَجْتَهِدْ تَرْسُبْ এ إِلَّا মানে‖In إِلَّا تَجْتَهِدْ تَرْسُبْ, إِلَّا means|ছাড়া‖except;যদি না‖if not;কিন্তু‖but|1|إِنْ + لَا একসাথে।‖It is إِنْ + لَا joined.
+P “যেখানে” কোনটা?‖Which one means “wherever”?|مَهْمَا;أَيْنَمَا;مَتَى|1|أَيْنَ থেকে أَيْنَمَا।‖أَيْنَمَا comes from أَيْنَ.
+P إِنْ دَرَسْتَ نَجَحْتَ এর অর্থ‖What does إِنْ دَرَسْتَ نَجَحْتَ mean?|পড়লে পাস করবে‖if you study, you will pass;পড়েছ, পাস করেছ‖you studied and passed;পড়লে পাস করতে‖had you studied, you would have passed|0|إِنْ এর পরে অতীত রূপেও অর্থ ভবিষ্যৎ।‖After إِنْ, even the past form has a future meaning.
+W যে বোনে, সে কাটে।‖He who sows, reaps.|مَنْ يَزْرَعْ يَحْصُدْ.
+W চেষ্টা করলে জিতবে।‖If you try, you will win.|إِنْ تُحَاوِلْ تَفُزْ.
+
+# 7|فَقَدْ فَازَ|فَ কখন লাগে, আর ছোট্ট আদরের শব্দ|When فَ is needed, and sweet little words|৩৫–৫৭|puzzle-piece+star|wrapped-gift+closed-book+boy
+> إِنْ আর مَنْ এর উত্তরে কখনো কখনো فَ বসাতেই হয়। সাথে শিখবেন حَتَّى, আর বড় জিনিসকে ছোট বানানোর মজার নিয়ম: كِتَابٌ থেকে كُتَيِّبٌ।|Sometimes the answer to إِنْ or مَنْ must begin with فَ. You will also learn حَتَّى, and a fun way to make things small: كِتَابٌ becomes كُتَيِّبٌ.
+V حَتَّى|পর্যন্ত; যাতে|until; so that||
+V قُبَيْلَ|একটু আগে|shortly before||
+V بُعَيْدَ|একটু পরে|shortly after||
+V جُبَيْلٌ|ছোট পাহাড়, টিলা|small hill|mountain|
+V نُهَيْرٌ|ছোট নদী, খাল|stream|water-wave|
+V شُجَيْرَةٌ|ছোট গাছ, ঝোপ|bush|potted-plant|شُجَيْرَاتٌ
+V دُرَيْهِمٌ|একটা ছোট্ট দিরহাম|a little dirham|coin|
+V بُنَيَّ|বাবা আমার, ছোট্ট ছেলে আমার|my dear little son|child+red-heart|
+V غَشَّ|সে নকল করল, ঠকাল|he cheated|person-gesturing-no|~يَغُشُّ
+V مُكَافَأَةٌ|পুরস্কার, বখশিশ|reward|wrapped-gift|مُكَافَآتٌ
+V عَبَرَ|সে পার হলো|he crossed|children-crossing|~يَعْبُرُ
+V اِسْتَعَدَّ|সে তৈরি হলো|he got ready|backpack+check-mark|~يَسْتَعِدُّ
+R উত্তরে فَ বসে, যদি শুরুতে থাকে…|The answer takes فَ if it begins with…
+B শুরু‖Begins with|উদাহরণ‖Example
+B নাম‖a noun|مَنْ يَصْبِرْ [فَ]هُوَ فَائِزٌ
+B আদেশ‖a command|إِنْ جَاءَ [فَ]أَكْرِمْهُ
+B قَدْ|مَنْ يَدْرُسْ [فَ]قَدْ أَحْسَنَ
+B سَـ / سَوْفَ|إِنْ تُحَاوِلْ [فَ]سَوْفَ تَنْجَحُ
+B لَنْ|مَنْ يَكْذِبْ [فَ]لَنْ نُصَدِّقَهُ
+B لَيْسَ|مَنْ كَسِلَ [فَ]لَيْسَ بِفَائِزٍ
+N সহজ মনে রাখা: উত্তরটা যদি সরাসরি সাকিন নিতে না পারে, তখন সামনে فَ বসে।‖Easy to remember: if the answer cannot take the sukūn directly, put فَ in front.
+R حَتَّى : দুই অর্থ|حَتَّى: two meanings
+B অর্থ‖Meaning|উদাহরণ‖Example
+B পর্যন্ত‖until|اِنْتَظِرْ حَتَّى أَرْجِع[َ]
+B যাতে‖so that|اِجْتَهِدْ حَتَّى تَنْجَح[َ]
+B নামের আগে, জের‖before a noun, -i|حَتَّى الْفَجْر[ِ]
+R ছোট করার ছাঁচ: فُعَيْلٌ|Making it small: فُعَيْلٌ
+T প্রথম অক্ষরে পেশ, দ্বিতীয়টায় যবর, তারপর يْ। অর্থ “ছোট” বা “আদরের”।
+t Put -u on the first letter, -a on the second, then add يْ. It means “small” or “dear”.
+B বড়‖Normal|ছোট‖Small|অর্থ‖Meaning
+B جَبَلٌ|جُ[بَيْ]لٌ|টিলা‖small hill
+B نَهْرٌ|نُ[هَيْ]رٌ|খাল‖stream
+B دِرْهَمٌ|دُ[رَيْ]هِمٌ|ছোট্ট দিরহাম‖little dirham
+B فِنْجَانٌ|فُ[نَيْ]جِينٌ|ছোট্ট পেয়ালা‖little cup
+N নামেও আছে: حُسَيْنٌ (ছোট্ট হাসান), عُمَيْرٌ (ছোট্ট উমর)। قَبْلَ থেকে قُبَيْلَ মানে “একটু আগে”।‖You know it from names: حُسَيْنٌ (little Hasan) and عُمَيْرٌ (little ʿUmar). قَبْلَ gives قُبَيْلَ, “shortly before”.
+D الْأَبُ|يَا بُنَيَّ، هَلِ اسْتَعْدَدْتَ لِلْمُسَابَقَةِ؟|বাবা আমার, প্রতিযোগিতার জন্য তৈরি হয়েছ?|My dear son, are you ready for the competition?
+D عُمَيْرٌ|نَعَمْ يَا أَبِي. قَرَأْتُ هٰذَا الْكُتَيِّبَ حَتَّى حَفِظْتُهُ.|হ্যাঁ আব্বু। এই ছোট বইটা মুখস্থ হওয়া পর্যন্ত পড়েছি।|Yes, Father. I read this booklet until I knew it by heart.
+D الْأَبُ|كَمْ مَرَّةً قَرَأْتَهُ؟|কয়বার পড়েছ?|How many times did you read it?
+D عُمَيْرٌ|كَمْ مَرَّةٍ قَرَأْتُهُ! عِشْرِينَ مَرَّةً!|কত বার যে পড়েছি! বিশ বার!|So many times! Twenty times!
+D الْأَبُ|أَحْسَنْتَ! مَنْ يَجْتَهِدْ فَسَوْفَ يَفُوزُ. وَإِنْ فُزْتَ فَلَكَ مُكَافَأَةٌ.|দারুণ! যে খাটে সে জিতবেই। আর জিতলে তোমার জন্য পুরস্কার আছে।|Well done! Whoever works hard will win. And if you win, there is a reward for you.
+D عُمَيْرٌ|هَلْ هِيَ دُرَيْهِمَاتٌ يَا أَبِي؟|সেটা কি কয়েকটা খুচরা দিরহাম, আব্বু?|Is it a few little dirhams, Father?
+D الْأَبُ|لَا! هَاكَ الْمِفْتَاحَ، فَالدَّرَّاجَةُ لَكَ!|না! এই নাও চাবি, সাইকেলটা তোমার!|No! Here, take the key. The bicycle is yours!
+Q 4:80|من يطع الرسول فقد اطاع الله|0,1,3|যে রাসূলকে মানল, সে আল্লাহকেই মানল।|Whoever obeys the Messenger has obeyed Allah.|উত্তর قَدْ দিয়ে শুরু, তাই فَ।‖The answer begins with قَدْ, so it takes فَ.
+Q 9:28|وان خفتم عيلة فسوف يغنيكم الله من فضله|0,3|তোমরা অভাবের ভয় করলে আল্লাহ নিজের দয়ায় তোমাদের সচ্ছল করবেন।|If you fear poverty, Allah will enrich you from His bounty.|سَوْفَ এর আগে فَ।‖فَ before سَوْفَ.
+Q 6:17|وان يمسسك بخير فهو على كل شيء قدير|0,1,3|তিনি তোমাকে ভালো কিছু দিলে, তিনি তো সবকিছুই করতে পারেন।|And if He touches you with good, He is able to do all things.|উত্তর নাম (هُوَ) দিয়ে শুরু।‖The answer begins with a pronoun (هُوَ).
+Q 5:32|ومن احياها فكانما احيا الناس جميعا|0,2|যে একজনের প্রাণ বাঁচাল, সে যেন সব মানুষের প্রাণ বাঁচাল।|Whoever saves one life, it is as if he saved all mankind.|كَأَنَّمَا এর আগেও فَ।‖فَ also comes before كَأَنَّمَا.
+Q 3:160|وان يخذلكم فمن ذا الذي ينصركم من بعده|0,1,2|তিনি তোমাদের ছেড়ে দিলে এরপর কে তোমাদের সাহায্য করবে?|If He forsakes you, who is there to help you after Him?|উত্তরটা প্রশ্ন, তাই فَ।‖The answer is a question, so it takes فَ.
+Q 2:272|وما تنفقوا من خير فلانفسكم|0,1,4|তোমরা যা ভালো কিছু খরচ করো, তা নিজেদের জন্যই।|Whatever good you spend is for yourselves.|উত্তরে ক্রিয়াই নেই, তাই فَ।‖The answer has no verb at all, so فَ.
+Q 37:102|يا بني اني ارى في المنام اني اذبحك|1|বাবা আমার, আমি স্বপ্নে দেখি আমি তোমাকে জবাই করছি।|My dear son, I see in a dream that I am sacrificing you.|ইবরাহীম (আ.) এর কথা। اِبْنٌ থেকে আদরের بُنَيَّ।‖The words of Ibrahim. From اِبْنٌ, the loving بُنَيَّ.
+Q 69:19|هاؤم اقرءوا كتابيه|0|এই নাও, আমার আমলনামা পড়ে দেখো!|Here, read my record!|“এই নাও”: একজনকে هَاءَ, অনেককে هَاؤُمْ।‖“Here, take!”: هَاءَ to one person, هَاؤُمْ to many.
+Q 2:187|وكلوا واشربوا حتى يتبين لكم الخيط الابيض|2,3|সাদা রেখা স্পষ্ট হওয়া পর্যন্ত খাও আর পান করো।|Eat and drink until the white thread becomes clear to you.|রোজার আয়াত। حَتَّى এর পরে ক্রিয়ায় যবর।‖From the verse of fasting. After حَتَّى the verb takes -a.
+Q 26:7|كم انبتنا فيها من كل زوج كريم|0|আমি সেখানে কত রকমের সুন্দর জোড়া জন্মিয়েছি!|How many noble kinds We have caused to grow in it!|এই كَمْ প্রশ্ন নয়, “কত যে!”।‖This كَمْ is not a question. It means “so many!”.
+Q 19:20|ولم اك بغيا|1|আর আমি তো খারাপ মেয়ে নই।|And I have not been unchaste.|মারইয়াম (আ.) এর কথা। أَكُنْ এর ছোট রূপ أَكُ।‖The words of Maryam. أَكُ is the short form of أَكُنْ.
+P مَنْ يَكْذِبْ ... نُصَدِّقَهُ‖|لَنْ;فَلَنْ;وَلَنْ|1|لَنْ দিয়ে শুরু উত্তরে فَ লাগে।‖An answer that begins with لَنْ needs فَ.
+P شَجَرَةٌ কে ছোট করলে‖Make شَجَرَةٌ small|شُجَيْرَةٌ;شِجَارَةٌ;مَشْجَرَةٌ|0|পেশ, যবর, يْ।‖-u, -a, then يْ.
+P اِنْتَظِرْ حَتَّى ...‖|أَرْجِعُ;أَرْجِعْ;أَرْجِعَ|2|حَتَّى এর পরে ক্রিয়ায় যবর।‖After حَتَّى the verb takes -a.
+P كَمْ كِتَابٍ عِنْدَكَ! এটা‖كَمْ كِتَابٍ عِنْدَكَ! is|প্রশ্ন: কয়টা বই?‖a question: how many books?;অবাক হওয়া: কত বই!‖amazement: so many books!;না: কোনো বই নেই‖a negative: no books|1|শব্দে জের হলে “কত যে!”, যবর হলে প্রশ্ন।‖With -in it means “so many!”; with -an it is a question.
+W আমি ফেরা পর্যন্ত অপেক্ষা করো।‖Wait until I return.|اِنْتَظِرْ حَتَّى أَرْجِعَ.
+W যে সবর করে, সে জিতবে।‖Whoever is patient will win.|مَنْ يَصْبِرْ فَسَوْفَ يَفُوزُ.
+
+# 8|عَلَّمَ يُعَلِّمُ تَعْلِيمًا|ক্রিয়ার পরিবার আর فَعَّلَ|Verb families and the فَعَّلَ pattern|৫৮–৭১|teacher+gear|man-student+books+trophy
+> আরবি ক্রিয়া একটা গাছের মতো। سَلِمَ থেকে سَلَّمَ, أَسْلَمَ, اِسْتَسْلَمَ: শিকড় একটাই, অর্থ নতুন নতুন। আজ সবচেয়ে কাজের ডালটা: فَعَّلَ।|An Arabic verb is like a tree. From سَلِمَ grow سَلَّمَ, أَسْلَمَ and اِسْتَسْلَمَ: one root, new meanings. Today, the most useful branch: فَعَّلَ.
+V تَرْجَمَ|সে অনুবাদ করল|he translated|globe-with-meridians+speech-balloon|~يُتَرْجِمُ
+V بَسْمَلَ|সে বিসমিল্লাহ বলল|he said bismillāh||~يُبَسْمِلُ
+V هَرْوَلَ|সে দ্রুত হাঁটল|he walked briskly|man-walking|~يُهَرْوِلُ
+V زَلْزَلَ|সে কাঁপিয়ে দিল|he shook (something)|derelict-house|~يُزَلْزِلُ
+V كَبَّرَ|সে আল্লাহু আকবার বলল|he said Allāhu akbar|raising-hands|~يُكَبِّرُ
+V نَظَّفَ|সে পরিষ্কার করল|he cleaned|broom+sparkles|~يُنَظِّفُ
+V غَيَّرَ|সে বদলাল|he changed (something)|counterclockwise-arrows-button|~يُغَيِّرُ
+V قَدَّمَ|সে এগিয়ে দিল, পেশ করল|he presented, he offered|palm-up-hand+wrapped-gift|~يُقَدِّمُ
+V سَمَّى|সে নাম রাখল|he named|name-badge|~يُسَمِّي
+V رَبَّى|সে লালন-পালন করল|he brought up, he raised|seedling+child|~يُرَبِّي
+V هَنَّأَ|সে অভিনন্দন জানাল|he congratulated|party-popper|~يُهَنِّئُ
+V جَرَّبَ|সে পরখ করে দেখল|he tried out, he tested|test-tube|~يُجَرِّبُ
+R তিন অক্ষর, না চার?|Three root letters or four?
+B তিন অক্ষর‖Three|চার অক্ষর‖Four
+B كَتَبَ|تَرْجَمَ
+B فَتَحَ|زَلْزَلَ
+B شَرِبَ|هَرْوَلَ
+N মূল ক্রিয়াকে مُجَرَّدٌ বলে, অক্ষর যোগ হলে مَزِيدٌ। অভিধানে খুঁজতে হলে আগে বাড়তি অক্ষর সরিয়ে মূলটা বের করুন।‖A bare verb is called مُجَرَّدٌ; with added letters it is مَزِيدٌ. To use a dictionary, first strip the added letters to find the root.
+R তিন অক্ষরের ক্রিয়ার ছয় দল|The six groups of three-letter verbs
+B অতীত‖Past|বর্তমান‖Present
+B نَصَرَ|يَنْصُرُ
+B ضَرَبَ|يَضْرِبُ
+B فَتَحَ|يَفْتَحُ
+B سَمِعَ|يَسْمَعُ
+B كَرُمَ|يَكْرُمُ
+B وَرِثَ|يَرِثُ
+R فَعَّلَ এর পুরো পরিবার|The whole فَعَّلَ family
+B রূপ‖Form|عَلَّمَ|غَيَّرَ
+B বর্তমান‖present|يُعَلِّمُ|يُغَيِّرُ
+B আদেশ‖command|عَلِّمْ|غَيِّرْ
+B কাজের নাম‖verbal noun|تَعْلِيمٌ|تَغْيِيرٌ
+B যে করে‖doer|مُعَلِّمٌ|مُغَيِّرٌ
+R শেষে দুর্বল হলে تَفْعِلَةٌ|Weak ending: تَفْعِلَةٌ
+B ক্রিয়া‖Verb|কাজের নাম‖Verbal noun|অর্থ‖Meaning
+B سَمَّى|تَسْمِيَ[ةٌ]|নাম রাখা‖naming
+B رَبَّى|تَرْبِيَ[ةٌ]|লালন-পালন‖upbringing
+B هَنَّأَ|تَهْنِئَ[ةٌ]|অভিনন্দন‖congratulation
+N বাংলায় চেনা শব্দ: তালিম (تَعْلِيمٌ), তরবিয়ত (تَرْبِيَةٌ), তাকবির (تَكْبِيرٌ), তাফসির (تَفْسِيرٌ)। সবই فَعَّلَ পরিবারের।‖You may know these already: taʿlīm (تَعْلِيمٌ), tarbiyah (تَرْبِيَةٌ), takbīr (تَكْبِيرٌ), tafsīr (تَفْسِيرٌ). All belong to the فَعَّلَ family.
+D الْمُدِيرُ|أُهَنِّئُكَ يَا طَارِقُ! حَفِظْتَ جُزْءَ عَمَّ كُلَّهُ!|অভিনন্দন, তারিক! পুরো আমপারা মুখস্থ করেছ!|Congratulations, Tariq! You have memorised the whole of Juzʾ ʿAmma!
+D طَارِقٌ|شُكْرًا يَا سَيِّدِي. عَلَّمَنِي أَبِي مُنْذُ الصِّغَرِ.|ধন্যবাদ স্যার। আব্বু ছোটবেলা থেকে শিখিয়েছেন।|Thank you, sir. My father has taught me since childhood.
+D الْمُدِيرُ|نِعْمَ التَّرْبِيَةُ! سَنُقَدِّمُ لَكَ جَائِزَةً غَدًا.|কী চমৎকার শিক্ষা! কাল তোমাকে পুরস্কার দেব।|What a fine upbringing! We will present you with a prize tomorrow.
+D طَارِقٌ|هَلْ يُمْكِنُ أَنْ تَكُونَ مُعْجَمًا كَبِيرًا؟|সেটা কি একটা বড় অভিধান হতে পারে?|Could it be a big dictionary?
+D الْمُدِيرُ|طَبْعًا! وَلِمَاذَا الْمُعْجَمُ؟|অবশ্যই! অভিধান কেন?|Of course! Why a dictionary?
+D طَارِقٌ|أُرِيدُ أَنْ أَفْهَمَ مَا أَحْفَظُ، ثُمَّ أُعَلِّمَهُ إِخْوَتِي.|যা মুখস্থ করি তা বুঝতে চাই, তারপর ভাইদের শেখাব।|I want to understand what I memorise, then teach it to my brothers.
+Q 73:4|ورتل القران ترتيلا|0,2|কুরআন ধীরে ধীরে সুন্দর করে পড়ুন।|And recite the Qur’an slowly and clearly.|رَتِّلْ আদেশ, تَرْتِيلٌ কাজের নাম।‖رَتِّلْ is the command and تَرْتِيلٌ the verbal noun.
+Q 17:111|وكبره تكبيرا|0,1|আর তাঁর বড়ত্ব ঘোষণা করুন।|And proclaim His greatness.|كَبِّرْ + হু, তারপর تَكْبِيرًا।‖كَبِّرْ + him, then تَكْبِيرًا.
+Q 3:36|واني سميتها مريم|1|আমি ওর নাম রেখেছি মারইয়াম।|And I have named her Maryam.|মারইয়াম (আ.) এর মায়ের কথা। سَمَّيْتُ + هَا।‖The words of Maryam’s mother. سَمَّيْتُ + هَا.
+Q 17:24|رب ارحمهما كما ربياني صغيرا|3|হে আমার রব, তাদের দয়া করুন, যেভাবে তারা ছোটবেলায় আমাকে বড় করেছেন।|My Lord, have mercy on them as they raised me when I was small.|رَبَّيَا (তারা দুজন) + نِي।‖رَبَّيَا (they two) + نِي.
+Q 13:11|لا يغير ما بقوم حتى يغيروا ما بانفسهم|1,5|তিনি কোনো জাতির অবস্থা বদলান না, যতক্ষণ না তারা নিজেরা বদলায়।|He does not change a people’s condition until they change what is in themselves.|حَتَّى এর পরে يُغَيِّرُوا : শেষের نَ নেই।‖After حَتَّى, يُغَيِّرُوا loses its نَ.
+Q 37:105|قد صدقت الرؤيا|1|তুমি স্বপ্নটা সত্যি করে দেখালে।|You have fulfilled the vision.|ইবরাহীম (আ.) কে বলা হয়েছিল।‖Said to Ibrahim.
+Q 55:4|علمه البيان|0|তিনি তাকে কথা বলতে শিখিয়েছেন।|He taught him speech.|এক শব্দে তিনটা: শেখালেন + তিনি + তাকে।‖One word holds three: taught + He + him.
+Q 18:65|وعلمناه من لدنا علما|0,3|আমি তাকে আমার কাছ থেকে জ্ঞান শিখিয়েছিলাম।|And We had taught him knowledge from Us.|عَلَّمْنَا + هُ, আর শেষে عِلْمًا : একই মূল।‖عَلَّمْنَا + هُ, then عِلْمًا from the same root.
+Q 17:12|وكل شيء فصلناه تفصيلا|2,3|আমি সবকিছু খুলে খুলে বলেছি।|And everything We have explained in detail.|فَصَّلَ আর তার কাজের নাম تَفْصِيلٌ।‖فَصَّلَ and its verbal noun تَفْصِيلٌ.
+P غَيَّرَ এর কাজের নাম‖The verbal noun of غَيَّرَ|تَغْيِيرٌ;غِيَارٌ;مُغَيِّرٌ|0|فَعَّلَ থেকে تَفْعِيلٌ।‖فَعَّلَ gives تَفْعِيلٌ.
+P رَبَّى এর কাজের নাম‖The verbal noun of رَبَّى|تَرْبِيبٌ;تَرْبِيَةٌ;رَبْوٌ|1|শেষে দুর্বল, তাই تَفْعِلَةٌ।‖Weak ending, so تَفْعِلَةٌ.
+P কোনটা চার অক্ষরের ক্রিয়া?‖Which verb has four root letters?|عَلَّمَ;تَرْجَمَ;أَسْلَمَ|1|বাকি দুটোর মূল তিন অক্ষরের।‖The other two have three-letter roots.
+P يُعَلِّمُ এর শুরুর হরকত‖The first vowel of يُعَلِّمُ is|যবর‖-a;পেশ‖-u;জের‖-i|1|চার অক্ষরের অতীত হলে বর্তমানের শুরুতে পেশ।‖A four-letter past gives -u at the start of the present.
+W আব্বু আমাকে কুরআন শিখিয়েছেন।‖My father taught me the Qur’an.|عَلَّمَنِي أَبِي الْقُرْآنَ.
+W সে ঘরটা পরিষ্কার করল।‖He cleaned the room.|نَظَّفَ الْغُرْفَةَ.
+
+# 9|أَطْفِئِ النُّورَ|أَفْعَلَ : আলো নেভাও|أَفْعَلَ: switch off the light|৭২–৮৬|light-bulb+open-hands|person-raising-hand+light-bulb+classical-building
+> أَسْلَمَ, أَرْسَلَ, أَعْطَى আগে দেখেছেন। আজ এই পরিবারের কঠিন সদস্যরা: أَقَامَ, آمَنَ, أَوْجَبَ, أَلْقَى। সাথে “হলেও”, “হয়ে গেল” আর “প্রায়”।|You have met أَسْلَمَ, أَرْسَلَ and أَعْطَى. Today, the harder members of the family: أَقَامَ, آمَنَ, أَوْجَبَ, أَلْقَى, plus “even if”, “became” and “nearly”.
+V أَطْفَأَ|সে নেভাল, বন্ধ করল|he switched off||~يُطْفِئُ
+V أَضَاءَ|সে আলো জ্বালাল|he lit up|light-bulb|~يُضِيءُ
+V أَطْعَمَ|সে খাওয়াল|he fed|pot-of-food+child|~يُطْعِمُ
+V أَكْرَمَ|সে সম্মান করল, আপ্যায়ন করল|he honoured, he hosted well|hot-beverage+wrapped-gift|~يُكْرِمُ
+V أَعَدَّ|সে তৈরি করল|he prepared|cooking|~يُعِدُّ
+V أَلْقَى|সে ছুঁড়ল; (বক্তব্য) দিল|he threw; he gave (a talk)|microphone|~يُلْقِي
+V أَجَابَ|সে উত্তর দিল|he answered|person-raising-hand+speech-balloon|~يُجِيبُ
+V أَرَادَ|সে চাইল|he wanted||~يُرِيدُ
+V أَعَادَ|সে ফেরত দিল; আবার করল|he returned (it); he repeated|repeat-button|~يُعِيدُ
+V آمَنَ|সে ঈমান আনল|he believed||~يُؤْمِنُ
+V أَوْجَبَ|সে জরুরি করে দিল|he made it obligatory|red-exclamation-mark|~يُوجِبُ
+V كَرِهَ|সে অপছন্দ করল|he disliked|unamused-face|~يَكْرَهُ
+R أَفْعَلَ : সোজা আর দুর্বল|أَفْعَلَ: regular and weak
+B অতীত‖Past|বর্তমান‖Present|কাজের নাম‖Verbal noun
+B أَسْلَمَ|يُسْلِمُ|إِسْلَامٌ
+B أَقَامَ|يُقِيمُ|إِقَامَ[ةٌ]
+B آمَنَ|يُؤْمِنُ|إِيمَانٌ
+B أَوْجَبَ|يُوجِبُ|إِيجَابٌ
+B أَلْقَى|يُلْقِي|إِلْقَاءٌ
+B أَعَدَّ|يُعِدُّ|إِعْدَادٌ
+N আদেশে সামনের أَ সবসময় থাকে, আর তাতে যবর: أَطْفِئْ، أَقِمْ، أَلْقِ، أَجِبْ।‖In the command the front أَ always stays, with -a: أَطْفِئْ، أَقِمْ، أَلْقِ، أَجِبْ.
+R وَلَوْ : হলেও|وَلَوْ: even if
+X تَصَدَّقْ وَلَوْ بِدِرْهَمٍ.|এক দিরহাম হলেও দান করো।|Give charity, even if only a dirham.
+X سَأَحْضُرُ وَلَوْ كُنْتُ مَرِيضًا.|অসুস্থ হলেও আসব।|I will attend even if I am ill.
+R أَصْبَحَ আর أَوْشَكَ|أَصْبَحَ and أَوْشَكَ
+T أَصْبَحَ মানে “হয়ে গেল”। এটা كَانَ এর মতো দ্বিতীয় শব্দে যবর দেয়। أَوْشَكَ মানে “প্রায় হয়ে যাচ্ছিল”, পরে أَنْ আসে।
+t أَصْبَحَ means “became” and, like كَانَ, gives the second word -a. أَوْشَكَ means “was about to” and is followed by أَنْ.
+X أَصْبَحَ الْجَوُّ بَارِدًا.|আবহাওয়া ঠান্ডা হয়ে গেছে।|The weather has become cold.
+X أَوْشَكَ الدَّرْسُ أَنْ يَنْتَهِيَ.|ক্লাস প্রায় শেষ।|The lesson is about to end.
+D يَحْيَى|السَّلَامُ عَلَيْكُمْ. أَنَا يَحْيَى مِنْ كَنَدَا، أَسْلَمْتُ قَبْلَ عَامٍ.|আসসালামু আলাইকুম। আমি ইয়াহইয়া, কানাডা থেকে। এক বছর আগে মুসলমান হয়েছি।|Peace be upon you. I am Yahya from Canada. I became a Muslim a year ago.
+D الْأُسْتَاذُ|وَعَلَيْكُمُ السَّلَامُ. أَهْلًا بِكَ! لِمَاذَا أَرَدْتَ أَنْ تَتَعَلَّمَ الْعَرَبِيَّةَ؟|ওয়া আলাইকুমুস সালাম। স্বাগতম! আরবি শিখতে চাইলে কেন?|And upon you peace. Welcome! Why did you want to learn Arabic?
+D يَحْيَى|لِأَفْهَمَ الْقُرْآنَ، وَلَوْ تَعِبْتُ.|কুরআন বোঝার জন্য, কষ্ট হলেও।|To understand the Qur’an, even if it is hard work.
+D الْأُسْتَاذُ|أَحْسَنْتَ! أَجِبْ عَنْ سُؤَالِي: مَا مَصْدَرُ «آمَنَ»؟|সুন্দর! একটা প্রশ্নের উত্তর দাও: “আমানা” এর কাজের নাম কী?|Well said! Answer my question: what is the verbal noun of “āmana”?
+D يَحْيَى|إِيمَانٌ يَا أُسْتَاذُ!|“ঈমান”, স্যার!|“Īmān”, sir!
+D الْأُسْتَاذُ|أَصْبَحْتَ مُمْتَازًا! أَوْشَكَ الدَّرْسُ أَنْ يَنْتَهِيَ، فَأَطْفِئِ النُّورَ مِنْ فَضْلِكَ.|তুমি তো দারুণ হয়ে গেছ! ক্লাস প্রায় শেষ, আলোটা নিভিয়ে দাও তো।|You have become excellent! The lesson is nearly over, so please switch off the light.
+Q 76:8|ويطعمون الطعام على حبه|0|নিজেদের পছন্দ থাকা সত্ত্বেও তারা খাবার খাওয়ায়।|And they give food, though they love it.|أَطْعَمَ يُطْعِمُ : অন্যকে খাওয়ানো।‖أَطْعَمَ يُطْعِمُ: to feed someone.
+Q 106:4|الذي اطعمهم من جوع وامنهم من خوف|1,4|যিনি তাদের ক্ষুধায় খাবার দিয়েছেন, ভয় থেকে নিরাপত্তা দিয়েছেন।|Who fed them against hunger and made them safe from fear.|দুটোই أَفْعَلَ : أَطْعَمَ আর آمَنَ (নিরাপদ করা)।‖Both are أَفْعَلَ: أَطْعَمَ and آمَنَ (to make safe).
+Q 20:14|واقم الصلاة لذكري|0|আমাকে স্মরণ করার জন্য নামাজ কায়েম করো।|And establish prayer for My remembrance.|أَقَامَ يُقِيمُ থেকে আদেশ أَقِمْ।‖From أَقَامَ يُقِيمُ, the command is أَقِمْ.
+Q 26:45|فالقى موسى عصاه|0|তখন মূসা তাঁর লাঠি ছুঁড়ে দিলেন।|Then Musa threw his staff.|أَلْقَى يُلْقِي, শেষে দুর্বল অক্ষর।‖أَلْقَى يُلْقِي has a weak ending.
+Q 5:3|اليوم اكملت لكم دينكم واتممت عليكم نعمتي|1,4|আজ তোমাদের জন্য তোমাদের দ্বীন পূর্ণ করলাম, আর আমার নেয়ামত সম্পূর্ণ করলাম।|Today I have perfected your religion for you and completed My favour upon you.|أَتَمَّ থেকে أَتْمَمْتُ : জোড়া অক্ষর খুলে গেছে।‖أَتَمَّ becomes أَتْمَمْتُ: the double letter opens up.
+Q 28:77|واحسن كما احسن الله اليك|0,2|আল্লাহ যেমন তোমার ভালো করেছেন, তুমিও ভালো করো।|And do good as Allah has done good to you.|أَحْسِنْ আদেশ, أَحْسَنَ অতীত। এক হরকতের ফারাক।‖أَحْسِنْ is the command, أَحْسَنَ the past: one vowel apart.
+Q 5:64|كلما اوقدوا نارا للحرب اطفاها الله|1,4|তারা যখনই যুদ্ধের আগুন জ্বালায়, আল্লাহ তা নিভিয়ে দেন।|Whenever they light the fire of war, Allah puts it out.|أَوْقَدَ (জ্বালানো) আর أَطْفَأَ (নেভানো) এক আয়াতে।‖أَوْقَدَ (to light) and أَطْفَأَ (to put out) in one verse.
+Q 3:103|فاصبحتم بنعمته اخوانا|0,2|তাঁর দয়ায় তোমরা ভাই ভাই হয়ে গেলে।|And by His favour you became brothers.|أَصْبَحَ এর পরে إِخْوَانًا যবর নিয়েছে।‖After أَصْبَحَ, إِخْوَانًا takes -an.
+Q 9:32|ويابى الله الا ان يتم نوره ولو كره الكافرون|4,6,7|আল্লাহ তাঁর নূর পূর্ণ করবেনই, কাফিররা অপছন্দ করলেও।|Allah insists on perfecting His light, even if the disbelievers dislike it.|وَلَوْ = হলেও।‖وَلَوْ = even if.
+Q 16:41|ولاجر الاخرة اكبر|0|আর আখিরাতের পুরস্কার তো আরও বড়।|And the reward of the Hereafter is surely greater.|নামের শুরুতে জোর দেওয়ার لَ : “অবশ্যই”।‖The لَ of emphasis on a noun: “surely”.
+P أَقَامَ এর কাজের নাম‖The verbal noun of أَقَامَ|إِقَامٌ;إِقَامَةٌ;قِيَامٌ|1|মাঝে দুর্বল হলে শেষে ة যোগ হয়।‖A weak middle adds ة at the end.
+P “আলো নেভাও”‖“Switch off the light”|اِطْفِئِ النُّورَ;أَطْفِئِ النُّورَ;طَفِّئِ النُّورَ|1|আদেশে أَ থাকে।‖The أَ stays in the command.
+P أَصْبَحَ الْجَوُّ ...‖|بَارِدٌ;بَارِدٍ;بَارِدًا|2|كَانَ এর মতোই দ্বিতীয় শব্দে যবর।‖Like كَانَ, it gives the second word -an.
+P وَلَوْ মানে‖وَلَوْ means|হলেও‖even if;যদি হতো‖if only;কারণ‖because|0|وَ + لَوْ = হলেও।‖وَ + لَوْ = even if.
+W সে আমার প্রশ্নের উত্তর দিল।‖He answered my question.|أَجَابَ عَنْ سُؤَالِي.
+W এক দিরহাম হলেও দান করো।‖Give charity, even if only a dirham.|تَصَدَّقْ وَلَوْ بِدِرْهَمٍ.
+
+# 10|أَضْحَكَ وَأَبْكَى|হাসল থেকে হাসাল|From “laughed” to “made laugh”|৮৭–১০৪|grinning-face-with-smiling-eyes+face-with-tears-of-joy|teacher+man-student+face-with-tears-of-joy
+> ضَحِكَ মানে সে হাসল, أَضْحَكَ মানে সে হাসাল। বাংলায় “আ” যোগ করে যা করি (হাসা-হাসানো, বসা-বসানো), আরবি সেটা করে সামনে أَ বা মাঝে শাদ্দা দিয়ে।|ضَحِكَ means he laughed; أَضْحَكَ means he made someone laugh. Arabic does it with أَ in front, or a shaddah in the middle.
+V أَضْحَكَ|সে হাসাল|he made (someone) laugh|face-with-tears-of-joy|~يُضْحِكُ
+V أَبْكَى|সে কাঁদাল|he made (someone) cry|loudly-crying-face|~يُبْكِي
+V أَجْلَسَ|সে বসাল|he seated (someone)|chair+child|~يُجْلِسُ
+V أَدْخَلَ|সে ঢোকাল|he let in, he put in|inbox-tray|~يُدْخِلُ
+V أَخْرَجَ|সে বের করল|he took out|outbox-tray|~يُخْرِجُ
+V أَسْمَعَ|সে শোনাল|he made (someone) hear|speaker-high-volume|~يُسْمِعُ
+V فَهَّمَ|সে বোঝাল|he made (someone) understand|light-bulb+speech-balloon|~يُفَهِّمُ
+V أَرَى|সে দেখাল|he showed|eyes|~يُرِي
+V غَضِبَ عَلَى|সে (কারো উপর) রাগ করল|he got angry with|angry-face|~يَغْضَبُ
+V رَغِبَ فِي|সে (কিছু) চাইল|he desired|smiling-face-with-heart-eyes|~يَرْغَبُ
+V مَزَّقَ|সে ছিঁড়ে টুকরা করল|he tore to pieces|scissors+page-facing-up|~يُمَزِّقُ
+V قَطَّعَ|সে কুচি কুচি করল|he cut into pieces|kitchen-knife+carrot|~يُقَطِّعُ
+R যার কর্ম লাগে, যার লাগে না|With an object, or without
+T “বসা”-তে কাউকে লাগে না: এটা لَازِمٌ। “খাওয়া”-তে কিছু একটা লাগে: এটা مُتَعَدٍّ। কিছু ক্রিয়া একটা ছোট শব্দের সাহায্যে কর্ম নেয়।
+t “Sit” needs no object: it is لَازِمٌ. “Eat” needs one: it is مُتَعَدٍّ. Some verbs reach their object through a small word.
+B ক্রিয়া‖Verb|অর্থ‖Meaning
+B غَضِبَ [عَلَى]|(কারো) উপর রাগ‖angry with
+B ذَهَبَ [بِـ]|(কিছু) নিয়ে গেল‖took away
+B رَغِبَ [فِي]|চাইল‖wanted
+B رَغِبَ [عَنْ]|চাইল না, মুখ ফেরাল‖turned away from
+R “করা” থেকে “করানো”|From “do” to “make do”
+B নিজে করল‖Did it|অন্যকে করাল‖Made another do it
+B ضَحِكَ হাসল‖laughed|[أَ]ضْحَكَ হাসাল‖made laugh
+B جَلَسَ বসল‖sat|[أَ]جْلَسَ বসাল‖seated
+B خَرَجَ বের হলো‖went out|[أَ]خْرَجَ বের করল‖took out
+B فَهِمَ বুঝল‖understood|فَ[هَّ]مَ বোঝাল‖explained to
+N আগে একটা কর্ম থাকলে এখন দুটো হয়: فَهِمَ الدَّرْسَ (পড়া বুঝল), فَهَّمَنِي الدَّرْسَ (আমাকে পড়াটা বোঝাল)।‖If the verb had one object, it now has two: فَهِمَ الدَّرْسَ (he understood the lesson), فَهَّمَنِي الدَّرْسَ (he made me understand the lesson).
+R أَرَى : দেখাও!|أَرَى: show me!
+T رَأَى (দেখল) থেকে أَرَى (দেখাল)। এর আদেশ খুব কাজের।
+t From رَأَى (he saw) comes أَرَى (he showed). Its command is very useful.
+B কাকে বলছেন‖To whom|আমাকে দেখাও‖Show me
+B একজন ছেলে‖one male|أَرِنِي
+B একজন মেয়ে‖one female|أَرِينِي
+B অনেকে‖several|أَرُونِي
+R শাদ্দায় জোর বাড়ে|A shaddah adds force
+B একবার‖Simple|জোরে বা বারবার‖Forceful, repeated
+B كَسَرَ ভাঙল‖broke|كَ[سَّ]رَ টুকরা টুকরা করল‖smashed
+B قَطَعَ কাটল‖cut|قَ[طَّ]عَ কুচি কুচি করল‖cut to pieces
+D الْأُسْتَاذُ|لِمَاذَا تَضْحَكُونَ يَا أَوْلَادُ؟|ছেলেরা, হাসছ কেন?|Boys, why are you laughing?
+D رَائِدٌ|أَضْحَكَنَا حُسَامٌ يَا أُسْتَاذُ! رَسَمَ جَمَلًا عَلَى السَّبُّورَةِ.|হুসাম আমাদের হাসিয়েছে, স্যার! বোর্ডে একটা উট এঁকেছে।|Husam made us laugh, sir! He drew a camel on the board.
+D الْأُسْتَاذُ|أَرُونِي هٰذَا الْجَمَلَ... لَهُ خَمْسُ أَرْجُلٍ!|দেখি তো উটটা... এর তো পাঁচটা পা!|Show me this camel… It has five legs!
+D حُسَامٌ|لَا تَغْضَبْ عَلَيَّ يَا أُسْتَاذُ. سَأَمْسَحُ السَّبُّورَةَ.|আমার উপর রাগ করবেন না, স্যার। বোর্ড মুছে দিচ্ছি।|Do not be angry with me, sir. I will wipe the board.
+D الْأُسْتَاذُ|لَا، اُتْرُكْهُ! أَخْرِجُوا دَفَاتِرَكُمْ، سَنَكْتُبُ عَنِ الْجَمَلِ الْعَجِيبِ.|না, থাক! খাতা বের করো, এই আজব উট নিয়েই লিখব।|No, leave it! Take out your notebooks. We will write about the strange camel.
+D رَائِدٌ|مَا أَجْمَلَ هٰذَا الدَّرْسَ! فَهَّمْتَنَا وَأَضْحَكْتَنَا.|কী মজার ক্লাস! আমাদের বোঝালেনও, হাসালেনও।|What a lovely lesson! You taught us and made us laugh.
+Q 53:43|وانه هو اضحك وابكى|2,3|আর তিনিই হাসান, তিনিই কাঁদান।|And that it is He who makes laugh and weep.|দুই শব্দেই সামনে أَ : হাসানো, কাঁদানো।‖Both words have أَ in front: to make laugh, to make weep.
+Q 53:44|وانه هو امات واحيا|2,3|আর তিনিই মৃত্যু দেন, তিনিই জীবন দেন।|And that it is He who gives death and life.|مَاتَ (মরল) থেকে أَمَاتَ, حَيِيَ (বাঁচল) থেকে أَحْيَا।‖مَاتَ (died) gives أَمَاتَ, حَيِيَ (lived) gives أَحْيَا.
+Q 16:78|والله اخرجكم من بطون امهاتكم|1|আল্লাহ তোমাদের মায়ের পেট থেকে বের করেছেন।|Allah brought you out of your mothers’ wombs.|خَرَجَ থেকে أَخْرَجَ। بُطُونٌ আগেই শিখেছেন।‖From خَرَجَ, أَخْرَجَ. You already know بُطُونٌ.
+Q 27:19|وادخلني برحمتك في عبادك الصالحين|0|আপনার দয়ায় আমাকে আপনার নেক বান্দাদের মধ্যে ঢুকিয়ে দিন।|And admit me, by Your mercy, among Your righteous servants.|সুলাইমান (আ.) এর দোয়া। আদেশ أَدْخِلْ + نِي।‖The prayer of Sulayman. The command أَدْخِلْ + نِي.
+Q 40:13|هو الذي يريكم اياته|2|তিনিই তোমাদের তাঁর নিদর্শন দেখান।|It is He who shows you His signs.|يُرِي এর দুটো কর্ম: কাকে (كُمْ), কী (آيَاتِهِ)।‖يُرِي has two objects: whom (كُمْ) and what (آيَاتِهِ).
+Q 2:260|رب ارني كيف تحيي الموتى|1,3|হে আমার রব, আমাকে দেখান কীভাবে মৃতকে জীবন দেন।|My Lord, show me how You give life to the dead.|ইবরাহীম (আ.) এর কথা। أَرِ + نِي।‖The words of Ibrahim. أَرِ + نِي.
+Q 41:53|سنريهم اياتنا في الافاق|0|আমি তাদের দিগন্তে দিগন্তে আমার নিদর্শন দেখাব।|We will show them Our signs in the horizons.|سَـ + نُرِي + هِمْ : দেখাব + তাদের।‖سَـ + نُرِي + هِمْ: We will show + them.
+Q 2:17|ذهب الله بنورهم|0,2|আল্লাহ তাদের আলো নিয়ে গেলেন।|Allah took away their light.|ذَهَبَ (গেল) + بِ = নিয়ে গেল।‖ذَهَبَ (went) + بِ = took away.
+Q 12:23|وغلقت الابواب|0|আর সে দরজাগুলো শক্ত করে আটকে দিল।|And she firmly closed the doors.|غَلَّقَ তে শাদ্দা: অনেক দরজা, শক্ত করে।‖The shaddah in غَلَّقَ: many doors, shut tight.
+Q 2:130|ومن يرغب عن ملة ابراهيم|1,2|কে ইবরাহীমের পথ থেকে মুখ ফেরায়?|Who would turn away from the way of Ibrahim?|رَغِبَ عَنْ : চাইল না। رَغِبَ فِي হলে উল্টা অর্থ।‖رَغِبَ عَنْ: to turn away. With فِي it means the opposite.
+P ضَحِكَ থেকে “হাসাল”‖From ضَحِكَ, “made laugh” is|ضَاحِكٌ;أَضْحَكَ;مَضْحَكٌ|1|সামনে أَ।‖Add أَ in front.
+P رَغِبَ عَنِ الطَّعَامِ মানে‖رَغِبَ عَنِ الطَّعَامِ means|খাবার চাইল‖he wanted the food;খাবার চাইল না‖he did not want the food;খাবার আনল‖he brought the food|1|عَنْ দিলে মুখ ফেরানো।‖With عَنْ it means turning away.
+P একজন মেয়েকে “আমাকে দেখাও”‖“Show me” to a girl|أَرِنِي;أَرِينِي;أَرُونِي|1|মেয়ে হলে يـ যোগ হয়।‖Add يـ for a female.
+P فَهَّمَنِي الدَّرْسَ এ কর্ম কয়টা?‖How many objects are in فَهَّمَنِي الدَّرْسَ?|একটা‖one;দুটো‖two;একটাও না‖none|1|কাকে (ي) আর কী (الدَّرْسَ)।‖Whom (me) and what (the lesson).
+W বইটা আমাকে দেখাও।‖Show me the book.|أَرِنِي الْكِتَابَ.
+W সে ছেলেটাকে হাসাল।‖He made the boy laugh.|أَضْحَكَ الْوَلَدَ.
+
+# 11|إِيَّاكَ وَالْكَسَلَ|সাবধান! আলসেমি নয়|Beware of laziness!|৮৭–১০৪|warning+yawning-face|clipboard+star+sneezing-face
+> শেষ লেসন! “সাবধান”, “শুধু”, “আল্লাহর কসম”, “তুমি কি জানো?”: কুরআনে বারবার আসা এই কথাগুলো শিখলে অনেক আয়াত নিজে থেকেই খুলে যায়।|The last lesson! “Beware”, “only”, “by Allah” and “do you know what…?” appear again and again in the Qur’an. Learn them and many verses open up by themselves.
+V زُكَامٌ|সর্দি|a cold|sneezing-face|
+V سُعَالٌ|কাশি|cough|face-with-medical-mask|
+V دُوَارٌ|মাথা ঘোরা|dizziness|face-with-spiral-eyes|
+V حُمَّى|জ্বর|fever|face-with-thermometer|
+V كَسَلٌ|আলসেমি|laziness|yawning-face|
+V كَذِبٌ|মিথ্যা|lying||
+V غِيبَةٌ|গীবত, পেছনে নিন্দা|backbiting|person+speech-balloon+no-entry|
+V حَسَدٌ|হিংসা|envy||
+V نَجَاحٌ|সফলতা, পাস|success|trophy|
+V أَقْسَمَ|সে কসম করল|he swore|raised-hand|~يُقْسِمُ
+V تَجَنَّبَ|সে এড়িয়ে চলল|he avoided|no-entry|~يَتَجَنَّبُ
+V أَمْسَى|সে সন্ধ্যায় পৌঁছল; হয়ে গেল|he reached evening; became|sunset|~يُمْسِي
+R إِيَّاكَ وَ : সাবধান!|إِيَّاكَ وَ: beware!
+B কাকে‖To whom|উদাহরণ‖Example
+B একজন ছেলে‖one male|إِيَّا[كَ] وَالْكَذِبَ
+B একজন মেয়ে‖one female|إِيَّا[كِ] وَالْكَذِبَ
+B অনেকে‖several|إِيَّا[كُمْ] وَالْحَسَدَ
+N যেটা থেকে সাবধান করা হচ্ছে, সেটার শেষে যবর।‖The thing you are warned about ends in -a.
+R إِنَّمَا : শুধু এটাই|إِنَّمَا: only
+T إِنَّ এর সাথে مَا লেগে গেলে সে আর পরের শব্দ বদলায় না। অর্থ হয় “শুধু”, “আসলে তো”।
+t When مَا joins إِنَّ, it no longer changes the next word. It means “only”, “nothing but”.
+B إِنَّ|إِنَّمَا
+B إِنَّ الْعِلْم[َ] نُورٌ|إِنَّمَا الْعِلْم[ُ] نُورٌ
+B জ্ঞান আলো‖knowledge is light|জ্ঞানই আলো‖knowledge alone is light
+R কসম আর জবাব|Oath and answer
+T কসমের وَ এর পরে জের। জবাবে সাধারণত لَقَدْ বা إِنَّ আসে।
+t The وَ of an oath gives -i. The answer usually begins with لَقَدْ or إِنَّ.
+X وَاللهِ لَقَدْ نَجَحْتُ!|আল্লাহর কসম, আমি পাস করেছি!|By Allah, I have passed!
+X وَاللهِ إِنَّ الْكَذِبَ قَبِيحٌ.|আল্লাহর কসম, মিথ্যা খুব খারাপ।|By Allah, lying is ugly.
+R অসুখের ছাঁচ: فُعَالٌ|The pattern of illness: فُعَالٌ
+B শব্দ‖Word|অর্থ‖Meaning
+B صُ[دَا]عٌ|মাথাব্যথা‖headache
+B زُ[كَا]مٌ|সর্দি‖a cold
+B سُ[عَا]لٌ|কাশি‖cough
+B دُ[وَا]رٌ|মাথা ঘোরা‖dizziness
+R وَمَا أَدْرَاكَ : তুমি কি জানো?|وَمَا أَدْرَاكَ: do you know what it is?
+T دَرَى (জানল) থেকে أَدْرَى (জানাল)। কুরআনে এটা কোনো বড় বিষয় সামনে আনার ভাষা: “কিসে আপনাকে জানাবে সেটা কী?”
+t From دَرَى (he knew) comes أَدْرَى (he made known). The Qur’an uses it to introduce something great: “what will make you know what it is?”
+D بِلَالٌ|يَا أُمِّي، وَاللهِ لَقَدْ نَجَحْتُ بِسَبْعٍ وَتِسْعِينَ!|আম্মু, আল্লাহর কসম, আমি সাতানব্বই পেয়ে পাস করেছি!|Mum, by Allah, I passed with ninety-seven!
+D الْأُمُّ|مَا شَاءَ اللهُ! إِنَّمَا النَّجَاحُ بِالِاجْتِهَادِ.|মাশাআল্লাহ! খাটলে তবেই সফলতা।|Mashaʾ Allah! Success comes only through hard work.
+D بِلَالٌ|وَأَخِي؟ هَلْ ذَهَبَ إِلَى الْمَدْرَسَةِ؟|আর ভাইয়া? সে কি স্কুলে গেছে?|And my brother? Did he go to school?
+D الْأُمُّ|لَا، قَالَ: عِنْدِي صُدَاعٌ وَزُكَامٌ وَدُوَارٌ!|না, বলল: আমার মাথাব্যথা, সর্দি আর মাথা ঘোরা!|No. He said: I have a headache, a cold and dizziness!
+D بِلَالٌ|كُلُّهَا فِي يَوْمِ الِاخْتِبَارِ؟ هٰذَا عَجِيبٌ!|সব একসাথে, পরীক্ষার দিনেই? আজব তো!|All of them on exam day? How strange!
+D الْأُمُّ|إِيَّاكَ وَالظَّنَّ يَا بِلَالُ! رُبَّمَا هُوَ مَرِيضٌ حَقًّا.|আন্দাজে কিছু ভেবো না, বিলাল! হয়তো সে সত্যিই অসুস্থ।|Beware of assuming, Bilal! Maybe he really is ill.
+Q 49:12|اجتنبوا كثيرا من الظن ان بعض الظن اثم|0,3|বেশি বেশি সন্দেহ করা থেকে দূরে থাকো, কিছু সন্দেহ তো গুনাহ।|Avoid much suspicion; some suspicion is a sin.|আম্মু বিলালকে এটাই মনে করিয়ে দিলেন।‖This is what the mother reminded Bilal of.
+Q 49:10|انما المؤمنون اخوة|0,1|মুমিনরা তো ভাই ভাই।|The believers are but brothers.|إِنَّمَا এর পরে الْمُؤْمِنُونَ পেশের রূপেই আছে।‖After إِنَّمَا, الْمُؤْمِنُونَ keeps its normal -u form.
+Q 35:28|انما يخشى الله من عباده العلماء|0,5|আল্লাহর বান্দাদের মধ্যে যারা জানে, তারাই তাঁকে ভয় করে।|Only those of His servants who have knowledge fear Allah.|ভয় করে কে? الْعُلَمَاءُ, শেষে পেশ। اللهَ এ যবর, তাই তিনি কর্ম।‖Who fears? الْعُلَمَاءُ, with -u. اللهَ has -a, so He is the object.
+Q 51:23|فورب السماء والارض انه لحق|0,3,4|আসমান-জমিনের রবের কসম, এটা অবশ্যই সত্যি।|By the Lord of the heaven and the earth, it is surely the truth.|কসমের وَ, তারপর জবাবে إِنَّ আর لَ।‖The وَ of oath, then an answer with إِنَّ and لَ.
+Q 12:91|تالله لقد اثرك الله علينا|0,1|আল্লাহর কসম, আল্লাহ তোমাকে আমাদের উপরে জায়গা দিয়েছেন।|By Allah, Allah has preferred you over us.|تَاللهِ ও একটা কসম। জবাবে لَقَدْ।‖تَاللهِ is another oath. The answer begins with لَقَدْ.
+Q 95:4|لقد خلقنا الانسان في احسن تقويم|0|আমি মানুষকে সবচেয়ে সুন্দর গঠনে বানিয়েছি।|We created man in the best form.|আগের তিন আয়াতের কসমের জবাব এটা।‖This is the answer to the oaths in the three verses before it.
+Q 90:12|وما ادراك ما العقبة|1|আপনি কি জানেন, সেই কঠিন পথটা কী?|And what will make you know what the steep path is?|أَدْرَى + كَ : আপনাকে জানাল।‖أَدْرَى + كَ: made you know.
+Q 101:3|وما ادراك ما القارعة|1|আপনি কি জানেন, সেই মহা আঘাত কী?|And what will make you know what the Striking Calamity is?|একই ছাঁচ, কিয়ামত বোঝাতে।‖The same pattern, about the Day of Judgement.
+Q 30:17|فسبحان الله حين تمسون وحين تصبحون|3,5|সন্ধ্যায় আর সকালে আল্লাহর তাসবীহ পড়ো।|So glorify Allah when you reach evening and when you reach morning.|أَمْسَى (সন্ধ্যায় পৌঁছা) আর أَصْبَحَ (সকালে পৌঁছা) পাশাপাশি।‖أَمْسَى (reach evening) and أَصْبَحَ (reach morning) side by side.
+Q 40:28|ان الله لا يهدي من هو مسرف كذاب|7|যে সীমা ছাড়ায় আর মিথ্যা বলে, আল্লাহ তাকে পথ দেখান না।|Allah does not guide one who goes too far and lies.|كَذِبٌ থেকে كَذَّابٌ : খুব বড় মিথ্যুক।‖From كَذِبٌ, كَذَّابٌ: a habitual liar.
+P “আলসেমি থেকে সাবধান!”‖“Beware of laziness!”|إِيَّاكَ وَالْكَسَلُ;إِيَّاكَ وَالْكَسَلَ;إِيَّاكَ وَالْكَسَلِ|1|সাবধান করা জিনিসে যবর।‖The thing you are warned about takes -a.
+P إِنَّمَا ... نُورٌ‖|الْعِلْمَ;الْعِلْمُ;الْعِلْمِ|1|إِنَّمَا পরের শব্দ বদলায় না।‖إِنَّمَا does not change the next word.
+P فُعَالٌ ছাঁচ সাধারণত কী বোঝায়?‖What does the فُعَالٌ pattern often mean?|জায়গা‖a place;যন্ত্র‖a tool;অসুখ‖an illness|2|صُدَاعٌ، زُكَامٌ، سُعَالٌ।‖صُدَاعٌ, زُكَامٌ, سُعَالٌ.
+P وَاللهِ এর وَ মানে‖The وَ in وَاللهِ means|এবং‖and;কসম‖by (an oath);সাথে‖with|1|কসমের وَ, পরে জের।‖The وَ of oath, followed by -i.
+W মিথ্যা থেকে সাবধান!‖Beware of lying!|إِيَّاكَ وَالْكَذِبَ!
+W মুমিনরা তো ভাই ভাই।‖The believers are but brothers.|إِنَّمَا الْمُؤْمِنُونَ إِخْوَةٌ.

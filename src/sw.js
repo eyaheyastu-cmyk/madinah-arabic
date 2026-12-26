@@ -1,0 +1,56 @@
+/* Keeps the site working without the internet. Pages come from the network first; a page seen before, or the app itself, takes
+   over when there is none. Files whose name carries their content never change, so those come from the cache. */
+const VERSION = '%VERSION%', ROOT = registration.scope, NAME = 'madinah ' + new URL(ROOT).pathname + ' ';
+const SHELL = [/*SHELL*/], DATA = [/*DATA*/];
+const FILES = NAME + 'files ' + VERSION, PAGES = NAME + 'pages', KEPT = NAME + 'kept';      // "kept" holds what the reader saved on purpose
+
+addEventListener('install', e => e.waitUntil(caches.open(FILES).then(c => c.addAll(SHELL.map(f => new Request(ROOT + f, { cache: 'reload' })))).then(() => skipWaiting())));
+addEventListener('activate', e => e.waitUntil((async () => {
+  for (const k of await caches.keys()) if (k.startsWith(NAME + 'files') && k != FILES) await caches.delete(k);
+  await clients.claim();
+})()));
+
+/* the first visit loads its files before this worker runs, so the page sends their names */
+addEventListener('message', e => {
+  if (!e.data?.keep) return;
+  e.waitUntil(Promise.all(e.data.keep.map(async u => {
+    if (!u.startsWith(ROOT) || await caches.match(u)) return;
+    const r = await fetch(u).catch(() => null);
+    if (r?.ok) await (await caches.open(place(u))).put(u, r);
+  })));
+});
+const isFile = u => /\/(js|css|fonts|img|icons|q)\//.test(u.slice(ROOT.length - 1));
+const place = u => (isFile(u) ? (/\/(img|q)\//.test(u) ? KEPT : FILES) : PAGES);
+
+async function page(req) {
+  const u = req.url.split('#')[0], c = await caches.open(PAGES);
+  const slow = new Promise(ok => setTimeout(ok, 4000));
+  const net = fetch(req).then(async r => {
+    if (r.ok && r.type == 'basic') {
+      await c.put(u, r.clone());
+      const k = await c.keys();
+      if (k.length > 120) await c.delete(k[0]);
+    }
+    return r;
+  });
+  const old = await c.match(u);
+  if (old) return (await Promise.race([net.catch(() => null), slow])) || old;
+  try { return await net; } catch {
+    const bn = u.slice(ROOT.length).startsWith('bn'), t = await (await caches.match(ROOT + `offline-${bn ? 'bn' : 'en'}.html`)).text();
+    return new Response(t.replaceAll('__ROOT__', ROOT), { headers: { 'Content-Type': 'text/html; charset=utf-8' } });
+  }
+}
+async function file(req) {
+  const old = await caches.match(req, { ignoreVary: true });
+  const net = () => fetch(req).then(async r => { if (r.ok) await (await caches.open(place(req.url))).put(req, r.clone()); return r; });
+  if (!old) return net();
+  /* pictures and texts keep their name when they change: look for a newer copy once a month */
+  if (place(req.url) == KEPT && Date.now() - Date.parse(old.headers.get('date') || 0) > 26e8) net().catch(() => {});
+  return old;
+}
+addEventListener('fetch', e => {
+  const { request: r } = e;
+  if (r.method != 'GET' || !r.url.startsWith(ROOT)) return;
+  if (r.mode == 'navigate') e.respondWith(page(r));
+  else if (isFile(r.url)) e.respondWith(file(r));
+});
