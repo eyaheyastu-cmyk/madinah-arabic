@@ -36,7 +36,7 @@
 #rpg { position: absolute; inset: auto auto -1px 0; height: 3px; width: 0; background: var(--gold); }
 .rd { max-width: 1040px; padding-block: 24px 8px; min-height: 60vh; }
 .bsm { text-align: center; padding: 14px 0 22px; .ar { font-family: var(--qr); font-size: calc(36px * var(--arz)); } }
-.rv { display: flex; gap: 22px; padding: 26px 8px 14px; border-bottom: 1px solid var(--line); scroll-margin-top: 142px; content-visibility: auto; contain-intrinsic-size: auto 260px;
+.rv { display: flex; gap: 22px; padding: 26px 8px 14px; border-bottom: 1px solid var(--line); scroll-margin-top: 52px; content-visibility: auto; contain-intrinsic-size: auto 260px;
   > .num { margin-top: 12px; }
   .rt { flex: 1; }
   .txt { font-size: calc(34px * var(--arz)) !important; line-height: 2.1 !important; }
@@ -75,7 +75,7 @@
 .tbr { position: relative; z-index: 6; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin-bottom: 12px; .tz { margin-inline-start: auto; } select { width: auto; min-height: 44px; } .lb { font-weight: 600; } }
 .pick { position: relative; }
 #tsl { display: none; position: absolute; z-index: 9; top: calc(100% + 8px); left: 0; width: min(400px, calc(100vw - 24px)); padding: 12px; border-radius: 18px; background: var(--pan); border: 1px solid var(--line); box-shadow: var(--shh); }
-.pick.op #tsl { display: block; }
+.pick.opn #tsl { display: block; }
 #tss { max-height: 380px; overflow: auto; margin-top: 10px; button { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 46px; padding: 6px 12px; border-radius: 10px; > span:nth-child(2) { flex: 1; font-weight: 500; } small { color: var(--mut); } &:hover { background: var(--soft); } &[aria-current] { background: var(--as); color: var(--a); } } .nn { min-width: 2em; color: var(--mut); font-variant-numeric: tabular-nums; } }
 #tvs { margin-bottom: 12px; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; button { flex: none; } }
 .zm { display: inline-flex; border: 1px solid var(--line); border-radius: 12px; background: var(--pan); .ico { font-weight: 600; font-size: 16px; } }
@@ -94,7 +94,7 @@ dialog:has(.tpk) { width: min(1240px, calc(100vw - 32px)); }
   .tabsb a { padding: 13px 13px 10px; }
   .rtb { .btn span { display: none; } .btn { padding-inline: 13px; } label:first-child { flex: 1 1 130px; } label { flex: 1 1 96px; } .wrap { flex-wrap: nowrap; gap: 7px; } select { padding-inline: 12px 30px; background-position: right 8px center; } }
   .rv { gap: 0; flex-direction: column; padding: 20px 0 8px; > .num { margin: 0 0 4px; } .txt { font-size: calc(30px * var(--arz)) !important; } }
-  .rv { scroll-margin-top: 134px; }
+  .rv { scroll-margin-top: 44px; }
   .mus { font-size: calc(28px * var(--arz)) !important; }
   .fr { padding: 14px 16px; }
   .vs .vsh { margin-inline: -18px; }

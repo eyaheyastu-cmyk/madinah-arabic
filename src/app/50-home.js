@@ -22,7 +22,7 @@ const inBook = b => L.map((l, i) => i + 1).filter(n => L[n - 1].bk == b);
 const doneIn = b => inBook(b).filter(n => done.includes(n)).length;
 const bookCard = b => {
   const n = inBook(b).length, k = doneIn(b);
-  return `<a class="book" data-bk="${b}" href="${to('lessons/' + b)}">${rosette(b + 4)}<span class="n">${N(b)}</span><span class="hd">${st(...BOOKS[b])}</span><span class="pg">${solo(`${bd(n)}টা লেসন${k ? `, ${bd(k)}টা শেষ` : ''}`, `${n} lessons${k ? `, ${k} done` : ''}`)}</span><span class="bar"><i style="width:${(k / n) * 100}%"></i></span></a>`;
+  return `<a class="book" data-bk="${b}" href="${to('lessons/' + b)}">${rosette(PETALS[b])}<span class="n">${N(b)}</span><span class="hd">${st(...BOOKS[b])}</span><span class="pg">${solo(`${bd(n)}টা লেসন${k ? `, ${bd(k)}টা শেষ` : ''}`, `${n} lessons${k ? `, ${k} done` : ''}`)}</span><span class="bar"><i style="width:${(k / n) * 100}%"></i></span></a>`;
 };
 const more = (r, b, e) => `<a class="more" href="${to(r)}">${solo(b, e)}${icon(I.right)}</a>`;
 const title = (b, e, p = '', side = '') => `<div class="sh"><div><h2>${st(b, e)}</h2>${p ? `<p>${p}</p>` : ''}</div>${side}</div>`;
@@ -39,7 +39,7 @@ function dashboard() {
   const p = store.get('pos', ''), k = parseInt(p), open = L[k - 1] && !done.includes(k), n = open ? k : nextL();
   const l = L[n - 1], r = open ? p : String(n), d = due().length, t = todayN();
   const tile = (to1, g, b, e, s) => `<a class="tdy" href="${to(to1)}">${g}<span><b>${solo(b, e)}</b><small>${s}</small></span></a>`;
-  return `<section class="wrap" ${lab('আজ', 'Today')}><div class="now"><a class="nx1" data-bk="${l.bk}" href="${to(r)}">${pic(l.im)}<span><small>${solo('এখানে ছিলেন', 'Continue')}</small><b>${st(l.b, l.e)}</b><span class="lnm">${solo(...lessonName(l))}</span>${stepDots(n)}</span>${icon(I.right)}</a>
+  return `<section class="wrap" ${lab('আজ', 'Today')}><div class="nowg"><a class="nx1" data-bk="${l.bk}" href="${to(r)}">${pic(l.im)}<span><small>${solo('এখানে ছিলেন', 'Continue')}</small><b>${st(l.b, l.e)}</b><span class="lnm">${solo(...lessonName(l))}</span>${stepDots(n)}</span>${icon(I.right)}</a>
 ${tile('me', ring(t / goal, t >= goal ? icon(I.tick) : N(t)), 'আজকের লক্ষ্য', 'Today’s goal', solo(`${bd(goal)}টা প্রশ্ন বা কার্ড`, `${goal} questions or cards`))}
 ${tile('review/cards', ring(d ? 1 : 0, N(d), 'w'), 'রিভিশন', 'Review', d ? solo('আজ দেখার শব্দ', 'words due today') : solo('আজ কিছু বাকি নেই', 'nothing due today'))}
 ${tile('me', ring(Math.min(1, streak() / 7), N(streak()), 'g'), 'টানা দিন', 'Day streak', solo('৭ দিনের দিকে', 'towards 7 days'))}</div></section>`;
@@ -82,7 +82,7 @@ const reachNow = n => {
 };
 
 /* the same verse in every translation we carry */
-const mlLine = c => { const m = ML.find(x => x.c == c); return `<p lang="${c}" dir="${c == 'ur' ? 'rtl' : 'ltr'}">${m.v}</p><small>${m.w}</small>`; };
+const mlLine = c => `<p lang="${c}" dir="${c == 'ur' ? 'rtl' : 'ltr'}">${langOf(c).v}</p><small>${translator(c)}</small>`;
 const tenLanguages = () => {
   const c = mode == 'en' ? 'en' : 'bn';
   return `<section class="sec"><div class="wrap split qx"><div><h2>${st('পুরো কুরআন, আপনার ভাষায়', 'The whole Qur’an, in your language')}</h2><p>${st(`১১৪টা সূরা পড়ুন, আয়াত ধরে শুনুন, যেকোনো শব্দ খুঁজুন। অর্থ আছে ${TONGUES[0]} ভাষায়।`, `Read all 114 surahs, listen verse by verse, and search any word, with the meaning in ${TONGUES[1]} languages.`)}</p>
@@ -111,7 +111,7 @@ ${mode == 'en' ? '' : `<section class="band tfb"><div class="wrap"><div><h2>${st
 ${sec(`${title('খেলে খেলে শেখা', 'Learn by playing', st('দিনে পাঁচ মিনিট হলেও চলে।', 'Even five minutes a day helps.'), more('review', 'সব খেলা', 'All games'))}<div class="gm">${GAMES.slice(1, 5).map(gameCard).join('')}</div>`, 'alt')}
 ${isNew ? promise() + sec(`${title('অনেকে যা জানতে চান', 'Questions people ask', '', more('faq', 'সব প্রশ্ন', 'All questions'))}${faqList(PG.faq.x, 5)}`, 'faq')
     : sec(`<div class="duo"><div><h2>${st('আজকের আয়াত', 'Verse of the day')}</h2>${ayah(va, 'fine')}</div><div><h2>${st('হাতের কাছে', 'Close at hand')}</h2>${quick()}</div></div>`)}
-${isNew ? `<section class="band deep last"><div class="wrap">${rosette(8)}<h2>${st('আজ একটা শব্দ দিয়েই শুরু হোক।', 'Start with one word today.')}</h2><div class="row mid"><a class="btn g lg" href="${to('1')}">${solo('লেসন ১ খুলুন', 'Open Lesson 1')}</a><a class="btn gl lg" href="${to('abc')}">${solo('আগে অক্ষর শিখব', 'Learn the letters first')}</a></div></div></section>` : ''}`;
+${isNew ? `<section class="band deep last"><div class="wrap">${rosette(16)}<h2>${st('আজ একটা শব্দ দিয়েই শুরু হোক।', 'Start with one word today.')}</h2><div class="row mid"><a class="btn g lg" href="${to('1')}">${solo('লেসন ১ খুলুন', 'Open Lesson 1')}</a><a class="btn gl lg" href="${to('abc')}">${solo('আগে অক্ষর শিখব', 'Learn the letters first')}</a></div></div></section>` : ''}`;
 
   $('#sk').onclick = () => {
     sky.now = ((sky.now ?? phase()) + 1) % 4;

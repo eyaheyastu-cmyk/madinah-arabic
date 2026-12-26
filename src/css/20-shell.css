@@ -50,7 +50,7 @@ kbd { font: 600 13px/1 var(--body); padding: 5px 8px; border-radius: 6px; border
   h1 .em { width: 54px; height: 54px; vertical-align: -12px; margin-inline-end: 14px; }
   h1 > .st { display: inline-block; }
   h1 > small { display: block; margin-top: 8px; font: 500 .48em/1.4 var(--body); color: #ffffffd6; }
-  h1 .ar.big { display: block; font-size: calc(clamp(38px, 5.4vw, 58px) * var(--arz)); line-height: 1.5; color: #ffe2a0; }
+  h1 .ar.big { display: block; text-align: left; font-size: calc(clamp(38px, 5.4vw, 58px) * var(--arz)); line-height: 1.5; color: #ffe2a0; }
   .e { color: #ffffffd0; }
   .pp { margin-top: 12px; max-width: 66ch; font-size: 18px; line-height: 1.55; color: #ffffffeb; }
   b.h, .ar b { color: #ffe2a0; }

@@ -4,7 +4,14 @@ const VERSION = '%VERSION%', ROOT = registration.scope, NAME = 'madinah ' + new 
 const SHELL = [/*SHELL*/], DATA = [/*DATA*/];
 const FILES = NAME + 'files ' + VERSION, PAGES = NAME + 'pages', KEPT = NAME + 'kept';      // "kept" holds what the reader saved on purpose
 
-addEventListener('install', e => e.waitUntil(caches.open(FILES).then(c => c.addAll(SHELL.map(f => new Request(ROOT + f, { cache: 'reload' })))).then(() => skipWaiting())));
+addEventListener('install', e => e.waitUntil((async () => {
+  /* the lessons in the language this reader already has, so that an update never leaves the site without them */
+  const had = [];
+  for (const k of await caches.keys()) if (k.startsWith(NAME)) had.push(...(await (await caches.open(k)).keys()).map(r => r.url));
+  const data = DATA.filter(f => had.some(u => u.startsWith(ROOT + f.split('.')[0] + '.')));
+  await (await caches.open(FILES)).addAll([...SHELL, ...data].map(f => new Request(ROOT + f, { cache: 'reload' })));
+  await skipWaiting();
+})()));
 addEventListener('activate', e => e.waitUntil((async () => {
   for (const k of await caches.keys()) if (k.startsWith(NAME + 'files') && k != FILES) await caches.delete(k);
   await clients.claim();
@@ -36,7 +43,9 @@ async function page(req) {
   const old = await c.match(u);
   if (old) return (await Promise.race([net.catch(() => null), slow])) || old;
   try { return await net; } catch {
-    const bn = u.slice(ROOT.length).startsWith('bn'), t = await (await caches.match(ROOT + `offline-${bn ? 'bn' : 'en'}.html`)).text();
+    const at = u.slice(ROOT.length), bn = /^bn(\/|$)/.test(at), have = l => caches.match(ROOT + DATA[l]);       // DATA: English, Bangla
+    if (!await have(+bn) && await have(+!bn)) return Response.redirect(ROOT + (bn ? at.replace(/^bn\/?/, '') : 'bn/' + at));     // only the other language is here
+    const t = await (await caches.match(ROOT + `offline-${bn ? 'bn' : 'en'}.html`)).text();
     return new Response(t.replaceAll('__ROOT__', ROOT), { headers: { 'Content-Type': 'text/html; charset=utf-8' } });
   }
 }

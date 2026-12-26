@@ -6,12 +6,14 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { createRequire } from 'node:module';
 
+import { icons, shareCards } from './cards.mjs';
+
 const { chromium } = createRequire(import.meta.url)('playwright');
 const BASE = 'https://root.invalid/', PAGE = 'https://build.invalid/';
 const esc = s => s.replace(/&(?!#?\w+;)/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const LANGS = ['en', 'bn'];
 
-export async function pages({ WEB, put, cfg, DATA, files, shell, boot, quick, log, read, PICTURES }) {
+export async function pages({ WEB, put, cfg, DATA, files, shell, boot, css, quick, log, read, PICTURES }) {
   const browser = await chromium.launch();
   const mime = { '.js': 'text/javascript', '.css': 'text/css', '.webp': 'image/webp', '.woff2': 'font/woff2' };
 
@@ -147,8 +149,10 @@ ${body}
     const cls = 'm-' + lang, up = '__ROOT__';
     put(WEB, `offline-${lang}.html`, page(lang, '', up, head({ lang, route: 'lost', at: '', title: name(lang), desc: '', up }), cls, shell));
   }
-  await browser.close();
   log(`${listed.length} pages in ${LANGS.length} languages`);
+  await icons({ browser, WEB });
+  if (!quick) await shareCards({ browser, tab: tabs.en, WEB, cfg, DATA, css, log });
+  await browser.close();
 
   /* ---------- the site as a whole ---------- */
   for (const lang of LANGS) {
@@ -182,7 +186,7 @@ ${listed.flatMap(([r, p]) => (only(r) ? [only(r)] : LANGS).map(l => `<url><loc>$
   Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
   X-Frame-Options: SAMEORIGIN
   Strict-Transport-Security: max-age=31536000
-  Content-Security-Policy: default-src 'self'; script-src 'self' ${sum(boot)}; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; media-src https://everyayah.com https://*.everyayah.com; frame-src https://www.amartafheem.com; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'self'
+  Content-Security-Policy: default-src 'self'; script-src 'self' ${sum(boot)}; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; media-src https://everyayah.com https://*.everyayah.com; frame-src https://amartafheem.com https://*.amartafheem.com; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'self'
 /js/*
   Cache-Control: public, max-age=31536000, immutable
 /css/*

@@ -1,9 +1,8 @@
-#!/bin/sh
-# Builds everything into dist/. Needs Python 3 with fonttools and brotli (pip install fonttools brotli).
-set -e
-cd "$(dirname "$0")/src"
-python3 -W ignore patch8.py
-python3 -W ignore css8.py
-python3 build.py | grep KB
-python3 site.py
-cp ../README-website.txt ../dist/
+#!/usr/bin/env bash
+# Builds everything into dist/. Once, before the first time:
+#   pip install -r requirements.txt && npm install && npx playwright install chromium
+set -euo pipefail
+cd "$(dirname "$0")"
+python3 build/data.py
+python3 build/fonts.py
+node build/site.mjs "$@"

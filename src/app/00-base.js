@@ -13,9 +13,13 @@ const { L, AL, SU, DU, TP, TG, QN, QW, PG, ML } = window.DATA;
 
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const kind = x => (Array.isArray(x) ? 'list' : typeof x);
 const store = {
-  get(k, d) {
-    try { return JSON.parse(localStorage.getItem('mdn_' + k)) ?? d; } catch { return d; }
+  get(k, d) {                                  // a saved value of another kind than d is not trusted
+    try {
+      const v = JSON.parse(localStorage.getItem('mdn_' + k));
+      return v == null || (d != null && kind(v) != kind(d)) ? d : v;
+    } catch { return d; }
   },
   set(k, v) {
     try { localStorage.setItem('mdn_' + k, JSON.stringify(v)); } catch {}

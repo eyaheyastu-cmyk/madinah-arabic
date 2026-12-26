@@ -147,9 +147,9 @@ function tafheem(p = '') {
     const y = $('.tfm').getBoundingClientRect().top;
     if (y < 0 || y > innerHeight * 0.6) scrollTo(0, scrollY + y - 84);
   };
-  const shut = () => { $('.pick')?.classList.remove('op'); $('#tsb')?.setAttribute('aria-expanded', false); };
+  const shut = () => { $('.pick')?.classList.remove('opn'); $('#tsb')?.setAttribute('aria-expanded', false); };
   $('#tsb').onclick = () => {
-    const o = $('.pick').classList.toggle('op');
+    const o = $('.pick').classList.toggle('opn');
     $('#tsb').setAttribute('aria-expanded', o);
     if (!o) return;
     $('#tsi').focus();

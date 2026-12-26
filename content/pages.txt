@@ -57,7 +57,7 @@ A কুরআনের সব শব্দ গুনলে প্রায় {
 Q মূল বইটা কি কিনতে হবে? | Do I need the printed books?
 A না। প্রতিটা লেসন একাই পুরো। তবে বই থাকলে পাশে রেখে পড়তে পারেন, প্রতিটা লেসনে মূল বইয়ের পৃষ্ঠা নম্বর দেওয়া আছে। | No, each lesson is complete on its own. If you have the books, you can follow along: every lesson lists the pages it covers.
 Q ইন্টারনেট ছাড়া চলবে? | Does it work without the internet?
-A হ্যাঁ। একবার খুলে রাখলে লেসন, শব্দ আর খেলা ইন্টারনেট ছাড়াই চলে। ফোনে “অ্যাপ হিসেবে রাখুন” বেছে নিলে আইকনও পাবেন। শুধু তিলাওয়াত শুনতে ইন্টারনেট লাগে। | Yes. Once you have opened the site, the lessons, words and games work offline. On a phone you can also install it and get an icon. Only the recitation needs the internet.
+A হ্যাঁ। একবার খুলে রাখলে লেসন, শব্দ আর খেলা ইন্টারনেট ছাড়াই চলে। সব ছবি আর পুরো কুরআনও সাথে রাখতে [আমার অগ্রগতি](me) পাতায় “সেভ করুন” চাপুন। শুধু তিলাওয়াত শুনতে ইন্টারনেট লাগে। | Yes. Once you have opened the site, the lessons, words and games work offline. To keep every picture and the whole Qur’an as well, open [My progress](me) and choose “Save”. Only the recitation needs the internet.
 Q আমার অগ্রগতি কোথায় থাকে? | Where is my progress saved?
 A শুধু আপনার ব্রাউজারে। আমরা সেটা দেখি না, কোথাও পাঠানোও হয় না। ফোন বদলালে বা ব্রাউজারের ডেটা মুছলে হারিয়ে যেতে পারে, তাই মাঝে মাঝে [আমার অগ্রগতি](me) পাতা থেকে কোড কপি করে রাখুন। | Only in your browser. We never see it and it is not sent anywhere. It can be lost if you change phones or clear your browser data, so now and then copy your code from [My progress](me).
 Q শব্দে চাপ দিলে শোনা যায় না কেন? | Why do I hear nothing when I tap a word?
@@ -88,7 +88,7 @@ P যাঁদের কাজের ওপর এই সাইট দাঁড�
 H লেসন | Lessons
 P লেসনের ক্রম আর বিষয়: Madinah Arabic Reader (দুরূসুল লুগাতিল আরাবিয়্যাহ), বই ১ থেকে ৮, ড. ভি. আবদুর রহিম। ১২৫ শব্দের তালিকা আর সংখ্যা: “125 Words of the Qur’an”, ড. আব্দুল আজিজ আব্দুর রহীম, Understand Al-Qur’an Academy। | Order and topics of the lessons: Madinah Arabic Reader (Durūs al-Lughah al-ʿArabiyyah), Books 1 to 8, by Dr. V. Abdur Rahim. The list of 125 words and their counts: “125 Words of the Qur’an” by Dr. Abdulazeez Abdulraheem, Understand Al-Qur’an Academy.
 H কুরআনের আরবি লেখা | Arabic text of the Qur’an
-P [Tanzil Project](https://tanzil.net) এর যাচাই করা লেখা, Creative Commons Attribution 3.0 শর্তে। লেখা বদলানো হয়নি। | Verified text from the [Tanzil Project](https://tanzil.net), used under Creative Commons Attribution 3.0. The text has not been changed.
+P [Tanzil Project](https://tanzil.net) এর যাচাই করা লেখা, Creative Commons Attribution 3.0 শর্তে। কুরআন পড়ার পাতায় লেখা হুবহু আছে। লেসনের ভেতরে শুধু ছোট থামার চিহ্নগুলো বাদ দেওয়া হয়েছে। | Verified text from the [Tanzil Project](https://tanzil.net), used under Creative Commons Attribution 3.0. The reading pages show it unchanged; inside the lessons only the small pause signs are left out.
 H অনুবাদ | Translations
 X translations
 P সব অনুবাদ [tanzil.net/trans](https://tanzil.net/trans/) এর, শুধু অলাভজনক কাজের জন্য। প্রতিটার স্বত্ব তার অনুবাদক বা প্রকাশকের। লেসনের ভেতরের ছোট অর্থ আমাদের লেখা, শেখার সুবিধার জন্য। | All translations are those offered at [tanzil.net/trans](https://tanzil.net/trans/), for non-commercial use only. Each belongs to its translator or publisher. The short meanings inside the lessons are ours, written as learning aids.

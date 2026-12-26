@@ -60,7 +60,7 @@ $('header.top').addEventListener('focusout', e => { if (e.relatedTarget && !e.re
 addEventListener('scroll', () => window.rscroll?.(), { passive: true });
 
 setMode(mode);
-if (BUILD) window.APP = { route, path, L, SU, meta: () => META, ready: () => Promise.all(wanted().map(loadAll)) };
+if (BUILD) window.APP = { route, path, L, SU, meta: () => META, ready: () => Promise.all(wanted().map(loadAll)), sky, rosette, petals: PETALS, books: BOOKS };
 else {
   setTheme();
   DOC.style.setProperty('--arz', store.get('arz', 1));

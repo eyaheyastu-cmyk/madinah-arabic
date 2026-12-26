@@ -22,7 +22,7 @@ function me() {
   const cells = Array.from({ length: W * 7 }, (_, i) => t - (W * 7 - 1 - i - (6 - wd)));
   const shade = d => { const n = act[d] || 0; return n >= goal ? 'l3' : n >= goal / 2 ? 'l2' : n || days.includes(d) ? 'l1' : ''; };
   main.innerHTML = head({
-    k: 'me', star: 11, up: [['home', 'হোম', 'Home'], ['', 'আমার অগ্রগতি', 'My progress']], t: st('আমার অগ্রগতি', 'My progress'),
+    k: 'me', star: 12, up: [['home', 'হোম', 'Home'], ['', 'আমার অগ্রগতি', 'My progress']], t: st('আমার অগ্রগতি', 'My progress'),
     p: st('সব হিসাব শুধু এই ব্রাউজারে থাকে, কোথাও পাঠানো হয় না।', 'Everything here stays in this browser. Nothing is sent anywhere.'),
   }) + sec(`<div class="mg4">${[
     [todayN() / goal, todayN(), 'আজ', 'Today', 'লক্ষ্য ' + bd(goal), 'goal ' + goal, ''],
@@ -40,10 +40,11 @@ function me() {
     const p = Math.min(1, b[3]());
     return `<div class="${p >= 1 ? 'on' : ''}">${em(b[0])}<b>${st(b[1], b[2])}</b>${p >= 1 ? `<span class="got">${icon(I.tick)}${solo('পেয়েছেন', 'Earned')}</span>` : `<span class="bar"><i style="width:${p * 100}%"></i></span>`}</div>`;
   }).join('')}</div>
-${installBox()}
+${installBox()}${offlineBox()}
 <h2 class="mt4">${st('অন্য ডিভাইসে নেওয়া', 'Move to another device')}</h2><p class="ld">${st('অগ্রগতি অন্য ফোনে বা কম্পিউটারে নিতে কোড বা ফাইল হিসেবে নিন, তারপর সেখানে এই পাতায় গিয়ে বসিয়ে দিন।', 'To move your progress to another phone or computer, take it as a code or a file and load it on this page there.')}</p>
 <div class="row"><button class="btn" id="cy">${icon(I.copy)}${solo('কোড কপি করুন', 'Copy as a code')}</button><button class="btn" id="ex"${HOSTED ? ' hidden' : ''}>${icon(I.down)}${solo('ফাইল নামান', 'Save to a file')}</button><label class="btn">${icon(I.up)}${solo('ফাইল থেকে আনুন', 'Load from a file')}<input type="file" id="im" accept=".json,application/json" class="vh"></label></div>
 <div class="pst"><label for="pt">${solo('অন্য জায়গা থেকে আনা কোড এখানে পেস্ট করুন', 'Paste a code from another device here')}</label><div class="row"><input type="text" id="pt" autocomplete="off" spellcheck="false"><button class="btn" id="pg">${solo('আনুন', 'Load')}</button></div></div>`, 'und');
+  showOffline();
   $('#gl').onclick = e => {
     const b = e.target.closest('[data-v]');
     if (!b) return;

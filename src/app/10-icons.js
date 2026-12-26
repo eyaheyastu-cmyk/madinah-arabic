@@ -51,26 +51,22 @@ const em = (n, c = '') => `<img class="em ${c}" src="${IMG[n]}" alt="" width="96
 const ring = (p, inner, c = '') =>
   `<span class="ring ${c}"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="27"/><circle cx="32" cy="32" r="27" pathLength="100" stroke-dasharray="${Math.min(100, Math.round(p * 100))} 100" class="${p > 0 ? '' : 'z'}"/></svg><span>${inner}</span></span>`;
 
-/* one star polygon per book: n points, drawn from geometry */
+/* the rosette of Islamic pattern work: n petals round a star, drawn from geometry.
+   Every book has its own, and it gains petals from book to book. */
+const PETALS = [8, 8, 10, 12, 14, 16, 18, 20, 24];
 const rosettes = {};
 function rosette(n) {
   if (rosettes[n]) return rosettes[n];
-  const P = (r, k, o = 0) => {
-    const a = ((k + o) * 2 * Math.PI) / n - Math.PI / 2;
-    return [(100 + r * Math.cos(a)).toFixed(1), (100 + r * Math.sin(a)).toFixed(1)];
-  };
-  const gcd = (a, b) => (b ? gcd(b, a % b) : a);
-  const poly = (r, step, o = 0) => {
-    let d = '';
-    for (let s = 0; s < gcd(n, step); s++) {
-      let k = s, f = 1;
-      do { d += (f ? 'M' : 'L') + P(r, k, o).join(' '); f = 0; k = (k + step) % n; } while (k != s);
-      d += 'z';
-    }
-    return d;
-  };
-  const s = Math.max(2, Math.floor((n - 1) / 2) - (n > 8 ? 1 : 0));
-  let rays = '';
-  for (let k = 0; k < n; k++) rays += `M${P(98, k).join(' ')}L${P(64, k, 0.5).join(' ')}L${P(98, k + 1).join(' ')}M${P(64, k, 0.5).join(' ')}L100 100`;
-  return (rosettes[n] = `<svg class="ros" viewBox="0 0 200 200" aria-hidden="true"><path d="${poly(98, s)}${poly(98, 1)}${poly(64, Math.max(2, s - 1), 0.5)}${rays}"/><circle cx="100" cy="100" r="24"/></svg>`);
+  const T = Math.PI / n;
+  const at = (r, a) => (100 + r * Math.sin(a)).toFixed(1) + ' ' + (100 - r * Math.cos(a)).toFixed(1);
+  const star = n < 10 ? 43 : n < 14 ? 48 : 53, corner = star * (n < 10 ? 0.62 : 0.72), half = star * Math.sin(T), tip = 90;
+  const side = tip - half * 1.02, sr = Math.hypot(side, half), sa = Math.atan2(half, side), core = corner * 0.56;
+  let a = '', b = '', c = '';
+  for (let k = 0; k < n; k++) {
+    const t = 2 * k * T, w = k ? 'L' : 'M';
+    a += w + at(corner, t) + 'L' + at(star, t + T);
+    b += w + at(core, t + T) + 'L' + at(core * 0.72, t + 2 * T);
+    c += `M${at(star, t - T)}L${at(sr, t - sa)}L${at(tip, t)}L${at(sr, t + sa)}L${at(star, t + T)}M${at(sr, t + sa)}L${at(98, t + T)}L${at(sr, t + 2 * T - sa)}`;
+  }
+  return (rosettes[n] = `<svg class="ros" viewBox="0 0 200 200" aria-hidden="true"><path d="${a}z${b}z${c}"/><circle cx="100" cy="100" r="99"/></svg>`);
 }

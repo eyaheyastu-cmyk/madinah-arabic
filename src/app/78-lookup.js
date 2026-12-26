@@ -31,7 +31,7 @@ function tables() {
 function wordsPage() {
   let b = 0, lim = 40, only = false;
   main.innerHTML = head({
-    k: 'words', star: 9, up: [['home', 'হোম', 'Home'], ['', 'সব শব্দ', 'Dictionary']], t: st('সব শব্দ', 'Dictionary'),
+    k: 'words', star: 10, up: [['home', 'হোম', 'Home'], ['', 'সব শব্দ', 'Dictionary']], t: st('সব শব্দ', 'Dictionary'),
     p: st(`লেসনের ${bd(ALL.length)}টা শব্দ। বাংলা, ইংরেজি বা আরবিতে খুঁজুন।`, `All ${ALL.length} words from the lessons. Search in ${mode == 'en' ? 'English' : 'Bangla, English'} or Arabic.`),
   }) + sec(`<div class="f"><input type="search" id="s" autocomplete="off" ${lab('শব্দ খুঁজুন', 'Search words')} placeholder="${plain('বই, book, كتاب', 'book, kitāb, كتاب')}"><div class="seg" id="wb" role="group" ${lab('বই', 'Book')}>${[0, ...BKS].map(x => `<button data-b="${x}" aria-pressed="${!x}" ${x ? lab(...bookName(x)) : lab('সব বই', 'All books')}>${x ? N(x) : solo('সব বই', 'All books')}</button>`).join('')}</div><button class="btn" id="oq" aria-pressed="false">${icon(I.moon)}${solo('শুধু কুরআনের', 'In the Qur’an only')}</button></div><div id="wl"></div>`, 'und');
   const draw = () => {
@@ -66,7 +66,7 @@ const SIGNS = [
 ];
 function abc() {
   main.innerHTML = `<div data-bk="1">${head({
-    bk: 1, k: 'abc', star: 12, up: [['lessons', 'লেসন', 'Lessons'], ['', 'অক্ষর', 'Alphabet']], t: `${ar('الْحُرُوفُ', 'big')}${st('অক্ষর ও হরকত', 'The Arabic alphabet')}`,
+    bk: 1, k: 'abc', star: 16, up: [['lessons', 'লেসন', 'Lessons'], ['', 'অক্ষর', 'Alphabet']], t: `${ar('الْحُرُوفُ', 'big')}${st('অক্ষর ও হরকত', 'The Arabic alphabet')}`,
     p: two('আরবি ডান থেকে বামে লেখা হয়। ২৮টা অক্ষর, আর ছোট চিহ্ন দিয়ে আ-ই-উ বোঝানো হয়। আগে থেকে কুরআন পড়তে পারলে সোজা লেসন ১ এ যান।', 'Arabic is written from right to left. It has 28 letters, and small signs show the vowels. If you can already read the Qur’an, go straight to Lesson 1.'),
     side: `<div class="row"><button class="btn g" id="aq">${icon(I.pen)}${solo('নিজেকে যাচাই করি', 'Test yourself')}</button></div>`,
   })}${sec(`<div id="aqz"></div><h2>${st('২৮টা অক্ষর', 'The 28 letters')}</h2><p class="ld">${st('চাপ দিলে নাম শুনবেন। নিচের ছোট লেখাটা শব্দের শুরু, মাঝ ও শেষের রূপ।', 'Tap a letter to hear its name. The small line shows how it looks at the start, middle and end of a word.')}</p><div class="al">${AL.map(a => `<button class="vc" data-say="${a[4]}">${ar(a[0], 'big')}${st(a[1] + ': ' + a[2], a[5])}${ar(a[3], 'fm')}</button>`).join('')}</div>

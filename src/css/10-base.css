@@ -35,7 +35,7 @@ main:focus-visible, main:focus { outline: 0; }
 .skip:focus { translate: 0 0; }
 
 /* one or two languages */
-.st, .st > span { display: block; }
+.st, .st > .b, .st > .e { display: block; }
 .st > .e, .m .e, .t > .e, .tip .e, .note .e, .pp .e { color: var(--mut); }
 .st > .e { font-size: .88em; line-height: 1.45; }
 .m-both :is(h1, h2) .st > .e { font: 500 .5em/1.4 var(--body); margin-top: 6px; }
@@ -114,8 +114,10 @@ h2 + .ld { margin-top: 6px; }
 .pic { display: inline-flex; align-items: flex-end; justify-content: center; }
 .pic img { width: 64px; height: 64px; object-fit: contain; }
 .pic.n2 img { width: 48px; height: 48px; }
+/* dark pictures (a silhouette, a pen) keep an edge on a dark ground */
+[data-theme="dark"] :is(.pic img, .em) { filter: drop-shadow(0 0 .7px #ffffffb0); }
 .em { width: 56px; height: 56px; object-fit: contain; flex: none; }
-.ros { fill: none; stroke: currentColor; stroke-width: 1.3; }
+.ros { fill: none; stroke: currentColor; stroke-width: 1.1; path, circle { vector-effect: non-scaling-stroke; } }
 .med {
   display: inline-grid; place-items: center; min-width: 1.75em; height: 1.75em; margin-inline: 6px; padding-inline: 4px; border-radius: 50%; border: 1px solid var(--gilt); outline: 1px solid color-mix(in srgb, var(--gilt) 50%, transparent);
   outline-offset: 2px; font: 700 14.5px/1 var(--head); font-variant-numeric: lining-nums; color: var(--ink); vertical-align: middle; direction: ltr;
@@ -133,7 +135,7 @@ h2 + .ld { margin-top: 6px; }
 }
 input[type="search"], input[type="text"], select { min-height: 48px; width: 100%; padding: 8px 16px; border: 1px solid var(--edge); border-radius: 12px; background: var(--pan); font-size: 17px; }
 input::placeholder { color: var(--mut); opacity: .9; }
-select { appearance: none; padding-inline-end: 38px; background: var(--pan) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23688376' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") no-repeat right 12px center / 18px; }
+select { appearance: none; text-overflow: ellipsis; padding-inline-end: 38px; background: var(--pan) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23688376' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") no-repeat right 12px center / 18px; }
 input[type="range"] { width: 100%; height: 30px; accent-color: var(--a); cursor: pointer; }
 input[type="checkbox"] { width: 22px; height: 22px; accent-color: var(--a); flex: none; }
 .f { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-bottom: 24px; }

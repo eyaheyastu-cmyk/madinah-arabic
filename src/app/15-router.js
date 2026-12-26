@@ -21,7 +21,7 @@ function path(r) {
   if (h == 'quran') return 'quran/' + (!s ? '' : QSUB[s] ? QSUB[s] + '/' : `word-by-word/${wslug(+s)}/`);
   if (h == 'read') { const [a, b] = s.split(':'); return `quran/${rslug(a)}/` + (b ? '#' + b : ''); }
   if (h == 'review') return 'practice/' + (s ? GSUB[s] + '/' : '');
-  return PAGES[h] + (s ? '#' + s : '');
+  return (PAGES[h] ?? '') + (s ? '#' + s : '');
 }
 /* the other way round; null when the address is not one of ours */
 function unpath(p, hash = '') {

@@ -33,7 +33,7 @@ function shell(h) {
   $('#tb').innerHTML = ['home', 'lessons', 'quran', 'top', 'review'].map(k => `<a href="${to(k)}"${nowIn(k, on)}>${icon(PAGE[k][2])}<span>${name1(k)}</span></a>`).join('');
   $('#fb').innerHTML = `${icon(I.find)}<span>${solo('খুঁজুন', 'Search')}</span><kbd aria-hidden="true">/</kbd>`;
   $('#lg').innerHTML = `${icon(I.globe)}<span>${LANGS.find(x => x[0] == mode)[1]}</span>${icon(I.chev)}`;
-  $('#lgm').innerHTML = LANGS.map(x => `<button data-lang="${x[0]}" lang="${x[0] == 'en' ? 'en' : 'bn'}" aria-pressed="${x[0] == mode}"><b>${x[1]}</b><small>${x[2]}</small>${x[0] == mode ? icon(I.tick) : ''}</button>`).join('');
+  $('#lgm').innerHTML = LANGS.map(x => `<button data-lang="${x[0]}" lang="${x[0] == 'en' ? 'en' : 'bn'}" aria-pressed="${x[0] == mode}"><b>${x[1]}</b><small lang="${x[0] == 'en' ? 'bn' : 'en'}">${x[2]}</small>${x[0] == mode ? icon(I.tick) : ''}</button>`).join('');
   $('#mr1').href = to('me');
   $('#mr1').innerHTML = ring(BUILD ? 0 : todayN() / goal, icon(I.chart), 'sm');
   for (const [q, b, e] of [['#fb', 'খুঁজুন', 'Search'], ['#lg', 'ভাষা বদলান', 'Change language'], ['#mr1', 'আমার অগ্রগতি', 'My progress'], ['#gr', 'সেটিং', 'Settings'], ['#mb', 'মেনু', 'Menu']])
@@ -123,3 +123,44 @@ function suggest() {
 let installer = null;
 const installBox = () => (SITE && !HASH ? `<div class="inst" id="inst"${installer ? '' : ' hidden'}>${icon(I.down)}<span><b>${solo('ফোনে অ্যাপ হিসেবে রাখুন', 'Keep it on your phone')}</b><small>${solo('ইন্টারনেট ছাড়াও খুলবে।', 'It opens even without the internet.')}</small></span><button class="btn p" id="ib">${solo('রাখুন', 'Install')}</button></div>` : '');
 const showInstall = () => { const p = $('#inst'); if (p) p.hidden = !installer; };
+
+/* Save what is not on the device yet: every picture, the Arabic text and the translations the reader has chosen. Lessons and
+   code are kept by the service worker already. Same place as KEPT in sw.js. */
+const offlineBox = () => (!BUILD && SITE && !HASH && window.caches ? '<div class="inst" id="ofl"></div>' : '');
+async function saveOffline(tick) {
+  const c = await caches.open('madinah ' + new URL(ROOT).pathname + ' kept');
+  const list = await (await fetch(ROOT + 'img/list.json')).json();
+  const want = [...list.map(n => `img/${n}.webp`), ...new Set(['ar', 'lat', ...chosen()].map(l => `q/${l}.js`))].map(u => ROOT + u);
+  let next = 0, ready = 0;
+  await Promise.all(Array.from({ length: 6 }, async () => {
+    while (next < want.length) {
+      const u = want[next++];
+      if (!await c.match(u)) {
+        const r = await fetch(u);
+        if (!r.ok) throw new Error(u);
+        await c.put(u, r);
+      }
+      tick(++ready / want.length);
+    }
+  }));
+  navigator.storage?.persist?.().catch(() => {});                                 // ask the browser not to clear it by itself
+}
+function showOffline() {
+  const h = $('#ofl');
+  if (!h) return;
+  const saved = store.get('off', 0);
+  h.innerHTML = `${icon(saved ? I.tick : I.down)}<span><b>${saved ? solo('এই ডিভাইসে সেভ করা আছে', 'Saved on this device') : solo('ইন্টারনেট ছাড়া পড়ার জন্য সেভ করুন', 'Save it for offline use')}</b><small>${solo('সব লেসন, ছবি আর আপনার বেছে নেওয়া অনুবাদসহ পুরো কুরআন, প্রায় ৫ MB। শুধু তিলাওয়াত শুনতে ইন্টারনেট লাগবে।', 'All lessons and pictures, and the whole Qur’an with your chosen translation: about 5 MB. Only the recitation needs the internet.')}</small></span><button class="btn${saved ? '' : ' p'}" id="osv">${saved ? solo('আবার সেভ করুন', 'Save again') : solo('সেভ করুন', 'Save')}</button>`;
+  $('#osv').onclick = async e => {
+    const b = e.currentTarget, bar = document.createElement('span');
+    b.disabled = true;
+    bar.className = 'bar';
+    bar.innerHTML = '<i style="width:0"></i>';
+    h.append(bar);
+    try {
+      await saveOffline(p => { bar.firstChild.style.width = p * 100 + '%'; });
+      store.set('off', 1);
+      toast('সেভ হয়েছে। এখন ইন্টারনেট ছাড়াও চলবে।', 'Saved. It now works without the internet.');
+    } catch { toast('সেভ হয়নি। ইন্টারনেট দেখে আবার চেষ্টা করুন।', 'Not saved. Check your connection and try again.'); }
+    showOffline();
+  };
+}

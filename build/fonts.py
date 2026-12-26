@@ -29,6 +29,8 @@ FONTS = [
     ('NSB', 'noto-serif-bengali/noto-serif-bengali-bengali-700-normal', '700', BENGALI),
     # the few Bangla words on English pages: a whole Bangla font would be too much for them
     ('Names', 'noto-sans-bengali/noto-sans-bengali-bengali-600-normal', '600', BENGALI, 'বাংলা এই সাইট বাংলায়ও আছে। বাংলায় দেখুন'),
+    # Urdu, for readers whose device has no Nastaliq font
+    ('Urdu', 'scheherazade-new/scheherazade-new-arabic-400-normal', '400', ARABIC, 'اردو' + ''.join(sorted(set(read('build/out/q/ur.txt'))))),
 ]
 
 

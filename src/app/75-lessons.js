@@ -19,7 +19,7 @@ function lessons(b) {
       k: 'lessons', star: 8, up: [home0, ['', 'লেসন', 'Lessons']], t: st('পুরো কোর্স: আট বই', 'The full course: eight books'),
       p: st(`${bd(L.length)}টা লেসন। একদম নতুন হলে অক্ষর দিয়ে শুরু করুন, আগে কিছু শেখা থাকলে লেভেল দেখে নিন।`, `${L.length} lessons. If you are new, start with the letters. If you already know some Arabic, find your level.`),
       side: `<div class="row"><a class="btn g" href="${to('abc')}">${solo('অক্ষর থেকে শুরু', 'Start with the letters')}</a><a class="btn gl" href="${to('level')}">${icon(I.aim)}${solo('আমার লেভেল দেখি', 'Find your level')}</a></div>`,
-    }) + sec(BKS.map(x => `<section class="cb" data-bk="${x}"><header><a href="${to('lessons/' + x)}">${rosette(x + 4)}<span><small>${solo(...bookName(x))}</small><h2>${st(...BOOKS[x])}</h2></span>${icon(I.right)}</a><p>${st(...PG.books[x - 1].d)}</p></header><ol class="cl">${inBook(x).map(lessonRow).join('')}</ol></section>`).join(''), 'und course');
+    }) + sec(BKS.map(x => `<section class="cb" data-bk="${x}"><header><a href="${to('lessons/' + x)}">${rosette(PETALS[x])}<span><small>${solo(...bookName(x))}</small><h2>${st(...BOOKS[x])}</h2></span>${icon(I.right)}</a><p>${st(...PG.books[x - 1].d)}</p></header><ol class="cl">${inBook(x).map(lessonRow).join('')}</ol></section>`).join(''), 'und course');
     return {
       t: ['আরবি কোর্স: মদিনা আরবি বই ১ থেকে ৮', 'Arabic course: Madinah Arabic Books 1 to 8'],
       d: [`মদিনা আরবি বই ১ থেকে ৮ ধরে ${bd(L.length)}টা লেসনের পুরো তালিকা, একদম শুরু থেকে।`, `The full list of ${L.length} free Arabic lessons that follow Madinah Arabic Books 1 to 8, from the first word to advanced grammar.`],
@@ -27,10 +27,10 @@ function lessons(b) {
   }
   const T = bookName(n), B = PG.books[n - 1], ls = inBook(n), k = BUILD ? 0 : doneIn(n);
   main.innerHTML = head({
-    bk: n, k: 'book', star: n + 4, up: [['lessons', 'লেসন', 'Lessons'], ['', ...T]], t: `${st(...T)}<small>${solo(...BOOKS[n])}</small>`, p: st(...B.d),
+    bk: n, k: 'book', star: PETALS[n], up: [['lessons', 'লেসন', 'Lessons'], ['', ...T]], t: `${st(...T)}<small>${solo(...BOOKS[n])}</small>`, p: st(...B.d),
     side: `<div class="row"><a class="btn g" href="${to(String(ls.find(x => !isDone(x)) || ls[0]))}">${k ? solo('চালিয়ে যান', 'Continue') : solo('শুরু করুন', 'Start')}</a><a class="btn gl" href="${to('tables')}">${icon(I.grid)}${solo('দরকারি ছক', 'Handy tables')}</a></div>`,
   }) + sec(`<div data-bk="${n}"><div class="bi"><div><h2>${st('এই বই শেষে যা পারবেন', 'After this book you can')}</h2><ul class="tk">${B.can.map(x => `<li>${icon(I.tick)}<span>${st(...x)}</span></li>`).join('')}</ul></div><div class="bp">${ring(k / ls.length, `${N(k)}/${N(ls.length)}`)}<p>${solo('লেসন শেষ', 'lessons done')}</p></div></div>
-<h2 class="mt4">${st('লেসন', 'Lessons')}</h2><div class="lg">${n == 1 ? `<a class="lc" href="${to('abc')}"><span class="num">${ar('ا')}</span><span class="lt">${ar('الْحُرُوفُ', 'big')}${st('অক্ষর ও হরকত', 'Letters and vowel signs')}</span></a>` : ''}${ls.map(lessonCard).join('')}</div></div>
+<h2 class="mt4">${st('লেসন', 'Lessons')}</h2><div class="lgr">${n == 1 ? `<a class="lc" href="${to('abc')}"><span class="num">${ar('ا')}</span><span class="lt">${ar('الْحُرُوفُ', 'big')}${st('অক্ষর ও হরকত', 'Letters and vowel signs')}</span></a>` : ''}${ls.map(lessonCard).join('')}</div></div>
 <div class="foot">${n > 1 ? `<a class="btn" href="${to('lessons/' + (n - 1))}">${icon(I.left)}${solo(...bookName(n - 1))}</a>` : '<span></span>'}${n < 8 ? `<a class="btn" href="${to('lessons/' + (n + 1))}">${solo(...bookName(n + 1))}${icon(I.right)}</a>` : ''}</div>`, 'und');
   return {
     t: [`মদিনা আরবি বই ${bd(n)}: সব লেসন`, `Madinah Arabic Book ${n}: all ${ls.length} lessons`],
@@ -60,7 +60,7 @@ function lesson(n, s) {
   const l = L[n - 1], A = l.d[0].w, ys = l.v.filter(v => v.y);
   LN = n;
   main.innerHTML = `<div data-bk="${l.bk}" id="lesson">${head({
-    bk: l.bk, k: 'lesson', star: l.bk + 4, c: 'lh', up: [['lessons', 'লেসন', 'Lessons'], ['lessons/' + l.bk, ...bookName(l.bk)], ['', 'লেসন ' + bd(l.no), 'Lesson ' + l.no]],
+    bk: l.bk, k: 'lesson', star: PETALS[l.bk], c: 'lh', up: [['lessons', 'লেসন', 'Lessons'], ['lessons/' + l.bk, ...bookName(l.bk)], ['', 'লেসন ' + bd(l.no), 'Lesson ' + l.no]],
     t: `${ar(l.a, 'big')}${st(l.b, l.e)}`, p: two(l.i, l.ie),
     side: `<div class="lsd">${pic(l.im)}<div class="lsm"><span>${solo('মূল বইয়ের পৃষ্ঠা ' + l.pg, 'Pages ' + undigit(l.pg) + ' of the book')}</span>${partner(l)}<span class="row">${shareBtn(String(n), 'btn sm gl')}${printBtn('btn sm gl')}</span></div></div>`,
   })}

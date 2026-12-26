@@ -76,7 +76,19 @@ function reader(p = '') {
   const seek = (x, smooth) => {
     const go = b => at(x)?.scrollIntoView({ block: flow ? 'center' : 'start', behavior: b });
     go(smooth ? 'smooth' : 'instant');
-    if (!smooth) requestAnimationFrame(() => go('instant'));                      // verses above take their real height now
+    if (smooth) return;
+    /* the verses above get their real height only now, and once more when the fonts arrive: aim again until the reader moves */
+    const stop = new AbortController(), signal = stop.signal;
+    for (const e of ['wheel', 'touchmove', 'keydown', 'pointerdown']) addEventListener(e, () => stop.abort(), { once: true, passive: true, signal });
+    let left = 10;
+    const again = () => {
+      if (signal.aborted || !here1()) return;
+      go('instant');
+      if (left--) requestAnimationFrame(again);
+    };
+    requestAnimationFrame(again);
+    document.fonts.ready.then(() => { left = 4; again(); });
+    setTimeout(() => stop.abort(), 3000);
   };
   const draw = () => {
     if (flow) $('#rd').innerHTML = `${basmala(s)}<p class="mus ar qr" lang="ar" dir="rtl">${Array.from({ length: n }, (_, i) => `<span class="mw" data-mk="${s}:${i + 1}">${verse(s, i + 1)}</span> <button class="med" data-cite="${s}:${i + 1}" ${lab('আয়াত ' + bd(i + 1), 'Verse ' + (i + 1))}>${N(i + 1)}</button> `).join('')}</p>`;

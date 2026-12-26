@@ -5,12 +5,15 @@
   "type": "module",
   "scripts": {
     "build": "./build.sh",
-    "test": "tests/run.sh",
+    "test": "node tests/run.mjs",
     "serve": "node build/serve.mjs"
   },
   "devDependencies": {
     "axe-core": "4.14.1",
     "esbuild": "0.28.2",
     "playwright": "1.63.0"
+  },
+  "engines": {
+    "node": ">=20"
   }
 }

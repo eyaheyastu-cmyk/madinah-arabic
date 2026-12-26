@@ -16,7 +16,6 @@ import crypto from 'node:crypto';
 import { createRequire } from 'node:module';
 import { fileURLToPath } from 'node:url';
 import { pages } from './pages.mjs';
-import { shareCards } from './cards.mjs';
 
 const require = createRequire(import.meta.url);
 const esbuild = require('esbuild');
@@ -123,7 +122,7 @@ files.css = named('css/app.css', face((f, i) => '../' + files.fonts[i]) + css);
 files.app = named('js/app.js', app);
 files.data = { en: named('js/data-en.js', asScript(dataFor('en'))), bn: named('js/data-bn.js', asScript(dataFor('bn'))) };
 for (const n of PICTURES) fs.cpSync(at(`pictures/${n}.webp`), path.join(WEB, `img/${n}.webp`));
-fs.cpSync(at('static/icons'), path.join(WEB, 'icons'), { recursive: true });
+put(WEB, 'icons/icon.svg', read('static/icons/icon.svg'));
 const NOTICE = {
   ar: 'Tanzil Quran Text (Simple). Copyright (C) 2007-2024 Tanzil Project. License: Creative Commons Attribution 3.0. This copy of the Quran text is carefully produced, highly verified and continuously monitored by a group of specialists at Tanzil Project. Permission is granted to copy and distribute verbatim copies of this text, but changing it is not allowed. Please check updates at: http://tanzil.net/updates/',
   lat: 'Reading help in Latin letters, made from the Tanzil text above by build/latin.py',
@@ -134,8 +133,8 @@ for (const c of CODES) for (const d of [WEB, LIVE]) put(d, `q/${c}.js`, textFile
 log(`code ${app.length >> 10} KB, styles ${css.length >> 10} KB, data ${['en', 'bn'].map(l => (fs.statSync(path.join(WEB, files.data[l])).size >> 10) + ' KB ' + l).join(', ')}`);
 
 /* ---------- the site ---------- */
-await pages({ WEB, put, cfg, DATA, files, shell, boot, quick, log, read, PICTURES });
-if (!quick) await shareCards({ WEB, cfg, DATA, css: face((f, i) => 'data:font/woff2;base64,' + font(f).toString('base64')) + css, log });
+const oneCss = face(f => 'data:font/woff2;base64,' + font(f).toString('base64')) + css;
+await pages({ WEB, put, cfg, DATA, files, shell, boot, css: oneCss, quick, log, read, PICTURES });
 
 /* ---------- the copy for inside another page: no data-root, so routes stay after "#" ---------- */
 const uri = n => 'data:image/webp;base64,' + fs.readFileSync(at(`pictures/${n}.webp`)).toString('base64');
@@ -177,7 +176,7 @@ ${shell}</body>
 <title>${NAME}</title>
 <meta name="description" content="${DATA.PG.about.d[1]}">
 <link rel="icon" href="data:image/svg+xml,${encodeURIComponent(read('static/icons/icon.svg').trim())}">
-<style>${face(f => 'data:font/woff2;base64,' + font(f).toString('base64'))}${css}</style>
+<style>${oneCss}</style>
 <script>${boot}</script>
 </head>
 <body>

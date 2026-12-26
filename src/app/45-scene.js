@@ -35,16 +35,16 @@ const sky = () => {
     [1165, 54],
     [200, 190],
     [380, 180],
-    [900, 30],
+    [985, 150],
   ];
   const H = `<svg class="sc" viewBox="0 0 1200 520" preserveAspectRatio="xMaxYMax slice" role="img" ${lab('মসজিদে নববী, মদিনা', 'The Prophet’s Mosque in Madinah')}><defs><linearGradient id="dm" x1="0" x2="1"><stop offset="0" stop-color="#35a873"/><stop offset=".55" stop-color="#1c8455"/><stop offset="1" stop-color="#0c5535"/></linearGradient><pattern id="pt" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M13 3l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" fill="#d9be86"/></pattern><pattern id="fl" width="80" height="22" patternUnits="userSpaceOnUse"><path d="M40 1L79 11 40 21 1 11z" fill="none" stroke="#cdb684" stroke-width="1.500"/></pattern></defs>
 <g class="stars" fill="#ffe9ad">${S.map((p, i) => `<path style="--i:${i}" d="M${p[0]} ${p[1] - 6}l1.700 4.300 4.300 1.700-4.300 1.700-1.700 4.300-1.700-4.300-4.300-1.700 4.300-1.700z"/>`).join('')}</g>
-<g class="mn"><path transform="translate(40 -46)" d="M560 70a50 50 0 1 0 48 68 41 41 0 1 1-48-68z" fill="#ffe9ad"/></g><g class="sn"><circle cx="600" cy="84" r="58" fill="#fff" opacity=".18"/><circle cx="600" cy="84" r="36" fill="#ffd873"/></g>
-<g class="cl" fill="#fff"><path d="M930 62q6-22 30-20 12-22 36-15 22 5 22 22 20-3 24 13z"/><path transform="translate(-60 40) scale(.9)" d="M640 92q5-20 26-18 10-20 32-14 20 4 20 20 18-2 22 12z"/></g>
+<g class="mn"><path transform="translate(536 -12) scale(.72)" d="M560 70a50 50 0 1 0 48 68 41 41 0 1 1-48-68z" fill="#ffe9ad"/></g><g class="sn"><circle cx="938" cy="82" r="50" fill="#fff" opacity=".18"/><circle cx="938" cy="82" r="31" fill="#ffd873"/></g>
+<g class="cl" fill="#fff"><path transform="translate(120 74) scale(.8)" d="M930 62q6-22 30-20 12-22 36-15 22 5 22 22 20-3 24 13z"/><path transform="translate(-60 40) scale(.9)" d="M640 92q5-20 26-18 10-20 32-14 20 4 20 20 18-2 22 12z"/></g>
 <path class="hill" d="M0 400q90-70 210-38t230-34 260 20 240-30 260 26v176H0z"/>
 <g class="bld">${min(1128, 0.86, '#e6d6ae', '#c8b07c')}${min(560, 0.74, '#e6d6ae', '#c8b07c')}
-<path d="M470 306h730v124H470z" fill="#f4e6c6"/><path d="M470 306h730v11H470z" fill="#d9bf87"/><path d="M470 318h730v22H470z" fill="url(#pt)"/>${Array.from({ length: 19 }, (_, i) => `<path d="M${470 + i * 40} 306v-11h8v-8h12v8h8v11z" fill="#f4e6c6"/>`).join('')}
-${Array.from({ length: 14 }, (_, i) => (i == 4 || i == 10 ? '' : arch(482 + i * 52, G, 38, 76, '#c39d62') + `<g class="win">${arch(487 + i * 52, G, 28, 66, '')}</g>`)).join('')}
+<path d="M0 306h1200v124H0z" fill="#f4e6c6"/><path d="M0 306h1200v11H0z" fill="#d9bf87"/><path d="M0 318h1200v22H0z" fill="url(#pt)"/>${Array.from({ length: 30 }, (_, i) => `<path d="M${30 + i * 40} 306v-11h8v-8h12v8h8v11z" fill="#f4e6c6"/>`).join('')}
+${Array.from({ length: 23 }, (_, i) => (i == 13 || i == 19 ? '' : arch(14 + i * 52, G, 38, 76, '#c39d62') + `<g class="win">${arch(19 + i * 52, G, 28, 66, '')}</g>`)).join('')}
 <path d="M770 296h150v-48H770z" fill="#f4e6c6"/><path d="M862 296h58v-48h-58z" fill="#dcc592"/><g class="win">${[784, 810, 836, 862, 888].map(x => arch(x, 290, 14, 32, '')).join('')}</g><path d="M760 250h170v-10H760z" fill="#d9bf87"/>
 <path d="M768 241C746 162 790 118 845 96c55 22 99 66 77 145z" fill="url(#dm)"/><path d="M845 96q-40 54-30 145M845 96q40 54 30 145M845 96q-80 60-60 145M845 96q80 60 60 145" fill="none" stroke="#0d4e32" stroke-width="1.700" opacity=".5"/><path d="M797 156q-17 27-14 62" fill="none" stroke="#a5ecc8" stroke-width="7" stroke-linecap="round" opacity=".5"/>
 <path d="M845 98v-38" stroke="#e9b24a" stroke-width="4"/><circle cx="845" cy="86" r="6" fill="#e9b24a"/><circle cx="845" cy="73" r="4" fill="#e9b24a"/><path d="M852 40a13 13 0 1 0 0 18 11 11 0 0 1 0-18z" fill="#e9b24a"/>
