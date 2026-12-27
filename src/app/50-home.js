@@ -32,7 +32,7 @@ const tryVerse = () => {
   const y = SU[0].y[1];
   return `<section class="try" id="try"><div class="wrap"><div class="tryc"><div><h2>${st('একটু চেখে দেখুন: শব্দে চাপ দিন', 'Try it now: tap a word')}</h2><p>${st('নামাজের প্রতি রাকাতে এই আয়াত পড়া হয়।', 'This verse is recited in every unit of prayer.')}</p></div>
 <div class="ws" dir="rtl">${y.w.map((w, i) => `<button class="wd ${i ? '' : 'on'}" aria-pressed="${!i}">${ar(w[0])}<span class="gl" dir="ltr">${solo(w[1], w[2])}</span></button>`).join('')}</div>
-<div class="tryf"><p class="rich" hidden>${two(y.b, y.e)}</p><a class="more" href="${to('quran/0')}">${solo('পুরো সূরা ফাতিহা, শব্দে শব্দে', 'All of Al-Fatihah, word by word')}${icon(I.right)}</a></div></div>${apps(['abc', 'level', 'quran/words', 'tables', mode == 'en' ? 'quran/saved' : 'tafheem', 'words', 'quran/dua', 'me'])}</div></section>`;
+<div class="tryf"><p class="rich" hidden>${two(y.b, y.e)}</p><a class="more" href="${to('quran/0')}">${solo('পুরো সূরা ফাতিহা, শব্দে শব্দে', 'All of Al-Fatihah, word by word')}${icon(I.right)}</a></div></div></div></section>`;
 };
 /* returning: where you stopped, today's goal, words to review */
 function dashboard() {
@@ -74,6 +74,39 @@ const APPS = {
 };
 const apps = (list, due1 = 0) => `<nav class="apps" ${lab('সব অংশ', 'All parts')}>${list.map(k => tile(k, `<span>${solo(...APPS[k])}</span>${k == 'review/cards' && due1 ? `<b class="nt">${N(due1)}</b>` : ''}`)).join('')}</nav>`;
 const stepDots = n => `<span class="dots" aria-hidden="true">${STEPS.map(s => `<i class="${(seen[n] || []).includes(s[0]) ? 'v' : ''}"></i>`).join('')}</span>`;
+
+/* a word of the first lessons and its picture; the lesson, verse and word where it comes back */
+const MET = [['قَلَمٌ', 'fountain-pen', 1, '96:4', 2], ['بَيْتٌ', 'house', 8, '106:3', 3], ['الشَّمْسُ', 'sun', 3, '91:1', 0], ['الْقَمَرُ', 'crescent-moon', 3, '55:5', 1]];
+const metIn = ([, , n, r, k]) => {
+  const q = L[n - 1].q.find(q => q.r == r);
+  return `<span class="ar txt" lang="ar" dir="rtl">${q.w.map((w, i) => (i == k ? `<b>${w}</b>` : w)).join(' ')}</span><p>${solo(q.b, q.e)}</p><small>${verseName(r)}</small>`;
+};
+const cited = () => new Set([...QA, ...L.flatMap(l => l.v.map(v => v.y)), ...TP.flatMap(o => [o.y, ...(o.x || [])])].filter(Boolean).map(q => q.r)).size;
+/* what is in the app: the book it follows, a few words met again in the Qur'an, and its parts, each line leading to its page */
+const inside = go => {
+  const first = L.slice(0, 3).flatMap(l => l.v), verses = Math.floor(cited() / 100) * 100;
+  const short = SU.filter(s => !s.k).length - 1, voices = new Set(QARI.map(q => q[0].split('_')[0])).size, games = GAMES.length - 1;
+  const row = (k, b, e, b2, e2) => `<li>${tile(k, `<span><b>${solo(b, e)}</b><small>${solo(b2, e2)}</small></span>${icon(I.right)}`)}</li>`;
+  return sec(`${title('এই অ্যাপে কী কী আছে', 'What is in this app')}
+<div class="ins"><div class="insq">${rosette(16)}<p>${solo('নামাজে প্রতিদিন যা পড়ি, তার অর্থ কি জানি?', 'We recite it in prayer every day. Do we know what it means?')}</p><p>${solo(
+    'আরবি শেখার জন্য সারা দুনিয়ায় বিখ্যাত বই “মদিনা অ্যারাবিক রিডার”, লিখেছেন ড. ভি. আবদুর রহিম। সেই সিরিজের ৮টা বই ধরেই এই অ্যাপ বানানো, পুরোটা সহজ বাংলায়।',
+    'The Madinah Arabic Reader by Dr. V. Abdur Rahim is known all over the world as a way into Arabic. This app follows all 8 books of that series, in plain English.')}</p><div class="shelf" aria-hidden="true">${BKS.map(b => `<i data-bk="${b}">${N(b)}</i>`).join('')}</div></div>
+<div class="insr"><div class="insx"><div><h3>${solo('শেখা শব্দ, সাথে সাথেই কুরআনে', 'Learn a word, meet it in the Qur’an')}</h3><p>${solo(
+    `প্রতিটা লেসনেই শেখা শব্দ আয়াতের ভেতর দেখানো আছে। উদাহরণ এসেছে ${bd(verses)} এর বেশি আয়াত থেকে। একটা শব্দে চাপ দিন।`,
+    `Every lesson shows its words in real verses, with examples from more than ${verses.toLocaleString('en')} of them. Tap a word.`)}</p>${more('quran/all', 'সব উদাহরণ', 'All examples')}</div>
+<div><div class="insw" role="group" ${lab('শব্দ', 'Words')}>${MET.map(([a, p], i) => { const v = first.find(v => v.a == a); return `<button data-met="${i}" aria-pressed="${!i}">${pic(p)}${ar(a)}<small>${solo(v.b.split(',')[0], v.e.replace(/^the /, ''))}</small></button>`; }).join('')}</div><div class="insv" id="insv" aria-live="polite">${metIn(MET[0])}</div></div></div>
+<ul class="insl">${[
+    row('lessons', `${bd(L.length)}টা ছোট লেসন`, `${L.length} short lessons`, 'শব্দ, নিয়ম, কথোপকথন, আয়াত আর কুইজ', 'Words, rules, a conversation, verses and a quiz'),
+    row('top', `${bd(TP.length)}টা শব্দ`, `${TP.length} words`, 'কুরআনের প্রায় অর্ধেক জুড়ে আছে', 'They make up almost half of the Qur’an'),
+    row('quran', 'পুরো কুরআন', 'The whole Qur’an', `বাংলা অর্থ আর ${bd(voices)} জন ক্বারীর তিলাওয়াতসহ`, `With its meaning, and ${voices} reciters to listen to`),
+    row('quran/words', 'শব্দে শব্দে অর্থ', 'Word by word', `সূরা ফাতিহা, ${bd(short)}টা ছোট সূরা আর আয়াতুল কুরসি`, `Al-Fatihah, ${short} short surahs and Ayat al-Kursi`),
+    row('quran/dua', `কুরআনের ${bd(DU.length)}টা দোয়া`, `${DU.length} prayers from the Qur’an`, 'কোনটা কখন পড়বেন, সেটাসহ', 'And when to say each of them'),
+    mode == 'en' ? row('abc', '', 'The alphabet', '', `${AL.length} letters and the vowel signs, from zero`) : row('tafheem', 'তাফহীমুল কুরআন', 'Tafheemul Quran', 'আয়াতের ব্যাখ্যা, অ্যাপের ভেতরেই', 'The commentary, inside the app'),
+    row('review', `${bd(games)} রকমের খেলা`, `${games} kinds of games`, 'খেলতে খেলতে শব্দ মনে থাকে', 'Play, and the words stay with you'),
+    row('me', 'নিজের অগ্রগতি', 'Your own progress', 'কতদূর এগোলেন, কোন শব্দ আবার দেখবেন', 'How far you have come, and which words to see again'),
+  ].join('')}</ul></div>
+<div class="inse"><p>${solo('একদম নতুন হলেও চলবে, শুরু অক্ষর থেকেই। টাকা, ডাউনলোড বা অ্যাকাউন্ট কিছুই লাগে না, বিজ্ঞাপনও নেই।', 'New to Arabic? You begin with the letters. It is free, with nothing to download, no account and no ads.')}</p>${go}</div></div>`, 'alt');
+};
 
 /* a small working model of a lesson */
 const HOW = [
@@ -127,18 +160,21 @@ const promise = () => sec(`<ul class="four">${[
 
 function home() {
   const isNew = BUILD || fresh(), p = sky.now ?? phase(), va = QA[BUILD ? 0 : (today() * 37) % QA.length];
-  const start = `<a class="btn g lg" href="${to(isNew ? 'abc' : store.get('pos', '') || String(nextL()))}">${isNew ? solo('শেখা শুরু করি', 'Start learning') : solo('চালিয়ে যান', 'Continue')}</a>`;
+  const go = to(isNew ? 'abc' : store.get('pos', '') || String(nextL())), on = solo('চালিয়ে যান', 'Continue');
+  const start = `<a class="btn g lg" href="${go}">${isNew ? solo('শেখা শুরু করি', 'Start learning') : on}</a>`;
   if (!BUILD) { DOC.dataset.ph = PH[p][0]; DOC.classList.toggle('ret', !isNew); }
   const small = !isNew && narrow.matches;
-  const books = sec(`${title('আটটা বই, একটা পথ', 'Eight books, one path', st('বই ১ থেকে ৩ এ মূল শেখা। বই ৪ থেকে ৮ এ বই ২ আর ৩ এর বাড়তি চর্চা।', 'Books 1 to 3 teach the language. Books 4 to 8 are extra practice for Books 2 and 3.'), more('lessons', 'সব লেসন', 'All lessons'))}<div class="books">${BKS.map(bookCard).join('')}</div>`, isNew || small ? 'alt' : '');
-  const games = sec(`${title('খেলে খেলে শেখা', 'Learn by playing', st('দিনে পাঁচ মিনিট হলেও চলে।', 'Even five minutes a day helps.'), more('review', 'সব খেলা', 'All games'))}<div class="gm">${GAMES.slice(1, 5).map(gameCard).join('')}</div>`, small ? '' : 'alt');
+  const books = sec(`${title('আটটা বই, একটা পথ', 'Eight books, one path', st('বই ১ থেকে ৩ এ মূল শেখা। বই ৪ থেকে ৮ এ বই ২ আর ৩ এর বাড়তি চর্চা।', 'Books 1 to 3 teach the language. Books 4 to 8 are extra practice for Books 2 and 3.'), more('lessons', 'সব লেসন', 'All lessons'))}<div class="books">${BKS.map(bookCard).join('')}</div>`, isNew ? 'alt' : '');
+  const games = sec(`${title('খেলে খেলে শেখা', 'Learn by playing', st('দিনে পাঁচ মিনিট হলেও চলে।', 'Even five minutes a day helps.'), more('review', 'সব খেলা', 'All games'))}<div class="gm">${GAMES.slice(1, 5).map(gameCard).join('')}</div>`, 'alt');
+  const what = inside(`<a class="btn g" href="${go}">${isNew ? solo('আজই শুরু করুন', 'Start today') : on}</a>`);
   const day = isNew ? '' : sec(`<div class="duo"><div><h2>${st('আজকের আয়াত', 'Verse of the day')}</h2>${ayah(va, 'fine')}</div><div><h2>${st('হাতের কাছে', 'Close at hand')}</h2>${quick(['quran', 'abc', 'words', 'tables', 'quran/dua', 'me'])}</div></div>`);
   main.innerHTML = `<section class="hero">${sky()}<div class="wrap"><div class="tx">${ar('السَّلَامُ عَلَيْكُمْ', 'big')}<h1>${solo('আরবি শিখি, কুরআন বুঝি', 'Learn Arabic. Understand the Qur’an.')}</h1><p>${solo(
-    `মদিনা আরবি বই ধরে ${bd(L.length)}টা ছোট লেসন। সাথে পুরো কুরআন, অর্থ আর তিলাওয়াতসহ।`, `A free course that follows the Madinah Arabic books in ${L.length} short lessons, with the whole Qur’an beside you.`)}</p>
+    `বিখ্যাত মদিনা অ্যারাবিক রিডার ধরে ${bd(L.length)}টা ছোট লেসন। সাথে পুরো কুরআন, অর্থ আর তিলাওয়াতসহ।`, `A free course that follows the famous Madinah Arabic Reader in ${L.length} short lessons, with the whole Qur’an beside you.`)}</p>
 <div class="row">${start}<a class="btn gl lg" href="${to('level')}">${solo('আমি কোথা থেকে শুরু করব?', 'Find your level')}</a></div><ul class="ticks">${[['ফ্রি', 'Free'], ['অ্যাকাউন্ট লাগে না', 'No account'], ['বিজ্ঞাপন নেই', 'No ads']].map(x => `<li>${icon(I.tick)}${solo(...x)}</li>`).join('')}</ul>${madeBy('onsky')}</div></div><button class="skyb" id="sk">${skyLabel(p)}</button></section>
 ${isNew ? tryVerse() : dashboard()}
+${small ? '' : what}
 ${isNew ? howItWorks() : ''}
-${small ? sec(`${title('আজকের ৫টা শব্দ', 'Five words for today')}<div id="fv"></div>`, 'alt') + day + books + games : books}
+${small ? sec(`${title('আজকের ৫টা শব্দ', 'Five words for today')}<div id="fv"></div>`, 'alt') + day + what + books + games : books}
 ${words125()}
 ${tenLanguages()}
 ${mode == 'en' ? '' : `<section class="band tfb"><div class="wrap"><div><h2>${st('তাফহীমুল কুরআন', 'Tafheemul Quran')}</h2><p>${st('যেকোনো আয়াতের বাংলা অর্থ আর তাফসীর, amartafheem.com থেকে সরাসরি।', 'The Bangla meaning and commentary of any verse, live from amartafheem.com.')}</p></div><div class="row"><a class="btn g" href="${to('tafheem')}">${icon(I.book)}${solo('খুলুন', 'Open')}</a><a class="btn gl" href="${to('tafheem/2:255')}">${solo('আয়াতুল কুরসি', 'Ayat al-Kursi')}</a><a class="btn gl" href="${to('tafheem/36')}">${solo('ইয়াসীন', 'Ya-Sin')}</a></div></div></section>`}
@@ -156,6 +192,12 @@ ${isNew ? `<section class="band deep last"><div class="wrap">${rosette(16)}<h2>$
   if (small) { centre($(`.books [data-bk="${L[nextL() - 1].bk}"]`)); playFive(); }
   reachNow(+$('#wn').value);
   $('#wn').oninput = e => reachNow(+e.target.value);
+  $('.insw').onclick = e => {
+    const b = e.target.closest('[data-met]');
+    if (!b) return;
+    $$('[data-met]').forEach(x => x.setAttribute('aria-pressed', x == b));
+    $('#insv').innerHTML = metIn(MET[b.dataset.met]);
+  };
   $('.qxc .chips').onclick = e => {
     const b = e.target.closest('[data-ml]');
     if (!b) return;

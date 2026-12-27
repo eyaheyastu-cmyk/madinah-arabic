@@ -32,6 +32,12 @@ async function open(path, more = {}) {
   p.end = async name => { check(`${name} error`, !p.problems.length, p.problems); await p.context().close(); };
   return p;
 }
+/* until it has stopped moving: after an answer the page glides to the next button, and a finger waits for that */
+const still = (p, q) => p.waitForFunction(q => {
+  const y = document.querySelector(q)?.getBoundingClientRect().top, s = (window.stood ||= {});
+  if (y == null || y != s.y) { s.y = y; s.t = performance.now(); return false; }
+  return performance.now() - s.t > 120;
+}, q);
 const label = () => { const t = document.querySelector('.swp'); return t && { text: t.textContent, on: t.classList.contains('on'), right: t.classList.contains('r') }; };
 
 job('steps', async () => {
@@ -146,6 +152,49 @@ job('home', async () => {
   await p.end('home');
 });
 
+/* "what is in this app" on the home page: its numbers and addresses must be true, and a word must bring up its verse */
+job('inside', async () => {
+  const LAPTOP = { width: 1366 }, NEW = { lb: 1 };
+  for (const [who, path, screen, store, start] of [
+    ['a new reader', 'bn/', PHONE, NEW, 'bn/alphabet/'], ['a returning reader', 'bn/', PHONE, KNOWN, 'bn/lessons/book-1/lesson-2/'],
+    ['in English', '', PHONE, NEW, 'alphabet/'], ['a new reader on a laptop', 'bn/', LAPTOP, NEW, 'bn/alphabet/'], ['a returning reader on a laptop', 'bn/', LAPTOP, KNOWN, 'bn/lessons/book-1/lesson-2/'],
+  ]) {
+    const p = await visitor(b, { ...screen, store }), say = x => `inside (${who}) ${x}`;
+    await p.goto(BASE + path);
+    await ready(p);
+    await p.locator('.insw').scrollIntoViewIfNeeded();
+    await p.waitForTimeout(300);
+    const o = await p.evaluate(async () => {
+      const { L, TP, SU, DU } = window.DATA, box = document.querySelector('.ins'), at = q => box.querySelector(q).getBoundingClientRect(), a = [...box.querySelectorAll('.insl a')];
+      const part = q => [...document.querySelectorAll('main .sec')].findIndex(s => s.querySelector(q));
+      return {
+        title: box.closest('.sec').querySelector('h2').textContent, links: new Set(a.map(x => x.href)).size, answers: await Promise.all(a.map(x => fetch(x.href).then(r => r.status))),
+        text: box.textContent.replace(/[০-৯]/g, d => '০১২৩৪৫৬৭৮৯'.indexOf(d)).replace(/(\d),(\d)/g, '$1$2'), said: +box.querySelector('.insx p').textContent.replace(/[০-৯]/g, d => '০১২৩৪৫৬৭৮৯'.indexOf(d)).replace(/\D/g, ''), books: box.querySelectorAll('.shelf i').length, go: box.querySelector('.inse a').href,
+        real: [L.length, TP.length, SU.filter(s => !s.k).length - 1, DU.length], verses: new Set([...L.flatMap(l => [...l.q, ...l.v.map(v => v.y)]), ...TP.flatMap(o => [o.y, ...(o.x || [])])].filter(Boolean).map(q => q.r)).size,
+        lines: new Set(a.map(x => Math.round(x.getBoundingClientRect().top))).size, beside: at('.insr').left > at('.insq').right - 2, first: part('.ins') < part('.books'), low: a.filter(x => x.offsetHeight < 44).length,
+      };
+    });
+    check(say('is there, before the books'), /এই অ্যাপে কী কী আছে|What is in this app/.test(o.title) && o.first && o.books == 8, o);
+    check(say('eight lines lead to eight pages'), o.links == 8 && o.answers.every(x => x == 200) && !o.low, o);
+    check(say('the numbers are true'), o.real.every(n => new RegExp(`(^|\\D)${n}(\\D|$)`).test(o.text)), [o.real, o.text]);
+    check(say('and so is the number of verses'), o.said % 100 == 0 && o.said <= o.verses && o.said > o.verses - 100, [o.said, o.verses]);
+    check(say('names the book it follows'), /মদিনা অ্যারাবিক রিডার|Madinah Arabic Reader/.test(o.text));
+    check(say('the button goes where this reader begins'), o.go.startsWith(BASE + start), [o.go, start]);
+    check(say('fits the screen'), !(await wide(p)) && (screen == PHONE ? o.lines == 8 && !o.beside : o.lines == 4 && o.beside), [await wide(p), o.lines, o.beside]);
+    const tall = [];
+    for (const [i, root, ref] of [[1, 'بيت', '106:3'], [2, 'شمس', '91:1'], [3, 'قمر', '55:5'], [0, 'قلم', '96:4']]) {
+      const w = p.locator('.insw button').nth(i);
+      await (screen == PHONE ? w.tap() : w.click());
+      const v = await p.evaluate(() => ({ lit: document.querySelector('#insv b').textContent.replace(/[\u064b-\u0652\u0670]/g, ''), text: document.querySelector('#insv').textContent.replace(/[০-৯]/g, d => '০১২৩৪৫৬৭৮৯'.indexOf(d)), on: [...document.querySelectorAll('.insw button')].map(x => +(x.getAttribute('aria-pressed') == 'true')).join(''), tall: document.querySelector('.ins').offsetHeight }));
+      check(say(`word ${i} shows its verse`), v.lit.includes(root) && v.text.includes(ref) && v.on.indexOf('1') == i && v.on.replace(/0/g, '') == '1', v);
+      tall.push(v.tall);
+    }
+    check(say('nothing jumps from word to word'), Math.max(...tall) - Math.min(...tall) <= 2, tall);
+    check(say('error'), !p.problems.length, p.problems);
+    await p.context().close();
+  }
+});
+
 job('menu', async () => {
   const p = await open('bn/lessons/');
   await p.locator('#mb').tap();
@@ -192,6 +241,7 @@ job('answers', async () => {
     let row = 0, q;
     for (let i = 0; i < 12 && (q = await ask()); i++) {
       const before = await p.evaluate(() => ({ felt: felt.length, bar: document.querySelector('.cnt .bar i').getBoundingClientRect().width }));
+      await still(p, '.op');
       await p.locator('.op').nth(right[q] ?? 0).tap();
       await p.waitForTimeout(120);
       const o = await p.evaluate(() => ({ ok: !!document.querySelector('.fb.ok'), right: [...document.querySelectorAll('.op')].findIndex(x => x.classList.contains('ok')), row: document.querySelector('.fb .fr1')?.textContent || '', felt: felt.length, last: felt.at(-1) }));
@@ -201,6 +251,7 @@ job('answers', async () => {
       best = Math.max(best, row);
       check('answers in a row are counted', row > 2 ? o.row.includes('পরপর') : !o.row, [row, o]);
       check('answers are felt', o.felt == before.felt + 1 && o.last == (o.ok ? 1 : 3), [before, o]);
+      await still(p, '#nx');
       await p.locator('#nx').tap();
       await p.waitForTimeout(450);
       if (await ask()) check('answers the bar grows', await p.evaluate(() => document.querySelector('.cnt .bar i').getBoundingClientRect().width) > before.bar + 5, before);
