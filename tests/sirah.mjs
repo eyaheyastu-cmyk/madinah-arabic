@@ -221,6 +221,30 @@ const jobs = [
     check(`map (${width}) all names can be read`, !wrong.length, wrong);
     await end(p, `map (${width}) names`);
   }),
+  async () => {                                                                    // photos with writing from the Qur'an and from hadith: nothing stands over it
+    for (const width of [1280, 820, 390]) {
+      const p = await page('photos/', { width, phone: width < 700 }), wrong = [];
+      const over = s => p.evaluate(s => [...document.querySelectorAll(s)].flatMap(x => {
+        const a = x.querySelector('img').getBoundingClientRect();
+        return [...x.closest('header, button, a').querySelectorAll('span, h1, .pp, .row, nav')].map(w => [w.textContent.trim().slice(0, 30), w.getBoundingClientRect()]).filter(([, b]) => b.width && a.left < b.right - 1 && b.left < a.right - 1 && a.top < b.bottom - 1 && b.top < a.bottom - 1).map(([t]) => t);
+      }), s);
+      wrong.push(...(await over('.sr-ga .sr-ms')));
+      const tiles = await count(p, '.sr-ga .sr-ms');
+      await p.goto(S);
+      await ready(p);
+      wrong.push(...(await over('.sr-mos .sr-ms')));
+      let covers = 0;
+      for (const u of ['noble-life/0/', 'noble-life/21/', 'ar-raheeq/0/', 'ar-raheeq/21/', 'hayatus-sahabah/0/', 'hayatus-sahabah/11/']) {
+        await p.goto(S + u);
+        await ready(p);
+        covers += await count(p, '.sr-by .sr-cv');
+        wrong.push(...(await over('.sr-by .sr-cv')));
+      }
+      check(`written pages (${width}) are there`, tiles == 12 && covers == 6, [tiles, covers]);
+      check(`written pages (${width}) have nothing over them`, !wrong.length, wrong);
+      await end(p, `written pages (${width})`);
+    }
+  },
   async () => {                                                                    // the timeline
     for (const width of [1280, 390]) {
       const p = await page('timeline/', { width });

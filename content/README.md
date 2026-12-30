@@ -55,7 +55,7 @@ This section is in Bangla only. Each file explains its lines at the top.
 | `places.txt` | the places and the journeys on the map |
 | `people.txt` | the people, and the spellings they are found by |
 | `words.txt` | the words of the Sirah and what they mean |
-| `photos.txt` | the photographs: title, place, year, author, licence, source, caption |
+| `photos.txt` | the photographs: title, place, year, group, author, licence, source, caption. Where a photo shows writing from the Qur’an or from hadith (group 4 and a few more, see `written` in `src/sirah/20-book.js`), titles stand beside or below it, never over it |
 | `links.txt` | which pages of Hayatus Sahabah belong to a part of the other two books |
 | `belt.txt` | the two verses on the first page |
 | `index.txt`, `map.json` | made by `build/books.py` and `build/map.py`, not by hand |

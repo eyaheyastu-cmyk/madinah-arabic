@@ -69,6 +69,8 @@
   img { display: block; width: 100%; height: 100%; object-fit: cover; transition: scale .4s; }
   button:hover img { scale: 1.04; }
   span { position: absolute; inset: auto 0 0; padding: 34px 13px 10px; background: linear-gradient(transparent, #000c); color: #fff; font-size: 14.5px; font-weight: 500; line-height: 1.35; } }
+/* writing from the Qur'an and from hadith: a title stands below it, never over it */
+:is(.sr-ga, .sr-mos) .sr-ms { display: flex; flex-direction: column; background: #17120c; img { flex: 1; min-height: 0; } span { position: static; padding-top: 9px; background: none; text-align: start; } }
 .sr-pv { .sr-pi { margin: 0 calc(-1 * clamp(18px, 4vw, 30px)) 14px; background: #0f0d0a; img { display: block; width: 100%; max-height: 62vh; object-fit: contain; } } .sr-pw { color: var(--mut); margin-top: 4px; } .sr-lk { margin-top: 8px; border: 1px solid var(--line); } }
 #sheet:has(.sr-pv) { width: min(860px, calc(100vw - 32px)); }
 .sr-wa { display: inline-flex; align-items: center; gap: 14px; margin-bottom: 10px; padding: 6px 18px; border-radius: 16px; background: var(--as); color: var(--a); .ar { font-size: 38px; } }

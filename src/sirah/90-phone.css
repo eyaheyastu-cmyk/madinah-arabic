@@ -28,6 +28,7 @@
   .sr-ccs { grid-template-columns: 1fr; gap: 12px; }
   .sr-cc { flex-direction: row; align-items: stretch; border-radius: 16px; } .sr-ci { flex: none; width: 116px; aspect-ratio: auto; img { position: absolute; inset: 0; } i { left: 8px; bottom: 8px; min-width: 36px; height: 36px; font-size: 16px; } } .sr-cx { padding: 12px 14px; b { font-size: 18px; } small { font-size: 14.5px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; } }
   .sr-hc > .wrap { min-height: 300px; } .sr-hc .sr-cv::after { background: linear-gradient(#0b090640, #0b0906d9 70%); }
+  .sr-hc.sr-by { > .wrap { min-height: 0; padding-top: 194px; } .pt { max-width: none; } .sr-cv { inset: 0 0 auto; height: 178px; } .sr-cv::after { background: linear-gradient(#17120c00 72%, #17120c); } }
   .sr-ur { padding: 12px; gap: 12px; border-radius: 16px; > img { width: 78px; height: 70px; } } .sr-ux b { font-size: 18px; } .sr-ux > span { font-size: 15.5px; }
   .sr-uh > .wrap { padding-block: 16px 18px; gap: 14px; align-items: flex-start; } .sr-uh .sr-arch.u { width: 76px; } .sr-uh .pp { font-size: 15px; margin-top: 8px; }
   .sr-rb { .wrap { gap: 6px; } .btn { padding-inline: 12px; span { display: none; } } .sr-tl { gap: 6px; } b { font-size: 15px; padding-inline: 2px; } }

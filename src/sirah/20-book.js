@@ -45,7 +45,7 @@ function chapter(ch, spot) {
   const places1 = pics.length > 1 ? heading('এই অধ্যায়ের জায়গাগুলো') + (few ? `<div class="sr-ga">${pics.map(tile).join('')}</div>` : photoRow(pics)) : '';
   const quiz1 = ch.asks ? `<div id="srqz" class="sr-qz"><div class="fin">${rosette(12)}<h2>কতটা মনে আছে?</h2><p>এই অধ্যায় থেকে ${bd(ch.asks)}টা ছোট প্রশ্ন।</p><button class="btn p" id="srq0">শুরু করি</button></div></div>` : '';
   show(`${band({
-    k: 'sirah-' + ch.b, c: 'sr-hc', up: [['sirah/' + ch.b, B.n], ['', ch.c ? ch.name : ch.t]], t: `${ch.c ? `<small>${B.n}, ${ch.name}</small>` : ''}${T(ch.t)}`, p: T(ch.sub),
+    k: 'sirah-' + ch.b, c: 'sr-hc' + (written(ch.photo) ? ' sr-by' : ''), up: [['sirah/' + ch.b, B.n], ['', ch.c ? ch.name : ch.t]], t: `${ch.c ? `<small>${B.n}, ${ch.name}</small>` : ''}${T(ch.t)}`, p: T(ch.sub),
     row: `<div class="row"><a class="btn g" href="${to('sirah/' + u.id)}">${k && k < n ? 'চালিয়ে যান' : k == n ? 'আবার পড়ি' : 'পড়া শুরু করি'}</a><span class="sr-of">${bd(n)}টা ${B.part}${time ? `, ${mins(time)}` : ''}${k ? `, ${bd(k)}টা পড়া হয়েছে` : ''}</span></div>`,
     back: `<div class="sr-cv">${shot(ch.photo, { wide: true, now: true, alt: '' })}</div>`,
   })}
@@ -62,6 +62,9 @@ ${few || !quiz1 ? '' : block(quiz1, 'und')}
 }
 /* another part, named with its book */
 const linkRow = (id, note = '') => { const u = U[id]; return `<a class="sr-lk" data-sb="${u.b}" href="${to('sirah/' + id)}"><i></i><span><b>${T(u.t)}</b><small>${note || `${BOOKS[u.b].n}, ${u.ch.c ? u.ch.name : T(u.ch.t)}`}</small></span>${icon(I.right)}</a>`; };
+/* a photo with writing from the Qur'an or from hadith: titles stand beside it, never over the writing. Manuscripts, and 30, 39: the cloth and
+   the door of the Kaaba, 64: a wall of the Prophet's mosque */
+const written = i => S.photo[i][3] == 4 || [30, 39, 64].includes(i);
 const photoRow = ps => `<div class="sr-prw">${ps.map(i => `<button data-srphoto="${i}">${shot(i)}<span>${T(S.photo[i][0])}</span></button>`).join('')}</div>`;
 
 async function chapterQuiz(ch) {

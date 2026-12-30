@@ -6,7 +6,7 @@ const licence = l => {
   const [, by, no, of] = l.match(/^CC (BY(?:-SA)?) ([\d.]+) ?(\w*)$/) || [], u = by ? `licenses/${by.toLowerCase()}/${no}/${of && of + '/'}` : l == 'CC0' ? 'publicdomain/zero/1.0/' : '';
   return u ? `<a href="https://creativecommons.org/${u}" target="_blank" rel="license noopener">${esc(l)}</a>` : esc(l);
 };
-const tile = i => { const p = S.photo[i]; return `<button data-srphoto="${i}" style="--r:${(p[9] / p[10]).toFixed(3)}">${shot(i)}<span>${T(p[0])}</span></button>`; };
+const tile = i => { const p = S.photo[i]; return `<button data-srphoto="${i}"${written(i) ? ' class="sr-ms"' : ''} style="--r:${(p[9] / p[10]).toFixed(3)}">${shot(i)}<span>${T(p[0])}</span></button>`; };
 let row = [];                                                                      // the photos the viewer turns through
 function openPhoto(i, all) {
   if (all) row = all;
