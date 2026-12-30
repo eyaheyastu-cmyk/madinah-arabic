@@ -1,7 +1,8 @@
 /* ---------- the map ---------- */
 .sr-hm > .wrap { padding-block: 22px 20px; }
 .sr-mw { display: grid; grid-template-columns: minmax(0, 1fr) 372px; gap: 0; margin-block: 22px 44px; border-radius: 24px; overflow: hidden; border: 1px solid var(--line); background: var(--pan); box-shadow: var(--sh); height: clamp(500px, calc(100dvh - 322px), 780px); }
-.sr-mb { position: relative; overflow: hidden; height: 100%; --sea: #bcd6d6; --shoal: #a9cbcc; --land: #f1e5c9; --lava: #2a26221f; --coast: #7d6a45; --riv: #6fa3ad; --lab: #2a2010; --halo: #fffaec; --way: #8c1f2f; }
+.sr-ml { display: flex; flex-direction: column; min-width: 0; min-height: 0; > .sr-mb { flex: 1; min-height: 0; } }
+.sr-mb { position: relative; overflow: hidden; --sea: #bcd6d6; --shoal: #a9cbcc; --land: #f1e5c9; --lava: #2a26221f; --coast: #7d6a45; --riv: #6fa3ad; --lab: #2a2010; --halo: #fffaec; --way: #8c1f2f; }
 [data-theme="dark"] .sr-mb { --sea: #14232a; --shoal: #1b3038; --land: #33291a; --lava: #00000059; --coast: #c4a467; --riv: #3b6a78; --lab: #fff3d6; --halo: #17120c; --way: #ffb45e; }
 .sr-map { display: block; width: 100%; height: 100%; --u: 4; cursor: grab; user-select: none; -webkit-user-select: none; &:active { cursor: grabbing; }
   .sea { fill: var(--sea); } .shoal { fill: none; stroke: var(--shoal); stroke-width: calc(var(--u) * 16px); stroke-linejoin: round; } .land { fill: var(--land); }
@@ -21,12 +22,11 @@
   &.going .spt:not(.stop, .on) { opacity: .45; }
   .spt.ok .dot { fill: #2f9e63; stroke: #fff; r: 10px; } .spt.no .dot { fill: #c5303c; stroke: #fff; r: 9px; }
 }
-@media (prefers-reduced-motion: reduce) { .sr-map .go.now { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .sr-mb, .sr-map * { transition: none !important; } }      /* else the map is measured, and its names are seen, in their old size for a moment */
 .sr-vw { position: absolute; left: 14px; top: 14px; display: flex; flex-wrap: wrap; gap: 6px; padding-right: 14px; button { min-height: 38px; padding: 4px 14px; border-radius: 19px; background: var(--pan); border: 1px solid var(--line); font-size: 15px; font-weight: 500; box-shadow: 0 3px 10px -4px #0005; &:hover { color: var(--a); } &[aria-pressed="true"] { background: #1d1811; color: #ffe6b0; border-color: #c4963f; } } }
 .sr-zm { position: absolute; right: 14px; top: 14px; display: grid; gap: 6px; .ico { background: var(--pan); border: 1px solid var(--line); box-shadow: 0 3px 10px -4px #0005; } }
 .sr-mn { position: absolute; left: 14px; bottom: 12px; padding: 4px 12px; border-radius: 12px; background: color-mix(in srgb, var(--pan) 88%, transparent); font-size: 14px; color: var(--mut); }
-.sr-st { position: absolute; inset: auto 14px 14px; display: flex; align-items: center; gap: 12px; padding: 12px 14px; border-radius: 18px; background: #1d1811; color: #fff; border: 1px solid #c4963f; box-shadow: 0 16px 34px -14px #000b; > div { flex: 1; } b { font: 700 19px/1.3 var(--head); color: #ffe6b0; i { margin-inline-end: 10px; font: 500 14px/1 var(--body); color: #f1e3c4b8; } } p { margin-top: 2px; font-size: 15.5px; line-height: 1.5; color: #ffffffe0; } .ico { color: #fff; background: #ffffff1c; border-radius: 50%; } .ico.p { background: var(--gold); color: var(--goldink); } }
-.sr-st:not([hidden]) ~ .sr-mn, .sr-mb:has(.sr-st:not([hidden])) .sr-mn { bottom: auto; top: 60px; }
+.sr-st { display: flex; align-items: center; gap: 14px; padding: 13px 16px 14px; background: #1d1811; color: #fff; border-top: 2px solid #c4963f; > div { flex: 1; } b { font: 700 19px/1.3 var(--head); color: #ffe6b0; i { margin-inline-end: 10px; font: 500 14px/1 var(--body); color: #f1e3c4b8; } } p { margin-top: 2px; font-size: 15.5px; line-height: 1.5; color: #ffffffe0; } .ico { color: #fff; background: #ffffff1c; border-radius: 50%; } .ico.p { background: var(--gold); color: var(--goldink); } }
 .sr-mp { overflow: auto; padding: 22px 20px; border-inline-start: 1px solid var(--line); scrollbar-width: thin; > h2 { font-size: 24px; } > h3 { font: 600 16px/1.4 var(--body); color: var(--mut); margin: 18px 0 4px; } > p { margin-top: 6px; line-height: 1.6; } > .btn { margin-bottom: 14px; } .sr-wn { color: var(--a); font-weight: 600; margin-top: 2px; } }
 .sr-wp { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 14px; margin-bottom: 14px; }
 .sr-ws { display: grid; gap: 4px; margin-top: 14px; }

@@ -54,6 +54,7 @@ const RUN = {
       $('#srwa').innerHTML = '';
       $('#srpin').innerHTML = '';
       for (const g of $$('.spt', svg)) g.classList.remove('ok', 'no');
+      map.cover();
       map.view('all', 500);
     };
     h.onclick = e => {

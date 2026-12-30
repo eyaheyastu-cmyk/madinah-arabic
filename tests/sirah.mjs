@@ -8,7 +8,7 @@ const here = f => new URL(f, import.meta.url);
 const FULL = fs.readdirSync(WEB + '/s').some(f => f.startsWith('full-'));
 const arabic = Object.fromEntries(JSON.parse(fs.readFileSync(here('../vendor/quran/ara-quransimple.json'), 'utf8')).quran.map(v => [`${v.chapter}:${v.verse}`, v.text]));
 const page = async (u, o = {}) => {
-  const p = await visitor(b, { store: { mode: 'bn', ...o.store }, width: o.width || 1280, height: o.height || 800, permissions: ['clipboard-read', 'clipboard-write'], ...(o.phone ? { isMobile: true, hasTouch: true } : {}) });
+  const p = await visitor(b, { store: { mode: 'bn', ...o.store }, width: o.width || 1280, height: o.height || 800, permissions: ['clipboard-read', 'clipboard-write'], ...(o.phone ? { isMobile: true, hasTouch: true } : {}), ...(o.still ? { reducedMotion: 'reduce' } : {}) });
   await p.goto(S + u);
   await ready(p);
   return p;
@@ -26,6 +26,25 @@ const select = (p, block, from, to, last = block) => p.evaluate(([b1, a, z, b2])
   r.setStart(...at(E[b1], a)); r.setEnd(...at(E[b2], z));
   const s = getSelection(); s.removeAllRanges(); s.addRange(r);
 }, [block, from, to, last]);
+/* what is wrong with the map as it stands: names under a button, cut by the edge or over each other; the chosen place or its words not to be seen */
+const messy = p => p.evaluate(() => {
+  const box = x => x.getBoundingClientRect(), on = (a, b, n) => a.left < b.right - n && b.left < a.right - n && a.top < b.bottom - n && b.top < a.bottom - n, m = box(document.querySelector('#srm'));
+  const over = [...document.querySelectorAll('#srmb button, #srst, #srmb .sr-mn')].filter(x => x.offsetParent).map(box);
+  const N = [...document.querySelectorAll('#srm .spt:not(.away) text, #srm .nt text')].filter(t => t.style.display != 'none' && box(t).width && on(box(t), m, 0)).map(t => [t.textContent, box(t), t.hasAttribute('transform')]);
+  const bad = N.flatMap(([t, a, turned], i) => [
+    over.some(b => on(a, b, 5)) && t + ' lies under a button',
+    (a.left < m.left - 1 || a.right > m.right + 1 || a.top < m.top - 6 || a.bottom > m.bottom + 6) && t + ' is cut',
+    ...N.slice(i + 1).map(([u, b, v]) => !turned && !v && on(a, b, 7) && `${t} lies over ${u}`),
+  ]).filter(Boolean);
+  const g = document.querySelector('#srm .spt.on');
+  if (g) {
+    const d = box(g.querySelector('.dot')), s = document.querySelector('#srst');
+    if (d.left < m.left || d.right > m.right || d.top < m.top || d.bottom > m.bottom || over.some(b => on(d, b, 2))) bad.push('the chosen place is hidden');
+    if (g.querySelector('text').style.display == 'none') bad.push('the chosen place has no name');
+    if (s.offsetParent && innerWidth < 861 && (m.top < 100 || box(s).bottom > innerHeight - 60)) bad.push('map and words do not fit the screen together');
+  }
+  return bad;
+});
 
 const jobs = [
   async () => {                                                                    // the start page
@@ -180,6 +199,28 @@ const jobs = [
       await end(p, `map (${width})`);
     }
   },
+  ...[[1280, 800], [820, 1100], [390, 800], [360, 640]].map(([width, height]) => async () => {   // every name on the map can be read, wherever it is moved to
+    const p = await page('map/', { width, height, phone: width < 700, still: true }), wrong = [];
+    await p.waitForTimeout(500);
+    const look = async (...name) => { await p.waitForTimeout(40); const bad = await messy(p); if (bad.length) wrong.push([...name, ...bad].join(', ')); };
+    for (const k of ['all', 'hijaz', 'makkah', 'madinah']) { await click(p, `[data-view="${k}"]`); await look(k); }
+    let steps = 0;
+    for (let i = 0; i < 13; i++) {
+      await click(p, '[data-way]', i);
+      for (let n = 1; n < 20; n++) {
+        await look('way ' + (i + 1), 'step ' + n);
+        steps++;
+        if (!(await p.$('#srst [data-go="1"]'))) break;
+        await click(p, '#srst [data-go="1"]');
+      }
+      await click(p, '[data-all]');
+    }
+    const places = await p.$$eval('[data-place]', E => E.map(e => e.dataset.place));
+    for (const k of places) { await click(p, `[data-place="${k}"]`); await look(k); }
+    check(`map (${width}) went everywhere`, steps > 40 && places.length == 33, [steps, places.length]);
+    check(`map (${width}) all names can be read`, !wrong.length, wrong);
+    await end(p, `map (${width}) names`);
+  }),
   async () => {                                                                    // the timeline
     for (const width of [1280, 390]) {
       const p = await page('timeline/', { width });
