@@ -10,7 +10,7 @@ const buildIndex = () => {
     ...QN.map((q, i) => ({ g: 3, h: 'read/' + (i + 1), a: q[3], n: surahName(i + 1), s: [`${q[5]}, ${bd(q[2])} আয়াত`, `${q[6]}, ${q[2]} verses`], x: ALSO[i + 1] })),
     ...ALL.map(v => ({ g: 4, h: v.li + 1 + '/w', a: v.a, n: [v.b, v.e], s: at(L[v.li]), x: `${v.t || ''} ${v.l || ''}` })),
     ...DU.map(d => ({ g: 5, h: 'quran/dua', n: [d.tb, d.te], s: [`সূরা ${d.sb} ${bd(d.r)}`, `${d.se} ${d.r}`] })),
-    ...MORE.filter(m => m[0] != 'tafheem' || mode != 'en').map(m => ({ g: 6, h: m[0], n: [m[2], m[3]], s: ['পাতা', 'page'] })),
+    ...MORE.filter(m => mode != 'en' || !BNONLY.test(m[0])).map(m => ({ g: 6, h: m[0], n: [m[2], m[3]], s: ['পাতা', 'page'] })),
   ].map(x => ({ ...x, k: norm(`${x.a || ''} ${x.n.join(' ')} ${x.s.join(' ')} ${x.x || ''}`) }));
 };
 const GROUPS = [['লেসন', 'Lessons'], ['নিয়ম', 'Rules'], ['১২৫ শব্দ', '125 words'], ['সূরা', 'Surahs'], ['শব্দ', 'Words'], ['দোয়া', 'Prayers'], ['পাতা', 'Pages']];
@@ -34,9 +34,10 @@ function finder() {
         ? GROUPS.map((g, i) => { const r = R.filter(x => x.g == i).slice(0, i == 4 ? 12 : 6); return r.length ? `<h3>${solo(...g)}</h3>${r.map(row).join('')}` : ''; }).join('')
         : `<p>${st('কিছু পাওয়া গেল না। অন্য বানানে চেষ্টা করুন।', 'Nothing found. Try another spelling.')}</p>`;
     if (raw.length < 3 || v) return;
-    $('#fr').insertAdjacentHTML('beforeend', `<button class="fi all" id="fa1">${icon(I.book)}<span>${solo('পুরো কুরআনে খুঁজুন: ', 'Search the whole Qur’an for ')}<b></b></span></button>`);
-    $('#fa1 b').textContent = raw;
+    $('#fr').insertAdjacentHTML('beforeend', `<button class="fi all" id="fa1">${icon(I.book)}<span>${solo('পুরো কুরআনে খুঁজুন: ', 'Search the whole Qur’an for ')}<b></b></span></button>${mode == 'en' ? '' : `<button class="fi all" id="fa2">${icon(I.dome)}<span>সীরাহ ও সাহাবায় খুঁজুন: <b></b></span></button>`}`);
+    for (const b of $$('.fi.all b', d)) b.textContent = raw;
     $('#fa1').onclick = () => { d.close(); searchVerses(raw); };
+    if ($('#fa2')) $('#fa2').onclick = () => { d.close(); srSearch(raw); };
   };
   $('#fq').oninput = find;
   $('#fr').onclick = e => {

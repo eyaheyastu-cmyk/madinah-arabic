@@ -1,0 +1,4 @@
+# The two verses woven into the belt on the first page of the section, as on the gilaf of the Kaaba.
+# verse | its words, exactly as they stand in the text of the Qur'an | what they mean
+33:21 | لَقَدْ كَانَ لَكُمْ فِي رَسُولِ اللَّهِ أُسْوَةٌ حَسَنَةٌ | আল্লাহর রসূলের মধ্যে তোমাদের জন্য আছে সুন্দর আদর্শ।
+9:100 | رَضِيَ اللَّهُ عَنْهُمْ وَرَضُوا عَنْهُ | আল্লাহ তাঁদের ওপর সন্তুষ্ট, তাঁরাও আল্লাহর ওপর সন্তুষ্ট।

@@ -1,6 +1,6 @@
 /* ---------- pages, clicks, keys, start ---------- */
 const P = {
-  home, lessons, abc, top: topPage, quran, read: reader, review, tables, words: wordsPage, me, tafheem, level,
+  home, lessons, abc, top: topPage, quran, read: reader, review, tables, words: wordsPage, me, tafheem, sirah, level,
   ...Object.fromEntries(INFOPAGES.map(k => [k, info(k)])), lost,
 };
 
@@ -77,7 +77,7 @@ addEventListener('afterprint', () => {
 });
 
 setMode(mode);
-if (BUILD) window.APP = { route, path, L, SU, meta: () => META, ready: () => Promise.all(wanted().map(loadAll)), sky, rosette, petals: PETALS, books: BOOKS };
+if (BUILD) window.APP = { route, path, L, SU, meta: () => META, ready: () => Promise.all(wanted().map(loadAll)), sky, rosette, petals: PETALS, books: BOOKS, sirah: { open: srOpen, needs: s => SR.needs(s), routes: () => SR.routes() } };
 else {
   setTheme();
   DOC.style.setProperty('--arz', store.get('arz', 1));
@@ -86,7 +86,7 @@ else {
      and so do they for a reader from Bangladesh; Tafheem is there in Bangla only */
   const old = SITE && !HASH && DOC.dataset.route == 'home' && location.hash ? here() : 'home';
   if (old != 'home') {
-    if (DOC.lang == 'en' && (old.startsWith('tafheem') || (!store.get('mode') && fromBangladesh()))) location.replace(langRoot('bn') + path(old));
+    if (DOC.lang == 'en' && (BNONLY.test(old) || (!store.get('mode') && fromBangladesh()))) location.replace(langRoot('bn') + path(old));
     else history.replaceState(null, '', to(old));
   }
   if (SITE && !HASH) takeOver(route); else route();

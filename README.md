@@ -10,11 +10,12 @@ A free website for learning Arabic to understand the Qur’an, in English and Ba
 - 123 lessons that follow the order of the Madinah Arabic Reader, books 1 to 8: words, grammar, conversations, verses, practice
 - 125 frequent words of the Qur’an, a dictionary, the alphabet, grammar tables
 - The whole Qur’an with 10 translations, pronunciation and recitation, plus short surahs word by word
+- Sirah and the companions, in Bangla: the life of the Prophet ﷺ and the stories of his companions, retold from three books in 477 short parts, with a map, a timeline, 60 people, 130 photographs, quizzes and games
 - Flashcards that come back when it is time, games, a level test, progress that stays on the reader’s own device
 - Works on phones and computers, without the internet, with a keyboard and with a screen reader
 - No account, no ads, no cookies, no tracking
 
-বাংলা আর ইংরেজিতে আরবি শেখার ফ্রি ওয়েবসাইট। মদিনা আরবি বই ১ থেকে ৮ ধরে ১২৩টা লেসন, কুরআনের ১২৫টা দরকারি শব্দ, আর অনুবাদসহ পুরো কুরআন।
+বাংলা আর ইংরেজিতে আরবি শেখার ফ্রি ওয়েবসাইট। মদিনা আরবি বই ১ থেকে ৮ ধরে ১২৩টা লেসন, কুরআনের ১২৫টা দরকারি শব্দ, আর অনুবাদসহ পুরো কুরআন। সাথে “সীরাহ ও সাহাবা”: নবীজি ﷺ এর জীবন আর সাহাবিদের গল্প সহজ বাংলায়, মানচিত্র, সময়রেখা আর আসল ছবিসহ।
 
 ## Build it
 
@@ -72,6 +73,7 @@ node tests/run.mjs quran       # one of them
 | `offline` | the site without the internet, and a new version arriving |
 | `copies` | the one-file copy, and the copy inside another page |
 | `tafheem` | the Tafheem pages fill the screen |
+| `sirah` | the Sirah section: reading, marks and notes, map, timeline, people, photos, games, search, backup |
 | `access` | accessibility, with axe |
 
 ## Where things are
@@ -81,10 +83,17 @@ node tests/run.mjs quran       # one of them
 | `content/` | everything that is taught, as plain text: see [content/README.md](content/README.md) |
 | `src/app/` | the app, one part per file, joined in the order of the numbers |
 | `src/css/` | the design; colours and sizes are in `00-tokens.css` |
+| `src/sirah/` | the Sirah section, code and design; a visitor gets it only when opening that section |
 | `src/shell.html`, `boot.js`, `sw.js` | the frame of a page, the first lines that run, the offline part |
 | `build/` | Python reads the content and prepares the fonts; Node writes the pages |
-| `pictures/`, `static/` | lesson pictures; the icon and the author’s photo |
+| `pictures/`, `static/` | lesson pictures, the photographs and the map of the Sirah section; the icon and the author’s photo |
 | `vendor/` | fonts, the Qur’an text and its translations, unchanged, with their licences |
+
+## The Sirah section and its books
+
+What the section tells is written in our own words, and that is all this repository and the website contain. The three books it is retold from belong to their publishers. On a computer that has them as files, `build/books.py` puts their complete text into `books/`, and a build made there gets one more button that shows a part as it stands in the book. `books/` is never committed, and `BOOKS=0 ./build.sh` leaves the complete books out even where the folder exists.
+
+`content/sirah/index.txt` (page numbers, length, who is named where, which verses are quoted) and `content/sirah/map.json` (coasts, rivers, heights) are made by `build/books.py` and `build/map.py`. The normal build only reads them.
 
 ## Sources and thanks
 
@@ -96,6 +105,9 @@ This is an independent project. It is not affiliated with the authors and publis
 - **Translations:** from [tanzil.net/trans](https://tanzil.net/trans/), for non-commercial use only; the rights stay with each translator. The list is in [vendor/quran/SOURCES.md](vendor/quran/SOURCES.md).
 - **Recitation:** streamed from [everyayah.com](https://everyayah.com).
 - **Tafheem pages:** shown live from [amartafheem.com](https://www.amartafheem.com), with permission.
+- **Sirah section:** retold from *Ar-Raheeq Al-Makhtum* by Safiur Rahman Mubarakpuri (Bangla translation by Khadija Akhter Rezayee), *The Noble Life of the Prophet* by Dr. Ali Muhammad As-Sallabi (English translation by Faisal Shafeeq) and *Hayatus Sahabah* by Muhammad Yusuf Kandhlawi (Bangla translation by Hafez Maulana Muhammad Zubair).
+- **Photographs of the Sirah section:** Wikimedia Commons, made smaller or cropped; author, licence and source of each are in [content/sirah/photos.txt](content/sirah/photos.txt) and beside each photograph.
+- **Map:** coasts and rivers from [Natural Earth](https://www.naturalearthdata.com), heights from [Terrain Tiles](https://registry.opendata.aws/terrain-tiles/) (SRTM and GMTED2010: NASA and USGS; ETOPO1: NOAA).
 - **Fonts:** Amiri, Scheherazade New, Alegreya, Commissioner, Noto Sans Bengali, Noto Serif Bengali (SIL Open Font License 1.1).
 - **Pictures:** based on Microsoft Fluent Emoji (MIT).
 

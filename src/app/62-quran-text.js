@@ -20,10 +20,12 @@ const harvest = doc => {
     for (const p of $$('[data-t]', v)) (QX[p.dataset.t] ??= [])[nth(+s, +a)] = p.textContent;
   }
 };
+/* a text that was packed into the copy that is one file */
+const unzip = z => new Response(new Blob([Uint8Array.from(atob(z), x => x.charCodeAt(0))]).stream().pipeThrough(new DecompressionStream('deflate'))).text();
 const loadAll = c => (whole[c] ??= (async () => {
   const z = $('#q-' + c)?.textContent.trim();
   let t;
-  if (z) t = await new Response(new Blob([Uint8Array.from(atob(z), x => x.charCodeAt(0))]).stream().pipeThrough(new DecompressionStream('deflate'))).text();
+  if (z) t = await unzip(z);
   else {
     await new Promise((ok, no) => {
       const s = document.createElement('script');

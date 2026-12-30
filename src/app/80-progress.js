@@ -36,6 +36,7 @@ function me() {
     const n = inBook(b).length, k = doneIn(b);
     return `<a data-bk="${b}" href="${to('lessons/' + b)}"><span>${solo(...bookName(b))}</span><span class="bar"><i style="width:${(k / n) * 100}%"></i></span><span>${N(k)}/${N(n)}</span></a>`;
   }).join('')}</div></div></div>
+${srMe()}
 <h2 class="mt4">${st('ব্যাজ', 'Badges')}</h2><div class="bdg">${BADGES.map(b => {
     const p = Math.min(1, b[3]());
     return `<div class="${p >= 1 ? 'on' : ''}">${em(b[0])}<b>${st(b[1], b[2])}</b>${p >= 1 ? `<span class="got">${icon(I.tick)}${solo('পেয়েছেন', 'Earned')}</span>` : `<span class="bar"><i style="width:${p * 100}%"></i></span>`}</div>`;
@@ -68,7 +69,7 @@ ${installBox()}${offlineBox()}
 }
 
 /* backup: everything as one piece of text. Reading one back checks each value before using it */
-const KEYS = ['done', 'seen', 'box', 'days', 'sura', 'act', 'goal', 'top', 'best', 'pos', 'taf'];
+const KEYS = ['done', 'seen', 'box', 'days', 'sura', 'act', 'goal', 'top', 'best', 'pos', 'taf', ...SRKEYS];
 const pack = () => JSON.stringify({ app: 'madinah-arabic', v: 1, ...Object.fromEntries(KEYS.map(k => [k, store.get(k, null)])) });
 function unpack(txt) {
   try {
@@ -87,6 +88,7 @@ function unpack(txt) {
     if (obj('taf')) store.set('taf', (taf = { fav: Array.isArray(o.taf.fav) ? o.taf.fav.filter(x => typeof x == 'string' && /^\d+:\d+$/.test(x) && ref(x)) : [], ...(ref(o.taf.last || '') ? { last: rkey(o.taf.last) } : {}) }));
     if (int(o.best, 999)) store.set('best', (best = o.best));
     if (typeof o.pos == 'string' && /^\d{1,3}\/[wrdqp]$/.test(o.pos) && L[parseInt(o.pos) - 1]) store.set('pos', o.pos);
+    srTake(o);
     toast('অগ্রগতি চলে এসেছে।', 'Your progress has been loaded.');
     me();
     shell('me');
@@ -95,6 +97,7 @@ function unpack(txt) {
   }
 }
 function forget() {
-  for (const k of [...KEYS, 'read']) if (k != 'goal' && k != 'taf') try { localStorage.removeItem('mdn_' + k); } catch {}
+  for (const k of [...KEYS, 'read']) if (!/^(goal|taf|srs|srm|srz|srt)$/.test(k)) try { localStorage.removeItem('mdn_' + k); } catch {}      // what was saved on purpose stays, notes too
   done = []; seen = {}; box = {}; days = []; sdone = []; act = {}; topk = []; best = 0;
+  SR?.again();
 }

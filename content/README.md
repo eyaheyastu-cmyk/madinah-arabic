@@ -43,3 +43,21 @@ The name of a picture is the name of a file in `pictures/`; `picture-names.txt` 
 | `translations.txt` | the translations offered; the texts are in `vendor/quran/translations/` |
 | `pages.txt` | the information pages: questions and answers, about, sources, privacy, terms, contact, accessibility |
 | `picture-extra.txt` | pictures used by the app itself |
+
+## The Sirah section: `sirah/`
+
+This section is in Bangla only. Each file explains its lines at the top.
+
+| File | What |
+|---|---|
+| `life.txt`, `raheeq.txt`, `sahaba.txt` | the three books in our own words: chapters, their parts, what to learn from them, questions with the right answer first |
+| `time.txt` | the timeline, by the age of the Prophet ﷺ |
+| `places.txt` | the places and the journeys on the map |
+| `people.txt` | the people, and the spellings they are found by |
+| `words.txt` | the words of the Sirah and what they mean |
+| `photos.txt` | the photographs: title, place, year, author, licence, source, caption |
+| `links.txt` | which pages of Hayatus Sahabah belong to a part of the other two books |
+| `belt.txt` | the two verses on the first page |
+| `index.txt`, `map.json` | made by `build/books.py` and `build/map.py`, not by hand |
+
+A part is named by its book, chapter and number: `life.5.3` is part 3 of chapter 5. When a part is added or taken away, `index.txt` has to be made again.

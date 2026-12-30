@@ -10,8 +10,8 @@ at = lambda *p: os.path.join(ROOT, *p)
 read = lambda *p: open(at(*p), encoding='utf-8').read()
 
 text = read('build/out/data.json') + ''.join(read('build/out/q', f'{c}.txt') for c in ('ar', 'lat', 'bn', 'en', 'id', 'tr', 'fr', 'es', 'sv'))
-for d, _, fs in os.walk(at('src')):
-    text += ''.join(read(d, f) for f in fs if f.endswith(('.js', '.html')))
+for d, _, fs in [*os.walk(at('src')), *os.walk(at('build/out/sirah'))]:
+    text += ''.join(read(d, f) for f in fs if f.endswith(('.js', '.html', '.json')))
 chars = set(text) | set('০১২৩৪৫৬৭৮৯।‘’“”…') | set(map(chr, range(0x20, 0x7f)))
 
 BENGALI, LATIN, EXTRA = 'U+964-965,U+980-9FF,U+200C-200D,U+25CC', 'U+20-FF,U+2010-201F,U+2026', 'U+100-17F,U+1E00-1EFF,U+2B0-2FF'
@@ -22,7 +22,7 @@ FONTS = [
     ('Commissioner', 'commissioner/commissioner-latin-ext-wght-normal', '400 700', EXTRA),
     ('Alegreya', 'alegreya/alegreya-latin-wght-normal', '700 800', LATIN),
     ('Alegreya', 'alegreya/alegreya-latin-ext-wght-normal', '700 800', EXTRA),
-    ('Amiri', 'amiri/amiri-arabic-400-normal', '400', ARABIC),
+    ('Amiri', 'amiri/amiri-arabic-400-normal', '400', ARABIC + ',U+FDFA'),
     ('Quran', 'scheherazade-new/scheherazade-new-arabic-400-normal', '400', ARABIC + ',U+FD3E-FD3F'),
     ('NSn', 'noto-sans-bengali/noto-sans-bengali-bengali-400-normal', '400', BENGALI),
     ('NSn', 'noto-sans-bengali/noto-sans-bengali-bengali-600-normal', '600', BENGALI),

@@ -148,7 +148,7 @@ job('home', async () => {
   await p.evaluate(() => scrollTo({ top: 0, behavior: 'instant' }));
   await p.locator('.apps a').first().tap();
   await p.waitForTimeout(400);
-  check('home a tile opens its page', at(p) == 'bn/alphabet/', at(p));
+  check('home a tile opens its page', at(p) == 'bn/sirah/', at(p));
   await p.end('home');
 });
 
@@ -175,12 +175,13 @@ job('inside', async () => {
       };
     });
     check(say('is there, before the books'), /এই অ্যাপে কী কী আছে|What is in this app/.test(o.title) && o.first && o.books == 8, o);
-    check(say('eight lines lead to eight pages'), o.links == 8 && o.answers.every(x => x == 200) && !o.low, o);
+    const lines = path ? 10 : 8;                                                 // two more in Bangla: the Sirah section and its map
+    check(say('each line leads to a page of its own'), o.links == lines && o.answers.every(x => x == 200) && !o.low, o);
     check(say('the numbers are true'), o.real.every(n => new RegExp(`(^|\\D)${n}(\\D|$)`).test(o.text)), [o.real, o.text]);
     check(say('and so is the number of verses'), o.said % 100 == 0 && o.said <= o.verses && o.said > o.verses - 100, [o.said, o.verses]);
     check(say('names the book it follows'), /মদিনা অ্যারাবিক রিডার|Madinah Arabic Reader/.test(o.text));
     check(say('the button goes where this reader begins'), o.go.startsWith(BASE + start), [o.go, start]);
-    check(say('fits the screen'), !(await wide(p)) && (screen == PHONE ? o.lines == 8 && !o.beside : o.lines == 4 && o.beside), [await wide(p), o.lines, o.beside]);
+    check(say('fits the screen'), !(await wide(p)) && (screen == PHONE ? o.lines == lines && !o.beside : o.lines == lines / 2 && o.beside), [await wide(p), o.lines, o.beside]);
     const tall = [];
     for (const [i, root, ref] of [[1, 'بيت', '106:3'], [2, 'شمس', '91:1'], [3, 'قمر', '55:5'], [0, 'قلم', '96:4']]) {
       const w = p.locator('.insw button').nth(i);
@@ -200,7 +201,7 @@ job('menu', async () => {
   await p.locator('#mb').tap();
   await p.waitForTimeout(300);
   const m = await p.evaluate(() => { const a = [...document.querySelectorAll('#menu .mtl a')], r = a.map(x => x.getBoundingClientRect()); return { tiles: a.length, links: document.querySelectorAll('#menu nav a').length, here: document.querySelector('#menu [aria-current="page"]')?.textContent, small: r.filter(x => x.height < 44 || x.width < 64).length, out: r.filter(x => x.right > innerWidth + 1).length }; });
-  check('menu every page is there', m.tiles == 13 && m.links >= 19 && !m.small && !m.out, m);
+  check('menu every page is there', m.tiles == 17 && m.links >= 23 && !m.small && !m.out, m);
   check('menu says where you are', m.here == 'লেসন', m);
   const theme = () => p.evaluate(() => document.documentElement.dataset.theme), t0 = await theme();
   await p.locator('#mdk').tap();
@@ -339,7 +340,7 @@ job('wide', async () => {
   await t.locator('#mb').tap();
   await t.waitForTimeout(300);
   const rows = await t.evaluate(() => [...document.querySelectorAll('#menu .mtl')].map(m => new Set([...m.children].slice(0, 4).map(a => Math.round(a.getBoundingClientRect().top))).size));
-  check('wide the menu on a tablet has its tiles in rows', rows.join() == '1,1,1', rows);
+  check('wide the menu on a tablet has its tiles in rows', rows.join() == '1,1,1,1', rows);
   await t.context().close();
 });
 

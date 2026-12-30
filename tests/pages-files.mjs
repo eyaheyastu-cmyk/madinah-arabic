@@ -12,6 +12,8 @@ for (const f of all) {
 const attr = (tag, a) => tag.match(new RegExp(`\\s${a}="([^"]*)"`))?.[1];
 const url = text['index.html'].match(/<link rel="canonical" href="([^"]+)"/)?.[1];
 const seen = { en: new Map(), bn: new Map() }, asked = new Map();
+/* the parts of the site that are in Bangla only, and the pages whose places the app itself draws when they are asked for */
+const bangla = p => /^(bn\/)?(tafheem|sirah)\//.test(p), drawn = f => /^(bn\/)?(tafheem\/|sirah\/(map|photos|timeline|people)\/)/.test(f);
 const exists = f => { if (!asked.has(f)) asked.set(f, fs.existsSync(path.join(WEB, f)) && fs.statSync(path.join(WEB, f)).isFile()); return asked.get(f); };
 
 for (const f of all) {
@@ -48,7 +50,7 @@ for (const f of all) {
     const [p, hash] = h.split('#'), to = p ? path.posix.join(dir, decodeURI(p)) + (p.endsWith('/') || /(^|\/)\.\.?$/.test(p) ? '/index.html' : '') : '/' + f;
     const g = path.posix.normalize(to).slice(1);
     check(f + ' broken link', exists(g), h);
-    if (hash && text[g] && m[1] == 'a') check(f + ' link to a missing place', ids[g].includes(decodeURIComponent(hash)) || /^(bn\/)?tafheem\//.test(g), h);
+    if (hash && text[g] && m[1] == 'a') check(f + ' link to a missing place', ids[g].includes(decodeURIComponent(hash)) || drawn(g) || (hash == 'quiz' && ids[g].includes('srqz')), h);
   }
   /* structured data */
   for (const m of t.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {
@@ -60,7 +62,7 @@ for (const f of all) {
     const here = url + f.replace('index.html', '');
     check(f + ' canonical', t.includes(`<link rel="canonical" href="${here}">`));
     const alt = Object.fromEntries([...t.matchAll(/<link rel="alternate" hreflang="([^"]+)" href="([^"]+)"/g)].map(m => [m[1], m[2]]));
-    if (f != 'bn/tafheem/index.html') {
+    if (!bangla(f)) {
       check(f + ' other language', alt[lang] == here && alt.en && alt.bn && alt['x-default'] == alt.en, alt);
       for (const l of ['en', 'bn']) check(f + ' other language exists', exists((alt[l] || '').slice(url.length) + 'index.html'), alt[l]);
     }
@@ -70,7 +72,9 @@ for (const f of all) {
 }
 /* the same pages in both languages */
 const en = pages.filter(p => !p.startsWith('bn/')), bn = pages.filter(p => p.startsWith('bn/')).map(p => p.slice(3));
-check('pages only in one language', JSON.stringify(bn.filter(p => !en.includes(p))) == '["tafheem/"]' && en.every(p => bn.includes(p)), { en: en.filter(p => !bn.includes(p)), bn: bn.filter(p => !en.includes(p)) });
+const alone = bn.filter(p => !en.includes(p));
+check('pages only in one language', alone.includes('tafheem/') && alone.includes('sirah/') && alone.every(bangla) && en.every(p => bn.includes(p)), { en: en.filter(p => !bn.includes(p)), bn: alone.filter(p => !bangla(p)) });
+check('no English page leads to a part that is only in Bangla', !en.some(p => /href="[^"]*sirah\//.test(text[p + 'index.html'].replace(/<link[^>]*>/g, ''))));
 /* the whole Qur'an is there */
 for (const l of ['', 'bn/']) {
   const n = pages.filter(p => new RegExp(`^${l}quran/\\d+-`).test(p)).reduce((k, p) => k + (text[p + 'index.html'].match(/<article class="rv"/g) || []).length, 0);
@@ -84,7 +88,8 @@ for (const f of ['en.webmanifest', 'bn.webmanifest']) {
 }
 const sw = read('sw.js');
 check('service worker', !/%VERSION%|\/\*(SHELL|DATA)\*\//.test(sw));
-for (const m of sw.matchAll(/\["[^\]]+\]/g)) for (const x of JSON.parse(m[0])) check('service worker file', exists(x), x);
+for (const m of sw.matchAll(/(\w+) ?= ?(\["[^\]]+\])/g)) for (const x of JSON.parse(m[2])) check('service worker file', exists(x) || exists('s/' + x), x);
+check('service worker files', (sw.match(/\w+ ?= ?\["/g) || []).length == 3);
 if (url) {
   const map = read('sitemap.xml'), locs = [...map.matchAll(/<loc>([^<]+)/g)].map(m => m[1]);
   const open = pages.filter(p => !/name="robots" content="noindex"/.test(text[p + 'index.html']));

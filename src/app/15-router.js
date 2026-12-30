@@ -3,7 +3,7 @@
    to(route) gives the link for it, nav(route) goes there. */
 const PAGES = {
   home: '', lessons: 'lessons/', abc: 'alphabet/', top: '125-words/', quran: 'quran/', review: 'practice/', tables: 'grammar-tables/',
-  words: 'dictionary/', me: 'progress/', tafheem: 'tafheem/', level: 'find-your-level/', about: 'about/', faq: 'faq/', sources: 'sources/',
+  words: 'dictionary/', me: 'progress/', tafheem: 'tafheem/', sirah: 'sirah/', level: 'find-your-level/', about: 'about/', faq: 'faq/', sources: 'sources/',
   privacy: 'privacy/', terms: 'terms/', contact: 'contact/', accessibility: 'accessibility/',
 };
 const QSUB = { words: 'word-by-word', dua: 'prayers', all: 'examples', saved: 'saved' };
@@ -21,11 +21,12 @@ function path(r) {
   if (h == 'quran') return 'quran/' + (!s ? '' : QSUB[s] ? QSUB[s] + '/' : `word-by-word/${wslug(+s)}/`);
   if (h == 'read') { const [a, b] = s.split(':'); return `quran/${rslug(a)}/` + (b ? '#' + b : ''); }
   if (h == 'review') return 'practice/' + (s ? GSUB[s] + '/' : '');
+  if (h == 'sirah') return 'sirah/' + srPath(s);
   return (PAGES[h] ?? '') + (s ? '#' + s : '');
 }
 /* the other way round; null when the address is not one of ours */
 function unpath(p, hash = '') {
-  const [a, b, c] = p.replace(/index\.html$/, '').replace(/^\/|\/$/g, '').split('/');
+  const [a, b, c, d] = p.replace(/index\.html$/, '').replace(/^\/|\/$/g, '').split('/');
   try { hash = decodeURIComponent(hash.replace(/^#/, '')); } catch { hash = ''; }      // a link that was cut off
   if (!a) return older(hash);
   if (a == 'lessons') {
@@ -43,6 +44,7 @@ function unpath(p, hash = '') {
     return QN[s - 1] ? 'read/' + s + (v > 0 && v <= QN[s - 1][2] ? ':' + v : '') : null;
   }
   if (a == 'practice') return b ? (flip(GSUB)[b] ? 'review/' + flip(GSUB)[b] : null) : 'review';
+  if (a == 'sirah') return srUnpath([b, c, d], hash);
   const k = flip(PAGES)[a + '/'];
   return k ? k + (k == 'tafheem' && hash ? '/' + hash : '') : null;
 }
@@ -57,9 +59,9 @@ function older(hash) {
 }
 const langRoot = (l = DOC.lang) => ROOT + (l == 'bn' ? 'bn/' : '');
 const to = r => (!HASH ? langRoot() + path(r) : (SITE ? langRoot() + 'index.html' : '') + '#' + r);
-/* this page in the other language; the Tafheem pages are Bangla only, so from there English opens the Qur'an */
+/* this page in the other language; Tafheem and the Sirah are in Bangla only, so from there English opens the Qur'an or the home page */
 const other = l => {
-  const r = l == 'en' && cur.startsWith('tafheem') ? 'quran' : cur;
+  const r = l != 'en' ? cur : cur.startsWith('tafheem') ? 'quran' : cur.startsWith('sirah') ? 'home' : cur;
   return langRoot(l) + (HASH ? 'index.html#' + r : path(r));
 };
 const here = () => {
@@ -84,7 +86,7 @@ const toTop = () => scrollTo({ top: 0, behavior: calm.matches || scrollY > inner
    surah and neighbouring lessons are one place. Every address that was visited keeps its own way back in history.state, and how far
    the page was read: a weak phone drops a page that is not looked at and loads it again, and then nothing else remembers. */
 let trail = { n: 0 };
-const place = r => { const [h] = r.split('/'); return +h ? 'lesson' : h == 'read' || h == 'tafheem' ? h : r; };
+const place = r => { const [h, s = ''] = r.split('/'); return +h ? 'lesson' : h == 'read' || h == 'tafheem' ? h : h == 'sirah' ? 'sirah/' + srPlace(s) : r; };
 function follow(was, now) {
   if (history.state?.n != null) trail = history.state;                             // back, forward, or loaded again
   else {
@@ -93,7 +95,7 @@ function follow(was, now) {
   }
 }
 
-let cur = '', shown = 0, lastY = 0, popped = false;
+let cur = '', shown = 0, lastY = 0, popped = false, landing = 0;                   // landing: how far down the page opens
 const pos = {};
 const spot = () => ({ y: Math.round(HASH ? lastY : scrollY), v: cur.startsWith('read/') && store.get('read') });      // v: in a surah the verse is surer than the height
 /* loaded again, the browser itself finds the place; while the app is here, the app does */
@@ -103,7 +105,7 @@ document.addEventListener('visibilitychange', () => finds(document.hidden ? 'aut
 addEventListener('pageshow', e => e.persisted && finds('manual'));
 addEventListener('scroll', () => { lastY = scrollY; }, { passive: true });
 addEventListener('popstate', () => {
-  popped = true;
+  popped = history.state != null;                                                  // without a state it is a new address, typed or set, and not the way back
   if (!HASH) route();
 });
 addEventListener('hashchange', () => { if (HASH) { route(); popped = false; } });
@@ -142,21 +144,23 @@ function route(force) {
   window.topSync = window.readTo = window.rscroll = null;
   if (RE.k && !RE.flow) rstop();
   if (window.speechSynthesis && !BUILD) speechSynthesis.cancel();
-  const stay = same && !force && $('#lesson');
+  const stay = same && !force && $('#lesson'), old = back && (pos[key] || history.state) || {};
+  landing = old.y || 0;
   const m = stay ? step(s) : P[h] ? P[h](s || '') : lesson(+h, s);
   shown++;
   meta(m);
   shell(h);
-  if (first && !BUILD) { if (s && !DOC.dataset.route?.includes('/' + s)) land(h, s); return m; }
+  if (first && !BUILD) { if (s && !DOC.dataset.route?.includes('/' + s)) land(h, s); if (!scrollY) arrive(m); return m; }
   if (force) return m;
   if (!stay) { main.classList.remove('go'); void main.offsetWidth; main.classList.add('go'); }
-  const old = back && (pos[key] || history.state) || {};
   if (stay) jump(back ? old.y || 0 : $('.steps').offsetTop - 62);
   else if (h == 'read' && old.y > 400 && parseInt(old.v) == parseInt(s)) window.readTo(old.v, true);
-  else if (!(h == 'read' && s && !back)) jump(old.y || 0);
+  else if (!(h == 'read' && s && !back)) { jump(old.y || 0); if (!back) arrive(m); }
   if (!BUILD) main.focus({ preventScroll: true });
   return m;
 }
+/* a page may open at a place further down: m.at finds it */
+const arrive = m => m?.at?.()?.scrollIntoView({ block: 'start', behavior: 'instant' });
 /* a link straight to a step of a lesson */
 const land = (h, s) => { if (+h && s != 'w') jump($('.steps').offsetTop - 62); };
 

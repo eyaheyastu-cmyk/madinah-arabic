@@ -1,0 +1,434 @@
+/* The Sirah section: its pages, the reader with marks and notes, the map, the games and the search.
+   Where the complete books are there (books/, see README), their pages are compared with their source too. */
+import fs from 'node:fs';
+import { BASE, WEB, browser, check, finish, many, ready, visitor, wide } from './help.mjs';
+
+const b = await browser(), S = BASE + 'bn/sirah/';
+const here = f => new URL(f, import.meta.url);
+const FULL = fs.readdirSync(WEB + '/s').some(f => f.startsWith('full-'));
+const arabic = Object.fromEntries(JSON.parse(fs.readFileSync(here('../vendor/quran/ara-quransimple.json'), 'utf8')).quran.map(v => [`${v.chapter}:${v.verse}`, v.text]));
+const page = async (u, o = {}) => {
+  const p = await visitor(b, { store: { mode: 'bn', ...o.store }, width: o.width || 1280, height: o.height || 800, permissions: ['clipboard-read', 'clipboard-write'], ...(o.phone ? { isMobile: true, hasTouch: true } : {}) });
+  await p.goto(S + u);
+  await ready(p);
+  return p;
+};
+const click = (p, s, n = 0) => p.evaluate(([s, n]) => { const x = document.querySelectorAll(s)[n]; if (!x) throw Error('no ' + s); x.click(); }, [s, n]);
+const stored = (p, k) => p.evaluate(k => JSON.parse(localStorage.getItem('mdn_' + k)), k);
+const text = (p, s) => p.$eval(s, x => x.textContent.trim().replace(/\s+/g, ' ')).catch(() => null);
+const count = (p, s) => p.$$eval(s, x => x.filter(e => e.getClientRects().length).length);
+const end = async (p, name) => { check(name + ' error', !p.problems.length, p.problems); const w = await wide(p); check(name + ' is as wide as the screen', !w, w); await p.context().close(); };
+const latin = s => s.replace(/[০-৯]/g, d => '০১২৩৪৫৬৭৮৯'.indexOf(d));
+/* select letters from..to of a paragraph, as a finger or a mouse would */
+const select = (p, block, from, to, last = block) => p.evaluate(([b1, a, z, b2]) => {
+  const at = (el, n) => { const w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT); while (w.nextNode()) { if (n <= w.currentNode.data.length) return [w.currentNode, n]; n -= w.currentNode.data.length; } };
+  const E = document.querySelectorAll('#srb [data-b]'), r = document.createRange();
+  r.setStart(...at(E[b1], a)); r.setEnd(...at(E[b2], z));
+  const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+}, [block, from, to, last]);
+
+const jobs = [
+  async () => {                                                                    // the start page
+    for (const width of [1280, 390]) {
+      const p = await page('', { width });
+      const o = await p.evaluate(() => ({ arch: [...document.querySelectorAll('.sr-arc a')].map(a => a.getAttribute('href')), belt: [...document.querySelectorAll('.sr-belt .ar')].map(x => x.textContent), books: document.querySelectorAll('.sr-bc').length, age: document.querySelector('#sra h3').textContent }));
+      check(`start (${width}) three doors and three books`, o.arch.length == 3 && o.books == 3, o);
+      check(`start (${width}) the belt is the Qur'an's own text`, o.belt.length == 2 && arabic['33:21'].includes(o.belt[0]) && arabic['9:100'].includes(o.belt[1]), o.belt);
+      await p.evaluate(() => { const r = document.querySelector('#srr'); r.value = r.max; r.dispatchEvent(new Event('input', { bubbles: true })); });
+      await p.waitForTimeout(400);
+      const last = await text(p, '#sra h3');
+      await click(p, '#sra [data-srstep="-1"]');
+      await p.waitForTimeout(400);
+      const before = await text(p, '#sra h3');
+      check(`start (${width}) the life year by year`, last && before && last != o.age && before != last, [o.age, last, before]);
+      await end(p, `start (${width})`);
+    }
+  },
+  async () => {                                                                    // a book and a chapter
+    const p = await page('noble-life/');
+    check('book has all its chapters', (await count(p, '.sr-cc')) == 22, await count(p, '.sr-cc'));
+    await click(p, '.sr-vh [data-v]', 1);
+    await p.waitForTimeout(200);
+    check('book as a list has all its parts', (await count(p, '.sr-toc li a')) == 174, await count(p, '.sr-toc li a'));
+    await p.goto(S + 'noble-life/5/');
+    await ready(p);
+    check('chapter has its parts, lessons and people', (await count(p, '.sr-ur')) == 7 && (await count(p, '.ls li')) >= 3 && (await count(p, '.sr-pn')) > 3);
+    await end(p, 'book');
+  },
+  async () => {                                                                    // reading: words, saving, finishing, the quiz of a chapter
+    const p = await page('noble-life/5/3/', { store: { srt: 's' } });
+    await click(p, '.sr-w');
+    await p.waitForTimeout(300);
+    check('unit a hard word is explained', (await count(p, '#sheet[open] .sr-wa')) == 1);
+    await p.keyboard.press('Escape');
+    await click(p, '[data-srsave="life.5.3"]');
+    check('unit is saved', (await stored(p, 'srs'))?.includes('life.5.3') && (await p.getAttribute('[data-srsave="life.5.3"]', 'aria-pressed')) == 'true');
+    await click(p, '#srsz');
+    await p.waitForTimeout(300);
+    const s0 = await p.$eval('#srb p', x => parseFloat(getComputedStyle(x).fontSize));
+    await p.evaluate(() => { const r = document.querySelector('#srz1'); r.value = 1.4; r.dispatchEvent(new Event('input', { bubbles: true })); });
+    const s1 = await p.$eval('#srb p', x => parseFloat(getComputedStyle(x).fontSize));
+    check('unit letters grow', s1 > s0 * 1.3 && (await stored(p, 'srz')) == 1.4, [s0, s1]);
+    await p.keyboard.press('Escape');
+    await click(p, '#srtoc');
+    await p.waitForTimeout(300);
+    check('unit list of the book', (await count(p, '#sheet[open] details')) == 22 && (await text(p, '#sheet [aria-current]')) == 'ইয়াসরিবের ছয় তরুণ', await text(p, '#sheet [aria-current]'));
+    await p.keyboard.press('Escape');
+    await click(p, '#srd');
+    await p.waitForFunction(() => location.pathname.endsWith('/noble-life/5/4/'));
+    check('unit read leads to the next', (await stored(p, 'srd'))?.['life.5.3'], await stored(p, 'srd'));
+    await p.keyboard.press('ArrowLeft');
+    await p.waitForFunction(() => location.pathname.endsWith('/noble-life/5/3/'));
+    check('unit says that it was read', (await p.getAttribute('#srd', 'aria-pressed')) == 'true');
+    /* the last part of a chapter: its questions come by themselves */
+    await p.evaluate(() => { const o = JSON.parse(localStorage.getItem('mdn_srd')); for (const n of [1, 2, 4, 5, 6]) o['life.5.' + n] = 1; localStorage.setItem('mdn_srd', JSON.stringify(o)); });
+    await p.goto(S + 'noble-life/5/7/');
+    await ready(p);
+    await click(p, '#srd');
+    await p.waitForSelector('.sr-qz .ops', { timeout: 6000 });
+    const n = +latin((await text(p, '.sr-qz .med, .sr-qz [role="progressbar"] + *')) || '').split('/').pop() || 0;
+    for (let i = 0; i < 12 && !(await p.$('.sr-qz .fin')); i++) {
+      await click(p, '.sr-qz .ops button:not(:disabled)');
+      await p.waitForTimeout(250);
+      await p.evaluate(() => document.querySelector('.sr-qz .fb button, .sr-qz #qn')?.click());
+      await p.waitForTimeout(250);
+    }
+    check('chapter quiz comes to its end', !!(await p.$('.sr-qz .fin')), n);
+    await end(p, 'unit');
+  },
+  async () => {                                                                    // marks and notes
+    const id = 'life.5.3', p = await page('noble-life/5/3/', { store: { srt: 's' } });
+    const T = await p.$$eval('#srb [data-b]', E => E.map(e => e.textContent));
+    await select(p, 1, 5, 25);
+    await p.waitForSelector('#srsel:not([hidden])');
+    await click(p, '#srsel [data-c="2"]');
+    let m = await stored(p, 'srm');
+    const want = T[1].slice(5, 25).trim();
+    check('mark is kept', m?.[id]?.length == 1 && m[id][0][4] == 2 && m[id][0][5] == want, m);
+    check('mark is drawn', (await p.$$eval('#srb mark.m2', E => E.map(e => e.textContent).join(''))) == want);
+    check('mark leaves the text as it was', (await p.$$eval('#srb [data-b]', E => E.map(e => e.textContent))).join('|') == T.join('|'));
+    await select(p, 1, 15, 40);                                                    // one more over its end: they become one
+    await p.waitForTimeout(350);
+    await click(p, '#srsel [data-c="1"]');
+    m = await stored(p, 'srm');
+    check('marks that overlap become one', m[id].length == 1 && m[id][0][4] == 1 && m[id][0][5].startsWith(want.slice(0, 8)) && m[id][0][5].length > want.length, m);
+    await select(p, 2, 10, 12, 3);                                                 // over two paragraphs, with a note
+    await p.waitForTimeout(350);
+    await click(p, '#srsel [data-do="note"]');
+    await p.waitForTimeout(300);
+    await p.fill('#srno', 'আমার কথা <b>');
+    await click(p, '#srns');
+    m = await stored(p, 'srm');
+    check('note over two paragraphs', m[id].length == 3 && m[id].filter(k => k[6] == 'আমার কথা <b>').length == 1, m);
+    await p.reload();
+    await ready(p);
+    check('marks are there after loading again', (await p.$$eval('#srb mark', E => new Set(E.map(e => e.dataset.m)).size)) == 3);
+    await click(p, '#srb mark');
+    await p.waitForTimeout(100);
+    await click(p, '#srsel [data-do="copy"]');
+    await p.waitForTimeout(200);
+    const c = await p.evaluate(() => navigator.clipboard.readText());
+    check('copy says where it is from', c.startsWith('“') && c.includes('মহান জীবন') && /পৃষ্ঠা [০-৯]/.test(c), c);
+    await p.goto(S + 'saved/');
+    await ready(p);
+    check('saved page lists marks and notes', (await count(p, '.sr-mk section > div')) == 3 && (await text(p, '.sr-mk p')) == 'আমার কথা <b>', await text(p, '.sr-mk'));
+    await click(p, '.sr-mk section > div:last-of-type > a');
+    await p.waitForSelector('#srb mark');
+    await p.waitForTimeout(300);
+    const y = await p.$eval('#srb [data-b="3"]', x => x.getBoundingClientRect().top);
+    check('a mark leads back to its place', y > 60 && y < 420, y);
+    await click(p, '#srb mark');
+    await p.waitForTimeout(100);
+    await click(p, '#srsel [data-do="off"]');
+    check('mark is removed', (await stored(p, 'srm'))[id].length == 2);
+    await end(p, 'marks');
+  },
+  async () => {                                                                    // the map
+    for (const width of [1280, 390]) {
+      const p = await page('map/', { width, phone: width < 700 });
+      await p.waitForTimeout(500);
+      const box = () => p.$eval('#srm', x => x.getAttribute('viewBox').split(' ').map(Number));
+      const names = () => p.$$eval('#srm .spt:not(.away) text', E => E.filter(e => e.style.display != 'none').map(e => e.textContent));
+      const N = await names();
+      check(`map (${width}) names the large places`, ['মক্কা', 'মদিনা', 'তায়েফ', 'বদর'].every(x => N.includes(x)), N);
+      const v0 = await box();
+      await click(p, '[data-view="madinah"]');
+      await p.waitForTimeout(1200);
+      const v1 = await box(), M1 = await names();
+      check(`map (${width}) comes close to Madinah`, v1.every(Number.isFinite) && v1[2] < v0[2] / 20 && ['উহুদ', 'কুবা', 'মদিনা'].every(x => M1.includes(x)), [v1, M1]);
+      check(`map (${width}) has a finer picture there`, /madinah-day/.test(await p.getAttribute('[data-sheet="madinah"]', 'href')));
+      await click(p, '[data-zoom="2"]');
+      await p.waitForTimeout(600);
+      check(`map (${width}) goes away again`, (await box())[2] > v1[2] * 1.7, await box());
+      await click(p, '[data-view="all"]');
+      await p.waitForTimeout(900);
+      /* a journey, step by step to its end */
+      await click(p, '[data-way]', 4);
+      await p.waitForTimeout(900);
+      const steps = await p.$$eval('.sr-js button', E => E.length);
+      let n = 1;
+      while (n < 20 && (await p.$('#srst [data-go="1"]'))) { await click(p, '#srst [data-go="1"]'); await p.waitForTimeout(120); n++; }
+      await p.waitForTimeout(1500);
+      const o = await p.evaluate(() => { const g = [...document.querySelectorAll('#srway .go')], s = document.querySelector('#srm').getBoundingClientRect(), d = document.querySelector('#srm .spt.on .dot').getBoundingClientRect(), b = document.querySelector('#srst').getBoundingClientRect(); return { drawn: g.filter(x => x.matches('.done, .now')).length, all: g.length, read: document.querySelector('#srst a')?.getAttribute('href'), hash: location.hash, seen: d.left > s.left && d.right < s.right && d.top > s.top && d.bottom < b.top + 4 }; });
+      check(`map (${width}) a journey to its end`, n == steps && o.drawn == o.all && o.read && o.hash == '#hijrah' && o.seen, [n, steps, o]);
+      await click(p, '[data-all]');
+      await p.waitForTimeout(700);
+      check(`map (${width}) back to the list`, (await count(p, '[data-way]')) == 13 && !(await p.$('#srway path')));
+      await click(p, '[data-place="badr"]');
+      await p.waitForTimeout(800);
+      check(`map (${width}) tells about a place`, (await text(p, '#srmp h2')) == 'বদর' && (await count(p, '#srmp .sr-lk')) >= 2);
+      await end(p, `map (${width})`);
+    }
+  },
+  async () => {                                                                    // the timeline
+    for (const width of [1280, 390]) {
+      const p = await page('timeline/', { width });
+      const o = await p.evaluate(() => {
+        const R = [...document.querySelectorAll('.sr-ev > div, .sr-ey, .sr-era > h2')].map(x => [x.className || x.parentNode.id, x.getBoundingClientRect()]), hit = [];
+        R.forEach(([a, r], i) => R.slice(i + 1).forEach(([b, s]) => { if (r.left < s.right - 1 && s.left < r.right - 1 && r.top < s.bottom - 1 && s.top < r.bottom - 1) hit.push(a + '/' + b); }));
+        return { n: document.querySelectorAll('.sr-ev').length, hit };
+      });
+      check(`timeline (${width}) nothing lies over another`, o.n == 42 && !o.hit.length, o);
+      await click(p, '#sre [data-v="2"]');
+      const era = await count(p, '.sr-ev');
+      check(`timeline (${width}) one time alone`, era > 10 && era < 30 && (await count(p, '.sr-era')) == 1, era);
+      const at = () => p.$eval('#e26', x => x.getBoundingClientRect().top);
+      await p.evaluate(() => { location.hash = '26'; });                          // an address changed by hand on the open page
+      await p.waitForTimeout(300);
+      const y1 = await at();
+      const q = await page('timeline/#26', { width }), y2 = await q.$eval('#e26', x => x.getBoundingClientRect().top);
+      await q.context().close();
+      check(`timeline (${width}) opens at an event`, [y1, y2].every(y => y > 40 && y < 300), [y1, y2]);
+      await end(p, `timeline (${width})`);
+    }
+  },
+  async () => {                                                                    // people, photos, words, verses
+    const p = await page('people/');
+    check('people are all there', (await count(p, '.sr-pc1')) == 60);
+    await click(p, '.sr-kd button', 5);
+    const some = await count(p, '.sr-pc1');
+    check('people of one kind', some > 3 && some < 40, some);
+    await p.goto(S + 'people/umar/');
+    await ready(p);
+    check('person has all three books', (await count(p, '.sr-wh')) == 3 && (await count(p, '.sr-wh .sr-lk')) >= 20, await count(p, '.sr-wh .sr-lk'));
+    await p.goto(S + 'photos/');
+    await ready(p);
+    check('photos are all there', (await count(p, '#srga button')) == 130);
+    await click(p, '#srga button', 3);
+    await p.waitForTimeout(300);
+    const t1 = await text(p, '#sheet h2');
+    await click(p, '#sheet .foot2 button', 1);
+    await p.waitForTimeout(200);
+    const o = await p.evaluate(() => ({ t: document.querySelector('#sheet h2').textContent, by: document.querySelector('#sheet .src').textContent, a: [...document.querySelectorAll('#sheet .src a')].pop().href, img: document.querySelector('#sheet img').src }));
+    check('photo is shown with author, licence and source', t1 && o.t != t1 && /ছবি: .+, লাইসেন্স: .+/.test(o.by) && o.a.startsWith('https://commons.wikimedia.org/wiki/File:'), o);
+    await p.keyboard.press('Escape');
+    await p.goto(S + 'about/');
+    await ready(p);
+    const L = await p.$$eval('.sr-crd li', E => E.map(e => [e.textContent, ...[...e.querySelectorAll('a')].map(a => a.href)]));
+    const wrong = L.filter(([t, ...a]) => !a.at(-1).startsWith('https://commons.wikimedia.org/wiki/File:') || (/Public domain/.test(t) ? a.length != 1 : a.length != 2 || !/^https:\/\/creativecommons\.org\/(licenses\/by(-sa)?\/\d\.\d\/(igo\/)?|publicdomain\/zero\/1\.0\/)$/.test(a[0])));
+    check('every photo has its licence and its source', L.length == 130 && !wrong.length, [L.length, wrong]);
+    await p.goto(S + 'words/');
+    await ready(p);
+    await p.fill('.sr-sf input', 'হিজরত');
+    await p.waitForTimeout(200);
+    const w = await count(p, '.sr-wd');
+    check('words can be searched', w > 0 && w < 12, w);
+    await p.goto(S + 'verses/');
+    await ready(p);
+    await click(p, '.sr-vs summary', 1);
+    await click(p, '.sr-vs details[open] [data-cite]');
+    await p.waitForTimeout(700);
+    check('verse opens from the list', (await count(p, 'dialog[open] .ar')) > 0);
+    await end(p, 'people and photos');
+  },
+  async () => {                                                                    // the games
+    const p = await page('games/order/'), T = JSON.parse(fs.readFileSync(here('../build/out/sirah/index.json'), 'utf8')).time;
+    for (const slip of [0, 1]) {
+      const order = await p.$$eval('.sr-op [data-i]', E => E.map(x => +x.dataset.i).sort((a, b) => a - b));
+      check('order never asks two events of one year', order.every((x, i) => !i || T[x][1] != T[order[i - 1]][1] || T[x][0] != T[order[i - 1]][0]), order.map(i => T[i][3]));
+      if (slip) await click(p, `.sr-op [data-i="${order[4]}"]`);
+      for (const i of order) { await click(p, `.sr-op [data-i="${i}"]`); await p.waitForTimeout(60); }
+      const s = await text(p, '.sr-fn .score');
+      check('order counts slips', s == (slip ? '৪/৫' : '৫/৫'), s);
+      await click(p, '#srag');
+      await p.waitForTimeout(100);
+    }
+    for (const g of ['who', 'quiz']) {
+      await p.goto(S + `games/${g}/`);
+      await ready(p);
+      await p.waitForSelector('#srgm .ops');
+      let n = 0;
+      while (n < 14 && !(await p.$('#srgm .fin'))) {
+        const o = await p.$$eval('#srgm .ops button', E => E.map(e => e.textContent.trim()));
+        check(`${g} answers differ`, new Set(o).size == o.length && o.length > 1, o);
+        await click(p, '#srgm .ops button');
+        await p.waitForTimeout(120);
+        await p.evaluate(() => document.querySelector('#srgm .fb button')?.click());
+        await p.waitForTimeout(120);
+        n++;
+      }
+      check(`${g} comes to its end`, !!(await p.$('#srgm .fin')) && n >= 8, n);
+    }
+    for (const width of [1280, 390]) {
+      await p.setViewportSize({ width, height: 800 });
+      await p.goto(S + 'games/where/');
+      await p.reload();
+      await ready(p);
+      await p.waitForSelector('#srm');
+      await p.waitForTimeout(400);
+      const K = JSON.parse(fs.readFileSync(here('../build/out/sirah/index.json'), 'utf8')).place;
+      for (let i = 0; i < 7; i++) {
+        await p.waitForTimeout(650);
+        const k = await p.evaluate(P => { const t = document.querySelector('#srwq b').textContent; return Object.keys(P).find(k => P[k] == t); }, Object.fromEntries(Object.entries(K).map(([k, v]) => [k, v[0]])));
+        await p.evaluate(() => document.querySelector('.sr-gq').scrollIntoView({ block: 'center' }));
+        const d = await p.$eval(`#srm .spt[data-pl="${k}"] .dot`, x => { const r = x.getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2]; });
+        await p.mouse.click(...d);
+        await p.waitForTimeout(80);
+        await click(p, '#srnx');
+      }
+      const s = await text(p, '.sr-fn .score');
+      check(`where (${width}) every place can be found`, s == '৭/৭', s);
+    }
+    await end(p, 'games');
+  },
+  async () => {                                                                    // the search
+    const p = await page('search/');
+    await p.fill('#srq', 'হিজরত');
+    await p.waitForSelector('#srr2 .sr-rt a');
+    const o = await p.evaluate(() => ({ kinds: [...document.querySelectorAll('#srr1 h2')].map(x => x.firstChild.data), found: document.querySelectorAll('#srr2 a').length, lit: document.querySelectorAll('#srr2 mark').length, to: document.querySelector('#srr2 a').getAttribute('href') }));
+    check('search finds events, places and texts', ['অধ্যায়', 'লেখা', 'ঘটনা'].every(k => o.kinds.includes(k)) && o.found > 10 && o.lit > 10, o);
+    await click(p, '#srr2 a');
+    await p.waitForSelector('#srb');
+    await p.waitForTimeout(300);
+    check('search leads to the paragraph', await p.evaluate(() => { const y = document.querySelector(`#srb [data-b="${location.hash.slice(2)}"]`)?.getBoundingClientRect().top; return y > 40 && y < 600; }), await p.evaluate(() => location.href));
+    await p.goBack();
+    await p.waitForSelector('#srq');
+    check('search remembers what was asked', (await p.inputValue('#srq')) == 'হিজরত');
+    await p.fill('#srq', 'ওমর');
+    await p.waitForTimeout(100);
+    check('search finds people', (await text(p, '#srr1 h2'))?.startsWith('মানুষ'));
+    await p.fill('#srq', 'কখগঘঙচছ');
+    await p.waitForTimeout(700);
+    check('search says when nothing is found', (await count(p, '#srr2 .emp')) == 1);
+    await end(p, 'search');
+  },
+  async () => {                                                                    // what the reader did goes along to another device
+    const day = Math.round(Date.now() / 864e5), o = await page('noble-life/5/3/', { store: { srt: 's' } });
+    const mark = ['s', 1, 5, 25, 2, await o.$eval('#srb [data-b="1"]', x => x.textContent.slice(5, 25)), 'আমার নোট'];
+    await o.context().close();
+    const mine = { srd: { 'life.5.3': day, 'sahaba.11.2': day }, srs: ['raheeq.7.3'], srm: { 'life.5.3': [mark] }, srp: { r: 'life.5.3', t: 'ইয়াসরিবের ছয় তরুণ' }, srz: 1.2, srt: 's' };
+    const p = await page('../progress/', { store: mine });
+    check('progress page counts the parts read', /১\/১৭৪/.test(await text(p, 'main')) && /১\/২১৯/.test(await text(p, 'main')));
+    await click(p, '#cy');
+    await p.waitForTimeout(150);
+    const code = JSON.parse(await p.evaluate(() => navigator.clipboard.readText()));
+    await end(p, 'progress');
+    const q = await page('../progress/');
+    Object.assign(code.srd, { 'nobook.1.1': 3, 'life.2.1': 'x' });                  // what has no right form is left out
+    code.srs.push(7);
+    code.srm['life.5.4'] = [['s', 1, 9, 2, 2, 'x', '']];
+    await q.fill('#pt', JSON.stringify(code));
+    await click(q, '#pg');
+    await q.waitForTimeout(150);
+    const got = Object.fromEntries(await Promise.all(Object.keys(mine).map(async k => [k, await stored(q, k)])));
+    check('a code brings the section over', JSON.stringify(got) == JSON.stringify({ ...mine, srm: { ...mine.srm, 'life.5.4': [] } }), got);
+    await q.goto(S + 'noble-life/5/3/');
+    await ready(q);
+    check('marks and parts read are there again', (await count(q, '#srb mark.m2')) > 0 && (await q.getAttribute('#srd', 'aria-pressed')) == 'true');
+    await end(q, 'progress on another device');
+  },
+  async () => {                                                                    // the section comes when it is wanted, and says so when it cannot
+    const p = await visitor(b, { store: { mode: 'bn' } }), got = [];
+    p.on('request', r => /\/(s|js|css)\/.*(sirah|index|life)/.test(r.url()) && got.push(r.url()));
+    await p.goto(BASE + 'bn/');
+    await ready(p);
+    await p.waitForTimeout(300);
+    check('home does not fetch the section', !got.length, got);
+    let stop = true;
+    await p.route(/js\/sirah/, r => (stop ? r.abort() : r.continue()));
+    await click(p, '.top nav a[href$="/sirah/"], header a[href$="/sirah/"]');
+    await p.waitForSelector('#sr0', { timeout: 6000 }).catch(() => {});
+    check('section says that it needs the internet', !!(await p.$('#sr0')), await p.evaluate(() => location.href));
+    stop = false;
+    if (await p.$('#sr0')) await click(p, '#sr0');
+    await p.waitForSelector('.sr-arc', { timeout: 6000 }).catch(() => {});
+    check('section comes on the second try', !!(await p.$('.sr-arc')));
+    await click(p, '.sr-arc a');
+    await p.waitForSelector('.sr-ccs');
+    await p.goBack();
+    await p.waitForSelector('.sr-arc');
+    check('section and back', new URL(p.url()).pathname.endsWith('/bn/sirah/'));
+    p.problems = p.problems.filter(x => !/Failed to load/.test(x));
+    await end(p, 'section');
+    const q = await visitor(b, { store: { mode: 'en' } });
+    await q.goto(BASE);
+    await ready(q);
+    check('section is not offered in English', !(await q.$('a[href*="sirah"]')));
+    await q.context().close();
+  },
+];
+if (FULL) {
+  const book = k => JSON.parse(fs.readFileSync(here(`../books/${k}.json`), 'utf8'));
+  const squeeze = s => s.normalize('NFC').replace(/\s+/g, '');
+  /* what the page must show of a part: every word of the source, in its order */
+  const words = (k, x) => {
+    const [B] = k == 'sahaba' ? x : [x], out = [];
+    let notes = [];
+    for (const y of B) {
+      if (y[0] == 'n') { notes.push(y[1]); continue; }
+      out.push(...notes); notes = [];
+      if (y[0] == '#' || y[0] == 'i' || y[0] == 'a' || y[0] == 'c') continue;
+      const bn = y[0] == 'v' ? y[4] : y[3];
+      out.push(bn ? bn.join(' ') : y[1].replace(/\{\d+\}|\[\d\.\d+\]/g, ''));
+    }
+    return squeeze(out.concat(notes).join(' '));
+  };
+  const shown = p => p.evaluate(() => { const c = document.querySelector('#srb').cloneNode(true); c.querySelectorAll('.sr-pg, .sr-hi, summary, .sr-qa, .sr-fp, cite, .sr-ei').forEach(x => x.remove()); return c.textContent.normalize('NFC').replace(/\s+/g, ''); });
+  for (const [k, dir, U] of [['life', 'noble-life', ['1.2', '5.3', '9.1', '13.4', '21.1']], ['raheeq', 'ar-raheeq', ['0.1', '3.1', '7.3', '12.2', '20.1']], ['sahaba', 'hayatus-sahabah', ['1.3', '3.9', '6.20', '10.3', '11.20']]])
+    jobs.push(async () => {
+      const B = book(k);
+      for (const u of U.filter(u => B[u])) {
+        const p = await page(`${dir}/${u.replace('.', '/')}/`, { store: { srt: 'f' } });
+        await p.waitForSelector('#srt[data-how="f"]');
+        const a = await shown(p), w = words(k, B[u]);
+        let i = 0;
+        while (i < w.length && a[i] == w[i]) i++;
+        check(`${k} ${u} is the book word for word`, a == w, [i, a.length, w.length, a.slice(i - 20, i + 60), w.slice(i - 20, i + 60)]);
+        await end(p, `${k} ${u}`);
+      }
+    });
+  jobs.push(async () => {                                                          // the switch between our words and the book
+    const p = await page('noble-life/1/2/');
+    await click(p, '#srhow [data-v="f"]');
+    await p.waitForSelector('#srt[data-how="f"]');
+    await click(p, '.sr-s');
+    const en = await text(p, '.sr-ei');
+    check('sentence shows its English', /[A-Za-z]{3}/.test(en || ''), en);
+    await click(p, '.sr-s');
+    check('and hides it again', !(await p.$('.sr-ei')));
+    await select(p, 2, 4, 30);
+    await p.waitForTimeout(350);
+    await click(p, '#srsel [data-do="copy"]');
+    await p.waitForTimeout(200);
+    const c = await p.evaluate(() => navigator.clipboard.readText());
+    check('book copy has the printed page', /Noble Life.*পৃষ্ঠা [০-৯]+\)$/s.test(c), c);
+    await click(p, '#srhow [data-v="s"]');
+    await p.waitForSelector('#srt[data-how="s"]');
+    const f = book('raheeq')['7.3'].findIndex((x, i) => i > 9 && x[0] == 'p');
+    await p.goto(S + 'ar-raheeq/7/3/#f' + f);
+    await ready(p);
+    await p.waitForTimeout(500);
+    check('an address inside the book opens there', (await p.getAttribute('#srt', 'data-how')) == 'f' && await p.evaluate(f => { const y = document.querySelector(`#srb [data-b="${f}"]`).getBoundingClientRect().top; return y > 40 && y < 400; }, f));
+    await p.goto(S + 'search/');
+    await ready(p);
+    await p.fill('#srq', book('raheeq')['7.3'].find(x => x[0] == 'p')[1].split(' ').slice(2, 6).join(' '));
+    await p.waitForSelector('#srfq');
+    await click(p, '#srfq');
+    await p.waitForSelector('#srr3:not([aria-busy]) #srfl', { timeout: 20000, state: 'attached' });
+    check('search inside the complete books', (await p.$$eval('#srfl a', E => E.map(e => e.getAttribute('href')))).some(x => x.includes('/ar-raheeq/7/3/')), await p.inputValue('#srq'));
+    await end(p, 'complete book');
+  });
+}
+await many(jobs, +process.env.WIDE || 4, () => job => job().catch(e => check('sirah a check stopped', false, e.stack.split('\n').slice(0, 3).join(' '))));
+await b.close();
+finish('sirah');

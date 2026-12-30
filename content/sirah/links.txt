@@ -1,0 +1,111 @@
+# The same thing in Hayatus Sahabah: part of a Sirah book | pages of sahaba.txt (chapter.page). A part of ar-Raheeq without a line takes the links of its partner.
+life.0.1 | 0.2 0.3
+life.1.12 | 8.25
+life.2.1 | 3.1
+life.2.5 | 1.3
+life.2.6 | 3.5
+life.2.8 | 9.9
+life.2.9 | 9.5
+life.2.10 | 8.15
+life.2.11 | 8.2
+life.3.1 | 1.8
+life.3.3 | 1.6
+life.3.6 | 3.2 3.1
+life.3.7 | 3.7 3.6
+life.4.2 | 4.4
+life.4.3 | 4.4
+life.4.4 | 1.1
+life.4.5 | 3.3
+life.4.6 | 3.3
+life.4.7 | 9.11 9.2
+life.5.1 | 1.9 1.8
+life.5.2 | 1.9
+life.5.3 | 1.10 5.1
+life.5.4 | 1.26 2.1
+life.5.5 | 2.2 5.1
+life.5.6 | 4.3 4.5
+life.5.7 | 5.1 5.2
+life.6.1 | 4.1
+life.6.2 | 4.1
+life.6.3 | 4.1
+life.6.4 | 4.1
+life.6.5 | 4.1
+life.6.6 | 4.2
+life.6.7 | 4.6 4.7
+life.7.1 | 10.4 10.5
+life.7.2 | 10.7
+life.7.3 | 3.12 11.7
+life.7.4 | 5.2
+life.7.6 | 1.19 5.4
+life.7.7 | 6.2
+life.7.9 | 11.6 11.5
+life.8.3 | 7.8
+life.8.4 | 7.8
+life.8.5 | 6.15
+life.8.6 | 7.17
+life.8.7 | 6.20 6.26
+life.8.8 | 6.27
+life.8.10 | 7.8
+life.8.11 | 1.27
+life.8.12 | 5.4 5.3
+life.8.13 | 8.27 8.25
+life.9.2 | 7.8
+life.9.4 | 6.20
+life.9.5 | 3.4 6.20
+life.9.6 | 6.25 3.4
+life.9.7 | 6.26 6.20
+life.9.10 | 6.35
+life.9.11 | 8.4
+life.10.2 | 6.21
+life.10.3 | 6.21
+life.10.4 | 8.26
+life.10.5 | 5.4
+life.10.7 | 6.18
+life.10.9 | 8.26
+life.10.10 | 6.12
+life.11.3 | 3.11
+life.11.6 | 3.15
+life.11.7 | 5.4
+life.11.8 | 5.4
+life.12.1 | 8.26
+life.12.3 | 3.13
+life.13.1 | 1.20
+life.13.2 | 1.20
+life.13.3 | 1.20 2.1
+life.13.4 | 1.20
+life.13.5 | 1.20
+life.13.6 | 1.20
+life.13.7 | 1.20
+life.14.2 | 6.24
+life.14.4 | 4.4
+life.14.5 | 8.26
+life.14.6 | 1.16 1.17
+life.14.8 | 1.21
+life.14.9 | 6.22
+life.14.10 | 6.22 6.29
+life.15.2 | 1.22
+life.15.4 | 1.22
+life.15.5 | 1.22
+life.15.6 | 1.22
+life.15.8 | 1.23 1.24
+life.16.2 | 8.16
+life.16.4 | 5.5
+life.16.6 | 1.5
+life.17.1 | 6.3
+life.17.2 | 6.3
+life.17.3 | 6.10
+life.17.4 | 6.9
+life.17.7 | 6.10
+life.18.1 | 1.25
+life.18.3 | 8.30
+life.18.5 | 1.28 1.14
+life.18.6 | 1.18
+life.18.7 | 6.33 11.9
+life.20.2 | 8.10
+life.20.5 | 8.12
+life.20.7 | 7.2 7.3
+raheeq.5.1 | 1.3 3.9
+raheeq.20.2 | 6.4
+raheeq.21.1 | 8.25 8.26
+raheeq.21.2 | 0.4
+raheeq.21.3 | 8.2 8.6 8.8 8.9

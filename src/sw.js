@@ -1,7 +1,7 @@
 /* Keeps the site working without the internet. Pages come from the network first; a page seen before, or the app itself, takes
    over when there is none. Files whose name carries their content never change, so those come from the cache. */
 const VERSION = '%VERSION%', ROOT = registration.scope, NAME = 'madinah ' + new URL(ROOT).pathname + ' ';
-const SHELL = [/*SHELL*/], DATA = [/*DATA*/];
+const SHELL = [/*SHELL*/], DATA = [/*DATA*/], PARTS = [/*PARTS*/];      // DATA: the lessons in English, in Bangla, then the Sirah section; PARTS: the texts of that section, in s/
 const FILES = NAME + 'files ' + VERSION, PAGES = NAME + 'pages', KEPT = NAME + 'kept';      // "kept" holds what the reader saved on purpose
 
 addEventListener('install', e => e.waitUntil((async () => {
@@ -15,6 +15,9 @@ addEventListener('install', e => e.waitUntil((async () => {
 addEventListener('activate', e => e.waitUntil((async () => {
   /* older files of ours, also those of the first version of the site; other sites at this address keep theirs */
   for (const k of await caches.keys()) if ((k.startsWith(NAME + 'files') && k != FILES) || /^madinah-[0-9a-f]{10}$/.test(k)) await caches.delete(k);
+  /* texts that have a newer version */
+  const kept = await caches.open(KEPT);
+  for (const { url } of await kept.keys()) if (url.startsWith(ROOT + 's/') && !PARTS.includes(url.slice(ROOT.length + 2))) await kept.delete(url);
   await clients.claim();
 })()));
 
@@ -27,8 +30,8 @@ addEventListener('message', e => {
     if (r?.ok) await (await caches.open(place(u))).put(u, r);
   })));
 });
-const isFile = u => /\/(js|css|fonts|img|icons|q)\//.test(u.slice(ROOT.length - 1));
-const place = u => (isFile(u) ? (/\/(img|q)\//.test(u) ? KEPT : FILES) : PAGES);
+const isFile = u => /^\/(js|css|fonts|img|icons|q|s)\//.test(u.slice(ROOT.length - 1));
+const place = u => (isFile(u) ? (/^\/(img|q|s)\//.test(u.slice(ROOT.length - 1)) ? KEPT : FILES) : PAGES);
 
 async function page(req) {
   const u = req.url.split('#')[0], c = await caches.open(PAGES);

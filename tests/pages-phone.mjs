@@ -4,9 +4,10 @@ import { BASE, browser, check, finish, many, pages, ready, visitor, wide } from 
 
 const b = await browser();
 /* pages that show the reader's own things, or the time of day, differ from the saved ones on purpose */
-const own = u => /^(bn\/)?($|practice|progress|find-your-level|tafheem|quran\/saved)/.test(u);
+const own = u => /^(bn\/)?($|practice|progress|find-your-level|tafheem|quran\/saved|sirah\/($|saved|games\/\w))/.test(u);
 const words = (p, u) => p.evaluate(async u => {
-  const clean = r => { for (const x of r.querySelectorAll('script, style, noscript, select, .foot, #pz, .rv .ac')) x.remove(); return r.textContent.replace(/\s+/g, ' ').trim(); };
+  /* .sr-vs ul: the app draws the list of a surah when its box is opened */
+  const clean = r => { for (const x of r.querySelectorAll('script, style, noscript, select, .foot, #pz, .rv .ac, .sr-vs ul')) x.remove(); return r.textContent.replace(/\s+/g, ' ').trim(); };
   const old = clean(new DOMParser().parseFromString(await (await fetch(u)).text(), 'text/html').querySelector('main')), now = clean(document.querySelector('main').cloneNode(true));
   if (old == now) return '';
   let i = 0;

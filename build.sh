@@ -4,5 +4,6 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 python3 build/data.py
+python3 build/sirah.py
 python3 build/fonts.py
 node build/site.mjs "$@"

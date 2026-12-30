@@ -15,6 +15,8 @@ const LANGS = ['en', 'bn'];
 
 export async function pages({ WEB, put, cfg, DATA, files, shell, boot, styles, css, quick, log, read, PICTURES }) {
   const browser = await chromium.launch();
+  /* where the app finds the Sirah section, on the pages that lead there */
+  const sirah = l => (l == 'bn' ? ` data-sirah="${files.sirah.js} ${files.sirah.css} ${files.sirah.index}"` : '');
   const mime = { '.js': 'text/javascript', '.css': 'text/css', '.webp': 'image/webp', '.woff2': 'font/woff2' };
 
   /* one tab per language, showing the app with nothing to download */
@@ -24,7 +26,7 @@ export async function pages({ WEB, put, cfg, DATA, files, shell, boot, styles, c
     page.on('pageerror', e => errors.push(e.stack || e.message));
     await page.route('**/*', r => {
       const u = r.request().url();
-      if (u == PAGE) return r.fulfill({ contentType: 'text/html', body: `<!DOCTYPE html><html lang="${lang}" data-root="${BASE}" data-route="home"><head><meta charset="utf-8"><title></title><script>window.PRERENDER=true</script><script defer src="${BASE}${files.data[lang]}"></script><script defer src="${BASE}${files.app}"></script></head><body>${shell}</body></html>` });
+      if (u == PAGE) return r.fulfill({ contentType: 'text/html', body: `<!DOCTYPE html><html lang="${lang}" data-root="${BASE}" data-route="home"${sirah(lang)}><head><meta charset="utf-8"><title></title><script>window.PRERENDER=true</script><script defer src="${BASE}${files.data[lang]}"></script><script defer src="${BASE}${files.app}"></script></head><body>${shell}</body></html>` });
       const f = u.startsWith(BASE) && path.join(WEB, u.slice(BASE.length));
       return f && /\.js$/.test(f) && fs.existsSync(f) ? r.fulfill({ contentType: mime[path.extname(f)], body: fs.readFileSync(f) }) : r.abort();
     });
@@ -37,6 +39,8 @@ export async function pages({ WEB, put, cfg, DATA, files, shell, boot, styles, c
   }
 
   const tabs = Object.fromEntries(await Promise.all(LANGS.map(async l => [l, await open(l)])));
+  await tabs.bn.evaluate(() => APP.sirah.open(''));
+  const inSirah = await tabs.bn.evaluate(() => APP.sirah.routes().map(r => [r, APP.path(r)]));
   const all = await tabs.en.evaluate(() => {
     const { L, SU } = APP;
     return [
@@ -46,12 +50,13 @@ export async function pages({ WEB, put, cfg, DATA, files, shell, boot, styles, c
       'tables', 'words', 'me', 'tafheem', 'about', 'faq', 'sources', 'contact', 'privacy', 'terms', 'accessibility',
     ].map(r => [r, APP.path(r)]);
   });
-  const routes = quick ? all.filter(([r]) => ['home', 'lessons', 'lessons/1', '1', '8', 'top', 'quran', 'read/1', 'read/112', 'faq', 'about'].includes(r)) : all;
+  const some = ['home', 'lessons', 'lessons/1', '1', '8', 'top', 'quran', 'read/1', 'read/112', 'faq', 'about', ...['', '/life', '/life.5', '/life.5.3', '/raheeq.7.2', '/sahaba', '/sahaba.3', '/sahaba.3.2', '/map', '/time', '/people', '/p.umar'].map(r => 'sirah' + r)];
+  const routes = [...all, ...inSirah].filter(([r]) => !quick || some.includes(r));
 
   const folder = l => (l == 'bn' ? 'bn/' : '');
-  const url = cfg.url, image = r => (/^\d+$/.test(r) ? 'book-' + DATA.L[r - 1].bk : r.startsWith('lessons/') ? 'book-' + r.slice(8) : /^(quran|read|tafheem)/.test(r) ? 'quran' : r == 'top' ? 'words' : 'home');
-  const hidden = r => r == 'me' || r == 'quran/saved' || r.startsWith('review/');
-  const only = r => (r == 'tafheem' ? 'bn' : '');                 // pages that exist in one language
+  const url = cfg.url, image = r => (/^\d+$/.test(r) ? 'book-' + DATA.L[r - 1].bk : r.startsWith('lessons/') ? 'book-' + r.slice(8) : /^(quran|read|tafheem)/.test(r) ? 'quran' : r == 'top' ? 'words' : r.startsWith('sirah') ? 'sirah' : 'home');
+  const hidden = r => r == 'me' || r == 'quran/saved' || r.startsWith('review/') || /^sirah\/(saved|search|g\.)/.test(r);
+  const only = r => (/^(tafheem|sirah)/.test(r) ? 'bn' : '');     // pages that exist in one language
   const name = l => cfg.name[l];
 
   /* the colour of the bar on top of a page, looked up in the styles; a phone gives its own bar the same */
@@ -59,14 +64,14 @@ export async function pages({ WEB, put, cfg, DATA, files, shell, boot, styles, c
   const colour = ({ k, bk } = {}) => value(bk ? `var(--c${bk}k)` : styles.match(RegExp(`\\[data-k="${k}"\\] \\{ --ak: ([^;]+);`))?.[1] || 'var(--deep)');
 
   /* ---------- <head> ---------- */
-  const head = ({ lang, route, at, title, desc, up, meta, bar, body = '', extra = '' }) => {
+  const head = ({ lang, route, at, title, desc, up, meta, bar, body = '', extra = '', parts = [] }) => {
     const alt = url && !hidden(route) && route != 'lost', here = url + folder(lang) + at;
     return `<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
 ${hidden(route) || route == 'lost' ? '<meta name="robots" content="noindex">\n' : ''}${alt ? `<link rel="canonical" href="${here}">
-${only(route) ? '' : [...LANGS.map(l => [l, url + folder(l) + at]), ['x-default', url + at]].map(([l, h]) => `<link rel="alternate" hreflang="${l}" href="${h}">`).join('\n') + '\n'}` : ''}<meta property="og:type" content="${/^\d+$/.test(route) ? 'article' : 'website'}">
+${only(route) ? '' : [...LANGS.map(l => [l, url + folder(l) + at]), ['x-default', url + at]].map(([l, h]) => `<link rel="alternate" hreflang="${l}" href="${h}">`).join('\n') + '\n'}` : ''}<meta property="og:type" content="${/^\d+$|^sirah\/\w+\.\d+\./.test(route) ? 'article' : 'website'}">
 <meta property="og:site_name" content="${esc(name(lang))}">
 <meta property="og:title" content="${esc(meta?.t ? meta.t[lang == 'bn' ? 0 : 1] : title)}">
 <meta property="og:description" content="${esc(desc)}">
@@ -83,13 +88,12 @@ ${url ? `<meta property="og:url" content="${here}">
 <link rel="apple-touch-icon" href="${up}icons/icon-180.png">
 <link rel="manifest" href="${up}${lang}.webmanifest">
 ${[...(lang == 'bn' ? [6, 8] : [0, 2]), ...(!body.includes('lang="ar"') ? [] : /^(read\/|quran\/(\d|dua|all))/.test(route) ? [5] : [4])].map(i => `<link rel="preload" href="${up}${files.fonts[i]}" as="font" type="font/woff2" crossorigin>`).join('\n')}
-<link rel="stylesheet" href="${up}${files.css}">
+<link rel="stylesheet" href="${up}${files.css}">${route.startsWith('sirah') ? `\n<link rel="stylesheet" href="${up}${files.sirah.css}">` : ''}
 <script>${boot}</script>
-<script defer src="${up}${files.data[lang]}"></script>
-<script defer src="${up}${files.app}"></script>${extra}`;
+${[files.data[lang], ...(route.startsWith('sirah') ? [files.sirah.index, files.sirah.js, ...parts.map(n => files.sirah.parts[n])] : []), files.app].map(f => `<script defer src="${up}${f}"></script>`).join('\n')}${extra}`;
   };
   const page = (lang, route, up, inHead, cls, body) => `<!DOCTYPE html>
-<html lang="${lang}" data-root="${up}" data-route="${route}">
+<html lang="${lang}" data-root="${up}" data-route="${route}"${sirah(lang)}>
 <head>
 ${inHead}
 </head>
@@ -132,21 +136,23 @@ ${body}
     for (const [route, at] of [...routes, ['lost', '404.html']]) {
       if (only(route) && only(route) != lang) continue;
       const d = await tab.evaluate(async r => {
+        const s = r.startsWith('sirah') && r.slice(6);
+        if (s !== false) await APP.sirah.open(s);
         document.documentElement.dataset.route = r;
         APP.route(true);
         await 0;
         return {
-          title: document.title, meta: APP.meta(), cls: document.body.className, body: document.body.innerHTML, bar: { ...document.querySelector('.top').dataset },
+          parts: s === false ? [] : APP.sirah.needs(s), title: document.title, meta: APP.meta(), cls: document.body.className, body: document.body.innerHTML, bar: { ...document.querySelector('.top').dataset },
           crumbs: [...document.querySelectorAll('.crumb > *')].map(x => [x.textContent, x.href || '']),
         };
-      }, route);
+      }, route).catch(e => { throw new Error(`${lang} ${route}: ${e.message}`); });
       if (tab.errors.length) throw new Error(`${lang} ${route}: ${tab.errors.join('\n')}`);
       const lost = route == 'lost', file = folder(lang) + (lost ? '404.html' : at + 'index.html');
       /* the page for wrong addresses can be shown at any depth, so it needs the full path of the site */
       const up = lost ? (url ? new URL(url).pathname : '/') : '../'.repeat(file.split('/').length - 1) || './';
       const body = d.body.replaceAll(BASE + folder(lang) + at + '#', '#').replaceAll(BASE, up).trim();
       const desc = d.meta.d?.[lang == 'bn' ? 0 : 1] || '';
-      put(WEB, file, page(lang, route, up, head({ lang, route, at, title: d.title, desc, up, meta: d.meta, bar: d.bar, body, extra: facts(lang, route, at, d.title, desc, d.crumbs) }), d.cls, body));
+      put(WEB, file, page(lang, route, up, head({ lang, route, at, title: d.title, desc, up, meta: d.meta, bar: d.bar, body, parts: d.parts, extra: facts(lang, route, at, d.title, desc, d.crumbs) }), d.cls, body));
       if (!hidden(route) && !lost && !(lang == 'bn' && !only(route))) listed.push([route, at]);
     }
   }));
@@ -180,9 +186,10 @@ ${body}
     }, null, 1));
   }
   put(WEB, 'img/list.json', JSON.stringify(PICTURES));
+  const parts = [files.sirah.index, ...Object.values(files.sirah.parts)];
   const shellFiles = [files.css, files.app, ...files.fonts, 'icons/icon.svg', 'icons/icon-192.png', 'offline-en.html', 'offline-bn.html'];
   const v = crypto.createHash('sha1').update(JSON.stringify([shellFiles, files.data, boot, shell])).digest('hex').slice(0, 8);
-  put(WEB, 'sw.js', read('src/sw.js').replace("'%VERSION%'", JSON.stringify(v)).replace('[/*SHELL*/]', JSON.stringify(shellFiles)).replace('[/*DATA*/]', JSON.stringify(Object.values(files.data))));
+  put(WEB, 'sw.js', read('src/sw.js').replace("'%VERSION%'", JSON.stringify(v)).replace('[/*SHELL*/]', JSON.stringify(shellFiles)).replace('[/*DATA*/]', JSON.stringify([...Object.values(files.data), files.sirah.js, files.sirah.css, files.sirah.index])).replace('[/*PARTS*/]', JSON.stringify(parts.map(f => f.slice(2)))));
   put(WEB, '.nojekyll', '');
   put(WEB, 'robots.txt', `User-agent: *\nAllow: /\n${url ? `\nSitemap: ${url}sitemap.xml\n` : ''}`);
   if (url) put(WEB, 'sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
@@ -204,6 +211,8 @@ ${listed.flatMap(([r, p]) => (only(r) ? [only(r)] : LANGS).map(l => `<url><loc>$
 /css/*
   Cache-Control: public, max-age=31536000, immutable
 /fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+/s/*
   Cache-Control: public, max-age=31536000, immutable
 /img/*
   Cache-Control: public, max-age=604800

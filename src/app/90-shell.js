@@ -7,14 +7,17 @@ const PAGE = {                                                                  
   tables: ['দরকারি ছক', 'Grammar tables', I.grid, 'সব নিয়ম এক পাতায়', 'Every rule on one page'], words: ['সব শব্দ', 'Dictionary', I.dict, 'লেসনের শব্দ খুঁজুন', 'Find any word you met'],
   'quran/words': ['শব্দে শব্দে', 'Word by word', I.gloss, 'ছোট সূরার প্রতিটা শব্দ', 'Short surahs, every word'], 'quran/dua': ['কুরআনের দোয়া', 'Prayers', I.dua, 'কখন পড়বেন সহ', 'And when to use them'],
   'quran/saved': ['সেভ করা আয়াত', 'Saved verses', I.mark], 'review/cards': ['আজকের শব্দ', 'Today’s words', I.cards], me: ['আমার অগ্রগতি', 'My progress', I.chart, 'ব্যাজ, দিন, ব্যাকআপ', 'Badges, days, backup'],
+  sirah: ['সীরাহ', 'Sirah', I.dome], 'sirah/time': ['সময়রেখা', 'Timeline', I.path], 'sirah/map': ['সীরাহর মানচিত্র', 'Map', I.map], 'sirah/people': ['সাহাবিরা', 'People', I.people],
 };
 for (const k of INFOPAGES) PAGE[k] = [...PG[k].t, I.info];
-const MORE = ['abc', 'level', 'tables', 'words', 'quran/words', 'quran/dua', 'me', 'tafheem', ...INFOPAGES].map(k => [k, PAGE[k][2], PAGE[k][0], PAGE[k][1]]);
-const mainNav = () => ['lessons', 'quran', 'top', 'review', ...(mode == 'en' ? [] : ['tafheem'])];
+const MORE = ['abc', 'level', 'tables', 'words', 'quran/words', 'quran/dua', 'me', 'tafheem', 'sirah', 'sirah/time', 'sirah/map', 'sirah/people', ...INFOPAGES].map(k => [k, PAGE[k][2], PAGE[k][0], PAGE[k][1]]);
+const BNONLY = /^(tafheem|sirah)/;                                                // pages there are in Bangla only
+const mainNav = () => ['lessons', 'quran', 'top', 'review', ...(mode == 'en' ? [] : ['sirah', 'tafheem'])];
 const moreNav = ['abc', 'level', 'tables', 'words', 'quran/words', 'quran/dua', 'me', 'faq'];
 const GROUP = () => [
   [['শেখা', 'Learn'], ['lessons', 'abc', 'top', 'level']],
   [['কুরআন', 'The Qur’an'], ['quran', 'quran/words', 'quran/dua', ...(mode == 'en' ? [] : ['tafheem']), 'quran/saved']],
+  ...(mode == 'en' ? [] : [[['সীরাহ ও সাহাবা', 'Sirah'], ['sirah', 'sirah/time', 'sirah/map', 'sirah/people']]]),
   [['চর্চা', 'Practise'], ['review', 'tables', 'words', 'me']],
   [['তথ্য', 'About'], INFOPAGES],
 ];
@@ -23,7 +26,7 @@ const section = h => (/^\d+$|^abc$|^level$/.test(h) ? 'lessons' : h == 'read' ? 
 const tab = h => (/^(tables|words)$/.test(h) ? 'lessons' : h == 'tafheem' ? 'quran' : h == 'me' ? 'home' : section(h));      // the bar at the bottom has fewer places
 const nameOf = r => {
   const [h, s] = r.split('/');
-  return (+h ? ['লেসন ' + bd(L[h - 1].no), 'Lesson ' + L[h - 1].no] : h == 'lessons' && s ? bookName(s) : h == 'read' ? QN[parseInt(s) - 1] : h == 'quran' && SU[s] ? [SU[s].b, SU[s].e]
+  return (+h ? ['লেসন ' + bd(L[h - 1].no), 'Lesson ' + L[h - 1].no] : h == 'lessons' && s ? bookName(s) : h == 'sirah' && s && SR ? [SR.name(s), SR.name(s)] : h == 'read' ? QN[parseInt(s) - 1] : h == 'quran' && SU[s] ? [SU[s].b, SU[s].e]
     : h == 'review' && s ? GAMES.find(g => g[0] == s)?.slice(2) : PAGE[r]) || PAGE[h] || PAGE[section(h)] || PAGE.home;
 };
 const siteName = () => plain(CFG.name.bn, CFG.name.en);
@@ -88,17 +91,17 @@ function popup(btn, panel, open = panel.hidden) {
 const shutPopups = () => { for (const p of $$('.panel:not([hidden])')) popup($(`[aria-controls="${p.id}"]`), p, false); };
 
 /* a page as a small tile in the colour of that page, with its picture */
-const HUE = { words: 'words', tables: 'tables', me: 'me', level: 'level', tafheem: 'tafheem', review: 'review' };
+const HUE = { words: 'words', tables: 'tables', me: 'me', level: 'level', tafheem: 'tafheem', review: 'review', sirah: 'sirah' };
 const tile = (k, t) => { const h = k.split('/')[0]; return `<a href="${to(k)}"${HUE[h] ? ` data-k="${h}"` : h == 'abc' || h == 'lessons' ? ' data-bk="1"' : ''}${nowIn(k, cur)}><i>${icon((PAGE[k] || PAGE[h])[2])}</i>${t}</a>`; };
 
 /* the whole menu, for phones */
 function menu() {
   const d = $('#menu'), dark = DOC.dataset.theme == 'dark', G = GROUP();
   d.innerHTML = `<div class="dl"><div class="sh"><b class="mn1">${$('.logo svg').outerHTML}${siteName()}</b>${closeBtn()}</div>
-<nav class="mt0" ${lab('সব পাতা', 'All pages')}>${G.slice(0, 3).map(g => `<h2>${solo(...g[0])}</h2><div class="mtl">${g[1].map(k => tile(k, `<span>${name1(k)}</span>`)).join('')}</div>`).join('')}</nav>
+<nav class="mt0" ${lab('সব পাতা', 'All pages')}>${G.slice(0, -1).map(g => `<h2>${solo(...g[0])}</h2><div class="mtl">${g[1].map(k => tile(k, `<span>${name1(k)}</span>`)).join('')}</div>`).join('')}</nav>
 <div class="ml1"><h2>${solo('ভাষা', 'Language')}</h2><div class="chips">${LANGS.map(x => `<button data-lang="${x[0]}" lang="${x[0] == 'en' ? 'en' : 'bn'}" aria-pressed="${x[0] == mode}">${x[1]}</button>`).join('')}</div>
 <div class="mb2"><button class="btn" id="mdk">${icon(dark ? I.sun : I.moon)}${dark ? solo('আলো করুন', 'Light mode') : solo('অন্ধকার করুন', 'Dark mode')}</button><button class="btn" id="mset">${icon(I.gear)}${solo('সেটিং', 'Settings')}</button></div>${installBox()}</div>
-<nav class="mi1" ${lab('সাইটের তথ্য', 'About this site')}>${G[3][1].map(k => `<a href="${to(k)}">${name1(k)}</a>`).join('')}</nav>${madeBy('inm')}</div>`;
+<nav class="mi1" ${lab('সাইটের তথ্য', 'About this site')}>${G.at(-1)[1].map(k => `<a href="${to(k)}">${name1(k)}</a>`).join('')}</nav>${madeBy('inm')}</div>`;
   $('#mset').onclick = () => { d.close(); settings(); };
   $('#mdk').onclick = () => { store.set('dark', !dark); setTheme(); menu(); $('#mdk').focus(); };
   openDialog(d);
@@ -165,9 +168,11 @@ const showInstall = () => { for (const p of $$('.inst:not(#ofl)')) p.hidden = !i
    code are kept by the service worker already. Same place as KEPT in sw.js. */
 const offlineBox = () => (!BUILD && SITE && !HASH && window.caches ? '<div class="inst" id="ofl"></div>' : '');
 async function saveOffline(tick) {
-  const c = await caches.open('madinah ' + new URL(ROOT).pathname + ' kept');
   const list = await (await fetch(ROOT + 'img/list.json')).json();
-  const want = [...list.map(n => `img/${n}.webp`), ...new Set(['ar', 'lat', ...chosen()].map(l => `q/${l}.js`))].map(u => ROOT + u);
+  await saveKept([...list.map(n => `img/${n}.webp`), ...new Set(['ar', 'lat', ...chosen()].map(l => `q/${l}.js`))], tick);
+}
+async function saveKept(files, tick) {
+  const c = await caches.open('madinah ' + new URL(ROOT).pathname + ' kept'), want = files.map(u => ROOT + u);
   let next = 0, ready = 0;
   await Promise.all(Array.from({ length: 6 }, async () => {
     while (next < want.length) {

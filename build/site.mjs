@@ -28,6 +28,8 @@ const t0 = Date.now(), log = s => console.log(`${((Date.now() - t0) / 1000).toFi
 const cfg = JSON.parse(read('site.config.json'));
 cfg.url = (process.env.SITE_URL || cfg.url || '').replace(/\/*$/, '/').replace(/^\/$/, '');
 const DATA = JSON.parse(read('build/out/data.json'));
+const SINDEX = JSON.parse(read('build/out/sirah/index.json'));
+cfg.sirah = { ...Object.fromEntries(Object.entries(SINDEX.books).map(([k, v]) => [k, v.reduce((n, c) => n + c[6].length, 0)])), photos: SINDEX.photo.length };      // parts of each book
 const PHOTOS = cfg.author.photo ? [cfg.author.photo, cfg.author.photo + '-small'] : [];      // static/author.webp, static/author-small.webp
 const PICTURES = [...JSON.parse(read('build/out/pictures.json')), ...PHOTOS];
 const picture = n => at(`${PHOTOS.includes(n) ? 'static' : 'pictures'}/${n}.webp`);
@@ -113,9 +115,10 @@ const source = fs.readdirSync(at('src/app')).sort().map(f => read('src/app', f))
 const names = [...source.matchAll(/^(?:async )?function (\w+)/gm)].map(m => m[1]), twice = names.filter((n, i) => names.indexOf(n) < i);
 if (twice.length) throw new Error('src/app has two functions with the name ' + twice.join(', '));
 const js = s => esbuild.transformSync(s, { minify: true, target: 'es2021', charset: 'utf8', legalComments: 'none' }).code;
+const folder = (d, end) => fs.readdirSync(at(d)).filter(f => f.endsWith(end)).sort().map(f => read(d, f)).join('\n');
 const app = js(`{${source}\n}`);
 const boot = js(read('src/boot.js')).trim();
-const styles = fs.readdirSync(at('src/css')).filter(f => f.endsWith('.css')).sort().map(f => read('src/css', f)).join('\n');
+const styles = folder('src/css', '.css');
 /* A finger that scrolls also touches what is under it, and a phone then switches the :hover styles of that thing on: it would lift
    and turn a book cover in the middle of a scroll. So every rule with :hover applies only where there is a mouse. */
 function forMouse(css) {
@@ -146,7 +149,8 @@ function forMouse(css) {
   flush();
   return out;
 }
-const css = forMouse(esbuild.transformSync(styles, { loader: 'css', minify: true, target: ['chrome100', 'safari15.4', 'firefox100'], charset: 'utf8' }).code.trim());
+const styled = s => forMouse(esbuild.transformSync(s, { loader: 'css', minify: true, target: ['chrome100', 'safari15.4', 'firefox100'], charset: 'utf8' }).code.trim());
+const css = styled(styles);
 const face = url => FONTS.map((f, i) => `@font-face{font-family:${f.family};font-weight:${f.weight};font-display:swap;src:url(${url(f, i)}) format("woff2");unicode-range:${f.range}}`).join('');
 const font = f => fs.readFileSync(at('build/out/fonts', f.file));
 const shell = read('src/shell.html');
@@ -157,6 +161,19 @@ files.css = named('css/app.css', face((f, i) => '../' + files.fonts[i]) + css);
 files.app = named('js/app.js', app);
 files.data = { en: named('js/data-en.js', asScript(dataFor('en'))), bn: named('js/data-bn.js', asScript(dataFor('bn'))) };
 for (const n of PICTURES) fs.cpSync(picture(n), path.join(WEB, `img/${n}.webp`));
+
+/* ---------- the Sirah section (see src/app/76-sirah.js) ----------
+   Its code and styles, an index of everything in it, and its texts in pieces: a chapter, or a stretch of a complete book */
+const part = f => read('build/out/sirah', f), SPARTS = Object.fromEntries(fs.readdirSync(at('build/out/sirah')).filter(f => f != 'index.json').map(f => [f.slice(0, -5), part(f)]));
+const sirahJs = js(`window.SIRAHAPP=M=>{${folder('src/sirah', '.js')}\n}`), sirahCss = styled(folder('src/sirah', '.css'));
+/* how much there is to keep on a device, in MB: our own texts with the pictures, and the complete books */
+const sizeOf = d => fs.readdirSync(d, { withFileTypes: true }).reduce((n, f) => n + (f.isDirectory() ? sizeOf(path.join(d, f.name)) : fs.statSync(path.join(d, f.name)).size), 0);
+const heavy = f => Object.entries(SPARTS).filter(([n]) => f(n)).reduce((n, x) => n + Buffer.byteLength(x[1]), 0);
+SINDEX.mb = [heavy(n => !n.startsWith('full-')) + sizeOf(at('pictures/sirah')), heavy(n => n.startsWith('full-'))].map(n => +(n / 1048576).toFixed(1));
+const sindex = files => `window.SIRAHPACKS??={};window.SIRAHPACK=(n,o)=>{SIRAHPACKS[n]=o};\nwindow.SIRAH=JSON.parse('${JSON.stringify({ ...SINDEX, files }).replace(/[\\']/g, '\\$&')}');\n`, spart = n => `SIRAHPACK(${JSON.stringify(n)},${SPARTS[n]});\n`;
+files.sirah = { js: named('js/sirah.js', sirahJs), css: named('css/sirah.css', sirahCss), parts: Object.fromEntries(Object.keys(SPARTS).map(n => [n, named(`s/${n}.js`, spart(n))])) };
+files.sirah.index = named('s/index.js', sindex(files.sirah.parts));
+for (const d of [WEB, LIVE]) fs.cpSync(at('pictures/sirah'), path.join(d, 'img/sirah'), { recursive: true });
 put(WEB, 'icons/icon.svg', read('static/icons/icon.svg'));
 const NOTICE = {
   ar: 'Tanzil Quran Text (Simple). Copyright (C) 2007-2024 Tanzil Project. License: Creative Commons Attribution 3.0. This copy of the Quran text is carefully produced, highly verified and continuously monitored by a group of specialists at Tanzil Project. Permission is granted to copy and distribute verbatim copies of this text, but changing it is not allowed. Please check updates at: http://tanzil.net/updates/',
@@ -165,7 +182,7 @@ const NOTICE = {
 const textFile = c => `/* ${NOTICE[c] || `Translation of the Qur'an: ${DATA.ML.find(m => m.c == c).w}. From https://tanzil.net/trans/, for non-commercial use only.`} */\n(window.QTEXT??={})[${JSON.stringify(c)}]=${JSON.stringify(text(c))};\n`;
 const CODES = ['ar', 'lat', ...DATA.ML.map(m => m.c)];
 for (const c of CODES) for (const d of [WEB, LIVE]) put(d, `q/${c}.js`, textFile(c));
-log(`code ${app.length >> 10} KB, styles ${css.length >> 10} KB, data ${['en', 'bn'].map(l => (fs.statSync(path.join(WEB, files.data[l])).size >> 10) + ' KB ' + l).join(', ')}`);
+log(`code ${app.length >> 10} KB, styles ${css.length >> 10} KB, Sirah ${sirahJs.length >> 10} and ${sirahCss.length >> 10} KB, data ${['en', 'bn'].map(l => (fs.statSync(path.join(WEB, files.data[l])).size >> 10) + ' KB ' + l).join(', ')}`);
 
 /* ---------- the site ---------- */
 const oneCss = face(f => 'data:font/woff2;base64,' + font(f).toString('base64')) + css;
@@ -182,6 +199,10 @@ const NAME = `${cfg.name.en} · ${cfg.name.bn}`;
   put(LIVE, 'css/app.css', face(f => '../fonts/' + f.file) + css);
   put(LIVE, 'js/app.js', app);
   put(LIVE, 'js/data.js', asScript(dataFor('all')));
+  put(LIVE, 'js/sirah.js', sirahJs);
+  put(LIVE, 'css/sirah.css', sirahCss);
+  put(LIVE, 's/index.js', sindex());
+  for (const n in SPARTS) put(LIVE, `s/${n}.js`, spart(n));
   put(LIVE, 'index.html', `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -203,6 +224,9 @@ ${shell}</body>
 {
   const pack = s => zlib.deflateSync(Buffer.from(s), { level: 9 }).toString('base64');
   const one = ['ar', 'lat', 'bn', 'en'], safe = s => s.replace(/<\/(script|style)/gi, '<\\/$1');
+  /* the Sirah section: its texts packed like the others, its photos under their numbers, the pictures of the map under their names */
+  const spic = f => 'data:image/webp;base64,' + fs.readFileSync(at('pictures/sirah', f)).toString('base64');
+  const spics = Object.fromEntries([...SINDEX.photo.map((_, i) => [i, spic(String(i).padStart(3, '0') + '.webp')]), ...fs.readdirSync(at('pictures/sirah/map')).map(f => [f.slice(0, -5), spic('map/' + f)])]);
   const html = `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -212,6 +236,7 @@ ${shell}</body>
 <meta name="description" content="${DATA.PG.about.d[1]}">
 <link rel="icon" href="data:image/svg+xml,${encodeURIComponent(read('static/icons/icon.svg').trim())}">
 <style>${oneCss}</style>
+<style id="s-css">${sirahCss.replace('../img/sirah/map.webp', spic('map.webp'))}</style>
 <script>${boot}</script>
 </head>
 <body>
@@ -220,6 +245,10 @@ ${shell}<noscript>JavaScript চালু করুন। Please turn on JavaScr
 <!-- ${NOTICE.ar} Translations: Muhiuddin Khan (bn) and Saheeh International (en), from tanzil.net/trans, for non-commercial use only. -->
 ${one.map(c => `<script type="text/plain" id="q-${c}">${pack(text(c))}</script>`).join('\n')}
 <script type="text/plain" id="data">${pack(JSON.stringify(dataFor('all')))}</script>
+<script type="text/plain" id="s-index">${pack(JSON.stringify(SINDEX))}</script>
+${Object.keys(SPARTS).map(n => `<script type="text/plain" id="s-${n}">${pack(SPARTS[n])}</script>`).join('\n')}
+<script>window.SIRAHPICS=${JSON.stringify(spics)};
+${safe(sirahJs)}</script>
 <script>window.CFG=${JSON.stringify({ ...drop(cfg, 'about'), texts: ['bn', 'en'] })};
 (async()=>{let t;try{const z=document.getElementById('data');t=await new Response(new Blob([Uint8Array.from(atob(z.textContent),x=>x.charCodeAt(0))]).stream().pipeThrough(new DecompressionStream('deflate'))).text();z.remove()}catch{document.getElementById('main').textContent='এই ফাইল খুলতে নতুন ব্রাউজার লাগবে: Chrome, Edge, Safari বা Firefox আপডেট করে নিন। Please update your browser to open this file.';return}
 window.DATA=JSON.parse(t);run()})();

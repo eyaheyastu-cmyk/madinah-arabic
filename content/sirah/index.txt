@@ -1,0 +1,479 @@
+# Made by build/books.py: part | pages (sahaba: volume:pages) | words in the book | who is named, how often | verses quoted
+# sahaba also: | sources named most | pages on related things | headings
+life.0.1 | 15-19 | 1615 |  | 3:102 4:1 33:70-71 24:54 24:55-56
+life.0.2 | 20-25 | 1893 |  | 17:85
+life.1.1 | 29-31 | 662 |  | 
+life.1.2 | 31-34 | 1064 |  | 
+life.1.3 | 35-45 | 2840 |  | 34:15-17 34:18-19 26:123-134 26:141-150 7:74 6:36 3:67
+life.1.4 | 45-49 | 1481 |  | 29:67 106:1-4 2:198
+life.1.5 | 50-69 | 6403 | abusufyan:5 aisha:2 hudhayfa:2 | 4:22 4:7 16:58-59 81:8-9 6:151 17:31 2:229 2:230 58:2-4
+life.1.6 | 69-81 | 4491 | ali:3 abudharr:2 | 105:1-5
+life.1.7 | 83-96 | 4745 | anas:2 | 2:129 61:6 5:15-16
+life.1.8 | 96-98 | 720 | abutalib:7 | 
+life.1.9 | 98-104 | 2067 | khadija:3 abutalib:2 | 11:29
+life.1.10 | 104-107 | 1374 | abutalib:13 | 
+life.1.11 | 107-111 | 1058 |  | 5:2
+life.1.12 | 112-116 | 1466 | khadija:35 | 
+life.1.13 | 116-121 | 1851 | zubayr:6 aisha:2 | 
+life.1.14 | 121-130 | 3101 | salman:14 | 2:129 7:157 61:6 3:81 3:103
+life.2.1 | 135-146 | 3781 | khadija:9 aisha:6 | 96:1-5 96:1-4 58:11 39:9 42:52-53 10:15-16 29:48
+life.2.2 | 146-149 | 1024 | aisha:6 khadija:3 | 37:102
+life.2.3 | 150-158 | 2700 | khadija:39 aisha:7 | 27:56 7:88 14:13 74:1-5
+life.2.4 | 158-160 | 775 | khadija:8 | 74:1-4
+life.2.5 | 160-174 | 4963 | abubakr:32 khadija:16 ali:13 talha:8 abdurrahman:7 uthman:6 zayd:6 fatima:5 abutalib:4 bilal:3 suhayb:3 asma:3 khalid:3 jafar:2 ammar:2 khabbab:2 zubayr:2 abuubayda:2 hudhayfa:2 | 7:189 12:87 28:11-12
+life.2.6 | 174-188 | 4779 | abubakr:3 uthman:3 ali:2 | 18:28 103:1-3 33:23 38:87 68:52
+life.2.7 | 189-206 | 4666 | asma:2 | 6:122 7:180 6:100 16:57 7:54 16:53 65:12 50:18 67:2 7:196 39:66 11:25-26 11:50 11:61 11:84 3:51 16:36 6:161-164 34:28 7:158 46:29-31 13:13 16:49 35:1 34:22 7:206 39:23 6:91 17:55 3:3 43:6 40:78
+life.2.8 | 206-242 | 8758 |  | 39:67-75 32:17 32:16-17 20:75 17:21 39:20 47:15 15:45 77:41 76:5-6 83:22-28 53:13-17 56:30 43:71 69:24 56:17-19 83:25-26 35:33 76:21 15:47 37:50-61 13:23 43:70 44:54 78:31-33 55:56-58 55:70-71 10:26 35:33-34 10:10 88:6-7 44:43-46 37:62 56:51-55 73:12-13 69:35-37 18:29 14:16-17 38:57 14:49-50 40:46 16:88 23:104 54:47-48 40:70-72 7:41 29:55 39:16 104:4-7 76:4 34:33 40:71 69:30-32 21:98-99 43:36-39 10:54 84:10-12 35:37 67:10 23:106-108 32:12-14 40:49-50 43:77-78 39:15
+life.2.9 | 242-279 | 10326 |  | 54:49 25:2 10:61 36:12 35:44 41:15 79:24 32:7-9 38:71-75 7:11 64:3 95:4 82:7 14:34 16:12 45:13 17:70 20:123 7:158 16:36 16:97 86:4 7:27 7:14-17 16:98-100 14:22 7:19-27 7:20 79:40-41 7:19 20:116-117 16:99 7:22-23 53:32 7:12 15:43 17:62 15:36-40 6:43 27:24 35:6 17:53 23:96-98 23:98 41:34-36 41:34 41:35 41:36 14:21-22 41:9-12 18:51 21:30 79:30 30:48 15:22 17:44 36:71-73 29:60 11:6 6:38 10:24 18:45 57:20
+life.2.10 | 280-305 | 6625 |  | 17:85 38:72 32:9 6:59-60 17:23 73:1-8 23:1-4 32:15-17 11:114 17:78-79 50:39-40 42:38 6:162-163 96:19 29:45 57:12 17:82 41:44 13:28 27:62 38:29 80:24-32 17:36 53:28 49:6 15:85 6:119 6:6 10:13-14 7:32 7:31 16:80 23:5-7 57:7 6:21 25:37 16:90 18:30 28:58
+life.2.11 | 305-329 | 6665 | aisha:2 asma:2 | 7:199 25:63 23:1-11 51:16-19 13:19-22 76:11-12 6:151-153 17:32 17:31 17:36 17:39 12:77 12:59-60 12:55 12:58 12:4 12:38 12:101 12:39 12:37 12:36 12:92 12:93 12:54 9:71 3:110
+life.3.1 | 333-336 | 1200 |  | 26:214-216 111:1-2 25:1 34:28
+life.3.2 | 337-353 | 3802 |  | 31:25 39:3 38:4-7 53:27-28 17:40 43:19 34:7-8 16:38-39 45:24-27 36:77-79 68:35-38 38:27-28 30:50 18:12 18:25 17:94 6:8-9 25:7-8 25:20 43:31 44:13-14 68:2 52:29-30 17:47-48 6:10 6:33 36:69-70 26:224-226 69:40-43 16:103 25:32 17:88 11:13-14 10:37-38
+life.3.3 | 353-360 | 2197 | abujahl:8 | 6:155-157 26:70-74 7:28 31:20-21 38:6-7 28:57 29:67
+life.3.4 | 361-368 | 2277 | abutalib:17 hamza:5 abujahl:4 | 6:165 18:7 76:2 29:2
+life.3.5 | 369-387 | 6642 | abudharr:62 ali:16 | 74:11-26
+life.3.6 | 387-393 | 2176 | abujahl:15 abubakr:11 fatima:7 bilal:4 ibnabbas:2 | 73:10 76:24 27:70 41:43 96:17-18 111:1-5
+life.3.7 | 394-423 | 10864 | abubakr:93 bilal:36 khabbab:30 musab:26 uthman:22 ammar:22 sumayya:17 umar:6 abujahl:6 abutalib:3 hudhayfa:2 | 92:5-21 16:106 29:8 12:110 19:77-80 55:1-2
+life.3.8 | 424-448 | 8028 | abubakr:4 | 73:1-4 73:20 18:28 6:52 80:1-10 6:52-54 92:14-21 28:52-55 40:51-52 35:29-30 39:9-10 41:1-3 41:13 6:162-163 12:33-34 109:1-6 10:41 6:56-57 10:15
+life.3.9 | 449-470 | 6481 |  | 6:122 52:35-45 52:35 26:23-29 6:33 17:90-96 13:31 6:109-111 29:50-52 17:59 73:15-19 87:18-19 89:6-14 53:29-42 38:11-17 19:21 20:88 20:96 7:156-158 17:85 18:109
+life.3.10 | 471-482 | 4115 | abutalib:19 abujahl:9 hamza:4 | 8:41
+life.4.1 | 487-494 | 1970 |  | 67:15 19:25 11:15 8:60 16:41 39:10 29:56
+life.4.2 | 494-507 | 4519 | umar:24 najashi:11 uthman:10 hamza:9 ummsalama:3 jafar:3 abdurrahman:3 suhayl:3 hudhayfa:3 bilal:2 | 53:19-20 22:52
+life.4.3 | 507-525 | 6610 | najashi:83 jafar:36 asma:9 umar:5 hafsa:4 ummsalama:3 amr:3 abutalib:3 abumusa:2 | 2:115
+life.4.4 | 526-530 | 1415 | abutalib:19 khadija:10 abujahl:3 | 28:56
+life.4.5 | 530-543 | 4620 | zayd:7 aisha:4 suhayl:4 | 29:40
+life.4.6 | 543-553 | 3346 | abutalib:5 | 46:29-30 46:31 20:17-22 20:23 53:18
+life.4.7 | 554-573 | 6930 | abubakr:16 anas:4 abutalib:3 | 17:1 17:2-7 30:1-7
+life.5.1 | 577-581 | 1562 | abubakr:11 abujahl:3 | 
+life.5.2 | 581-589 | 2950 | abubakr:7 | 6:151
+life.5.3 | 590-592 | 650 |  | 
+life.5.4 | 592-602 | 3738 | musab:46 saadmuadh:9 muadh:3 abuhurayra:2 | 16:125 59:9 2:89
+life.5.5 | 603-622 | 6428 | ummumara:4 kab:2 asma:2 | 39:10 16:41-42 16:110 29:1-4 29:11 29:46-47 29:56 29:60 29:57 29:58-59
+life.5.6 | 622-635 | 4641 | suhayb:24 ummsalama:20 umar:18 abujahl:17 uthman:8 talha:6 abdurrahman:2 | 39:53-55 2:207
+life.5.7 | 635-648 | 4084 | umar:5 abubakr:2 uthman:2 bilal:2 anas:2 abuhurayra:2 | 59:8 33:13 9:101 9:120
+life.6.1 | 653-655 | 862 | ali:5 abujahl:3 | 8:30
+life.6.2 | 655-658 | 1037 | abubakr:35 asma:8 aisha:5 ali:3 | 
+life.6.3 | 658-663 | 1846 | abubakr:33 | 74:31 17:80 9:40
+life.6.4 | 664-666 | 1081 | abubakr:4 | 
+life.6.5 | 666-669 | 1493 | umar:11 abubakr:5 abujahl:2 | 
+life.6.6 | 670-698 | 10031 | abubakr:60 ali:13 abuayyub:9 aisha:6 zubayr:3 umar:2 asma:2 talha:2 abdurrahman:2 abujahl:2 | 22:40 58:21 8:30 8:36 6:33 26:109 12:37-40 8:72 8:75
+life.6.7 | 699-726 | 7669 |  | 59:8 16:41-42 16:110 9:20 47:7 5:23 14:11 2:218 9:117 3:31-32 57:10 3:185 8:2-4 4:100 59:9 3:195 9:20-22 9:72 4:97 29:10 4:98-99
+life.7.1 | 731-733 | 1367 |  | 
+life.7.2 | 733-739 | 2339 | bilal:14 umar:3 abubakr:2 | 
+life.7.3 | 740-756 | 5512 | abuhurayra:26 hudhayfa:8 bilal:4 salman:4 abubakr:3 umar:3 fatima:3 | 9:108 24:36-38 16:96 2:273
+life.7.4 | 757-789 | 9940 | salman:25 umar:10 anas:10 talha:6 abubakr:4 zubayr:4 abdurrahman:4 uthman:3 ali:3 abutalha:3 abuhurayra:3 abudarda:3 hudhayfa:3 bilal:2 | 3:103 8:63 59:9 11:45-46 49:10 9:23 60:1-3 2:120 3:100 5:51 4:138-139 9:73 3:92 8:75 4:33 8:62-63 9:100 9:117
+life.7.5 | 790-805 | 4636 |  | 2:143 3:110 12:40 39:2-3 51:56 5:42 7:128 2:256 5:8 42:15 4:135 49:13
+life.7.6 | 805-850 | 13193 | aisha:11 abubakr:9 zubayr:4 usama:3 | 3:98-99 3:100-105 3:181 3:186 5:64 5:65-66 58:8 5:59 17:85 31:27 2:14 4:138-139 47:25-26 58:14-16 3:113-115 2:149-152 2:142 2:143 2:144-148 3:110 2:152 2:120 9:30-31 2:61 5:68 59:14 5:42 2:14-15 5:78-79 62:5 5:93 113:4-5 2:109 2:111 5:18 4:37 4:39 2:145 10:101 8:56
+life.7.7 | 851-875 | 6811 |  | 22:39 2:190 9:36 8:60 4:71 9:111-112 3:140-143 63:8 10:7-8 22:38-41 2:250-252 47:4-6 3:142 2:216 9:14-15 8:17-18 3:179 4:105 4:74-75 3:11 3:104 47:1-4
+life.7.8 | 876-899 | 8523 | abujahl:11 hamza:9 saadmuadh:6 muadh:3 uthman:2 aisha:2 asma:2 khalid:2 | 2:217
+life.7.9 | 900-924 | 8117 | umar:11 aisha:6 anas:3 abuhurayra:3 abumusa:3 hafsa:2 muawiya:2 abutalib:2 | 2:21-22 39:9 20:114 2:31 29:43 59:21 2:255 19:71 19:72 40:17 3:7 5:101-102
+life.7.10 | 925-944 | 6283 | aisha:14 abubakr:6 uthman:3 umar:2 anas:2 | 53:3-4 16:91 42:17 6:152 17:35 83:1-5 11:95 2:183 2:185 74:38-46 68:19-33 69:30-32 69:33-34 59:9 34:39 2:274
+life.8.1 | 951-952 | 1403 | abusufyan:6 umar:2 | 
+life.8.2 | 953-954 | 702 | abusufyan:16 abujahl:6 | 
+life.8.3 | 955-960 | 1805 | saadmuadh:7 abubakr:6 muadh:6 umar:3 ali:2 | 8:5-8
+life.8.4 | 960-968 | 3393 | abujahl:22 abusufyan:2 | 8:19 8:42
+life.8.5 | 970-975 | 1848 | abubakr:4 saadmuadh:4 muadh:3 | 8:11 61:4
+life.8.6 | 975-980 | 1536 | abubakr:7 | 8:65 4:84 8:9
+life.8.7 | 981-993 | 3667 | hamza:13 ali:6 umar:4 abujahl:3 ibnabbas:2 | 22:19-24 8:43 8:44 8:12 3:123-126 9:14-15 40:46 3:169
+life.8.8 | 993-1006 | 5034 | abujahl:48 bilal:18 zubayr:12 ali:11 ibnmasud:10 abdurrahman:8 hudhayfa:7 hamza:5 uthman:3 abubakr:2 umar:2 anas:2 | 9:14-15 28:5 8:49
+life.8.9 | 1007-1014 | 2428 | uthman:5 | 8:1 8:1-4 8:5 8:41 2:286
+life.8.10 | 1015-1035 | 7267 | umar:16 abubakr:15 suhayl:10 khadija:5 musab:4 abusufyan:4 ali:3 saadmuadh:2 ibnabbas:2 | 14:36 5:118 71:26 10:88 8:67-68 76:8 8:70-71 96:1-4 4:143 4:145
+life.8.11 | 1036-1065 | 9615 | umar:17 abusufyan:6 abujahl:6 hudhayfa:5 abubakr:3 musab:3 suhayl:3 zayd:2 | 3:126 8:10 8:17 8:26 8:41 8:7-8 4:97 58:22 27:65 6:59 3:179 72:26-27 5:11
+life.8.12 | 1066-1087 | 7553 | asma:3 hamza:2 | 3:12-13 8:58 5:51-56 11:49
+life.8.13 | 1087-1092 | 1836 | ali:30 abubakr:23 hafsa:16 fatima:14 umar:12 uthman:6 | 
+life.9.1 | 1095-1101 | 2518 | abusufyan:8 abbas:3 ubayy:3 | 8:36 106:1-4
+life.9.2 | 1102-1109 | 2515 | hamza:2 | 3:159
+life.9.3 | 1110-1114 | 1620 | umar:3 hudhayfa:3 | 3:166-167 3:122 4:88
+life.9.4 | 1115-1121 | 2305 | ali:6 talha:5 | 
+life.9.5 | 1122-1127 | 1463 | anas:8 khalid:6 musab:5 hudhayfa:4 | 3:153 3:155
+life.9.6 | 1128-1131 | 1313 | talha:19 abutalha:9 ummumara:4 ammar:3 kab:3 umar:2 zubayr:2 abuubayda:2 | 3:154
+life.9.7 | 1131-1159 | 10212 | hamza:51 musab:16 abusufyan:8 bilal:6 hudhayfa:6 abuhurayra:4 safiyya:3 umar:2 | 33:23 3:169
+life.9.8 | 1159-1165 | 2441 | abusufyan:33 abubakr:10 umar:10 ali:10 hamza:2 | 16:126
+life.9.9 | 1165-1172 | 2632 | abusufyan:25 | 3:172-175 3:165
+life.9.10 | 1173-1203 | 9351 | abubakr:20 umar:12 aisha:10 ummsulaym:10 fatima:8 ammar:7 safiyya:6 hamza:6 saadmuadh:5 ummumara:4 zubayr:3 ibnabbas:3 ali:2 anas:2 talha:2 | 3:137-139 3:140-143 8:67-68 3:152 3:146-148 3:153 4:59 3:14 31:33 3:144 9:33
+life.9.11 | 1204-1217 | 4042 | hamza:2 | 3:152 3:159 3:166-167 3:124-125 8:10 3:160 47:7 8:46 3:123 8:60 8:45 8:15 3:169-171 3:169
+life.10.1 | 1221-1227 | 2580 | khalid:13 | 
+life.10.2 | 1228-1235 | 2927 | abusufyan:12 | 
+life.10.3 | 1236-1246 | 3787 | anas:4 | 3:169 7:188 72:26-27
+life.10.4 | 1247-1256 | 3870 | ummsalama:54 fatima:8 umar:4 hasan:3 ammar:3 abubakr:2 ali:2 aisha:2 | 
+life.10.5 | 1258-1283 | 7562 | abubakr:4 abusufyan:2 ibnabbas:2 | 5:11 59:2-4 59:5 59:6 59:7 4:65 59:8 59:10 59:11-17 59:13 59:15-17 59:19-20 59:21
+life.10.6 | 1283-1288 | 1576 |  | 2:219 4:43 5:91 59:2 3:12 2:256
+life.10.7 | 1289-1299 | 3721 | ammar:9 abumusa:5 bilal:2 | 4:102 5:67
+life.10.8 | 1300-1307 | 2518 | abusufyan:15 | 
+life.10.9 | 1308-1314 | 2305 | juwayriya:11 aisha:5 saadmuadh:3 ibnabbas:2 | 
+life.10.10 | 1315-1332 | 6505 | umar:12 aisha:12 abubakr:3 ali:2 usama:2 saadmuadh:2 | 63:1 63:1-4 63:5-8 63:9-11 12:18
+life.10.11 | 1333-1346 | 4019 | aisha:37 abubakr:11 usama:3 abuayyub:2 | 24:11-20 24:22-23 24:12 24:13 24:14 24:16 24:18 24:20 24:21 24:22 24:23-25 24:26
+life.11.1 | 1351-1354 | 1050 |  | 4:51-52
+life.11.2 | 1354-1356 | 912 | salman:20 | 
+life.11.3 | 1357-1362 | 1481 | ali:2 | 24:62
+life.11.4 | 1362-1373 | 3634 | saadmuadh:8 ali:3 zubayr:2 | 33:10-11 33:22 33:13-20
+life.11.5 | 1373-1375 | 734 | ibnmasud:3 | 
+life.11.6 | 1376-1387 | 3579 | hudhayfa:30 abusufyan:9 | 33:9 9:128 33:10 33:12 33:21 33:23 33:25 33:26-27
+life.11.7 | 1387-1402 | 5151 | safiyya:10 salman:8 saadmuadh:7 muadh:6 aisha:5 hudhayfa:5 ammar:3 ali:2 ummsalama:2 | 4:17 8:26 9:102
+life.11.8 | 1403-1418 | 5278 | zubayr:15 saadmuadh:8 muadh:3 | 46:15 11:102 45:23 3:160 6:17 33:27
+life.12.1 | 1421-1443 | 7439 | anas:11 aisha:10 zaynab:10 zayd:9 umar:3 uthman:2 | 33:36 33:4 33:5 49:10 33:37 20:131 33:53 33:53-54 33:55 33:32-33
+life.12.2 | 1444-1447 | 1333 |  | 
+life.12.3 | 1448-1461 | 4927 | abuubayda:29 abdurrahman:12 abubakr:4 umar:3 jafar:2 musab:2 | 5:3 5:96
+life.12.4 | 1462-1474 | 4422 | abubakr:2 | 5:33 5:33-34
+life.12.5 | 1475-1482 | 2890 | ibnrawaha:4 | 
+life.13.1 | 1485-1494 | 3604 | umar:6 khalid:3 abubakr:2 | 48:25
+life.13.2 | 1495-1510 | 5505 | uthman:17 abubakr:5 umar:5 suhayl:5 najashi:4 talha:2 | 48:24
+life.13.3 | 1510-1518 | 2315 | uthman:13 hafsa:3 | 48:10 48:18-19 48:26 19:71-72
+life.13.4 | 1519-1527 | 2825 | suhayl:23 ali:9 anas:2 | 
+life.13.5 | 1527-1532 | 2072 | umar:28 abubakr:12 suhayl:4 | 65:2-3
+life.13.6 | 1533-1535 | 1140 | ummsalama:20 abujahl:4 | 
+life.13.7 | 1536-1545 | 2943 | umar:7 | 48:11 48:1 48:4 48:10 48:27 48:28-29
+life.13.8 | 1546-1572 | 8409 | suhayl:9 umar:5 bilal:4 abubakr:2 | 16:91 17:34 16:128 7:56 65:2 29:69 60:10 2:196 4:90
+life.14.1 | 1575-1581 | 2422 |  | 48:18-21 37:177
+life.14.2 | 1582-1585 | 1056 | ali:17 umar:3 | 
+life.14.3 | 1585-1587 | 1182 |  | 
+life.14.4 | 1588-1594 | 2440 | jafar:16 umar:11 asma:7 abumusa:3 ibnrawaha:3 najashi:3 hafsa:2 | 
+life.14.5 | 1595-1610 | 5810 | safiyya:40 abuayyub:9 umar:7 aisha:3 abuhurayra:2 ibnumar:2 | 
+life.14.6 | 1611-1624 | 4569 | abusufyan:8 najashi:6 | 3:64 20:29-31 46:35 21:107
+life.14.7 | 1625-1633 | 3015 | hamza:18 jafar:10 ali:7 umar:3 bilal:3 ibnrawaha:3 fatima:2 abujahl:2 | 
+life.14.8 | 1633-1643 | 3898 | khalid:53 najashi:23 uthman:6 amr:6 abusufyan:6 talha:3 ikrima:3 | 
+life.14.9 | 1644-1651 | 2690 | jafar:13 ibnrawaha:9 zayd:6 umar:3 | 19:71
+life.14.10 | 1652-1670 | 6805 | khalid:42 jafar:14 asma:9 abuubayda:7 abubakr:5 ali:3 amr:3 ibnrawaha:3 zayd:2 najashi:2 | 5:54 4:29
+life.15.1 | 1673-1677 | 1346 | abusufyan:17 ali:5 abubakr:4 | 
+life.15.2 | 1677-1678 | 662 | abubakr:5 aisha:5 | 
+life.15.3 | 1679-1685 | 2448 | umar:16 | 60:1
+life.15.4 | 1686-1699 | 4734 | abusufyan:85 umar:17 khalid:7 ummsalama:4 ikrima:4 abubakr:3 ali:3 abbas:3 zubayr:2 | 
+life.15.5 | 1700-1705 | 2078 | bilal:17 uthman:11 usama:9 talha:5 abusufyan:5 ali:4 umar:2 ibnumar:2 | 17:81 34:49
+life.15.6 | 1705-1713 | 3144 | khalid:23 ali:4 hamza:4 umar:2 abdurrahman:2 | 110:1-3 57:10
+life.15.7 | 1714-1721 | 2340 | khalid:17 ibnabbas:9 umar:8 abbas:3 amr:3 abusufyan:3 | 2:158 71:23 110:1-3
+life.15.8 | 1722-1743 | 7593 | ikrima:45 suhayl:20 abubakr:11 abujahl:7 usama:5 uthman:4 ali:3 bilal:3 umar:2 fatima:2 asma:2 | 
+life.16.1 | 1747-1752 | 1686 | abdurrahman:11 anas:2 | 
+life.16.2 | 1752-1755 | 1310 | abumusa:10 abusufyan:6 abbas:3 | 
+life.16.3 | 1756-1762 | 2075 | umar:2 | 7:138 9:25
+life.16.4 | 1763-1770 | 2942 | bilal:3 abusufyan:3 abumusa:3 anas:2 | 
+life.16.5 | 1771-1799 | 9170 | anas:10 ali:6 abdurrahman:4 khalid:3 abubakr:2 umar:2 | 9:25-27 9:26 9:27 17:70
+life.16.6 | 1799-1804 | 2080 | adi:13 umar:2 fatima:2 abuubayda:2 hudhayfa:2 | 
+life.17.1 | 1807-1811 | 1315 | umar:8 | 9:117 9:123
+life.17.2 | 1811-1816 | 1996 | abubakr:16 uthman:14 umar:8 abdurrahman:3 | 9:79 9:91-92
+life.17.3 | 1817-1829 | 3927 | ali:13 abubakr:5 uthman:2 | 9:82 9:49 9:43 9:42 9:38 9:41
+life.17.4 | 1829-1835 | 2142 | abudharr:37 ibnmasud:3 uthman:2 | 7:201
+life.17.5 | 1835-1859 | 7823 | hudhayfa:8 umar:4 ibnmasud:3 ammar:3 abubakr:2 saadmuadh:2 muadh:2 kab:2 khalid:2 | 9:64-65 9:66 9:74 9:91-92 9:102 9:90 9:81-83 9:107-108
+life.17.6 | 1860-1865 | 2110 |  | 8:73
+life.17.7 | 1867-1892 | 8518 | kab:15 umar:7 talha:5 abubakr:3 | 9:117-119 9:95-96 9:118 9:119 9:38-39 9:41 9:79 9:121
+life.18.1 | 1893-1904 | 4136 | umar:11 uthman:10 khalid:8 abusufyan:4 abubakr:3 ibnmasud:3 hudhayfa:3 | 17:32 2:278 5:90 9:80
+life.18.2 | 1905-1909 | 1589 | umar:8 aisha:4 abubakr:3 | 9:84-85 66:9 9:81 33:28-29
+life.18.3 | 1910-1913 | 972 | aisha:10 umar:2 | 17:29 20:131
+life.18.4 | 1913-1917 | 1620 | abubakr:33 ali:20 abuhurayra:3 | 9:1-3 9:4
+life.18.5 | 1918-1925 | 2406 | ibnabbas:3 | 
+life.18.6 | 1925-1931 | 2008 | khalid:14 ali:8 abuubayda:8 | 3:59-60 3:61
+life.18.7 | 1931-1936 | 2045 | abumusa:10 muadh:6 | 
+life.19.1 | 1939-1942 | 2251 | umar:3 | 5:3 2:125
+life.19.2 | 1943-1945 | 800 | umar:3 | 5:3
+life.19.3 | 1946-1951 | 2241 | ali:15 usama:3 | 42:30
+life.19.4 | 1952-1962 | 3696 | umar:3 ibnabbas:2 | 2:203
+life.20.1 | 1964-1969 | 2029 | abubakr:14 ibnabbas:9 fatima:8 abbas:6 umar:4 aisha:4 | 39:30 21:34 21:35 93:4-5 28:88 5:3 110:1-3
+life.20.2 | 1970-1973 | 1289 | aisha:14 usama:12 zayd:3 | 
+life.20.3 | 1973-1976 | 1098 | abbas:3 | 
+life.20.4 | 1976-1977 | 352 | abubakr:32 aisha:6 bilal:4 | 
+life.20.5 | 1977-1979 | 899 | aisha:22 abubakr:7 fatima:7 usama:2 | 
+life.20.6 | 1980-1983 | 1506 | abubakr:19 umar:15 fatima:3 | 3:144
+life.20.7 | 1984-1987 | 1373 | abubakr:20 aisha:6 abuubayda:6 ali:4 usama:4 fatima:3 asma:2 ibnabbas:2 | 
+life.21.1 | 1988-1988 | 222 |  | 59:10
+raheeq.0.1 | 6-32 | 5581 | khadija:11 aisha:2 | 1:1-7 33:56 83:25-26 2:129
+raheeq.1.1 | 33-39 | 2847 |  | 37:102-107
+raheeq.1.2 | 40-50 | 4288 |  | 34:16 85:4 105:1
+raheeq.1.3 | 51-58 | 3323 |  | 5:3 6:121 6:136 6:138 5:103 6:139 39:3 10:18 2:199 7:31 2:189
+raheeq.1.4 | 59-64 | 2061 |  | 16:58-59 17:31 2:219 62:2
+raheeq.2.1 | 65-70 | 2660 | abutalib:2 | 
+raheeq.2.2 | 71-74 | 1774 | abutalib:11 hamza:3 | 
+raheeq.2.3 | 75-82 | 2410 | khadija:23 abutalib:5 fatima:2 bilal:2 | 74:1-3
+raheeq.3.1 | 83-89 | 3563 | khadija:14 aisha:2 | 2:185 97:1 44:3 96:1-5 74:1-5 53:13-14 74:7
+raheeq.3.2 | 90-92 | 1089 | abubakr:9 khadija:5 ali:5 abutalib:5 talha:4 abdurrahman:4 ibnabbas:2 | 40:55
+raheeq.4.1 | 93-97 | 1572 | abutalib:11 | 26:214 111:1-5 15:94 75:5
+raheeq.4.2 | 97-101 | 1611 |  | 74:18-25 15:6 38:4 68:51 6:53 83:29-33 25:5 25:4 16:103 25:7 31:6 68:9 109:1-6
+raheeq.4.3 | 101-109 | 3144 | abujahl:20 abubakr:13 bilal:7 fatima:4 khabbab:4 sumayya:4 musab:3 ibnmasud:3 abutalib:3 ammar:2 | 111:4-5 104:1 68:10-13 75:31-35 96:17-18 75:34-35 16:106
+raheeq.4.4 | 110-119 | 3998 | najashi:21 abutalib:18 amr:10 abujahl:6 abubakr:4 uthman:4 jafar:4 ammar:3 hamza:2 | 18:16 39:10 53:62 53:1 53:8
+raheeq.5.1 | 119-126 | 3097 | umar:60 hamza:26 abujahl:20 ibnmasud:6 khabbab:4 | 69:40-43 1:1 41:1-5 41:13
+raheeq.5.2 | 127-132 | 2503 | abutalib:39 abujahl:7 hamza:3 umar:2 | 43:79 38:1-7
+raheeq.5.3 | 133-135 | 1090 | abutalib:18 khadija:11 abujahl:5 abubakr:2 | 9:113 28:56
+raheeq.5.4 | 136-142 | 2915 | abubakr:12 abujahl:7 | 13:17 6:33 2:214 29:1-3 37:171-177 54:45 38:11 16:41 12:7 14:13-14 30:4-5
+raheeq.6.1 | 143-147 | 1944 | zayd:3 abujahl:2 | 46:29-31 72:1-2 46:32 72:12
+raheeq.6.2 | 147-153 | 2746 | ali:5 abudharr:5 abubakr:2 | 
+raheeq.6.3 | 154-158 | 1917 | aisha:5 abubakr:4 khadija:2 | 53:13-14 17:1 6:75 20:23 17:9 17:16 17:17
+raheeq.6.4 | 158-167 | 3813 | musab:7 abbas:3 saadmuadh:3 muadh:3 kab:2 | 
+raheeq.7.1 | 167-169 | 1034 | abubakr:8 suhayb:6 umar:4 ali:4 ummsalama:3 abujahl:2 | 
+raheeq.7.2 | 169-174 | 2005 | abubakr:15 ali:8 abujahl:8 aisha:3 | 8:30 36:9
+raheeq.7.3 | 174-176 | 1073 | abubakr:32 asma:4 | 
+raheeq.7.4 | 177-181 | 1947 | abubakr:13 | 
+raheeq.7.5 | 181-186 | 1508 | abubakr:7 ali:4 abuayyub:4 aisha:3 bilal:3 abdurrahman:3 | 66:4 22:41
+raheeq.8.1 | 187-192 | 2439 |  | 62:2 8:2 3:75
+raheeq.8.2 | 193-197 | 1630 | abdurrahman:4 abuayyub:3 | 8:75
+raheeq.8.3 | 197-200 | 1464 |  | 
+raheeq.9.1 | 201-210 | 3778 | abujahl:6 saadwaqqas:5 saadmuadh:3 muadh:3 aisha:2 hamza:2 abusufyan:2 | 5:67 22:39 22:41 2:217 2:190-193 47:4-7 47:20
+raheeq.9.2 | 211-220 | 4250 | abujahl:22 abusufyan:19 abubakr:3 ali:3 saadmuadh:3 muadh:3 umar:2 | 8:5-6 5:24 8:11
+raheeq.9.3 | 221-231 | 4527 | abujahl:38 hamza:11 abubakr:9 ibnmasud:6 abdurrahman:6 umar:4 ali:4 bilal:4 ibnabbas:2 | 8:19 22:19 8:12 8:9 54:45 8:17
+raheeq.9.4 | 231-238 | 3123 | abubakr:9 umar:7 abusufyan:6 khadija:4 ali:3 hamza:3 zayd:3 uthman:2 | 8:1 8:67-68 47:4 8:26
+raheeq.10.1 | 239-242 | 1368 | umar:8 | 5:82
+raheeq.10.2 | 242-246 | 1775 |  | 3:12-13
+raheeq.10.3 | 246-252 | 2851 | abusufyan:14 | 4:51
+raheeq.11.1 | 253-258 | 2403 | abusufyan:5 abbas:3 ikrima:2 | 8:36 3:167
+raheeq.11.2 | 259-266 | 3476 | hamza:26 abusufyan:10 abutalha:6 ali:5 abubakr:2 umar:2 talha:2 khalid:2 abutalib:2 | 
+raheeq.11.3 | 267-280 | 5697 | talha:17 khalid:12 abubakr:11 abutalha:9 anas:6 ali:5 ammar:4 abuubayda:4 umar:3 aisha:3 abusufyan:3 ummumara:2 | 3:153 3:128
+raheeq.11.4 | 281-288 | 3196 | hamza:16 abusufyan:15 umar:9 ali:5 musab:3 khabbab:3 fatima:2 | 
+raheeq.11.5 | 289-295 | 2560 | abusufyan:14 fatima:2 | 4:104 3:121 3:179
+raheeq.12.1 | 295-298 | 1348 |  | 
+raheeq.12.2 | 298-300 | 853 |  | 
+raheeq.12.3 | 300-303 | 1484 | ali:2 | 59:5 59:16
+raheeq.12.4 | 303-306 | 1354 | abusufyan:13 abuhurayra:2 abumusa:2 | 
+raheeq.13.1 | 308-312 | 2412 | ali:6 salman:6 anas:2 ikrima:2 abujahl:2 | 33:22 33:12
+raheeq.13.2 | 313-318 | 2371 | ali:3 hudhayfa:3 | 33:10-11 33:12-13
+raheeq.13.3 | 318-324 | 2624 | ali:6 saadmuadh:3 muadh:3 | 
+raheeq.13.4 | 325-331 | 2531 | abuubayda:4 | 
+raheeq.14.1 | 331-338 | 3116 | aisha:3 umar:2 | 33:13-20 33:1 9:126 9:47 63:7-8
+raheeq.14.2 | 338-341 | 1283 | aisha:35 umar:2 | 
+raheeq.14.3 | 342-344 | 989 | abubakr:5 abdurrahman:5 ali:3 abusufyan:2 | 
+raheeq.15.1 | 345-349 | 2183 | uthman:13 abubakr:4 khalid:3 umar:2 | 48:24
+raheeq.15.2 | 350-355 | 2357 | umar:8 ali:7 uthman:5 abubakr:3 ummsalama:3 | 48:18 1:1 60:10 60:12 9:13
+raheeq.15.3 | 355-358 | 1191 | umar:12 amr:5 khalid:4 abubakr:3 talha:3 | 48:1
+raheeq.15.4 | 359-373 | 5844 | najashi:23 abusufyan:9 ibnabbas:4 amr:2 | 3:64
+raheeq.16.1 | 374-381 | 2757 | ali:7 abuhurayra:4 abutalha:2 | 48:20 48:15
+raheeq.16.2 | 381-388 | 2807 | ali:9 jafar:4 ibnrawaha:3 abutalib:3 abumusa:2 | 
+raheeq.16.3 | 388-393 | 2082 | abumusa:3 bilal:2 ammar:2 abuhurayra:2 | 
+raheeq.16.4 | 393-398 | 1865 | umar:6 hamza:4 ali:3 ibnrawaha:3 | 
+raheeq.16.5 | 399-403 | 1779 | ibnrawaha:9 khalid:7 jafar:5 ibnumar:3 abutalib:2 | 19:71
+raheeq.16.6 | 404-407 | 650 | abuubayda:12 amr:10 abubakr:4 umar:4 | 12:92
+raheeq.17.1 | 409-414 | 2327 | abusufyan:29 ali:10 abubakr:8 umar:8 aisha:4 fatima:2 | 4:94
+raheeq.17.2 | 414-417 | 1184 | abusufyan:43 umar:9 abbas:9 | 12:91 12:92
+raheeq.17.3 | 417-419 | 1117 | abusufyan:24 khalid:5 | 
+raheeq.17.4 | 420-424 | 1567 | ali:8 bilal:6 abujahl:5 abusufyan:3 ikrima:3 uthman:2 | 17:81 34:49 49:13 12:92
+raheeq.17.5 | 424-428 | 1809 | abusufyan:8 umar:4 ali:4 hamza:4 khalid:4 | 
+raheeq.18.1 | 429-433 | 1666 | abdurrahman:11 abbas:3 anas:3 abusufyan:2 | 9:25-26
+raheeq.18.2 | 433-438 | 2308 | abusufyan:4 abubakr:2 abdurrahman:2 | 
+raheeq.18.3 | 439-443 | 1881 | ali:6 adi:5 abutalib:2 | 
+raheeq.19.1 | 444-448 | 1853 | abubakr:7 umar:7 uthman:6 | 9:92 9:79
+raheeq.19.2 | 448-451 | 1393 | hudhayfa:6 khalid:4 ali:2 | 9:74
+raheeq.19.3 | 451-454 | 1152 | kab:4 umar:2 | 3:179 9:118 9:91 9:84
+raheeq.19.4 | 454-457 | 1209 | abubakr:14 ali:7 | 
+raheeq.19.5 | 458-473 | 6045 | uthman:4 ali:4 abubakr:3 hamza:2 khalid:2 | 110:2 3:59-61 9:97-98 9:99
+raheeq.20.1 | 474-479 | 2284 | umar:5 ali:4 bilal:2 | 5:3
+raheeq.20.2 | 479-482 | 411 | usama:10 abubakr:4 | 3:144
+raheeq.20.3 | 483-487 | 1853 | abubakr:23 aisha:10 umar:2 ibnabbas:2 | 110:1-3
+raheeq.20.4 | 488-490 | 764 | aisha:12 fatima:9 abubakr:6 anas:2 | 
+raheeq.20.5 | 490-492 | 965 | abubakr:16 umar:12 aisha:5 fatima:4 ali:2 usama:2 | 3:144
+raheeq.21.1 | 493-499 | 3049 | khadija:15 aisha:11 fatima:6 umar:5 hafsa:5 abubakr:3 ummsalama:3 abusufyan:3 uthman:2 ali:2 khalid:2 najashi:2 | 33:37 33:5 33:40 33:28-29 66:1-5
+raheeq.21.2 | 500-504 | 1511 | ali:5 anas:3 aisha:2 | 
+raheeq.21.3 | 504-509 | 2205 | aisha:5 ali:2 abusufyan:2 | 6:33
+sahaba.0.1 | 1:0-1 | 2290 |  |  |  |  | 2
+sahaba.0.2 | 1:1-16 | 2459 | anas:3 abuhurayra:3 umar:2 | 3:31 3:32 3:51 3:132 4:13-14 4:59 4:64 4:69-70 4:80 6:161-164 7:158 8:1-3 8:20 8:24 8:46 9:71 24:51-52 24:54-56 33:21 33:71 59:7 | তিরমিযী, মুসলিম, বাইহাকী, জামউল ফাওয়ায়েদ, কান্‌যুল উম্মাল | 0.3 5.4 9.13 | 2
+sahaba.0.3 | 1:16-32 | 2145 |  | 2:119 2:143 2:151-152 3:159 3:164 7:157 9:40 9:100 9:118 9:128 16:89 25:56 32:15-17 33:23-24 33:40 33:46 34:28 35:24 39:9 39:23 42:36-39 48:8-9 48:18-19 48:29 59:8-9 61:9 65:10-11 | আবু নুআঈম (হিলয়াহ), বিদায়াহ, আহমাদ | 5.4 1.12 11.3 6.10 | 3
+sahaba.0.4 | 1:32-42 | 2366 | hasan:10 |  | বিদায়াহ, কান্‌যুল উম্মাল | 8.21 | 1
+sahaba.0.5 | 1:43-53 | 2380 | muawiya:18 ibnabbas:10 umar:9 ali:9 ibnumar:7 ibnmasud:6 muadh:4 abuubayda:4 abubakr:2 |  | আবু নুআঈম (হিলয়াহ), কান্‌যুল উম্মাল, হাকেম (মুস্তাদরাক), বিদায়াহ, তাবরানী | 6.6 4.1 7.24 | 1
+sahaba.1.1 | 1:55-71 | 3231 | abutalib:30 abujahl:14 ibnabbas:7 ibnumar:2 |  | বিদায়াহ, তাবরানী, তাফসীরে ইবনে কাসীর | 1.20 9.1 1.7 1.12 | 7
+sahaba.1.2 | 1:71-79 | 1599 | umar:22 ali:11 fatima:11 hamza:4 ibnabbas:2 abumusa:2 |  | কান্‌যুল উম্মাল, মুসলিম, তাবরানী, ইবনে সা’দ | 9.13 8.18 1.12 1.30 | 6
+sahaba.1.3 | 1:79-91 | 2608 | abubakr:24 umar:14 ali:14 uthman:12 khalid:12 abutalib:4 |  | বিদায়াহ, আহমাদ, ইবনে সা’দ, আল-ইস্তিআব, আবু ইয়ালা | 1.7 1.4 1.26 3.9 | 7
+sahaba.1.4 | 1:91-98 | 1686 | hasan:15 muawiya:8 ali:2 abujahl:2 |  | আল-ইসাবাহ, বিদায়াহ, আহমাদ, আল-ইস্তিআব | 1.3 8.17 9.12 11.12 | 4
+sahaba.1.5 | 1:98-110 | 2582 | adi:13 abubakr:5 anas:3 |  | বিদায়াহ, আহমাদ, মুনতাখাব কান্‌যুল উম্মাল, তাবরানী, জামউল ফাওয়ায়েদ | 8.28 10.3 1.15 1.11 | 5
+sahaba.1.6 | 1:110-113 | 568 | abujahl:22 |  | বিদায়াহ | 3.2 1.1 | 3
+sahaba.1.7 | 1:113-123 | 2169 | abusufyan:15 ammar:11 suhayb:11 uthman:8 talha:6 muawiya:5 muadh:4 |  | ইবনে সা’দ, কান্‌যুল উম্মাল, তাফসীরে ইবনে কাসীর | 1.26 6.14 1.3 1.1 | 7
+sahaba.1.8 | 1:123-135 | 2861 | ibnabbas:2 |  | বিদায়াহ, আবু নুআঈম (হিলয়াহ), কান্‌যুল উম্মাল | 5.1 1.10 1.9 1.11 | 7
+sahaba.1.9 | 1:136-147 | 2563 | abubakr:18 ali:7 abbas:3 |  | বিদায়াহ, আল-ইসাবাহ, তাবরানী | 1.8 1.12 1.30 1.13 | 4
+sahaba.1.10 | 1:147-154 | 1512 | abbas:6 ali:4 |  | আবু নুআঈম (হিলয়াহ) | 2.2 5.1 1.26 1.13 | 1
+sahaba.1.11 | 1:154-163 | 1855 | ali:17 fatima:5 abbas:3 abubakr:2 |  | বিদায়াহ, তাফসীরে ইবনে কাসীর, মুসলিম, মাজমাউয যাওয়ায়েদ, বায্‌যার | 7.10 3.11 2.2 3.13 | 11
+sahaba.1.12 | 1:163-170 | 1318 | ali:10 ibnabbas:4 abbas:3 khalid:3 |  | কান্‌যুল উম্মাল, মুসলিম, বাইহাকী, তাবরানী, ইবনে মাজাহ | 1.31 1.32 1.30 1.15 | 7
+sahaba.1.13 | 1:170-178 | 1711 | musab:12 saadmuadh:3 muadh:3 |  | আল-ইসাবাহ, আবু নুআঈম (হিলয়াহ) | 1.26 5.1 1.7 1.10 | 4
+sahaba.1.14 | 1:178-184 | 1313 | khalid:23 ali:8 abdurrahman:4 amr:2 ibnumar:2 |  | বিদায়াহ, আল-ইসাবাহ | 1.12 1.30 6.6 8.34 | 8
+sahaba.1.15 | 1:184-191 | 1341 | muadh:4 ibnabbas:2 |  | বিদায়াহ, কান্‌যুল উম্মাল | 2.1 5.6 11.11 11.6 | 6
+sahaba.1.16 | 1:191-208 | 3947 | najashi:25 abusufyan:17 muawiya:2 |  | বিদায়াহ, আহমাদ, আল-ইসাবাহ | 1.17 4.4 1.18 7.23 | 5
+sahaba.1.17 | 1:208-218 | 2130 |  |  | বিদায়াহ, বাইহাকী, আল-ইসাবাহ | 1.16 1.29 1.31 4.4 | 2
+sahaba.1.18 | 1:218-228 | 2355 | ali:5 uthman:2 abdurrahman:2 muawiya:2 |  | বিদায়াহ, তাবরানী, আহমাদ | 1.16 7.9 4.4 1.22 | 3
+sahaba.1.19 | 1:229-232 | 867 | umar:10 ali:2 |  | তাবরানী |  | 2
+sahaba.1.20 | 1:233-249 | 3761 | umar:15 abubakr:13 uthman:13 suhayl:6 ummsalama:5 ibnmasud:2 |  | কান্‌যুল উম্মাল, বুখারী | 10.10 1.22 1.1 9.2 | 5
+sahaba.1.21 | 1:249-260 | 2455 | khalid:26 amr:15 najashi:12 uthman:3 ikrima:2 |  | বিদায়াহ | 4.4 1.16 1.20 6.10 | 2
+sahaba.1.22 | 1:260-282 | 5295 | abusufyan:130 abbas:72 umar:13 zubayr:7 khalid:7 ali:2 ibnabbas:2 |  | তাবরানী, বিদায়াহ | 6.4 6.3 4.4 4.1 | 1
+sahaba.1.23 | 1:282-291 | 1887 | ikrima:49 suhayl:8 umar:3 abuhurayra:3 abujahl:3 |  | কান্‌যুল উম্মাল, হাকেম (মুস্তাদরাক), বাইহাকী, আল-ইসাবাহ | 6.8 1.24 2.1 1.22 | 3
+sahaba.1.24 | 1:291-302 | 2430 | abudharr:9 ali:6 bilal:2 suhayl:2 |  | হাকেম (মুস্তাদরাক), কান্‌যুল উম্মাল, আল-ইসাবাহ | 1.22 1.27 1.23 1.20 | 4
+sahaba.1.25 | 1:302-307 | 1146 | abubakr:3 uthman:2 |  | বিদায়াহ | 1.28 3.3 5.1 | 1
+sahaba.1.26 | 1:307-317 | 2293 | musab:29 umar:11 abubakr:10 saadmuadh:7 muadh:3 |  | বিদায়াহ, হাকেম (মুস্তাদরাক), আল-ইস্তিআব | 1.7 1.3 1.13 5.1 | 5
+sahaba.1.27 | 1:317-324 | 1679 | abuhurayra:20 ummsulaym:12 umar:7 abutalha:7 |  | আল-ইসাবাহ, বিদায়াহ, ইবনে সা’দ, আল-ইস্তিআব | 1.24 1.21 3.9 7.25 | 3
+sahaba.1.28 | 1:325-341 | 3673 | ibnmasud:6 abubakr:2 abuhurayra:2 ibnabbas:2 |  | বিদায়াহ, তাবরানী, কান্‌যুল উম্মাল, আবু নুআঈম (হিলয়াহ) | 1.25 1.9 1.29 4.4 | 6
+sahaba.1.29 | 1:341-351 | 2044 | khalid:21 abubakr:8 |  | হাকেম (মুস্তাদরাক), বিদায়াহ, তাবরানী | 1.14 2.1 1.18 7.14 | 4
+sahaba.1.30 | 1:351-363 | 2646 | khalid:42 abubakr:13 umar:2 uthman:2 |  | বিদায়াহ, কান্‌যুল উম্মাল | 1.12 1.32 1.31 6.35 | 9
+sahaba.1.31 | 1:363-380 | 4061 | salman:17 umar:7 saadwaqqas:2 |  | বিদায়াহ, কান্‌যুল উম্মাল, আবু নুআঈম (হিলয়াহ) | 1.12 1.30 4.4 11.15 | 4
+sahaba.1.32 | 1:380-386 | 1424 | abumusa:10 amr:9 zubayr:5 umar:4 |  | ইবনে সা’দ | 1.12 1.30 1.15 1.22 | 4
+sahaba.1.33 | 1:387-397 | 2277 | ali:24 abudarda:19 ibnrawaha:14 umar:10 muadh:2 |  | হাকেম (মুস্তাদরাক), কান্‌যুল উম্মাল | 3.15 8.28 10.8 9.7 | 4
+sahaba.2.1 | 1:399-407 | 1634 | abudharr:10 |  | কান্‌যুল উম্মাল, মাজমাউয যাওয়ায়েদ, আত-তারগীব | 2.5 2.4 2.2 2.3 | 12
+sahaba.2.2 | 1:408-416 | 1944 | abbas:4 |  | বিদায়াহ | 2.1 2.3 1.10 2.4 | 5
+sahaba.2.3 | 1:416-420 | 768 | anas:2 |  | বুখারী, বিদায়াহ, কান্‌যুল উম্মাল, আত-তারগীব | 2.1 2.5 2.2 2.4 | 5
+sahaba.2.4 | 1:420-429 | 2031 | fatima:17 umar:12 abusufyan:11 aisha:4 jafar:2 ibnabbas:2 hudhayfa:2 |  | তাফসীরে ইবনে কাসীর, মাজমাউয যাওয়ায়েদ, তাবরানী, জামউল ফাওয়ায়েদ, আল-ইসাবাহ | 2.1 2.5 2.3 1.11 | 6
+sahaba.2.5 | 1:429-434 | 910 | uthman:19 umar:15 abubakr:9 abdurrahman:4 ali:3 |  | কান্‌যুল উম্মাল, আল-ইসাবাহ | 2.1 2.3 7.5 7.2 | 4
+sahaba.3.1 | 1:435-441 | 1179 | abutalib:15 hudhayfa:5 bilal:2 |  | বিদায়াহ | 3.14 3.6 3.10 3.15 | 4
+sahaba.3.2 | 1:441-455 | 3189 | abujahl:31 abubakr:23 hamza:13 ali:6 fatima:4 ibnmasud:2 asma:2 |  | বিদায়াহ, তাবরানী, বায্‌যার, কান্‌যুল উম্মাল, আল-ইসাবাহ | 3.5 3.8 1.20 6.24 | 6
+sahaba.3.3 | 1:456-462 | 1596 | aisha:6 abutalib:2 |  | বুখারী, বিদায়াহ, কান্‌যুল উম্মাল, আল-ইসাবাহ, আবু নুআঈম (হিলয়াহ) | 1.11 1.25 1.28 | 1
+sahaba.3.4 | 1:462-465 | 503 | abuubayda:7 abubakr:4 talha:4 |  | বিদায়াহ, জামউল ফাওয়ায়েদ | 6.18 | 1
+sahaba.3.5 | 1:465-477 | 2863 | abubakr:66 umar:34 ibnumar:5 aisha:3 hamza:2 asma:2 abujahl:2 |  | বিদায়াহ, বুখারী | 3.8 3.9 1.22 1.3 | 4
+sahaba.3.6 | 1:477-480 | 680 | talha:18 zubayr:13 uthman:10 abubakr:9 |  | বিদায়াহ, আল-ইসাবাহ | 3.1 3.10 7.3 1.7 | 3
+sahaba.3.7 | 1:480-488 | 1832 | bilal:30 ammar:26 khabbab:21 abubakr:9 umar:9 sumayya:9 abujahl:5 |  | বিদায়াহ, কান্‌যুল উম্মাল, ইবনে সা’দ, আল-ইসাবাহ | 3.1 6.23 7.12 6.30 | 3
+sahaba.3.8 | 1:489-494 | 1244 | abudharr:28 ali:13 abbas:5 ibnabbas:2 |  | আবু নুআঈম (হিলয়াহ) | 3.5 1.22 3.2 | 1
+sahaba.3.9 | 1:494-499 | 1322 | umar:43 fatima:8 bilal:5 khabbab:3 hamza:2 |  | বিদায়াহ, বায্‌যার | 3.5 1.3 3.2 | 1
+sahaba.3.10 | 1:500-508 | 1820 | uthman:23 musab:12 umar:7 ubayy:2 ibnabbas:2 abumusa:2 |  | বিদায়াহ, কান্‌যুল উম্মাল | 3.1 3.6 4.4 8.3 | 5
+sahaba.3.11 | 1:509-521 | 2600 | abuayyub:21 umar:15 ali:15 aisha:15 abubakr:12 fatima:12 abuhurayra:8 ibnabbas:3 hasan:2 anas:2 |  | আত-তারগীব, কান্‌যুল উম্মাল | 3.13 3.12 8.20 11.15 | 6
+sahaba.3.12 | 1:521-530 | 2157 | abuhurayra:24 abubakr:9 asma:8 saadwaqqas:6 umar:4 aisha:2 zubayr:2 |  | আত-তারগীব, বিদায়াহ, আল-ইসাবাহ, আবু নুআঈম (হিলয়াহ) | 3.13 3.11 6.25 7.12 | 4
+sahaba.3.13 | 1:530-539 | 1798 | abuubayda:10 abuhurayra:6 anas:4 umar:3 |  | বিদায়াহ, ইবনে সা’দ, আবু নুআঈম (হিলয়াহ), আত-তারগীব | 3.11 3.12 2.3 3.10 | 6
+sahaba.3.14 | 1:539-545 | 1360 | abubakr:18 hamza:9 ikrima:9 fatima:7 ali:6 aisha:2 abumusa:2 |  | আত-তারগীব, কান্‌যুল উম্মাল, মুনতাখাব কান্‌যুল উম্মাল, আল-ইসাবাহ, আবু নুআঈম (হিলয়াহ) | 3.1 6.13 3.15 6.35 | 11
+sahaba.3.15 | 1:546-554 | 1966 | hudhayfa:16 abusufyan:5 muawiya:2 |  | বিদায়াহ | 3.14 6.18 1.22 3.1 | 5
+sahaba.4.1 | 1:555-568 | 3034 | abubakr:66 aisha:7 asma:6 ali:5 umar:4 |  | বিদায়াহ, কান্‌যুল উম্মাল | 4.6 1.22 4.7 6.4 | 2
+sahaba.4.2 | 1:568-572 | 742 | abubakr:14 anas:2 abdurrahman:2 |  | বিদায়াহ | 1.22 | 1
+sahaba.4.3 | 1:572-577 | 1167 | umar:15 uthman:10 ali:9 musab:5 abujahl:4 anas:2 abdurrahman:2 |  | বিদায়াহ, কান্‌যুল উম্মাল | 4.6 3.14 4.5 7.3 | 3
+sahaba.4.4 | 1:578-598 | 4750 | najashi:93 jafar:29 umar:12 ummsalama:12 amr:11 asma:7 abumusa:7 hafsa:3 ibnmasud:2 zubayr:2 |  | বিদায়াহ, ফাতহুল বারী | 1.16 1.21 1.20 | 1
+sahaba.4.5 | 1:598-601 | 618 | ummsalama:16 uthman:4 |  |  | 4.7 4.3 8.12 | 1
+sahaba.4.6 | 1:601-616 | 2871 | suhayb:16 ibnumar:11 ibnabbas:4 umar:3 abusufyan:2 abujahl:2 |  | কান্‌যুল উম্মাল, বিদায়াহ, তাফসীরে ইবনে কাসীর, আল-ইসাবাহ | 4.3 1.7 4.7 1.22 | 8
+sahaba.4.7 | 1:616-624 | 1738 | aisha:13 abubakr:12 ibnabbas:9 abusufyan:4 fatima:3 abbas:3 zayd:3 |  | তাবরানী, বিদায়াহ, আল-ইস্তিআব | 4.1 4.5 1.22 6.34 | 4
+sahaba.5.1 | 1:625-631 | 1275 | umar:6 |  |  | 2.2 1.10 1.13 1.8 | 3
+sahaba.5.2 | 1:632-637 | 1038 | abdurrahman:9 anas:3 ibnabbas:2 |  |  | 8.34 6.20 7.20 6.12 | 4
+sahaba.5.3 | 1:637-648 | 2621 |  |  | বিদায়াহ | 6.14 1.22 6.24 3.15 | 4
+sahaba.5.4 | 1:648-662 | 3071 | aisha:10 muadh:9 umar:7 saadmuadh:6 abubakr:2 ibnabbas:2 |  |  | 0.2 0.3 1.20 10.5 | 5
+sahaba.5.5 | 1:662-674 | 2779 | anas:10 abuhurayra:7 saadmuadh:6 muadh:6 abutalha:2 abusufyan:2 |  | বিদায়াহ | 1.22 5.7 6.5 4.4 | 5
+sahaba.5.6 | 1:675-687 | 2465 | ibnabbas:35 abuayyub:15 umar:13 anas:8 muawiya:5 uthman:4 abbas:3 |  | তাবরানী | 8.31 5.5 7.14 7.13 | 8
+sahaba.5.7 | 1:687-690 | 726 | abubakr:21 umar:3 |  | কান্‌যুল উম্মাল | 7.2 5.5 8.31 | 1
+sahaba.6.1 | 2:0-0 | 771 | ibnmasud:4 |  |  |  | 1
+sahaba.6.2 | 2:27-35 | 1757 | abusufyan:5 abubakr:4 anas:4 umar:3 abuayyub:3 |  | বিদায়াহ | 2.3 4.4 1.20 1.22 | 2
+sahaba.6.3 | 2:35-46 | 2440 | abubakr:6 uthman:5 abdurrahman:5 umar:4 khalid:3 ibnabbas:2 |  |  | 6.10 1.22 6.6 6.34 | 1
+sahaba.6.4 | 2:47-63 | 3866 | usama:91 abubakr:63 umar:21 abuubayda:3 khalid:3 abuhurayra:3 saadwaqqas:2 |  | বিদায়াহ, তাবারী (ইবনে জারীর), কান্‌যুল উম্মাল, ইবনে আসাকির | 6.6 6.5 6.33 1.22 | 2
+sahaba.6.5 | 2:63-71 | 1901 | abubakr:30 umar:13 |  | কান্‌যুল উম্মাল, মুনতাখাব কান্‌যুল উম্মাল | 6.6 6.4 7.2 | 2
+sahaba.6.6 | 2:72-83 | 2537 | abubakr:36 umar:11 khalid:11 ali:7 uthman:6 abdurrahman:6 abuubayda:2 |  | কান্‌যুল উম্মাল, বাইহাকী | 6.7 1.14 6.5 11.12 | 4
+sahaba.6.7 | 2:83-95 | 2808 | ali:30 umar:23 uthman:11 saadwaqqas:6 talha:4 ibnmasud:2 abdurrahman:2 |  | তাবারী (ইবনে জারীর), আহমাদ, আল-ইস্তিআব | 11.12 9.10 7.9 6.6 | 9
+sahaba.6.8 | 2:96-105 | 2015 | umar:58 khalid:13 muadh:9 ibnumar:9 suhayl:6 bilal:4 suhayb:4 abubakr:2 kab:2 abusufyan:2 |  | কান্‌যুল উম্মাল, হাকেম (মুস্তাদরাক), মুনতাখাব কান্‌যুল উম্মাল, মাজমাউয যাওয়ায়েদ, ইবনে সা’দ | 1.23 8.15 6.32 8.6 | 12
+sahaba.6.9 | 2:105-117 | 2630 | bilal:21 abubakr:20 umar:12 abuayyub:11 abutalha:9 ibnrawaha:4 talha:3 muawiya:3 jafar:2 muadh:2 ibnabbas:2 |  | বিদায়াহ, বাইহাকী, তাবরানী, হাকেম (মুস্তাদরাক), কান্‌যুল উম্মাল | 6.32 6.35 10.7 6.8 | 9
+sahaba.6.10 | 2:118-130 | 2769 | kab:7 talha:2 |  | বুখারী | 6.34 6.3 6.6 0.3 | 2
+sahaba.6.11 | 2:130-134 | 844 | abuayyub:14 umar:2 |  | বাইহাকী, আল-ইসাবাহ | 8.23 6.9 6.6 5.6 | 3
+sahaba.6.12 | 2:134-142 | 1810 | umar:19 hafsa:5 |  | কান্‌যুল উম্মাল, বুখারী, বিদায়াহ, বাইহাকী, তাবরানী | 6.34 5.2 6.3 6.4 | 6
+sahaba.6.13 | 2:143-148 | 1041 | ibnumar:12 umar:4 anas:2 abdurrahman:2 |  | মুসলিম, মুনতাখাব কান্‌যুল উম্মাল, আল-ইস্তিআব, আবু নুআঈম (হিলয়াহ), আত-তারগীব | 8.31 5.6 3.14 6.35 | 8
+sahaba.6.14 | 2:148-158 | 2163 | abusufyan:9 ammar:8 ibnumar:6 ibnabbas:2 abumusa:2 |  | বিদায়াহ, বুখারী, বাইহাকী, কান্‌যুল উম্মাল | 6.15 1.7 6.32 10.14 | 10
+sahaba.6.15 | 2:158-167 | 1580 | ali:6 abubakr:4 |  | বিদায়াহ, বাইহাকী, জামউল ফাওয়ায়েদ, কান্‌যুল উম্মাল | 6.14 6.18 6.20 3.15 | 10
+sahaba.6.16 | 2:167-172 | 1101 | umar:10 ibnabbas:7 abumusa:6 muadh:3 abudharr:2 |  | কান্‌যুল উম্মাল, তাবরানী, জামউল ফাওয়ায়েদ, আত-তারগীব | 11.7 6.32 10.8 8.23 | 6
+sahaba.6.17 | 2:172-183 | 2473 | umar:13 amr:6 abuhurayra:6 abumusa:6 |  | বিদায়াহ, কান্‌যুল উম্মাল, আত-তারগীব, মাজমাউয যাওয়ায়েদ, বাইহাকী | 6.32 8.20 7.12 11.19 | 11
+sahaba.6.18 | 2:184-196 | 2607 | anas:26 jafar:11 ubayy:9 saadmuadh:8 muadh:7 abusufyan:7 ammar:6 abubakr:3 umar:3 ibnumar:2 |  | কান্‌যুল উম্মাল, মুনতাখাব কান্‌যুল উম্মাল, মিশকাত, মাজমাউয যাওয়ায়েদ, বুখারী | 3.15 6.23 8.10 10.14 | 14
+sahaba.6.19 | 2:196-205 | 2029 | umar:14 anas:3 abubakr:2 hafsa:2 abuhurayra:2 abumusa:2 |  | তাবরানী, হাকেম (মুস্তাদরাক), মুসলিম, বুখারী, ফাতহুল বারী | 6.23 6.9 6.32 6.17 | 7
+sahaba.6.20 | 2:206-216 | 2163 | hudhayfa:14 umar:10 ali:10 anas:9 talha:7 hamza:4 khalid:2 abutalib:2 |  | হাকেম (মুস্তাদরাক), বিদায়াহ, কান্‌যুল উম্মাল, মুসলিম, তাবরানী | 6.23 6.18 6.32 9.9 | 12
+sahaba.6.21 | 2:216-234 | 3692 | abusufyan:5 umar:3 anas:2 ummsulaym:2 ibnumar:2 |  | বিদায়াহ, বুখারী | 1.22 6.22 4.1 6.30 | 4
+sahaba.6.22 | 2:234-242 | 1478 | ibnrawaha:25 jafar:13 zayd:5 abdurrahman:2 |  | বিদায়াহ | 6.18 9.5 6.4 6.9 | 3
+sahaba.6.23 | 2:242-252 | 2190 | ikrima:15 umar:14 ammar:8 uthman:7 khalid:7 ibnumar:7 abubakr:6 anas:3 hudhayfa:3 ali:2 |  | তাবরানী, হাকেম (মুস্তাদরাক), মুনতাখাব কান্‌যুল উম্মাল, বিদায়াহ, তাবারী (ইবনে জারীর) | 6.29 6.20 6.22 1.12 | 10
+sahaba.6.24 | 2:252-264 | 2179 | ali:47 umar:12 abubakr:10 fatima:2 |  | মুনতাখাব কান্‌যুল উম্মাল, মাজমাউয যাওয়ায়েদ, বিদায়াহ, বায্‌যার, তাবরানী | 6.25 6.27 6.26 3.2 | 6
+sahaba.6.25 | 2:264-273 | 1613 | zubayr:35 talha:15 saadwaqqas:6 |  | মুনতাখাব কান্‌যুল উম্মাল, বিদায়াহ | 6.35 6.24 6.30 6.22 | 7
+sahaba.6.26 | 2:273-279 | 1320 | hamza:37 abbas:14 jafar:2 |  | হাকেম (মুস্তাদরাক), বায্‌যার, কান্‌যুল উম্মাল | 6.24 3.14 3.2 8.18 | 4
+sahaba.6.27 | 2:279-288 | 1982 | abujahl:13 zubayr:8 abdurrahman:5 |  | বিদায়াহ, হাকেম (মুস্তাদরাক), বায্‌যার, তাবরানী | 6.24 6.28 7.17 6.35 | 3
+sahaba.6.28 | 2:288-297 | 2070 | talha:2 muawiya:2 |  | বিদায়াহ | 4.1 1.22 6.10 6.26 | 2
+sahaba.6.29 | 2:297-303 | 1342 | khalid:14 abubakr:2 |  | আল-ইস্তিআব, আল-ইসাবাহ, বিদায়াহ, বাইহাকী | 6.23 7.12 6.24 6.30 | 3
+sahaba.6.30 | 2:303-314 | 2348 | ammar:21 asma:8 muawiya:6 ali:4 zubayr:3 ibnumar:2 |  | আল-ইসাবাহ, আবু নুআঈম (হিলয়াহ) | 6.25 6.29 6.23 9.9 | 3
+sahaba.6.31 | 2:314-318 | 806 | umar:18 ibnumar:5 ummsalama:4 aisha:2 |  | বাইহাকী, তাবারী (ইবনে জারীর), ইবনে সা’দ | 7.19 11.18 6.7 10.10 | 4
+sahaba.6.32 | 2:318-325 | 1391 | umar:10 ali:4 usama:4 ibnmasud:2 |  | তাবরানী, কান্‌যুল উম্মাল, বাইহাকী | 6.9 6.20 10.4 6.8 | 11
+sahaba.6.33 | 2:325-331 | 1214 | abubakr:18 usama:9 ibnumar:9 umar:6 ibnabbas:6 |  | কান্‌যুল উম্মাল, বিদায়াহ, বাইহাকী, আবু দাউদ | 10.4 6.4 8.34 6.12 | 7
+sahaba.6.34 | 2:331-345 | 3183 | aisha:18 abubakr:6 ali:3 usama:2 anas:2 |  | বিদায়াহ | 6.35 7.12 6.10 6.4 | 4
+sahaba.6.35 | 2:345-356 | 2127 | ummsulaym:18 ummumara:13 umar:9 safiyyafufu:9 asma:5 anas:4 ibnumar:3 abutalha:2 |  | আল-ইসাবাহ, তাবরানী, কান্‌যুল উম্মাল, মুসলিম, বিদায়াহ | 6.25 6.32 1.11 6.9 | 11
+sahaba.7.1 | 2:357-362 | 1060 | ali:17 abubakr:16 ibnmasud:16 abudharr:10 umar:9 uthman:7 |  | কান্‌যুল উম্মাল, মুনতাখাব কান্‌যুল উম্মাল | 8.19 11.20 11.19 10.12 | 8
+sahaba.7.2 | 2:362-380 | 3998 | abubakr:63 umar:39 ibnabbas:8 abuubayda:4 aisha:3 anas:3 abdurrahman:2 |  | বিদায়াহ, কান্‌যুল উম্মাল | 6.6 9.4 6.4 6.5 | 4
+sahaba.7.3 | 2:380-387 | 1609 | abubakr:62 ali:29 khalid:25 umar:17 abuubayda:13 abusufyan:8 uthman:7 zubayr:7 |  | কান্‌যুল উম্মাল, বাইহাকী, ইবনে সা’দ | 11.19 7.1 1.12 8.17 | 8
+sahaba.7.4 | 2:387-392 | 1100 | abubakr:18 umar:9 ali:2 |  | কান্‌যুল উম্মাল | 7.3 7.11 | 3
+sahaba.7.5 | 2:392-400 | 1774 | abubakr:58 umar:32 uthman:21 abdurrahman:4 ali:2 talha:2 |  | কান্‌যুল উম্মাল | 7.6 2.5 6.7 7.9 | 3
+sahaba.7.6 | 2:400-409 | 2267 | umar:50 aisha:12 uthman:10 ibnabbas:10 ali:9 ibnumar:9 abdurrahman:8 talha:4 zubayr:4 abbas:3 abubakr:2 suhayb:2 abutalha:2 |  | কান্‌যুল উম্মাল | 7.7 7.2 7.21 6.6 | 2
+sahaba.7.7 | 2:410-421 | 2763 | umar:43 abubakr:13 ibnabbas:9 salman:6 zubayr:6 ali:5 talha:5 abdurrahman:4 uthman:3 abbas:3 |  | মুনতাখাব কান্‌যুল উম্মাল, কান্‌যুল উম্মাল | 7.6 7.5 5.5 8.5 | 5
+sahaba.7.8 | 2:422-431 | 1972 | abubakr:18 umar:13 ibnmasud:9 muadh:7 saadmuadh:5 anas:3 ali:2 hamza:2 ibnrawaha:2 |  | কান্‌যুল উম্মাল |  | 4
+sahaba.7.9 | 2:431-441 | 2143 | umar:79 abubakr:44 ibnabbas:14 uthman:13 ali:8 talha:8 abbas:4 abdurrahman:4 ubayy:2 zubayr:2 saadwaqqas:2 |  | কান্‌যুল উম্মাল, মুসলিম, মুনতাখাব কান্‌যুল উম্মাল | 11.22 7.10 6.4 6.7 | 8
+sahaba.7.10 | 2:441-448 | 1603 | umar:23 ibnmasud:6 ammar:5 uthman:4 abudharr:4 abubakr:2 abumusa:2 |  | আত-তারগীব, কান্‌যুল উম্মাল, আল-ইসাবাহ | 1.11 7.9 6.18 3.13 | 8
+sahaba.7.11 | 2:448-461 | 2774 | abubakr:26 ibnumar:26 umar:20 abuhurayra:13 uthman:10 hafsa:6 muawiya:6 ali:3 |  | কান্‌যুল উম্মাল | 7.14 7.20 6.9 7.4 | 9
+sahaba.7.12 | 2:461-478 | 3721 | umar:42 khalid:30 ammar:18 abudharr:17 abubakr:16 abuubayda:12 amr:11 hudhayfa:8 ibnumar:6 saadwaqqas:5 ali:4 ibnabbas:3 uthman:2 bilal:2 |  | কান্‌যুল উম্মাল, বিদায়াহ, বাইহাকী, আল-ইসাবাহ | 7.23 8.23 6.4 6.35 | 15
+sahaba.7.13 | 2:478-482 | 959 | umar:16 abbas:10 ibnumar:9 hudhayfa:6 bilal:2 ibnabbas:2 |  | কান্‌যুল উম্মাল, তাবরানী, আত-তারগীব | 10.10 7.12 7.20 8.23 | 7
+sahaba.7.14 | 2:482-488 | 1279 | umar:29 muawiya:21 ubayy:12 hasan:9 abuubayda:7 khalid:6 |  | কান্‌যুল উম্মাল, মুনতাখাব কান্‌যুল উম্মাল | 10.14 11.20 7.11 7.18 | 8
+sahaba.7.15 | 2:489-502 | 3071 | umar:97 abudarda:10 abumusa:10 abubakr:5 talha:4 amr:3 |  | কান্‌যুল উম্মাল, তাবরানী, আত-তারগীব | 7.12 7.18 7.11 7.10 | 13
+sahaba.7.16 | 2:503-508 | 1224 | umar:41 abuubayda:18 abumusa:2 |  | কান্‌যুল উম্মাল | 11.19 8.19 7.3 10.1 | 7
+sahaba.7.17 | 2:508-516 | 1686 | abubakr:16 usama:7 umar:4 |  | কান্‌যুল উম্মাল, আত-তারগীব, বিদায়াহ | 7.20 7.19 8.34 6.27 | 7
+sahaba.7.18 | 2:516-528 | 2804 | umar:81 abbas:20 ubayy:15 abumusa:10 amr:8 ali:7 ibnumar:7 anas:2 |  | কান্‌যুল উম্মাল, মুনতাখাব কান্‌যুল উম্মাল, ইবনে সা’দ | 7.19 7.15 7.11 8.34 | 8
+sahaba.7.19 | 2:528-541 | 2756 | umar:118 suhayb:6 abuubayda:6 anas:4 muadh:3 |  | কান্‌যুল উম্মাল, বাইহাকী, আত-তারগীব | 9.7 9.4 7.20 7.18 | 12
+sahaba.7.20 | 2:541-545 | 977 | ali:20 uthman:11 umar:5 ibnrawaha:5 |  | কান্‌যুল উম্মাল | 7.19 7.17 5.2 8.4 | 8
+sahaba.7.21 | 2:546-551 | 1179 | umar:35 abubakr:11 ibnabbas:8 abumusa:8 abbas:3 ibnumar:3 |  | মুনতাখাব কান্‌যুল উম্মাল | 8.17 7.15 9.9 9.12 | 6
+sahaba.7.22 | 2:551-562 | 2405 | abubakr:50 umar:14 amr:10 khalid:7 muadh:6 abuubayda:6 jafar:2 |  | কান্‌যুল উম্মাল, মুনতাখাব কান্‌যুল উম্মাল | 7.23 7.15 6.6 8.24 | 9
+sahaba.7.23 | 2:562-579 | 3844 | uthman:34 ali:23 umar:20 abuhurayra:11 abuubayda:10 abumusa:7 khalid:2 ibnumar:2 |  | কান্‌যুল উম্মাল, রিয়াযুন নাযরাহ, মুনতাখাব কান্‌যুল উম্মাল, বিদায়াহ, ইবনে সা’দ | 7.12 7.22 10.1 7.24 | 13
+sahaba.7.24 | 2:579-586 | 1617 | umar:30 abuubayda:20 muadh:11 abumusa:2 |  | রিয়াযুন নাযরাহ | 7.23 7.21 7.15 11.21 | 4
+sahaba.7.25 | 2:587-600 | 3289 | umar:48 abubakr:19 abuhurayra:8 |  | ইবনে সা’দ, আবু নুআঈম (হিলয়াহ) | 6.4 8.7 4.1 6.10 | 5
+sahaba.8.1 | 3:0-0 | 759 |  |  |  |  | 1
+sahaba.8.2 | 3:1-10 | 1934 | anas:18 aisha:14 safiyya:3 hafsa:2 abuhurayra:2 |  | বিদায়াহ, কান্‌যুল উম্মাল, মুসলিম, বায্‌যার, বাইহাকী | 8.3 8.32 8.31 8.5 | 10
+sahaba.8.3 | 3:10-15 | 1178 | umar:18 ibnumar:18 ibnmasud:7 musab:6 muadh:6 abubakr:5 uthman:4 ali:4 jafar:4 abuubayda:3 bilal:2 |  | মুনতাখাব কান্‌যুল উম্মাল, আবু নুআঈম (হিলয়াহ) | 8.2 3.10 1.26 8.17 | 6
+sahaba.8.4 | 3:15-25 | 2366 | ali:11 ibnabbas:7 aisha:6 umar:4 anas:3 abuhurayra:2 |  | বুখারী, মুসলিম, আহমাদ, বিদায়াহ, তাফসীরে ইবনে কাসীর | 9.4 6.18 8.22 7.19 | 11
+sahaba.8.5 | 3:25-31 | 1511 | uthman:20 aisha:15 abubakr:12 abumusa:9 umar:6 anas:6 abuhurayra:2 |  | মুনতাখাব কান্‌যুল উম্মাল, বিদায়াহ, তিরমিযী, মুসলিম, বুখারী | 9.4 11.7 7.16 10.11 | 16
+sahaba.8.6 | 3:31-38 | 1407 | anas:16 abuhurayra:7 aisha:4 abbas:3 ibnabbas:3 |  | বিদায়াহ, তাবরানী, বায্‌যার, কান্‌যুল উম্মাল, আহমাদ | 8.7 2.1 6.8 11.18 | 14
+sahaba.8.7 | 3:38-49 | 2874 | salman:25 umar:22 uthman:15 ali:15 hudhayfa:10 abubakr:8 fatima:6 ummsalama:6 abdurrahman:2 ibnumar:2 |  | মুনতাখাব কান্‌যুল উম্মাল, আবু নুআঈম (হিলয়াহ), কান্‌যুল উম্মাল, বিদায়াহ, ইবনে সা’দ | 8.6 8.34 8.15 7.25 | 11
+sahaba.8.8 | 3:50-58 | 2086 | aisha:18 anas:14 abubakr:7 abusufyan:6 uthman:4 |  | বিদায়াহ, আল-ইসাবাহ, তিরমিযী, কান্‌যুল উম্মাল, বুখারী | 8.30 10.5 | 14
+sahaba.8.9 | 3:59-61 | 440 | ibnumar:5 umar:3 ibnabbas:2 |  | তাবরানী, মুনতাখাব কান্‌যুল উম্মাল, বিদায়াহ | 11.8 8.18 8.20 8.16 | 6
+sahaba.8.10 | 3:61-70 | 2292 | abuubayda:20 muadh:19 abubakr:9 abudarda:8 amr:4 aisha:3 salman:2 |  | কান্‌যুল উম্মাল, বিদায়াহ, হাকেম (মুস্তাদরাক), মুনতাখাব কান্‌যুল উম্মাল, আহমাদ | 8.12 8.15 8.13 8.17 | 16
+sahaba.8.11 | 3:70-74 | 957 | hamza:12 uthman:6 usama:3 ibnabbas:2 |  | বায্‌যার, তাবরানী, কান্‌যুল উম্মাল, ইবনে সা’দ, আল-ইসাবাহ | 8.12 8.10 8.18 8.16 | 6
+sahaba.8.12 | 3:75-87 | 3229 | ummsulaym:23 abutalha:18 abubakr:17 umar:16 hamza:15 ummsalama:10 safiyyafufu:10 ali:9 zubayr:8 uthman:6 abudharr:6 anas:6 aisha:5 safiyya:3 saadmuadh:3 talha:3 ibnmasud:2 |  | কান্‌যুল উম্মাল, হাকেম (মুস্তাদরাক), বিদায়াহ, বায্‌যার, মুনতাখাব কান্‌যুল উম্মাল | 8.11 8.13 8.10 6.18 | 16
+sahaba.8.13 | 3:88-90 | 586 | umar:7 uthman:6 ibnabbas:5 abbas:3 abuubayda:3 |  | কান্‌যুল উম্মাল, বিদায়াহ, আবু নুআঈম (হিলয়াহ) | 8.10 8.12 10.4 6.17 | 6
+sahaba.8.14 | 3:90-98 | 1575 | umar:23 ali:11 aisha:11 uthman:6 abudarda:6 asma:5 abdurrahman:4 abubakr:3 anas:2 |  | কান্‌যুল উম্মাল, তাবরানী, আহমাদ | 8.33 11.19 8.20 8.18 | 13
+sahaba.8.15 | 3:98-106 | 1758 | ibnumar:10 umar:9 ali:9 uthman:6 aisha:6 ammar:6 zubayr:3 |  | বিদায়াহ, মুনতাখাব কান্‌যুল উম্মাল, ইবনে সা’দ, আবু নুআঈম (হিলয়াহ), কান্‌যুল উম্মাল | 8.10 6.8 8.25 8.12 | 19
+sahaba.8.16 | 3:106-116 | 2322 | ali:19 abubakr:13 umar:13 ibnmasud:10 ibnabbas:8 muadh:7 anas:7 uthman:4 abudharr:2 |  | আবু নুআঈম (হিলয়াহ), ইবনে আসাকির, বিদায়াহ, ইবনে সা’দ, আবু দাউদ | 8.17 8.10 8.18 11.7 | 19
+sahaba.8.17 | 3:116-124 | 1774 | ibnumar:14 umar:11 ali:11 abudarda:9 abubakr:8 aisha:8 ibnmasud:8 hasan:7 uthman:6 abudharr:6 muadh:6 abuubayda:6 ibnabbas:4 |  | আবু নুআঈম (হিলয়াহ), ইবনে সা’দ, বাইহাকী, কান্‌যুল উম্মাল, ইবনে আসাকির | 10.8 8.16 7.3 7.21 | 18
+sahaba.8.18 | 3:124-132 | 1400 | umar:14 ibnumar:13 uthman:11 abuhurayra:9 ibnmasud:8 ibnabbas:7 abubakr:6 muadh:6 anas:2 |  | আবু নুআঈম (হিলয়াহ), মুনতাখাব কান্‌যুল উম্মাল, ইবনে সা’দ, বুখারী, বাইহাকী | 11.4 10.11 8.16 8.17 | 14
+sahaba.8.19 | 3:132-135 | 607 | abudarda:15 abudharr:10 umar:9 abubakr:7 |  | আবু নুআঈম (হিলয়াহ), কান্‌যুল উম্মাল, মুনতাখাব কান্‌যুল উম্মাল, আল-ইসাবাহ | 11.19 11.15 8.12 8.17 | 8
+sahaba.8.20 | 3:135-143 | 1831 | ibnmasud:16 abubakr:11 anas:10 abudarda:9 muadh:7 ibnumar:7 ibnabbas:7 ali:6 ammar:6 umar:4 abuhurayra:3 aisha:2 |  | আবু নুআঈম (হিলয়াহ), তাবরানী, আবু ইয়ালা, বুখারী, আহমাদ | 11.19 8.16 9.3 8.21 | 15
+sahaba.8.21 | 3:144-149 | 1263 | muadh:8 umar:5 aisha:5 ibnmasud:2 abudharr:2 |  | তিরমিযী, আবু নুআঈম (হিলয়াহ), মুসলিম, বুখারী, হাকেম (মুস্তাদরাক) | 8.20 6.25 11.11 8.18 | 10
+sahaba.8.22 | 3:149-152 | 713 | aisha:16 ubayy:7 hafsa:6 ali:4 ummsalama:4 |  | মুসলিম, বুখারী, কান্‌যুল উম্মাল, ইবনে সা’দ, আবু ইয়ালা | 10.14 8.32 7.14 11.16 | 5
+sahaba.8.23 | 3:152-163 | 2572 | umar:19 abubakr:12 ibnmasud:12 ali:9 hudhayfa:7 uthman:6 abudarda:6 anas:5 ibnumar:5 |  | কান্‌যুল উম্মাল, তাবরানী, বাইহাকী, ইবনে আসাকির, আবু নুআঈম (হিলয়াহ) | 11.7 7.12 10.8 11.11 | 15
+sahaba.8.24 | 3:163-167 | 848 | umar:18 ibnmasud:11 muadh:9 ali:7 |  | কান্‌যুল উম্মাল, তাবরানী, আবু নুআঈম (হিলয়াহ), হাকেম (মুস্তাদরাক), ইবনে আসাকির | 11.11 9.5 11.19 8.19 | 9
+sahaba.8.25 | 3:167-174 | 2045 | khadija:36 abubakr:25 aisha:21 hafsa:18 uthman:9 umar:7 amr:2 |  | তাবরানী, বুখারী, নাসায়ী, ইবনে সা’দ | 8.28 8.26 8.27 8.30 | 4
+sahaba.8.26 | 3:175-190 | 3909 | ummsalama:15 anas:12 najashi:12 juwayriya:11 aisha:10 safiyya:9 zaynab:6 ummsulaym:3 abbas:2 jafar:2 ibnabbas:2 |  | বিদায়াহ, বুখারী, নাসায়ী, হাকেম (মুস্তাদরাক), মুসলিম | 8.27 1.16 8.12 1.27 | 6
+sahaba.8.27 | 3:190-196 | 1401 | ali:29 fatima:22 |  | তাবরানী, বায্‌যার, বাইহাকী, ইবনে আসাকির, আবু ইয়ালা | 8.26 8.25 8.34 | 1
+sahaba.8.28 | 3:196-208 | 3091 | salman:19 bilal:14 abudarda:14 umar:12 ali:10 abubakr:8 adi:7 aisha:6 jafar:2 ibnabbas:2 |  | আবু নুআঈম (হিলয়াহ), ইবনে সা’দ, তাবরানী, কান্‌যুল উম্মাল, ইবনে আসাকির | 8.25 8.32 10.8 8.29 | 9
+sahaba.8.29 | 3:208-211 | 504 | umar:23 ibnumar:9 uthman:6 aisha:4 |  | কান্‌যুল উম্মাল, তাবরানী, ইবনে সা’দ | 11.13 8.28 8.9 7.12 | 6
+sahaba.8.30 | 3:211-226 | 3837 | aisha:68 hafsa:29 umar:20 ibnabbas:5 abubakr:4 zaynab:2 bilal:2 |  | মিশকাত, আহমাদ, মুসলিম, বুখারী, নাসায়ী | 9.6 8.25 7.11 8.31 | 8
+sahaba.8.31 | 3:226-233 | 1654 | hasan:22 anas:10 abbas:8 aisha:6 ibnmasud:6 khadija:5 jafar:4 salman:4 umar:2 |  | তাবরানী, মুনতাখাব কান্‌যুল উম্মাল, ইবনে আসাকির, মুসলিম, বুখারী | 5.6 6.13 8.2 7.12 | 8
+sahaba.8.32 | 3:234-249 | 3763 | umar:39 salman:25 ibnabbas:16 zubayr:14 uthman:10 abudarda:10 amr:9 asma:8 abubakr:6 ali:4 abuubayda:4 abumusa:3 ikrima:2 |  | কান্‌যুল উম্মাল, ইবনে সা’দ, আবু নুআঈম (হিলয়াহ), বুখারী, ইবনে আসাকির | 8.22 8.8 8.2 8.11 | 13
+sahaba.8.33 | 3:249-256 | 1683 | umar:12 ali:7 ibnumar:5 anas:3 jafar:2 salman:2 abuhurayra:2 ibnabbas:2 |  | আবু নুআঈম (হিলয়াহ), কান্‌যুল উম্মাল, তিরমিযী, ইবনে আসাকির, নাসায়ী | 8.34 8.14 8.6 8.4 | 7
+sahaba.8.34 | 3:256-269 | 3065 | aisha:29 umar:25 ali:14 ibnumar:13 uthman:10 asma:8 usama:7 ibnabbas:7 abubakr:5 anas:2 |  | ইবনে সা’দ, আবু নুআঈম (হিলয়াহ), তিরমিযী, বাইহাকী, ইবনে আসাকির | 5.6 7.15 8.27 8.6 | 20
+sahaba.9.1 | 3:270-281 | 2226 | abuhurayra:14 umar:10 abudharr:9 ibnrawaha:9 anas:4 abudarda:4 hudhayfa:3 abubakr:2 |  | কান্‌যুল উম্মাল, আহমাদ, তাবরানী, জামউল ফাওয়ায়েদ, আবু নুআঈম (হিলয়াহ) | 10.5 9.13 1.1 8.12 | 13
+sahaba.9.2 | 3:281-296 | 3388 | umar:20 abubakr:10 ibnrawaha:8 ibnmasud:6 salman:5 amr:5 usama:3 anas:3 abuhurayra:3 khalid:2 | 48:5 | তাফসীরে ইবনে কাসীর, তাবারী (ইবনে জারীর), আহমাদ, আবু নুআঈম (হিলয়াহ), বুখারী | 8.4 9.7 8.32 11.4 | 10
+sahaba.9.3 | 3:297-300 | 768 | muadh:10 anas:3 |  | মুনতাখাব কান্‌যুল উম্মাল, আবু নুআঈম (হিলয়াহ), ইবনে আসাকির | 8.20 8.17 11.2 8.24 | 5
+sahaba.9.4 | 3:300-310 | 2198 | aisha:19 umar:14 muadh:12 abubakr:9 ali:8 ibnmasud:2 anas:2 hudhayfa:2 |  | বাইহাকী, কান্‌যুল উম্মাল, তাফসীরে ইবনে কাসীর, হাকেম (মুস্তাদরাক), আহমাদ | 8.5 8.4 7.10 11.13 | 16
+sahaba.9.5 | 3:310-317 | 1467 | ali:17 salman:11 umar:9 aisha:7 muadh:6 ibnabbas:2 | 54:48-49 | কান্‌যুল উম্মাল, আহমাদ, মুসলিম, বাইহাকী, তাফসীরে ইবনে কাসীর | 9.13 9.9 8.24 9.7 | 12
+sahaba.9.6 | 3:317-324 | 1599 | abubakr:20 umar:10 hudhayfa:8 ibnabbas:7 uthman:6 abumusa:6 aisha:4 hafsa:3 |  | মুনতাখাব কান্‌যুল উম্মাল, আবু নুআঈম (হিলয়াহ), বুখারী, তাফসীরে ইবনে কাসীর, কান্‌যুল উম্মাল | 8.30 8.17 11.19 3.14 | 11
+sahaba.9.7 | 3:324-332 | 1588 | fatima:11 umar:7 abuhurayra:7 ibnrawaha:7 ali:6 muawiya:5 abumusa:4 zubayr:3 |  | তাফসীরে ইবনে কাসীর, কান্‌যুল উম্মাল, বুখারী, তিরমিযী, আবু নুআঈম (হিলয়াহ) | 9.5 11.4 7.19 11.6 | 11
+sahaba.9.8 | 3:332-337 | 1096 | ali:6 abumusa:4 muawiya:3 |  | কান্‌যুল উম্মাল, তাফসীরে ইবনে কাসীর | 1.11 8.5 | 7
+sahaba.9.9 | 3:338-353 | 3716 | umar:14 abubakr:10 aisha:7 amr:7 ali:6 ammar:3 ibnumar:3 |  | তাফসীরে ইবনে কাসীর, ইবনে সা’দ, হাকেম (মুস্তাদরাক), মুসলিম, মুনতাখাব কান্‌যুল উম্মাল | 9.7 9.5 6.32 9.13 | 14
+sahaba.9.10 | 3:353-358 | 1154 | abubakr:17 umar:3 | 21:105 24:55 | তিরমিযী, আল-ইসাবাহ | 9.12 6.7 5.5 6.5 | 4
+sahaba.9.11 | 3:359-371 | 3067 | abubakr:15 ali:14 abudharr:14 ammar:12 abudarda:12 umar:6 khalid:4 ibnmasud:3 muawiya:2 |  | মুনতাখাব কান্‌যুল উম্মাল, বাইহাকী, ইবনে সা’দ, আবু নুআঈম (হিলয়াহ), তাফসীরে ইবনে কাসীর | 9.12 9.13 8.5 10.5 | 11
+sahaba.9.12 | 3:372-376 | 890 | abubakr:24 umar:12 hasan:6 | 4:123 | কান্‌যুল উম্মাল, তাফসীরে ইবনে কাসীর | 9.11 7.21 11.19 9.9 | 6
+sahaba.9.13 | 3:376-388 | 2516 | umar:14 abuhurayra:9 abubakr:7 uthman:7 ibnrawaha:4 aisha:3 ibnabbas:3 ibnumar:2 |  | তাফসীরে ইবনে কাসীর, আহমাদ, রিয়াযুন নাযরাহ, মুনতাখাব কান্‌যুল উম্মাল | 1.2 9.5 9.1 9.11 | 12
+sahaba.10.1 | 3:389-397 | 1808 | salman:10 uthman:7 umar:6 abubakr:5 ali:4 talha:4 ibnmasud:2 |  | কান্‌যুল উম্মাল, আহমাদ, বায্‌যার, বাইহাকী, নাসায়ী | 11.1 10.14 7.3 10.8 | 11
+sahaba.10.2 | 3:398-404 | 1655 | aisha:21 abubakr:20 hudhayfa:12 anas:11 ibnmasud:2 abuhurayra:2 ibnabbas:2 |  | বিদায়াহ, মুসলিম, বুখারী, তাবরানী, কান্‌যুল উম্মাল | 10.3 8.15 11.15 10.10 | 6
+sahaba.10.3 | 3:405-410 | 1148 | uthman:13 umar:11 abuhurayra:10 abutalha:9 ibnabbas:8 abumusa:7 aisha:5 ibnmasud:3 talha:3 abubakr:2 |  | তাবরানী, আবু নুআঈম (হিলয়াহ), হাকেম (মুস্তাদরাক), আত-তারগীব | 8.15 10.2 11.8 10.13 | 9
+sahaba.10.4 | 3:410-419 | 2027 | uthman:7 umar:5 abuhurayra:5 ibnumar:3 abubakr:2 ibnmasud:2 ubayy:2 |  | তাবরানী, ওফাউল ওফা, আহমাদ, মিশকাত, বুখারী | 10.6 7.12 11.18 6.32 | 17
+sahaba.10.5 | 3:419-428 | 1908 | abuhurayra:14 umar:8 abudharr:5 uthman:3 ali:3 aisha:2 ibnumar:2 muawiya:2 |  | মুসলিম, তাবরানী, কান্‌যুল উম্মাল, বুখারী, বায্‌যার | 11.13 11.12 6.35 9.1 | 14
+sahaba.10.6 | 3:428-433 | 1119 | umar:10 ibnmasud:7 ibnumar:2 |  | কান্‌যুল উম্মাল, তাবরানী, আত-তারগীব | 10.4 11.7 8.14 10.11 | 10
+sahaba.10.7 | 3:433-438 | 1219 | bilal:13 umar:9 ibnumar:4 abubakr:2 ibnmasud:2 |  | কান্‌যুল উম্মাল, তাবরানী, ইবনে সা’দ | 11.15 1.12 6.9 8.31 | 7
+sahaba.10.8 | 3:439-446 | 1545 | umar:10 ibnmasud:9 muadh:6 abudarda:6 abuhurayra:3 anas:2 ibnumar:2 |  | আত-তারগীব, কান্‌যুল উম্মাল, তাবরানী, বুখারী, আবু নুআঈম (হিলয়াহ) | 10.14 11.12 8.23 11.13 | 12
+sahaba.10.9 | 3:446-451 | 1149 | umar:13 uthman:6 ali:4 anas:3 ibnmasud:2 ubayy:2 |  | কান্‌যুল উম্মাল, তাবরানী, আত-তারগীব, হাকেম (মুস্তাদরাক), বুখারী | 11.1 7.14 | 8
+sahaba.10.10 | 3:451-460 | 2118 | umar:21 abubakr:18 abbas:10 abudharr:10 ibnmasud:9 abusufyan:9 hudhayfa:8 ali:7 salman:6 abumusa:5 aisha:2 anas:2 adi:2 abuhurayra:2 |  | কান্‌যুল উম্মাল, তাবরানী, আহমাদ, বিদায়াহ, বায্‌যার | 1.20 7.13 1.22 10.2 | 13
+sahaba.10.11 | 3:460-464 | 709 | umar:13 ibnumar:9 abubakr:8 aisha:7 bilal:5 zubayr:3 |  | মুনতাখাব কান্‌যুল উম্মাল, ইবনে সা’দ, আবু নুআঈম (হিলয়াহ), তাবরানী, কান্‌যুল উম্মাল | 8.18 6.11 10.6 | 6
+sahaba.10.12 | 3:464-469 | 1045 | aisha:16 umar:12 bilal:11 ali:6 ibnumar:4 ibnmasud:3 |  | কান্‌যুল উম্মাল, আত-তারগীব, তিরমিযী, তাবরানী, মুসলিম | 10.14 7.1 11.20 10.13 | 8
+sahaba.10.13 | 3:469-475 | 1411 | umar:16 aisha:9 abubakr:6 ibnumar:6 salman:5 ibnabbas:3 |  | কান্‌যুল উম্মাল, আবু নুআঈম (হিলয়াহ), মুনতাখাব কান্‌যুল উম্মাল, বায্‌যার, তাবরানী | 10.14 10.12 10.3 8.2 | 6
+sahaba.10.14 | 3:475-482 | 1369 | umar:18 ubayy:15 ali:11 uthman:6 bilal:5 ibnmasud:3 ibnabbas:3 abubakr:2 aisha:2 ammar:2 abuhurayra:2 |  | তাবরানী, কান্‌যুল উম্মাল, মুসলিম, আত-তারগীব, ইবনে সা’দ | 10.12 10.13 10.8 10.3 | 17
+sahaba.10.15 | 3:482-484 | 486 | ali:10 anas:7 |  | মুনতাখাব কান্‌যুল উম্মাল, ইবনে সা’দ | 8.10 | 4
+sahaba.11.1 | 3:485-495 | 2346 | abudarda:11 ibnmasud:9 ali:7 muadh:6 ibnabbas:2 |  | আত-তারগীব, মিশকাত, কান্‌যুল উম্মাল, তিরমিযী, তাবরানী | 11.13 11.19 11.12 11.24 | 12
+sahaba.11.2 | 3:495-499 | 885 | abuhurayra:14 ibnabbas:12 muadh:9 abudarda:6 abbas:3 umar:2 |  | আবু নুআঈম (হিলয়াহ), হাকেম (মুস্তাদরাক), বায্‌যার, আত-তারগীব | 5.5 8.17 8.19 9.3 | 5
+sahaba.11.3 | 3:499-507 | 1844 | umar:25 ibnabbas:10 ibnumar:9 ibnmasud:2 ikrima:2 |  | কান্‌যুল উম্মাল, মুসলিম, মিশকাত, বুখারী, তাবরানী | 11.21 11.19 8.4 7.16 | 8
+sahaba.11.4 | 3:507-513 | 1315 | abuhurayra:15 muawiya:13 ibnumar:10 ibnrawaha:6 umar:3 |  | কান্‌যুল উম্মাল, তিরমিযী, আত-তারগীব | 8.18 9.7 9.13 11.7 | 5
+sahaba.11.5 | 3:513-518 | 1137 | salman:13 muadh:12 ibnumar:8 ibnmasud:3 umar:2 ali:2 abudarda:2 |  | কান্‌যুল উম্মাল, তাবরানী, আবু নুআঈম (হিলয়াহ) | 11.15 11.6 8.10 9.5 | 8
+sahaba.11.6 | 3:519-530 | 1754 | ali:15 umar:14 abubakr:10 hudhayfa:10 jafar:7 ibnabbas:2 |  | কান্‌যুল উম্মাল, ইবনে সা’দ | 11.7 11.15 11.8 11.5 | 13
+sahaba.11.7 | 3:530-541 | 2483 | anas:8 talha:7 umar:4 abuhurayra:2 |  | কান্‌যুল উম্মাল, বুখারী, বিদায়াহ, ইবনে সা’দ, আবু নুআঈম (হিলয়াহ) | 11.8 8.23 11.6 8.5 | 16
+sahaba.11.8 | 3:541-545 | 808 | umar:14 uthman:7 abubakr:6 ali:6 muadh:3 ibnumar:2 |  | হাকেম (মুস্তাদরাক), মুনতাখাব কান্‌যুল উম্মাল, কান্‌যুল উম্মাল | 11.7 11.22 11.6 8.9 | 10
+sahaba.11.9 | 3:546-550 | 963 | umar:13 abudarda:7 ammar:6 ali:5 muadh:4 abuubayda:4 ubayy:2 abuayyub:2 abumusa:2 |  | হাকেম (মুস্তাদরাক), মুনতাখাব কান্‌যুল উম্মাল, কান্‌যুল উম্মাল, ইবনে সা’দ, আত-তারগীব | 11.8 11.21 1.14 11.13 | 6
+sahaba.11.10 | 3:550-554 | 1066 | abuayyub:11 ibnmasud:9 |  | কান্‌যুল উম্মাল | 11.11 7.15 5.6 6.9 | 6
+sahaba.11.11 | 3:554-560 | 1142 | umar:22 abuhurayra:9 ibnmasud:6 muawiya:6 abuubayda:5 abudarda:4 |  | তাবরানী, কান্‌যুল উম্মাল, তিরমিযী | 8.23 11.10 11.12 11.13 | 12
+sahaba.11.12 | 3:560-566 | 1550 | ibnabbas:10 abumusa:10 ubayy:8 umar:7 abbas:3 |  | বিদায়াহ, তাবরানী, কান্‌যুল উম্মাল, ইবনে সা’দ, আবু নুআঈম (হিলয়াহ) | 11.13 10.5 10.8 11.1 | 11
+sahaba.11.13 | 3:566-578 | 2553 | umar:14 ali:14 ibnumar:13 uthman:8 ibnabbas:7 aisha:6 ibnmasud:3 muadh:2 anas:2 |  | কান্‌যুল উম্মাল, তাবরানী, আহমাদ, হাকেম (মুস্তাদরাক), ইবনে সা’দ | 11.1 11.20 11.5 10.5 | 23
+sahaba.11.14 | 3:578-590 | 2519 | ibnabbas:26 umar:23 abuhurayra:11 ali:10 ummsulaym:10 ibnumar:9 aisha:7 ummsalama:3 abbas:3 ibnmasud:2 khabbab:2 saadwaqqas:2 |  | তাবরানী, কান্‌যুল উম্মাল, হাকেম (মুস্তাদরাক), মুনতাখাব কান্‌যুল উম্মাল, বায্‌যার | 8.5 11.7 11.13 11.15 | 15
+sahaba.11.15 | 3:590-596 | 1414 | umar:23 abumusa:12 salman:9 ibnmasud:8 ali:6 anas:3 |  | কান্‌যুল উম্মাল, আবু নুআঈম (হিলয়াহ), তাবরানী, হাকেম (মুস্তাদরাক), আল-ইসাবাহ | 11.5 8.19 11.16 7.15 | 14
+sahaba.11.16 | 3:597-605 | 1815 | umar:26 ibnabbas:12 ubayy:8 abbas:3 abumusa:2 |  | কান্‌যুল উম্মাল, হাকেম (মুস্তাদরাক), তাবরানী | 10.14 11.15 7.1 8.21 | 12
+sahaba.11.17 | 3:605-609 | 1121 | abumusa:14 ibnmasud:11 umar:10 |  | কান্‌যুল উম্মাল, আবু নুআঈম (হিলয়াহ), আহমাদ | 11.13 11.16 | 4
+sahaba.11.18 | 3:610-616 | 1511 | umar:6 ibnmasud:6 suhayb:4 uthman:3 abudarda:3 hasan:2 anas:2 abuhurayra:2 ibnumar:2 |  | কান্‌যুল উম্মাল, তাবরানী, হাকেম (মুস্তাদরাক), মুনতাখাব কান্‌যুল উম্মাল, বুখারী | 11.13 10.4 8.6 6.8 | 11
+sahaba.11.19 | 3:617-620 | 858 | abudarda:11 ali:8 anas:7 umar:6 ibnmasud:5 muadh:4 |  | কান্‌যুল উম্মাল, আত-তারগীব | 11.1 11.25 11.12 10.8 | 9
+sahaba.11.20 | 3:621-627 | 1544 | ibnmasud:21 hasan:10 umar:9 abubakr:6 ubayy:6 zubayr:3 abumusa:2 |  | তাবরানী, কান্‌যুল উম্মাল, আবু নুআঈম (হিলয়াহ) | 11.12 11.13 6.6 10.8 | 12
+sahaba.11.21 | 3:628-633 | 1159 | umar:21 ibnmasud:16 ibnabbas:13 muadh:9 abubakr:8 |  | কান্‌যুল উম্মাল, মিশকাত, তাবরানী | 7.15 11.20 11.10 11.23 | 10
+sahaba.11.22 | 3:633-636 | 810 | abumusa:15 umar:10 ibnmasud:10 uthman:7 abubakr:4 ali:4 ibnabbas:4 ibnumar:3 aisha:2 ubayy:2 abuhurayra:2 |  | মুনতাখাব কান্‌যুল উম্মাল, কান্‌যুল উম্মাল | 11.8 6.8 11.18 8.6 | 6
+sahaba.11.23 | 3:637-649 | 2763 | ibnabbas:30 ibnmasud:22 umar:21 aisha:21 ali:19 abuhurayra:8 abubakr:5 ubayy:4 abbas:3 muadh:3 uthman:2 abudharr:2 amr:2 ikrima:2 abumusa:2 hudhayfa:2 |  | ইবনে সা’দ, হাকেম (মুস্তাদরাক), তাবরানী, মুনতাখাব কান্‌যুল উম্মাল | 11.10 11.19 11.25 11.13 | 11
+sahaba.11.24 | 3:649-653 | 1056 | ibnmasud:15 ibnabbas:10 umar:7 hudhayfa:4 abbas:3 |  | কান্‌যুল উম্মাল, আবু নুআঈম (হিলয়াহ), আত-তারগীব | 11.10 11.19 11.21 8.19 | 5
+sahaba.11.25 | 3:653-656 | 627 | ibnabbas:12 ibnmasud:8 abbas:3 ammar:2 |  | হাকেম (মুস্তাদরাক), তাবরানী, কান্‌যুল উম্মাল, আত-তারগীব | 11.23 11.19 11.10 11.1 | 4

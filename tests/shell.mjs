@@ -141,6 +141,26 @@ for (const [m, L] of [['en', ''], ['bn', 'bn/']]) {
   });
 }
 
+jobs.push(async () => {                                                            // the bar on top of a laptop has room for each of its words, in every language
+  for (const mode of ['bn', 'both', 'en']) {
+    const p = await visitor(b, { store: { mode } });
+    await p.goto(BASE + (mode == 'en' ? '' : 'bn/'));
+    await ready(p);
+    for (const width of [1366, 1200, 1100, 1024, 981]) {
+      await p.setViewportSize({ width, height: 700 });
+      await p.waitForTimeout(80);
+      const bad = await p.evaluate(() => {
+        const E = [...document.querySelectorAll('.top :is(a, button)')].filter(x => x.getClientRects().length).map(x => [x.textContent.trim() || x.id, x.getBoundingClientRect(), x]).sort((x, y) => x[1].left - y[1].left);
+        const lines = x => { const r = document.createRange(); r.selectNodeContents(x); const Y = [...r.getClientRects()].filter(q => q.width > 1).map(q => q.top + q.height / 2); return Math.max(...Y) - Math.min(...Y) > 12; };
+        return [...E.slice(1).filter(([, r], i) => r.left < E[i][1].right - 1).map(x => x[0] + ' lies over the one before'), ...E.filter(([, , x]) => $text(x) && lines(x)).map(x => x[0] + ' has two lines')];
+        function $text(x) { return x.closest('#nv, #fb, #lg, .logo'); }
+      });
+      check(`bar on top (${mode}, ${width})`, !bad.length, bad);
+    }
+    await p.context().close();
+  }
+});
+
 jobs.push(async () => {                                                            // progress: backup, another device, deleting
   const day = Math.round(Date.now() / 864e5);
   const old = { done: [1, 2, 3], seen: { 1: ['w', 'r', 'd', 'q', 'p'], 4: ['w'] }, box: { 'كِتَابٌ': [3, day + 9], 'بَيْتٌ': [1, day] }, days: [day - 1, day], sura: [0], act: { [day]: 7 }, goal: 20, top: ['اللهُ'], best: 12, pos: '4/w', taf: { last: '2:255', fav: ['2:255', '18:10'] } };
