@@ -4,17 +4,18 @@
 }
 .logo, .logo2 { display: inline-flex; align-items: center; gap: 11px; color: inherit; text-decoration: none; font: 800 22px/1.1 var(--head); white-space: nowrap; }
 .logo svg, .logo2 svg { width: 38px; height: 38px; flex: none; }
-#nv { display: flex; align-items: center; gap: 2px; margin-inline: clamp(8px, 2vw, 28px) auto;
-  > a, > .pop > button { position: relative; display: inline-flex; align-items: center; gap: 3px; height: 68px; padding: 0 12px; color: var(--ink); text-decoration: none; font-weight: 500; font-size: 16.5px; white-space: nowrap; }
+#nv { --p: 12px; display: flex; align-items: center; gap: 2px; margin-inline: clamp(8px, 2vw, 28px) auto;
+  > a, > .pop > button { position: relative; display: inline-flex; align-items: center; gap: 3px; height: 68px; padding: 0 var(--p); color: var(--ink); text-decoration: none; font-weight: 500; font-size: 16.5px; white-space: nowrap; }
   > a:hover, > .pop > button:hover { color: var(--a); }
-  > a[aria-current]::after { content: ""; position: absolute; inset: auto 12px 0; height: 3px; border-radius: 3px 3px 0 0; background: var(--a); }
+  > a[aria-current]::after { content: ""; position: absolute; inset: auto var(--p) 0; height: 3px; border-radius: 3px 3px 0 0; background: var(--a); }
   > a[aria-current] { color: var(--a); font-weight: 600; }
+  .m-both & { --p: 10px; }                                                          /* the name of two languages needs the room */
 }
 [aria-expanded="true"] > .i:last-child { rotate: 180deg; }
 .acts { display: flex; align-items: center; gap: 4px; margin-inline-start: auto; }
 #fb { display: inline-flex; align-items: center; gap: 9px; height: 44px; padding: 0 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--soft); color: var(--mut); font-size: 16px;
   span { padding-inline-end: 26px; white-space: nowrap; }
-  .m-both & span { padding-inline-end: 10px; }                                      /* the name of two languages needs the room */
+  .m-both & span { padding-inline-end: 10px; }
   &:hover { border-color: var(--a); color: var(--a); }
 }
 kbd { font: 600 13px/1 var(--body); padding: 5px 8px; border-radius: 6px; border: 1px solid var(--line); background: var(--pan); }
@@ -174,13 +175,20 @@ dialog[open] { animation: in .2s ease-out; }
 }
 @keyframes fly { from { transform: translate(0, 0); opacity: 1; } to { transform: translate(calc(var(--x) * 46vw), calc(var(--y) * 60vh - 16vh)) rotate(var(--r)); opacity: 0; } }
 
-@media (max-width: 1120px) {
+/* the bar on top keeps some room to spare at every width: the same words are a little wider on another machine */
+@media (max-width: 1199px) {
   #fb span, #fb kbd { display: none; }
   #fb { border-color: transparent; background: none; color: var(--ink); width: 44px; justify-content: center; padding: 0; }
 }
+@media (max-width: 1120px) {
+  .m-both #nv { --p: 8px; gap: 0; margin-inline-start: 8px; }
+}
 @media (max-width: 1060px) {
-  :is(.m-bn, .m-both) #nv { gap: 0; margin-inline-start: 8px; > a, > .pop > button { padding-inline: 8px; } > a[aria-current]::after { inset-inline: 8px; } }
+  #nv { --p: 8px; gap: 0; margin-inline-start: 8px; }
   .m-both #lg { padding-inline: 6px; .i:last-child { display: none; } }
+}
+@media (min-width: 981px) and (max-width: 1060px) {
+  .m-both #lg { width: 44px; justify-content: center; padding: 0; span { display: none; } }
 }
 @media (max-width: 980px) {
   #nv, #mr1, #gr { display: none; }

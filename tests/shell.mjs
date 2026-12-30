@@ -146,13 +146,14 @@ jobs.push(async () => {                                                         
     const p = await visitor(b, { store: { mode } });
     await p.goto(BASE + (mode == 'en' ? '' : 'bn/'));
     await ready(p);
-    for (const width of [1366, 1200, 1100, 1024, 981]) {
+    for (const width of [1366, 1200, 1199, 1121, 1120, 1061, 1060, 981]) {
       await p.setViewportSize({ width, height: 700 });
       await p.waitForTimeout(80);
       const bad = await p.evaluate(() => {
         const E = [...document.querySelectorAll('.top :is(a, button)')].filter(x => x.getClientRects().length).map(x => [x.textContent.trim() || x.id, x.getBoundingClientRect(), x]).sort((x, y) => x[1].left - y[1].left);
         const lines = x => { const r = document.createRange(); r.selectNodeContents(x); const Y = [...r.getClientRects()].filter(q => q.width > 1).map(q => q.top + q.height / 2); return Math.max(...Y) - Math.min(...Y) > 12; };
-        return [...E.slice(1).filter(([, r], i) => r.left < E[i][1].right - 1).map(x => x[0] + ' lies over the one before'), ...E.filter(([, , x]) => $text(x) && lines(x)).map(x => x[0] + ' has two lines')];
+        const room = document.querySelector('.acts').getBoundingClientRect().left - document.querySelector('#nv > :last-child').getBoundingClientRect().right;
+        return [...(room < 24 ? ['only ' + Math.round(room) + ' px to spare: words are a little wider on another machine'] : []), ...E.slice(1).filter(([, r], i) => r.left < E[i][1].right - 1).map(x => x[0] + ' lies over the one before'), ...E.filter(([, , x]) => $text(x) && lines(x)).map(x => x[0] + ' has two lines')];
         function $text(x) { return x.closest('#nv, #fb, #lg, .logo'); }
       });
       check(`bar on top (${mode}, ${width})`, !bad.length, bad);
