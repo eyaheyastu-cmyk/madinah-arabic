@@ -72,5 +72,15 @@
 /* writing from the Qur'an and from hadith: a title stands below it, never over it */
 :is(.sr-ga, .sr-mos) .sr-ms { display: flex; flex-direction: column; background: #17120c; img { flex: 1; min-height: 0; } span { position: static; padding-top: 9px; background: none; text-align: start; } }
 .sr-pv { .sr-pi { margin: 0 calc(-1 * clamp(18px, 4vw, 30px)) 14px; background: #0f0d0a; img { display: block; width: 100%; max-height: 62vh; object-fit: contain; } } .sr-pw { color: var(--mut); margin-top: 4px; } .sr-lk { margin-top: 8px; border: 1px solid var(--line); } }
-#sheet:has(.sr-pv) { width: min(860px, calc(100vw - 32px)); }
+@media (min-width: 721px) { #sheet:has(.sr-pv) { width: min(860px, calc(100vw - 32px)); } }
+/* on a wide screen the opened photo stays on the left, and its words stand beside it */
+@media (min-width: 1000px) {
+  #sheet:has(.sr-pv) { width: min(1120px, calc(100vw - 48px)); overflow: hidden; }
+  .dl.sr-pv { display: grid; grid-template: "pic head" auto "pic text" 1fr "pic foot" auto / minmax(0, 1fr) 364px; height: min(84dvh, 620px); padding: 0;
+    > .sh { grid-area: head; margin: 0; padding: 18px 18px 6px 26px; }
+    .sr-pi { grid-area: pic; position: relative; margin: 0; img { position: absolute; inset: 0; height: 100%; max-height: none; } }
+    .sr-px { grid-area: text; overflow: auto; padding: 8px 26px 22px; }
+    .foot2 { grid-area: foot; position: static; margin: 0; padding: 12px 20px; }
+  }
+}
 .sr-wa { display: inline-flex; align-items: center; gap: 14px; margin-bottom: 10px; padding: 6px 18px; border-radius: 16px; background: var(--as); color: var(--a); .ar { font-size: 38px; } }

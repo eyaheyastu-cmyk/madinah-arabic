@@ -54,7 +54,12 @@ document.addEventListener('keydown', e => {
     b.focus();
     return;
   }
-  if ($('dialog[open]')) return;
+  const d = $('dialog[open]');
+  if (d) {
+    const n = { ArrowRight: 1, ArrowLeft: -1 }[e.key], x = n && !typing && !e.ctrlKey && !e.metaKey && !e.altKey && neighbour(d, n);
+    if (x) { e.preventDefault(); x.click(); }
+    return;
+  }
   if ((e.key == '/' || (e.key == 'k' && (e.ctrlKey || e.metaKey))) && !typing) { e.preventDefault(); return finder(); }
   if (typing || e.ctrlKey || e.metaKey || e.altKey) return;
   if (fkey && !(e.key == ' ' && e.target.closest('button')) && fkey(e.key)) e.preventDefault();

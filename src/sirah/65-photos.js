@@ -12,12 +12,13 @@ function openPhoto(i, all) {
   if (all) row = all;
   const p = S.photo[i], d = $('#sheet'), k = row.indexOf(i), a = row[k - 1], b = row[k + 1], ids = list(p[4]);
   const turn = (x, t, ic) => `<button class="btn" ${x == null ? 'disabled' : `data-srphoto="${x}"`} aria-label="${t}">${icon(ic)}</button>`;
-  d.innerHTML = `<div class="dl sr-pv"><div class="sh"><h2>${T(p[0])}</h2>${closeBtn()}</div><div class="sr-pi">${shot(i, { wide: true, now: true })}</div><p>${T(p[8])}</p>
+  d.innerHTML = `<div class="dl sr-pv"><div class="sh"><h2>${T(p[0])}</h2>${closeBtn()}</div><div class="sr-pi">${shot(i, { wide: true, now: true })}</div><div class="sr-px"><p>${T(p[8])}</p>
 <p class="sr-pw">${[p[1], p[2] && bd(p[2]) + ' সালের ছবি'].filter(Boolean).map(T).join(', ')}</p>
 ${ids.filter(x => U[x]).map(x => linkRow(x)).join('')}
-<p class="src">ছবি: ${esc(p[5])}, লাইসেন্স: ${licence(p[6])}, <a href="${commons(p[7])}" target="_blank" rel="noopener">Wikimedia Commons</a>। ছোট করে নেওয়া।</p>
+<p class="src">ছবি: ${esc(p[5])}, লাইসেন্স: ${licence(p[6])}, <a href="${commons(p[7])}" target="_blank" rel="noopener">Wikimedia Commons</a>। ছোট করে নেওয়া।</p></div>
 <div class="foot2">${turn(a, 'আগের ছবি', I.left)}<span>${bd(k + 1)} / ${bd(row.length)}</span>${turn(b, 'পরের ছবি', I.right)}</div></div>`;
   openSheet(bare(p[0]));
+  if (b != null) new Image().src = src(b, !narrow.matches);                        // the next one is ready when it is asked for
 }
 function photos(s = '') {
   const [g, n] = /^g\d$/.test(s) ? [+s[1], null] : [0, S.photo[s] ? +s : null], all = S.photo.map((_, i) => i);

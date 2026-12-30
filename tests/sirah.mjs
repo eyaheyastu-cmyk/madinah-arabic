@@ -245,6 +245,22 @@ const jobs = [
       await end(p, `written pages (${width})`);
     }
   },
+  ...[[1280, 720], [1024, 700], [390, 800]].map(([width, height]) => async () => { // every photo, opened
+    const p = await page('photos/', { width, height, phone: width < 700 }), wrong = [];
+    await click(p, '#srga button', 0);
+    await p.waitForTimeout(300);
+    for (let i = 0; i < 130; i++) {
+      const o = await p.evaluate(() => {
+        const box = s => document.querySelector('#sheet' + s).getBoundingClientRect(), d = box(''), f = box(' .foot2'), t = box(' .sr-px .src'), x = box(' .sr-px'), i = box(' .sr-pi img');
+        return { full: d.width >= Math.min(innerWidth, 900), hidden: t.bottom > f.top + 1 && innerWidth > 700, over: innerWidth > 999 ? i.right > x.left + 1 : i.bottom > x.top + 1, small: i.width < 200, k: document.querySelector('#sheet .foot2 span').textContent };
+      });
+      if (!o.full || o.hidden || o.over || o.small) wrong.push([i, o]);
+      if (i < 129) await p.keyboard.press('ArrowRight');
+    }
+    check(`opened photos (${width}): words below or beside, all to be seen`, !wrong.length, wrong.slice(0, 5));
+    check(`opened photos (${width}): went to the last one`, latin(await text(p, '#sheet .foot2 span')) == '130 / 130', await text(p, '#sheet .foot2 span'));
+    await end(p, `opened photos (${width})`);
+  }),
   async () => {                                                                    // the timeline
     for (const width of [1280, 390]) {
       const p = await page('timeline/', { width });
@@ -286,6 +302,9 @@ const jobs = [
     await p.waitForTimeout(200);
     const o = await p.evaluate(() => ({ t: document.querySelector('#sheet h2').textContent, by: document.querySelector('#sheet .src').textContent, a: [...document.querySelectorAll('#sheet .src a')].pop().href, img: document.querySelector('#sheet img').src }));
     check('photo is shown with author, licence and source', t1 && o.t != t1 && /ছবি: .+, লাইসেন্স: .+/.test(o.by) && o.a.startsWith('https://commons.wikimedia.org/wiki/File:'), o);
+    await p.keyboard.press('ArrowLeft');
+    await p.waitForTimeout(100);
+    check('the arrow keys turn the photos', (await text(p, '#sheet h2')) == t1, t1);
     await p.keyboard.press('Escape');
     await p.goto(S + 'about/');
     await ready(p);

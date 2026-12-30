@@ -200,6 +200,11 @@ for (const [m, L] of [['en', ''], ['bn', 'bn/']]) {
     await click(p, '#sheet .foot2 .btn:last-child');
     await p.waitForTimeout(200);
     check(m + ' next verse', await p.evaluate(() => !!document.querySelector('#sheet [data-cp="2:154"]')));
+    for (const [k, v] of [['ArrowLeft', '2:153'], ['ArrowRight', '2:154']]) {
+      await p.keyboard.press(k);
+      await p.waitForTimeout(150);
+      check(m + ' the arrow keys turn the verses: ' + k, await p.evaluate(v => !!document.querySelector(`#sheet [data-cp="${v}"]`), v));
+    }
     await click(p, '#sheet [data-img]');
     await p.waitForSelector('#sheet .vp img', { timeout: 8000 });
     const img = await p.evaluate(async () => { const i = document.querySelector('#sheet .vp img'); await i.decode(); return [i.naturalWidth, i.naturalHeight, i.src.length, document.querySelector('#sheet a[download]').download]; });

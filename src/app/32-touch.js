@@ -43,13 +43,15 @@ function sideways(host, beside1) {
   host.addEventListener('pointercancel', () => drop());
 }
 
-/* a sheet at the bottom of a phone goes away when its heading is pulled down; one with neighbours (verses, words) turns to them with a swipe */
+/* a sheet with neighbours (verses, words, photos) turns to them: with a swipe, or with the arrow keys */
+const neighbour = (d, n) => { const x = $$('.foot2 > button:not([id])', d)[n > 0 ? 1 : 0]; return x && !x.disabled ? x : null; };
+/* a sheet at the bottom of a phone goes away when its heading is pulled down */
 function pullable(d) {
   if (d.dataset.pull || d.matches('#menu, #find')) return;
   d.dataset.pull = 1;
   sideways(d, n => {
-    const x = $$('.foot2 > button:not([id])', d)[n > 0 ? 1 : 0];
-    return x && !x.disabled && [x.getAttribute('aria-label'), () => x.click()];
+    const x = neighbour(d, n);
+    return x && [x.getAttribute('aria-label'), () => x.click()];
   });
   let y0 = null, t0 = 0, y = 0;
   d.addEventListener('pointerdown', e => {
