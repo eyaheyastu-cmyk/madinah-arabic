@@ -29,7 +29,7 @@ for (const f of all) {
   }
   check(f + ' one main heading', (shown.match(/<h1[\s>]/g) || []).length == 1);
   check(f + ' ids', new Set(ids[f]).size == ids[f].length, ids[f].filter((x, i) => ids[f].indexOf(x) != i));
-  check(f + ' leftovers', !/undefined|\bNaN\b|\[object [A-Z]|\{(name|lessons|cover)\}|\bnull\b|root\.invalid|build\.invalid/.test(t.replace(/<script[\s\S]*?<\/script>/g, '')), t.match(/.{40}(undefined|\bNaN\b|\[object|root\.invalid|build\.invalid).{30}/)?.[0]);
+  check(f + ' leftovers', !/undefined|\bNaN\b|\[object [A-Z]|\{(name|lessons|cover)\}|\bnull\b(?! and void)|root\.invalid|build\.invalid/.test(t.replace(/<script[\s\S]*?<\/script>/g, '')), t.match(/.{40}(undefined|\bNaN\b|\[object|root\.invalid|build\.invalid).{30}/)?.[0]);
   for (const m of shown.matchAll(/<img\b[^>]*>/g)) check(f + ' picture without alt', attr(m[0], 'alt') != null, m[0]);
   /* English pages show Bangla only where they say so */
   if (lang == 'en') {

@@ -11,7 +11,16 @@ const airy = t => {
 };
 const GAP = '<span class="sr-gap"></span>';
 
+/* a passage of the Qur'an inside the text comes from the app's own copy */
+const passage = (ref, page = '') => {
+  const [s, a, b] = ref.split(':').map(Number), A = Array.from({ length: b - a + 1 }, (_, i) => a + i);
+  return `<p class="ar txt" lang="ar" dir="rtl">${A.map(i => `${verse(s, i)}<span class="med">${bd(i)}</span>`).join(' ')}</p><p>${page}${A.map(i => esc(verse(s, i, 'bn'))).join(' ')}</p><button data-cite="${s}:${a}">${icon(I.moon)}${refName(`${s}:${a}${b > a ? '-' + b : ''}`)}</button>`;
+};
+
 function fullText(u) {
+  /* the page came with its passages: they stay where they are */
+  const had = !BUILD && $('#srt')?.dataset.u == u.id ? $$('#srt [data-sra]').map(q => ($('.ar', q) ? q.innerHTML : '')) : [];
+  let passed = 0;
   const x = pack[fullOf(u)]?.[`${u.c}.${u.n}`];
   if (!x) return '<p class="ld">আসছে...</p>';
   const [B, crops] = u.b == 'sahaba' ? x : [x, {}], en = u.b == 'life' ? ' lang="en"' : '';
@@ -40,7 +49,7 @@ function fullText(u) {
     else if (k == 'o') html += `<p class="sr-o"${b}>${p}${say(t)}</p>`;
     else if (k == 'r') html += `<p class="sr-r"${b}>${p}${say(t)}</p>`;
     else if (k == 'c') html += `<p class="sr-c">${p}${x.slice(1).map(id => crop(crops[id])).join('')}</p>`;
-    else if (k == 'a') html += `<div class="sr-qa" data-sra="${x.slice(1).join(':')}">${p}</div>`;
+    else if (k == 'a') { const r = x.slice(1).join(':'), kept = had[passed++]; html +=`<div class="sr-qa" data-sra="${r}">${[x[2], x[3]].every(i => verse(x[1], i) && verse(x[1], i, 'bn')) ? passage(r, p) : kept || p}</div>`; }
     else if (k == 'v') html += `<blockquote class="sr-v"${b}${l}>${p}${body()}<cite><button data-cite="${x[2].split('-')[0]}">${icon(I.moon)}${refName(x[2])}</button></cite></blockquote>`;
     else if (k == 'q') html += `<blockquote${b}${l}>${p}${body()}</blockquote>`;
     else html += `<p${b}${l}>${p}${body()}</p>`;
@@ -49,15 +58,11 @@ function fullText(u) {
   const hint = u.b != 'life' ? '' : tr ? 'কোনো বাক্যে চাপ দিলে তার ইংরেজিটা দেখা যাবে।' : 'এই অংশের মূল লেখাটা ইংরেজিতে। বাংলায় সংক্ষেপে পড়তে ওপরের “সংক্ষেপে” বোতামে চাপ দিন।';
   return (hint && `<p class="sr-hi">${icon(I.info)}${hint}</p>`) + html;
 }
-/* the verses inside the text come from the app's own Qur'an text */
 async function fillVerses(box) {
-  const Q = $$('[data-sra]', box);
+  const Q = $$('[data-sra]', box).filter(q => !$('.ar', q));
   if (!Q.length) return;
   try { await Promise.all([...new Set(Q.map(q => +q.dataset.sra.split(':')[0]))].map(s => need(s, ['ar', 'bn']))); } catch { return; }
-  for (const q of Q) {
-    const [s, a, b] = q.dataset.sra.split(':').map(Number), A = Array.from({ length: b - a + 1 }, (_, i) => a + i);
-    q.innerHTML = `<p class="ar txt" lang="ar" dir="rtl">${A.map(i => `${verse(s, i)}<span class="med">${bd(i)}</span>`).join(' ')}</p><p>${$('.sr-pg', q)?.outerHTML || ''}${A.map(i => esc(verse(s, i, 'bn'))).join(' ')}</p><button data-cite="${s}:${a}">${icon(I.moon)}${refName(`${s}:${a}${b > a ? '-' + b : ''}`)}</button>`;
-  }
+  for (const q of Q) q.innerHTML = passage(q.dataset.sra, $('.sr-pg', q)?.outerHTML);
 }
 const headings = u => {
   const x = pack[fullOf(u)]?.[`${u.c}.${u.n}`], B = x && (u.b == 'sahaba' ? x[0] : x), H = B ? B.map((b, i) => [b, i]).filter(([b]) => b[0] == 'h') : [];
