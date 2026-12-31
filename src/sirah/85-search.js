@@ -49,7 +49,7 @@ ${block('<div id="srr1" class="sr-res"></div><div id="srr2" class="sr-res"></div
       const F = whole.filter(x => W.every(w => x[3].includes(w)));
       B.innerHTML = F.length ? `<h2>লেখার ভেতরে<small>${bd(F.length)}</small></h2><div class="sr-rt">${F.slice(0, 40).map(([id, k, t]) => `<a href="${to(`sirah/${id}.${k}`)}" data-sb="${U[id].b}"><b>${T(U[id].t)}</b><small>${BOOKS[U[id].b].n}</small><p>${lit1(cut(t, W), raw.split(/\s+/))}</p></a>`).join('')}</div>${F.length > 40 ? '<p class="src">প্রথম ৪০টা দেখানো হচ্ছে। আরেকটা শব্দ যোগ করলে কমে আসবে।</p>' : ''}`
         : A.innerHTML ? '' : '<div class="emp"><h2>কিছু পাওয়া গেল না</h2><p>অন্য বানানে বা ছোট একটা শব্দ দিয়ে খুঁজে দেখুন।</p></div>';
-      if (FULL) B.insertAdjacentHTML('beforeend', `<div class="row mt"><button class="btn" id="srfq">${icon(I.book)}মূল বইয়ের ভেতরেও খুঁজুন</button></div><div id="srr3" class="sr-res"></div>`);
+      if (FULL) B.insertAdjacentHTML('beforeend', `<div class="row mt"><button class="btn" id="srfq">${icon(I.book)}মূল বইয়ের ভেতরেও খুঁজুন</button></div><p class="src">তিনটা বই পুরো নামিয়ে খোঁজা হয়, তাই একটু সময় আর ডাটা লাগে।</p><div id="srr3" class="sr-res"></div>`);
       if ($('#srfq')) $('#srfq').onclick = () => inBooks(W, raw, () => me == turn);
     }, 350);
   };

@@ -4,7 +4,7 @@
 const asIs = s => esc(s).replace(ARAB, m => `<span class="${PRAISE.test(m) ? 'sr-hn' : 'ar'}" lang="ar" dir="rtl">${m}</span>`);
 const pageNo = n => `<span class="sr-pg" data-p="${n}" title="মূল বইয়ের পৃষ্ঠা ${bd(n)}">${bd(n)}</span>`;
 /* a line of Arabic that could only be kept as a picture of the printed page: it takes the colour of the text */
-const crop = ([w, h, d], inline) => `<span class="sr-cr" role="img" aria-label="বইয়ের আরবি লেখা" style="--w:${(w / (inline ? 46 : 38)).toFixed(2)}em;aspect-ratio:${w}/${h};--m:url(data:image/webp;base64,${d})"></span>`;
+const crop = ([w, h, d], inline) => `<span class="sr-cr" role="img" aria-label="বইয়ের আরবি লেখা" style="--w:${(w / (inline ? 46 : 38)).toFixed(2)}em;aspect-ratio:${w}/${h};--m:${BUILD ? 'linear-gradient(#0000,#0000)' : `url(data:image/webp;base64,${d})`}"></span>`;
 const airy = t => {
   let from = 0;
   return t.length < 900 ? t : t.replace(/[।.?!][’”"']?\s+(?=["“‘'(]?[A-Z\u0980-\u09ff])/g, (m, i) => (i - from > 460 && t.length - i > 200 ? ((from = i), m + '\u0001') : m));

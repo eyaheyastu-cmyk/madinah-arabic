@@ -10,7 +10,7 @@ A free website for learning Arabic to understand the Qur’an, in English and Ba
 - 123 lessons that follow the order of the Madinah Arabic Reader, books 1 to 8: words, grammar, conversations, verses, practice
 - 125 frequent words of the Qur’an, a dictionary, the alphabet, grammar tables
 - The whole Qur’an with 10 translations, pronunciation and recitation, plus short surahs word by word
-- Sirah and the companions, in Bangla: the life of the Prophet ﷺ and the stories of his companions, retold from three books in 477 short parts, with a map, a timeline, 60 people, 130 photographs, quizzes and games
+- Sirah and the companions, in Bangla: the life of the Prophet ﷺ and the stories of his companions, three complete books in 477 parts, each part also as a short summary, with a map, a timeline, 60 people, 130 photographs, quizzes and games
 - Flashcards that come back when it is time, games, a level test, progress that stays on the reader’s own device
 - Works on phones and computers, without the internet, with a keyboard and with a screen reader
 - No account, no ads, no cookies, no tracking
@@ -87,17 +87,18 @@ node tests/run.mjs quran       # one of them
 | `src/shell.html`, `boot.js`, `sw.js` | the frame of a page, the first lines that run, the offline part |
 | `build/` | Python reads the content and prepares the fonts; Node writes the pages |
 | `pictures/`, `static/` | lesson pictures, the photographs and the map of the Sirah section; the icon and the author’s photo |
+| `books/` | the three books of the Sirah section; the rights stay with their publishers |
 | `vendor/` | fonts, the Qur’an text and its translations, unchanged, with their licences |
 
 ## The Sirah section and its books
 
-What the section tells is written in our own words, and that is all this repository and the website contain. The three books it is retold from belong to their publishers. On a computer that has them as files, `build/books.py` puts their complete text into `books/`, and a build made there gets one more button that shows a part as it stands in the book. `books/` is never committed, and `BOOKS=0 ./build.sh` leaves the complete books out even where the folder exists.
+The section has the complete text of three books, with the permission of their publishers. The rights stay with the authors, translators and publishers: whoever wants to use these texts elsewhere has to ask them. `build/books.py` put the books into `books/`, one file for each; not a letter of them is changed by the site. The summaries of all parts in simple Bangla (`content/sirah/`) are ours. `BOOKS=0 ./build.sh` makes the site with the summaries only.
 
 `content/sirah/index.txt` (page numbers, length, who is named where, which verses are quoted) and `content/sirah/map.json` (coasts, rivers, heights) are made by `build/books.py` and `build/map.py`. The normal build only reads them.
 
 ## Sources and thanks
 
-This is an independent project. It is not affiliated with the authors and publishers below, and the books themselves are not included.
+This is an independent project. It is not affiliated with the authors and publishers below, and the Madinah books themselves are not included.
 
 - **Order of the lessons:** Madinah Arabic Reader by Dr. V. Abdur Rahim. The explanations, examples and exercises here were written for this site.
 - **125 words and how often they occur:** “125 Words of the Qur’an”, Understand Al-Qur’an Academy.
@@ -105,7 +106,7 @@ This is an independent project. It is not affiliated with the authors and publis
 - **Translations:** from [tanzil.net/trans](https://tanzil.net/trans/), for non-commercial use only; the rights stay with each translator. The list is in [vendor/quran/SOURCES.md](vendor/quran/SOURCES.md); what the site puts right in these copies is in [content/translation-fixes.txt](content/translation-fixes.txt).
 - **Recitation:** streamed from [everyayah.com](https://everyayah.com).
 - **Tafheem pages:** shown live from [amartafheem.com](https://www.amartafheem.com), with permission.
-- **Sirah section:** retold from *Ar-Raheeq Al-Makhtum* by Safiur Rahman Mubarakpuri (Bangla translation by Khadija Akhter Rezayee), *The Noble Life of the Prophet* by Dr. Ali Muhammad As-Sallabi (English translation by Faisal Shafeeq) and *Hayatus Sahabah* by Muhammad Yusuf Kandhlawi (Bangla translation by Hafez Maulana Muhammad Zubair).
+- **Sirah section:** the complete text, with permission, of *Ar-Raheeq Al-Makhtum* by Safiur Rahman Mubarakpuri (Bangla translation by Khadija Akhter Rezayee), *The Noble Life of the Prophet* by Dr. Ali Muhammad As-Sallabi (English translation by Faisal Shafeeq) and *Hayatus Sahabah* by Muhammad Yusuf Kandhlawi (Bangla translation by Hafez Maulana Muhammad Zubair).
 - **Photographs of the Sirah section:** Wikimedia Commons, made smaller or cropped; author, licence and source of each are in [content/sirah/photos.txt](content/sirah/photos.txt) and beside each photograph.
 - **Map:** coasts and rivers from [Natural Earth](https://www.naturalearthdata.com), heights from [Terrain Tiles](https://registry.opendata.aws/terrain-tiles/) (SRTM and GMTED2010: NASA and USGS; ETOPO1: NOAA).
 - **Fonts:** Amiri, Scheherazade New, Alegreya, Commissioner, Noto Sans Bengali, Noto Serif Bengali (SIL Open Font License 1.1).

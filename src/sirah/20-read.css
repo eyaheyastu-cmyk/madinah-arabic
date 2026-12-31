@@ -10,6 +10,8 @@
   [data-b] { scroll-margin-top: 150px; border-radius: 6px; }
   .src { font-size: 14.5px; margin-top: 26px; line-height: 1.6; }
 }
+/* both edges even, as in a printed book; Arabic lines, sources and hints keep their own side */
+.sr-tx :is(p, blockquote):not(.sr-r, .sr-c, .sr-hi, .src, .ar) { text-align: justify; } .sr-tx [lang="en"] { hyphens: auto; }
 .sr-ld { padding: 22px clamp(18px, 2.6vw, 30px) 24px; border-radius: 20px; background: var(--as); border-inline-start: 5px solid var(--a); p { font-size: 1.05em; font-weight: 500; line-height: 1.78; } h2 { font: 600 16px/1.4 var(--body); color: var(--a); } }
 .sr-lg { margin-top: 28px; &:first-child { margin-top: 0; } > p:first-of-type::first-letter { initial-letter: auto; } }
 .sr-fp { display: none; margin-block: 22px; }

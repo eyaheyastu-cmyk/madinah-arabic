@@ -1,6 +1,6 @@
 /* ---------- one part of a book ----------
-   Our own words come first: a few lines, then the story. Around them stands what belongs to it: a photo, the people, verses, the same
-   event in another book. Where the complete books are here, a switch turns the text into the book's own (35-full.js). */
+   The book itself comes first (35-full.js); a switch turns it into our summary: a few lines, then the story. Around the text stands
+   what belongs to it: a photo, the people, verses, the same event in another book. Without books/ there is only the summary. */
 const WIDX = {}, WORDS = S.word.flatMap((w, i) => [w[0], ...w[4]].map(x => ((WIDX[x] = i), x))).sort((a, b) => b.length - a.length);
 const HARD = RegExp(`(^|[^\\u0980-\\u09ff])(${WORDS.join('|')})(?=(?:ের|ে|কে|র|রা|দের|য়|টা|টি|গুলো|ই|ও)?(?![\\u0980-\\u09ff]))`, 'g');
 let met = new Set();                                                               // hard words explained on this page already
@@ -10,7 +10,7 @@ const fullOf = u => {                                                           
   const at = x => U[`${u.b}.${x}`].i, L = S.pack[u.b] || [];
   return `full-${u.b}-${L.findLastIndex(x => at(x) <= u.i)}`;
 };
-const wants = (u, spot = '') => (FULL && (spot[0] == 'f' || (spot[0] != 's' && ((!BUILD && store.get('srt') != 's') || !u.min))) ? 'f' : 's');
+const wants = (u, spot = '') => (FULL && (spot[0] == 'f' || (spot[0] != 's' && (store.get('srt') != 's' || !u.min))) ? 'f' : 's');
 
 const ownText = (u, o) => {
   let n = 0;
@@ -46,7 +46,7 @@ function unit(u, spot = '') {
   })}
 <div class="rtb sr-rb"><div class="wrap"><button class="btn" id="srtoc" aria-label="সূচি">${icon(I.list)}<span>সূচি</span></button><b>${T(u.t)}</b>${tools(u)}</div><i id="rpg"></i></div>
 <div class="wrap sr-2 sr-rd"><div><article class="sr-tx" id="srt" data-u="${u.id}" data-how="${how}">${FULL && u.min ? `<div class="sr-sw">${seg('srhow', [['f', 'মূল বই'], ['s', 'সংক্ষেপে']], how)}</div>` : ''}<div id="srb">${how == 'f' ? fullText(u) : ownText(u, o?.t[u.n])}</div>${
-    how == 's' ? `<p class="src">“${B.n}” বইয়ের পৃষ্ঠা ${pages(u)} অবলম্বনে, আমাদের নিজের ভাষায় লেখা।${u.src ? ` বইয়ে যেসব সূত্র আছে: ${T(u.src)}।` : ''}</p>` : ''}</article>
+    how == 's' ? `<p class="src">“${B.n}” বইয়ের পৃষ্ঠা ${pages(u)} অবলম্বনে, আমাদের নিজের ভাষায় লেখা।${u.src ? ` বইয়ে যেসব সূত্র আছে: ${T(u.src)}।` : ''}</p>` : `<p class="src">“${B.n}” বইয়ের পৃষ্ঠা ${pages(u)}, পুরো লেখা। স্বত্ব লেখক, অনুবাদক আর প্রকাশকের।</p>`}</article>
 ${how == 's' ? verses(u, o?.v[u.n]) : ''}
 <div class="sr-dn" id="srdn">${doneBox(u, next)}</div>
 ${steps(prev, next, B.part)}</div>
