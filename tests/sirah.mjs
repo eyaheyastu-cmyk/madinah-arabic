@@ -8,7 +8,7 @@ const here = f => new URL(f, import.meta.url);
 const FULL = fs.readdirSync(WEB + '/s').some(f => f.startsWith('full-'));
 const arabic = Object.fromEntries(JSON.parse(fs.readFileSync(here('../vendor/quran/ara-quransimple.json'), 'utf8')).quran.map(v => [`${v.chapter}:${v.verse}`, v.text]));
 const page = async (u, o = {}) => {
-  const p = await visitor(b, { store: { mode: 'bn', ...o.store }, width: o.width || 1280, height: o.height || 800, permissions: ['clipboard-read', 'clipboard-write'], ...(o.phone ? { isMobile: true, hasTouch: true } : {}), ...(o.still ? { reducedMotion: 'reduce' } : {}) });
+  const p = await visitor(b, { store: { mode: 'bn', ...(FULL && { srt: 's' }), ...o.store }, width: o.width || 1280, height: o.height || 800, permissions: ['clipboard-read', 'clipboard-write'], ...(o.phone ? { isMobile: true, hasTouch: true } : {}), ...(o.still ? { reducedMotion: 'reduce' } : {}) });
   await p.goto(S + u);
   await ready(p);
   return p;
@@ -489,9 +489,8 @@ if (FULL) {
         await end(p, `${k} ${u}`);
       }
     });
-  jobs.push(async () => {                                                          // the switch between our words and the book
-    const p = await page('noble-life/1/2/');
-    await click(p, '#srhow [data-v="f"]');
+  jobs.push(async () => {                                                          // the book opens first; the switch between it and our short words
+    const p = await page('noble-life/1/2/', { store: { srt: '' } });
     await p.waitForSelector('#srt[data-how="f"]');
     await click(p, '.sr-s');
     const en = await text(p, '.sr-ei');

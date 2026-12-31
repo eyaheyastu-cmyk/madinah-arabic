@@ -10,7 +10,7 @@ const fullOf = u => {                                                           
   const at = x => U[`${u.b}.${x}`].i, L = S.pack[u.b] || [];
   return `full-${u.b}-${L.findLastIndex(x => at(x) <= u.i)}`;
 };
-const wants = (u, spot = '') => (FULL && (spot[0] == 'f' || (spot[0] != 's' && ((!BUILD && store.get('srt') == 'f') || !u.min))) ? 'f' : 's');
+const wants = (u, spot = '') => (FULL && (spot[0] == 'f' || (spot[0] != 's' && ((!BUILD && store.get('srt') != 's') || !u.min))) ? 'f' : 's');
 
 const ownText = (u, o) => {
   let n = 0;
@@ -45,7 +45,7 @@ function unit(u, spot = '') {
     side: `<span class="sr-arch u">${shot(pic ?? ch.photo, { now: true, alt: '' })}</span>`,
   })}
 <div class="rtb sr-rb"><div class="wrap"><button class="btn" id="srtoc" aria-label="সূচি">${icon(I.list)}<span>সূচি</span></button><b>${T(u.t)}</b>${tools(u)}</div><i id="rpg"></i></div>
-<div class="wrap sr-2 sr-rd"><div><article class="sr-tx" id="srt" data-u="${u.id}" data-how="${how}">${FULL && u.min ? `<div class="sr-sw">${seg('srhow', [['s', 'সহজ বাংলায়'], ['f', 'মূল বই']], how)}</div>` : ''}<div id="srb">${how == 'f' ? fullText(u) : ownText(u, o?.t[u.n])}</div>${
+<div class="wrap sr-2 sr-rd"><div><article class="sr-tx" id="srt" data-u="${u.id}" data-how="${how}">${FULL && u.min ? `<div class="sr-sw">${seg('srhow', [['f', 'মূল বই'], ['s', 'সংক্ষেপে']], how)}</div>` : ''}<div id="srb">${how == 'f' ? fullText(u) : ownText(u, o?.t[u.n])}</div>${
     how == 's' ? `<p class="src">“${B.n}” বইয়ের পৃষ্ঠা ${pages(u)} অবলম্বনে, আমাদের নিজের ভাষায় লেখা।${u.src ? ` বইয়ে যেসব সূত্র আছে: ${T(u.src)}।` : ''}</p>` : ''}</article>
 ${how == 's' ? verses(u, o?.v[u.n]) : ''}
 <div class="sr-dn" id="srdn">${doneBox(u, next)}</div>

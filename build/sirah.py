@@ -138,6 +138,9 @@ def main():
     if os.environ.get('BOOKS') != '0' and os.path.isdir(at('books')):
         for n in BOOKS:
             full, now, length = json.load(open(at(f'books/{n}.json'), encoding='utf-8')), {}, 0
+            for c, chapter in enumerate(books[n]):                                # the book itself opens first: its reading time
+                for p, u in enumerate(chapter[-1], 1):
+                    if u[3] and (x := full.get(f'{c}.{p}')): u[3] = minutes(sum(len(y[1].split()) for y in (x[0] if n == 'sahaba' else x) if y[0] not in '#ianc'))
             assert {f'{n}.{k}' for k in full} == {k for k in ids if k.startswith(n)}
             pack[n] = []
             for k, v in list(full.items()) + [(None, None)]:

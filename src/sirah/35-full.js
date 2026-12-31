@@ -46,7 +46,7 @@ function fullText(u) {
     else html += `<p${b}${l}>${p}${body()}</p>`;
   });
   flush();
-  const hint = u.b != 'life' ? '' : tr ? 'কোনো বাক্যে চাপ দিলে তার ইংরেজিটা দেখা যাবে।' : 'এই অংশের মূল লেখাটা ইংরেজিতে। বাংলায় পড়তে ওপরের “সহজ বাংলায়” বোতামে চাপ দিন।';
+  const hint = u.b != 'life' ? '' : tr ? 'কোনো বাক্যে চাপ দিলে তার ইংরেজিটা দেখা যাবে।' : 'এই অংশের মূল লেখাটা ইংরেজিতে। বাংলায় সংক্ষেপে পড়তে ওপরের “সংক্ষেপে” বোতামে চাপ দিন।';
   return (hint && `<p class="sr-hi">${icon(I.info)}${hint}</p>`) + html;
 }
 /* the verses inside the text come from the app's own Qur'an text */

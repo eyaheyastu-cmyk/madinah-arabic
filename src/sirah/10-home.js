@@ -62,7 +62,7 @@ const MOSAIC = [105, 86, 30, 53, 77, 5, 41, 118, 68, 9];
 function home() {
   const l = BUILD ? null : last(), kin = Object.keys(S.who).length;
   show(`${band({
-    c: 'sr-hero', t: T('নবীজি ﷺ এর জীবন, আর তাঁর সাহাবিদের কথা'), p: 'তিনটা বড় বই, সহজ বাংলায়, এক জায়গায়। সাথে মানচিত্র, সময়রেখা আর আসল জায়গার ছবি।',
+    c: 'sr-hero', t: T('নবীজি ﷺ এর জীবন, আর তাঁর সাহাবিদের কথা'), p: (FULL ? 'তিনটা বড় বইয়ের পুরো লেখা, হুবহু, এক জায়গায়।' : 'তিনটা বড় বইয়ের কথা, সংক্ষেপে আর সহজ বাংলায়।') + ' সাথে মানচিত্র, সময়রেখা আর আসল জায়গার ছবি।',
     row: `<div class="row"><a class="btn g lg" href="${to('sirah/' + (l ? l.r : 'life.1'))}">${l ? 'চালিয়ে যান' : 'পড়া শুরু করি'}</a><button class="btn gl lg" data-srfind>${icon(I.find)}খুঁজুন</button></div>${l ? `<p class="sr-ls">${icon(I.mark)}<span>যেখানে ছিলেন: ${T(l.t)}</span></p>` : ''}`,
     side: `<div class="sr-arc">${ARCHES.map(([b, p]) => `<a class="sr-an" href="${to('sirah/' + b)}"><span class="sr-arch">${shot(p, { now: true, alt: '' })}</span><b>${BOOKS[b].n}</b></a>`).join('')}</div>`,
     end: belt(),
