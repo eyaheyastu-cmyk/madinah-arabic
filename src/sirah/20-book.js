@@ -51,7 +51,7 @@ function chapter(ch, spot) {
     back: `<div class="sr-cv">${shot(ch.photo, { wide: true, now: true, alt: '' })}</div>`,
   })}
 <div class="wrap sr-2${n > 9 ? ' m' : ''}"><div><div class="sr-us">${ch.us.map(u => unitRow(u, fresh(u))).join('')}</div>${few ? places1 + quiz1 : ''}</div>
-<aside class="sr-as${learn && people && rel.length > 3 ? ' t' : ''}">${n > 9 ? learn + like + people : learn + people + like}</aside></div>
+<aside class="sr-as${learn && people && rel.length > 3 ? ' sr-tl' : ''}">${n > 9 ? learn + like + people : learn + people + like}</aside></div>
 ${few || !places1 ? '' : block(places1, 'alt sr-pc')}
 ${few || !quiz1 ? '' : block(quiz1, 'und')}
 <div class="wrap">${steps(B.ch[ch.c - 1], B.ch[ch.c + 1], 'অধ্যায়')}</div>`, ch.b);
