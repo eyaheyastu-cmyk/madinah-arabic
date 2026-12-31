@@ -279,7 +279,15 @@ const jobs = [
       const y1 = await at();
       const q = await page('timeline/#26', { width }), y2 = await q.$eval('#e26', x => x.getBoundingClientRect().top);
       await q.context().close();
-      check(`timeline (${width}) opens at an event`, [y1, y2].every(y => y > 40 && y < 300), [y1, y2]);
+      const slow = await visitor(b, { store: { mode: 'bn' }, width });               // on a slow line the fonts arrive last, and then everything above gets another height
+      await slow.route(/\.woff2$/, async r => { await new Promise(d => setTimeout(d, 900)); await r.continue().catch(() => {}); });
+      await slow.goto(S + 'timeline/#26');
+      await ready(slow);
+      await slow.waitForFunction(() => document.fonts.status == 'loaded' && [...document.fonts].some(f => f.status == 'loaded'));
+      await slow.waitForTimeout(100);
+      const y3 = await slow.$eval('#e26', x => x.getBoundingClientRect().top);
+      await slow.context().close();
+      check(`timeline (${width}) opens at an event`, [y1, y2, y3].every(y => y > 40 && y < 300), [y1, y2, y3]);
       await end(p, `timeline (${width})`);
     }
   },

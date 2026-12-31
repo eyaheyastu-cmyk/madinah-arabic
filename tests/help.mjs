@@ -29,7 +29,8 @@ export function finish(name) {
 }
 
 const { chromium } = require('playwright');
-export const browser = () => chromium.launch();
+/* words as wide as on GitHub's machine wherever the tests run; HINTING=none: a little narrower, as on most computers and phones */
+export const browser = () => chromium.launch({ args: ['--font-render-hinting=' + (process.env.HINTING || 'full')] });
 /* a visitor: saved values, screen, and nothing from other sites */
 export async function visitor(b, { store = {}, width = 1280, height = 800, outside, ...more } = {}) {
   const c = await b.newContext({ viewport: { width, height }, serviceWorkers: 'block', ...more });

@@ -159,10 +159,22 @@ function route(force) {
   if (!BUILD) main.focus({ preventScroll: true });
   return m;
 }
+/* Go to a place further down and stay there. What stands above it may still change its height, most of all when the fonts
+   arrive: then go there again, before anybody sees the difference, until the reader moves. */
+let staying = null;
+function stayAt(go) {
+  staying?.abort();
+  const now = staying = new AbortController(), { signal } = now, key = cur, see = new ResizeObserver(() => (cur == key ? go() : now.abort()));
+  signal.onabort = () => see.disconnect();
+  for (const e of ['wheel', 'touchmove', 'keydown', 'pointerdown', 'click']) addEventListener(e, () => now.abort(), { passive: true, signal });
+  go();
+  see.observe(main);
+  setTimeout(() => now.abort(), 9000);
+}
 /* a page may open at a place further down: m.at finds it */
-const arrive = m => m?.at?.()?.scrollIntoView({ block: 'start', behavior: 'instant' });
+const arrive = m => { if (m?.at?.()) stayAt(() => m.at()?.scrollIntoView({ block: 'start', behavior: 'instant' })); };
 /* a link straight to a step of a lesson */
-const land = (h, s) => { if (+h && s != 'w') jump($('.steps').offsetTop - 62); };
+const land = (h, s) => { if (+h && s != 'w') stayAt(() => jump($('.steps').offsetTop - 62)); };
 
 /* The website's pages arrive as finished HTML, and when the app starts it draws the same page once more. This lets that first
    drawing change only what is different: what the reader already sees stays where it is, without a blink. */
