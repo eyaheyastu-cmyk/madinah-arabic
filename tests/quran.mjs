@@ -4,8 +4,19 @@ import { BASE, browser, check, finish, many, ready, visitor, wait } from './help
 
 const b = await browser();
 const here = f => fs.readFileSync(new URL(f, import.meta.url), 'utf8');
-const text = c => Object.fromEntries([...here(`../vendor/quran/translations/${c}.txt`).matchAll(/^(\d+)\|(\d+)\|(.*)$/gm)].map(m => [`${m[1]}:${m[2]}`, m[3].trim().replace(/\s+/g, ' ')]));
-const nfc = s => s.normalize('NFC');
+const nfc = s => s.normalize('NFC').replace(/\s+/g, ' ').trim();
+/* a translation as it came, with what content/translation-fixes.txt puts right in it */
+const fixes = here('../content/translation-fixes.txt').split('\n').filter(l => l && l[0] != '#').map(l => l.split('|').map(nfc));
+const text = c => {
+  const t = Object.fromEntries([...here(`../vendor/quran/translations/${c}.txt`).matchAll(/^(\d+)\|(\d+)\|(.*)$/gm)].map(m => [`${m[1]}:${m[2]}`, nfc(m[3])]));
+  for (const [, verse, old, now] of fixes.filter(f => f[0] == c)) {
+    const [k, to] = verse.split(' > ');
+    if (!t[k].includes(old)) throw Error(`${c} ${k}: ${old}`);
+    t[k] = nfc(t[k].replace(old, () => now ?? ''));
+    if (to) t[to] = +to.split(':')[1] < +k.split(':')[1] ? `${t[to]} ${/[।?!]$/.test(old) ? old : old + '।'}` : `${old} ${t[to]}`;
+  }
+  return t;
+};
 const arabic = Object.fromEntries(JSON.parse(here('../vendor/quran/ara-quransimple.json')).quran.map(v => [`${v.chapter}:${v.verse}`, v.text]));
 const T = Object.fromEntries(['en', 'bn', 'ur', 'id', 'tr', 'fr', 'es', 'ru', 'zh', 'sv'].map(c => [c, text(c)]));
 
@@ -18,7 +29,7 @@ const jobs = [];
 /* each translation, compared with its source file */
 for (const [i, c] of Object.keys(T).entries())
   jobs.push(async () => {
-    const s = [36, 2, 18, 67, 112, 55, 9, 1, 114, 24][i], p = await visitor(b, { store: { mode: 'en', tl: [c], lat: false } });
+    const s = [36, 2, 18, 67, 112, 55, 9, 1, 4, 24][i], p = await visitor(b, { store: { mode: 'en', tl: [c], lat: false } });
     await p.goto(BASE + 'quran/');
     const dir = await p.evaluate(s => document.querySelectorAll('.sc1.sq')[s - 1].getAttribute('href'), s);
     await p.goto(new URL(dir, p.url()).href);
@@ -29,6 +40,9 @@ for (const [i, c] of Object.keys(T).entries())
     check(`${c}: surah ${s} is the text of its source`, v.length && !bad.length, bad.slice(0, 2));
     check(`${c} error`, !p.problems.length, p.problems);
     await p.context().close();
+    /* the file of the whole translation: no broken letters anywhere */
+    const all = (await (await fetch(BASE + `q/${c}.js`)).text()).match(/.{0,20}(?:\d{3,4};|<|ঃঃ|\ufffd).{0,20}/g)?.filter(x => !/QTEXT/.test(x)) || [];
+    check(`${c}: every letter is whole`, !all.length, all.slice(0, 3));
   });
 for (const [m, L] of [['en', ''], ['bn', 'bn/']]) {
   const page = async (u, o = {}) => { const p = await visitor(b, { store: { mode: m, ...o.store }, outside: o.outside, width: o.width || 1280, permissions: ['clipboard-read', 'clipboard-write'] }); await p.goto(BASE + L + u); await ready(p); return p; };

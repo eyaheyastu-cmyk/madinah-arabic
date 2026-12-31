@@ -6,7 +6,9 @@ const readVerse = (s, a) => {
 /* the buttons are left out of the saved page, where they would make up most of its size */
 const readActs = k => `<button data-rec="${k}" data-flow="1">${icon(I.play)}${solo('শুনুন', 'Listen')}</button><button data-cite="${k}">${icon(I.cite)}${solo('সূত্র', 'Source')}</button>${tafLink(k)}${uses(k).length ? `<button data-cite="${k}" class="les">${icon(I.tick)}${solo('লেসনে আছে', 'In a lesson')}</button>` : ''}${star(k)}`;
 const basmala = s => (s == 1 || s == 9 ? '' : `<div class="bsm">${ar(BASMALA)}</div>`);
-const readSrc = () => `<p class="src">${solo('আরবি লেখা: Tanzil।', 'Arabic text: Tanzil.')} ${solo('অনুবাদ:', 'Translation:')} ${chosen().map(translator).join(', ')}${plain('।', '.')} <a href="${to('sources')}">${solo('সব সূত্র', 'All sources')}</a></p>`;
+/* in these two translations the words in [ ] are ours: content/translation-fixes.txt */
+const ourWords = s => ['bn', 'zh'].filter(c => chosen().includes(c) && QN[s - 1] && Array.from({ length: QN[s - 1][2] }, (_, i) => verse(s, i + 1, c)).some(t => t.includes('[')));
+const readSrc = s => `<p class="src">${solo('আরবি লেখা: Tanzil।', 'Arabic text: Tanzil.')} ${solo('অনুবাদ:', 'Translation:')} ${chosen().map(translator).join(', ')}${plain('।', '.')}${ourWords(s).map(c => ' ' + solo(`${langOf(c).b} অনুবাদে [ ] এর ভেতরের কথাগুলো আমাদের যোগ করা: যে কপি পেয়েছি, তাতে বাদ ছিল।`, `In the ${langOf(c).e} translation the words in [ ] are ours: the copy we have leaves them out.`)).join('')} <a href="${to('sources')}">${solo('সব সূত্র', 'All sources')}</a></p>`;
 
 function surahList(h) {
   const last = BUILD ? null : ref(store.get('read', ''));
@@ -85,7 +87,7 @@ function reader(p = '') {
       p: `<b>${solo(q[5], q[6])}</b><br>${solo(`${bd(s)} নম্বর সূরা, ${city(s)[0]}, ${bd(n)} আয়াত`, `Surah ${s}, revealed in ${city(s)[1] == 'Makkan' ? 'Makkah' : 'Madinah'}, ${n} verses`)}`, side: ar(q[3], 'qr nm'),
     }) + `<div class="rtb"><div class="wrap"><label><span class="vh">${solo('সূরা', 'Surah')}</span><select id="rs1">${QN.map((x, i) => `<option value="${i + 1}"${i + 1 == s ? ' selected' : ''}>${plain(`${bd(i + 1)}. ${x[0]}`, `${i + 1}. ${x[1]}`)}</option>`).join('')}</select></label><label><span class="vh">${solo('আয়াত', 'Verse')}</span><select id="ra1">${Array.from({ length: n }, (_, i) => `<option value="${i + 1}">${plain('আয়াত ' + bd(i + 1), 'Verse ' + (i + 1))}</option>`).join('')}</select></label><button class="btn" id="rpl" ${lab('সূরা শুনুন', 'Play surah')}>${icon(I.play)}<span>${solo('সূরা শুনুন', 'Play surah')}</span></button><button class="btn" id="ro" ${lab('অনুবাদ ও ক্বারী', 'Translation and reciter')}>${icon(I.gear)}<span>${solo('অনুবাদ ও ক্বারী', 'Translation and reciter')}</span></button></div><i id="rpg"></i></div>
 <div class="wrap rd" id="rd"></div>
-<div class="wrap"><div class="foot">${s > 1 ? `<a class="btn" href="${to('read/' + (s - 1))}">${icon(I.left)}${solo(QN[s - 2][0], QN[s - 2][1])}</a>` : '<span></span>'}${wbw >= 0 ? `<a class="btn p" href="${to('quran/' + wbw)}">${solo('শব্দে শব্দে শিখুন', 'Learn word by word')}</a>` : ''}${s < 114 ? `<a class="btn" href="${to('read/' + (s + 1))}">${solo(QN[s][0], QN[s][1])}${icon(I.right)}</a>` : ''}</div><div id="rsr">${readSrc()}</div></div>`;
+<div class="wrap"><div class="foot">${s > 1 ? `<a class="btn" href="${to('read/' + (s - 1))}">${icon(I.left)}${solo(QN[s - 2][0], QN[s - 2][1])}</a>` : '<span></span>'}${wbw >= 0 ? `<a class="btn p" href="${to('quran/' + wbw)}">${solo('শব্দে শব্দে শিখুন', 'Learn word by word')}</a>` : ''}${s < 114 ? `<a class="btn" href="${to('read/' + (s + 1))}">${solo(QN[s][0], QN[s][1])}${icon(I.right)}</a>` : ''}</div><div id="rsr">${readSrc(s)}</div></div>`;
   }
   const here1 = () => cur.startsWith('read/' + s) && $('#rd');
   const at = x => (flow ? $(`[data-mk="${s}:${x}"]`) : document.getElementById(String(x)));
@@ -113,7 +115,7 @@ function reader(p = '') {
   const draw = () => {
     if (flow) $('#rd').innerHTML = `${basmala(s)}<p class="mus ar qr" lang="ar" dir="rtl">${Array.from({ length: n }, (_, i) => `<span class="mw" data-mk="${s}:${i + 1}">${verse(s, i + 1)}</span> <button class="med" data-cite="${s}:${i + 1}" ${lab('আয়াত ' + bd(i + 1), 'Verse ' + (i + 1))}>${N(i + 1)}</button> `).join('')}</p>`;
     else $('#rd').innerHTML = `${basmala(s)}<div id="rl">${Array.from({ length: n }, (_, i) => readVerse(s, i + 1)).join('')}</div>`;
-    $('#rsr').innerHTML = readSrc();
+    $('#rsr').innerHTML = readSrc(s);
     rbar();
   };
   const buttons = () => { for (const v of $$('#rl .rv')) $('.ac', v).innerHTML = readActs(v.dataset.k); };

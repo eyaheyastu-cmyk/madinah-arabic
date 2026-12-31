@@ -97,6 +97,7 @@ P [Tanzil Project](https://tanzil.net) এর যাচাই করা লে�
 H অনুবাদ | Translations
 X translations
 P সব অনুবাদ [tanzil.net/trans](https://tanzil.net/trans/) এর, শুধু অলাভজনক কাজের জন্য। প্রতিটার স্বত্ব তার অনুবাদক বা প্রকাশকের। লেসনের ভেতরের ছোট অর্থ আমাদের লেখা, শেখার সুবিধার জন্য। | All translations are those offered at [tanzil.net/trans](https://tanzil.net/trans/), for non-commercial use only. Each belongs to its translator or publisher. The short meanings inside the lessons are ours, written as learning aids.
+P অনুবাদের যে কপি আমরা পেয়েছি, তার কোথাও কোথাও ভুল ছিল, বেশির ভাগ বাংলাটায়: ভাঙা অক্ষর, একটা হরফের ভুলে উল্টো হয়ে যাওয়া অর্থ, এক আয়াতের বাক্য পাশের আয়াতে, আর কয়েক জায়গায় একটা বাক্য বাদ। যেগুলো ধরতে পেরেছি, সেগুলো ঠিক করে দেখানো হয়। বাংলা আর চীনা অনুবাদে [ ] এর ভেতরের কথাগুলো আমাদের যোগ করা, অনুবাদকের নয়। | The copies we have contain some faults, most of them in the Bangla translation: broken letters, a wrong letter that turned the meaning round, a sentence standing at the neighbouring verse, and in a few places a sentence missing. Those we found are put right here. In the Bangla and the Chinese translation the words in [ ] are ours, not the translator’s.
 H তিলাওয়াত | Recitation
 P প্রতিটা আয়াতের তিলাওয়াত [EveryAyah](https://everyayah.com) থেকে সরাসরি শোনানো হয়। | Each verse is streamed from [EveryAyah](https://everyayah.com).
 X reciters

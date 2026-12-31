@@ -102,7 +102,7 @@ This is an independent project. It is not affiliated with the authors and publis
 - **Order of the lessons:** Madinah Arabic Reader by Dr. V. Abdur Rahim. The explanations, examples and exercises here were written for this site.
 - **125 words and how often they occur:** “125 Words of the Qur’an”, Understand Al-Qur’an Academy.
 - **Arabic text of the Qur’an:** [Tanzil Project](https://tanzil.net), Creative Commons Attribution 3.0, unchanged.
-- **Translations:** from [tanzil.net/trans](https://tanzil.net/trans/), for non-commercial use only; the rights stay with each translator. The list is in [vendor/quran/SOURCES.md](vendor/quran/SOURCES.md).
+- **Translations:** from [tanzil.net/trans](https://tanzil.net/trans/), for non-commercial use only; the rights stay with each translator. The list is in [vendor/quran/SOURCES.md](vendor/quran/SOURCES.md); what the site puts right in these copies is in [content/translation-fixes.txt](content/translation-fixes.txt).
 - **Recitation:** streamed from [everyayah.com](https://everyayah.com).
 - **Tafheem pages:** shown live from [amartafheem.com](https://www.amartafheem.com), with permission.
 - **Sirah section:** retold from *Ar-Raheeq Al-Makhtum* by Safiur Rahman Mubarakpuri (Bangla translation by Khadija Akhter Rezayee), *The Noble Life of the Prophet* by Dr. Ali Muhammad As-Sallabi (English translation by Faisal Shafeeq) and *Hayatus Sahabah* by Muhammad Yusuf Kandhlawi (Bangla translation by Hafez Maulana Muhammad Zubair).

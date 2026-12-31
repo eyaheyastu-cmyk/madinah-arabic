@@ -1,5 +1,5 @@
 """The text of the Qur'an: Arabic from Tanzil (simple), translations from tanzil.net/trans, surah names."""
-import json, os, re
+import json, os, re, unicodedata
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 at = lambda *p: os.path.join(ROOT, *p)
@@ -16,14 +16,31 @@ KEYS = [(s[0], a + 1) for s in SURAHS for a in range(s[4])]
 assert len(SURAHS) == 114 and len(KEYS) == 6236 and set(KEYS) == set(SIMPLE)
 
 
+nfc = lambda s: unicodedata.normalize('NFC', ' '.join(s.split()))
+
 def translation(code):
-    """verse -> text, with the punctuation of the source. Three Bangla letters can be written as one character or as two; the
-    rest of the site uses two, so that searching finds them everywhere"""
-    t = {}
+    """verse -> text. The copy in vendor/ stays as it came; content/translation-fixes.txt says what is put right here. Letters
+    that can be written as one character or as two are always written the same way, so that searching finds them everywhere"""
+    t, key = {}, lambda v: tuple(map(int, v.split(':')))
     for ln in open(at(f'vendor/quran/translations/{code}.txt'), encoding='utf-8-sig'):
         m = re.match(r'(\d+)\|(\d+)\|(.*)', ln)
-        if m: t[int(m[1]), int(m[2])] = ' '.join(m[3].split()).replace('\u09df', '\u09af\u09bc').replace('\u09dc', '\u09a1\u09bc').replace('\u09dd', '\u09a2\u09bc')
+        if m: t[int(m[1]), int(m[2])] = nfc(m[3])
     assert set(t) == set(KEYS) and all(t.values()), code
+    for ln in open(at('content/translation-fixes.txt'), encoding='utf-8'):
+        if ln[0] == '#' or ln.split('|')[0].strip() != code: continue
+        _, verse, old, *new = map(nfc, ln.split('|'))
+        if new:
+            k = key(verse)
+            assert t[k].count(old) == 1, ln
+            t[k] = nfc(t[k].replace(old, new[0]))
+        else:                                                                     # a sentence goes back to its own verse
+            k, to = map(key, verse.split(' > '))
+            assert t[k].startswith(old) or t[k].endswith(old), ln
+            t[k] = (t[k][len(old):] if t[k].startswith(old) else t[k][:-len(old)]).strip()
+            old += '' if old[-1] in '।?!' else '।'
+            t[to] = f'{t[to]} {old}' if to < k else f'{old} {t[to]}'
+    broken = [k for k, x in t.items() if re.search(r'\d{3,4};|<|>|ঃঃ', x)]
+    assert not broken, f'broken letters in {code}: {broken}'
     return t
 
 

@@ -24,8 +24,8 @@ ${block(`<div class="sr-vh">${seg('srv', [['0', 'ছবিসহ'], ['1', 'স�
 }
 
 /* ---------- a chapter: its parts, what we learn from it, its people, a quiz ---------- */
-const unitRow = (u, _, us) => {
-  const o = pack[`${u.b}-${u.c}`]?.t[u.n], before = us.slice(0, us.indexOf(u)).map(x => photosOf(x)[0]), p = photosOf(u).find(x => !before.includes(x)), line = o ? first(o[0].join(' ')) : '';
+const unitRow = (u, p) => {
+  const o = pack[`${u.b}-${u.c}`]?.t[u.n], line = o ? first(o[0].join(' ')) : '';
   return `<a class="sr-ur${isRead(u.id) ? ' done' : ''}" href="${to('sirah/' + u.id)}"><span class="num">${isRead(u.id) ? icon(I.tick) : bd(u.n)}</span><span class="sr-ux"><b>${T(u.t)}</b>${line && `<span>${T(line)}</span>`}<small>পৃষ্ঠা ${pages(u)}${u.min ? `, ${mins(u.min)}` : ''}</small></span>${p != null ? shot(p) : ''}</a>`;
 };
 /* the opening of a text, cut at the end of a sentence */
@@ -36,6 +36,7 @@ const steps = (a, b, name) => `<nav class="foot sr-ft" aria-label="আগে ও
 
 function chapter(ch, spot) {
   const B = BOOKS[ch.b], o = pack[`${ch.b}-${ch.c}`], k = doneOf(ch.us), n = ch.us.length, u = ch.us.find(u => !isRead(u.id)) || ch.us[0], who = crowd(ch.us).slice(0, 10);
+  const shown = new Set(), fresh = u => photosOf(u).find(x => !shown.has(x) && shown.add(x));      // no photo twice in the list
   const pics = [...new Set(ch.us.flatMap(photosOf))], time = ch.us.reduce((s, u) => s + u.min, 0), rel = [...new Set(ch.us.flatMap(u => (ch.b == 'sahaba' ? backs[u.id] || [] : u.more)))].slice(0, 6);
   /* a short chapter has its photos and its questions under its parts, beside the boxes; a long one has them below, as wide as the page */
   const few = n < 6;
@@ -49,8 +50,8 @@ function chapter(ch, spot) {
     row: `<div class="row"><a class="btn g" href="${to('sirah/' + u.id)}">${k && k < n ? 'চালিয়ে যান' : k == n ? 'আবার পড়ি' : 'পড়া শুরু করি'}</a><span class="sr-of">${bd(n)}টা ${B.part}${time ? `, ${mins(time)}` : ''}${k ? `, ${bd(k)}টা পড়া হয়েছে` : ''}</span></div>`,
     back: `<div class="sr-cv">${shot(ch.photo, { wide: true, now: true, alt: '' })}</div>`,
   })}
-<div class="wrap sr-2${n > 9 ? ' m' : ''}"><div><div class="sr-us">${ch.us.map(unitRow).join('')}</div>${few ? places1 + quiz1 : ''}</div>
-<aside class="sr-as">${n > 9 ? learn + like + people : learn + people + like}</aside></div>
+<div class="wrap sr-2${n > 9 ? ' m' : ''}"><div><div class="sr-us">${ch.us.map(u => unitRow(u, fresh(u))).join('')}</div>${few ? places1 + quiz1 : ''}</div>
+<aside class="sr-as${learn && people && rel.length > 3 ? ' t' : ''}">${n > 9 ? learn + like + people : learn + people + like}</aside></div>
 ${few || !places1 ? '' : block(places1, 'alt sr-pc')}
 ${few || !quiz1 ? '' : block(quiz1, 'und')}
 <div class="wrap">${steps(B.ch[ch.c - 1], B.ch[ch.c + 1], 'অধ্যায়')}</div>`, ch.b);

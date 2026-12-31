@@ -41,6 +41,7 @@ The name of a picture is the name of a file in `pictures/`; `picture-names.txt` 
 | `prayers.txt` | prayers from the Qur’an and when to use them |
 | `surah-names.txt` | number, name in Bangla, English and Arabic, verses, where it was revealed, what the name means |
 | `translations.txt` | the translations offered; the texts are in `vendor/quran/translations/` |
+| `translation-fixes.txt` | what is put right in those texts: broken letters, sentences at the wrong verse, missing sentences (ours, in [ ]) |
 | `pages.txt` | the information pages: questions and answers, about, sources, privacy, terms, contact, accessibility |
 | `picture-extra.txt` | pictures used by the app itself |
 

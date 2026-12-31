@@ -12,7 +12,9 @@ Updates: http://tanzil.net/updates/
 
 ## Translations: `translations/*.txt`
 
-From https://tanzil.net/trans/, unchanged. Each file ends with the name of its translation, translator and version.
+From https://tanzil.net/trans/; the files are unchanged. Each ends with the name of its translation, translator and version.
+Some copies contain faults, most of them the Bangla one: broken letters, sentences standing at the neighbouring verse,
+sentences missing. What the site shows instead is listed in `content/translation-fixes.txt`.
 Tanzil offers them for non-commercial use only; the rights belong to each translator or publisher.
 
 | File | Language | Translation |

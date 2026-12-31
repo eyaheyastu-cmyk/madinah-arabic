@@ -179,7 +179,7 @@ const NOTICE = {
   ar: 'Tanzil Quran Text (Simple). Copyright (C) 2007-2024 Tanzil Project. License: Creative Commons Attribution 3.0. This copy of the Quran text is carefully produced, highly verified and continuously monitored by a group of specialists at Tanzil Project. Permission is granted to copy and distribute verbatim copies of this text, but changing it is not allowed. Please check updates at: http://tanzil.net/updates/',
   lat: 'Reading help in Latin letters, made from the Tanzil text above by build/latin.py',
 };
-const textFile = c => `/* ${NOTICE[c] || `Translation of the Qur'an: ${DATA.ML.find(m => m.c == c).w}. From https://tanzil.net/trans/, for non-commercial use only.`} */\n(window.QTEXT??={})[${JSON.stringify(c)}]=${JSON.stringify(text(c))};\n`;
+const textFile = c => `/* ${NOTICE[c] || `Translation of the Qur'an: ${DATA.ML.find(m => m.c == c).w}. From https://tanzil.net/trans/, for non-commercial use only. Faults of our copy are put right: content/translation-fixes.txt`} */\n(window.QTEXT??={})[${JSON.stringify(c)}]=${JSON.stringify(text(c))};\n`;
 const CODES = ['ar', 'lat', ...DATA.ML.map(m => m.c)];
 for (const c of CODES) for (const d of [WEB, LIVE]) put(d, `q/${c}.js`, textFile(c));
 log(`code ${app.length >> 10} KB, styles ${css.length >> 10} KB, Sirah ${sirahJs.length >> 10} and ${sirahCss.length >> 10} KB, data ${['en', 'bn'].map(l => (fs.statSync(path.join(WEB, files.data[l])).size >> 10) + ' KB ' + l).join(', ')}`);
