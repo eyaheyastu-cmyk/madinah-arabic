@@ -616,6 +616,20 @@ if (FULL) {
     await end(p, 'complete book');
   });
 }
+jobs.push(async () => {                                                            // Dr. Tareq Al-Suwaidan's collection, and his lectures, a page of their own
+  for (const width of [1280, 390]) {
+    const p = await page('tareq-al-suwaidan/', { width }), at = `collection (${width})`;
+    const o = await p.evaluate(() => ({ works: document.querySelectorAll('.sr-b2').length, toc: document.querySelectorAll('.sr-toc li a').length, civ: [...document.querySelectorAll('a')].filter(a => a.getAttribute('href')?.includes('books/islamic-civilization.html')).length, h1: document.querySelector('h1')?.textContent }));
+    check(`${at} both works, and the contents of the lectures`, o.works == 2 && o.toc == 18 && o.civ > 20 && /তারেক/.test(o.h1), o);
+    await click(p, '.sr-b2[data-sb="civ"] .btn.g');
+    await p.waitForURL(/books\/islamic-civilization\.html#ch1$/);
+    await p.waitForLoadState('load');
+    await p.waitForTimeout(300);
+    const r = await p.evaluate(() => ({ title: document.title, home: document.querySelector('#home')?.href, parts: document.querySelectorAll('article').length, y: document.querySelector('#ch1').getBoundingClientRect().top }));
+    check(`${at} the lectures open at their first chapter, with the way back`, /ইসলামী সভ্যতা/.test(r.title) && r.home?.endsWith('/bn/sirah/tareq-al-suwaidan/') && r.parts >= 19 && r.y >= 0 && r.y < 300, r);
+    await end(p, at);
+  }
+});
 await many(jobs, +process.env.WIDE || 4, () => job => job().catch(e => check('sirah a check stopped', false, e.stack.split('\n').slice(0, 3).join(' '))));
 await b.close();
 finish('sirah');

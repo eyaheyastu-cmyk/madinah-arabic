@@ -176,6 +176,8 @@ files.sirah = { js: named('js/sirah.js', sirahJs), css: named('css/sirah.css', s
 files.sirah.index = named('s/index.js', sindex(files.sirah.parts));
 for (const d of [WEB, LIVE]) fs.cpSync(at('pictures/sirah'), path.join(d, 'img/sirah'), { recursive: true });
 put(WEB, 'icons/icon.svg', read('static/icons/icon.svg'));
+/* books that are a page of their own, with their fonts inside (static/books/): Dr. Tareq Al-Suwaidan's collection, see src/sirah/37-tareq.js */
+for (const f of fs.readdirSync(at('static/books'))) put(WEB, 'books/' + f, fs.readFileSync(at('static/books', f)));
 const NOTICE = {
   ar: 'Tanzil Quran Text (Simple). Copyright (C) 2007-2024 Tanzil Project. License: Creative Commons Attribution 3.0. This copy of the Quran text is carefully produced, highly verified and continuously monitored by a group of specialists at Tanzil Project. Permission is granted to copy and distribute verbatim copies of this text, but changing it is not allowed. Please check updates at: http://tanzil.net/updates/',
   lat: 'Reading help in Latin letters, made from the Tanzil text above by build/latin.py',

@@ -175,7 +175,7 @@ job('inside', async () => {
       };
     });
     check(say('is there, before the books'), /এই অ্যাপে কী কী আছে|What is in this app/.test(o.title) && o.first && o.books == 8, o);
-    const lines = path ? 10 : 8;                                                 // two more in Bangla: the Sirah section and “Islam Simplified”
+    const lines = path ? 10 : 8;                                                 // two more in Bangla: the Sirah section and Dr. Tareq Al-Suwaidan’s collection
     check(say('each line leads to a page of its own'), o.links == lines && o.answers.every(x => x == 200) && !o.low, o);
     check(say('the numbers are true'), o.real.every(n => new RegExp(`(^|\\D)${n}(\\D|$)`).test(o.text)), [o.real, o.text]);
     check(say('and so is the number of verses'), o.said % 100 == 0 && o.said <= o.verses && o.said > o.verses - 100, [o.said, o.verses]);

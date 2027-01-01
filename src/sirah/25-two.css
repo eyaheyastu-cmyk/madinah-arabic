@@ -1,6 +1,8 @@
 /* ---------- a book in two languages (36-two.js) ---------- */
 .sr[data-sb="simple"], .sr [data-sb="simple"] { --a: #7d3b25; --as: #f7eadf; --b1: #7a3f33; --b2: #381814; }
 [data-theme="dark"] :is(.sr[data-sb="simple"], .sr [data-sb="simple"]) { --a: #eeb58d; --as: #3d251a; }
+.sr[data-sb="civ"], .sr [data-sb="civ"] { --a: #0b6b4a; --as: #e0f1e8; --b1: #137054; --b2: #06291f; }
+[data-theme="dark"] :is(.sr[data-sb="civ"], .sr [data-sb="civ"]) { --a: #74d3a4; --as: #16382a; }
 
 /* each paragraph is a row: its Arabic over the whole width, under it one language or both */
 .sr-rw { margin-top: 1em; > * { margin-top: 0 !important; } > * + * { margin-top: .6em !important; } .ar.txt { text-align: center; text-wrap: balance; color: var(--a); font-size: calc(1.36em * var(--arz)); line-height: 1.9; } }
@@ -67,7 +69,7 @@
 /* ---- where the book stands on other pages */
 .sr-rc { display: block; flex: none; width: 216px; aspect-ratio: 520 / 739; border-radius: 4px 10px 10px 4px; overflow: hidden; background: #fff; box-shadow: 0 30px 46px -24px #000, 0 0 0 1px #ffffff2e; img { display: block; width: 100%; height: 100%; object-fit: cover; } }
 .sr-b2 { position: relative; isolation: isolate; overflow: hidden; display: grid; grid-template-columns: auto minmax(0, 1fr) 300px; align-items: center; gap: clamp(22px, 3vw, 44px); padding: clamp(22px, 2.8vw, 38px); border-radius: 24px; color: #fff; --a: #ffdf9a; background: var(--twill), linear-gradient(115deg, var(--b1), var(--b2) 78%); box-shadow: var(--sh); + .sr-b2 { margin-top: 22px; }
-  .sr-rc { width: 178px; } h3 { font-size: 34px; color: #ffe9c4; } .sr-b2e { margin-top: 2px; color: #ffe9c4cc; } > div > p { line-height: 1.65; } > div > p:not(.sr-b2e) { margin-top: 10px; font-size: 17.5px; } .row { margin-top: 20px; } .sr-of { margin-top: 16px; } }
+  .sr-rc, .sr-bk.big { width: 178px; } .sr-bk.big b { font-size: 21px; } h3 { font-size: 34px; color: #ffe9c4; } .sr-b2e { margin-top: 2px; color: #ffe9c4cc; } > div > p { line-height: 1.65; } > div > p:not(.sr-b2e) { margin-top: 10px; font-size: 17.5px; } .row { margin-top: 20px; } .sr-of { margin-top: 16px; } }
 .sr-b2 .sr-b2f { display: flex; flex-wrap: wrap; gap: 6px 20px; font-size: 15.5px !important; color: #ffe9c4; span { display: inline-flex; align-items: center; gap: 7px; } .i { width: 17px; height: 17px; stroke-width: 2.6; color: var(--gold); } }
 .sr-b2p { display: grid; gap: 10px; li:nth-child(2) { margin-inline-start: 22px; } li:nth-child(3) { margin-inline-start: 44px; } a { display: flex; align-items: center; gap: 13px; min-height: 60px; padding: 8px 16px 8px 10px; border-radius: 15px; background: #fff1; border: 1px solid #ffe9c440; color: #fff; text-decoration: none; transition: background .2s; i { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--gold); color: #33190f; font: 700 18px/1 var(--head); } b { display: block; font: 700 19px/1.3 var(--head); color: #ffe9c4; } span { line-height: 1.35; font-size: 15px; } } @media (hover: hover) { a:hover { background: #fff3; } } }
 .sr h1 > small.sr-e1 { margin: 8px 0 0; color: #ffffffd6; }
@@ -77,7 +79,7 @@
 @media (max-width: 1080px) { .sr-b2 { grid-template-columns: auto minmax(0, 1fr); .sr-b2p { grid-column: 1 / -1; grid-template-columns: repeat(3, 1fr); li { margin: 0 !important; } } } }
 @media (max-width: 860px) { [data-lg="two"] .sr-rw { grid-template-columns: minmax(0, 1fr); > * + [lang="en"] { margin-top: 8px !important; } } }
 @media (max-width: 720px) {
-  .sr-b2 { grid-template-columns: minmax(0, 1fr); gap: 20px; padding: 22px 18px; .sr-b2c { justify-self: center; } .sr-rc { width: 150px; } h3 { font-size: 28px; text-align: center; } .sr-b2e { text-align: center; } .row .btn { flex: 1; } .sr-b2p { grid-template-columns: 1fr; } }
+  .sr-b2 { grid-template-columns: minmax(0, 1fr); gap: 20px; padding: 22px 18px; .sr-b2c { justify-self: center; } .sr-rc, .sr-bk.big { width: 150px; } h3 { font-size: 28px; text-align: center; } .sr-b2e { text-align: center; } .row .btn { flex: 1; } .sr-b2p { grid-template-columns: 1fr; } }
   .sr-bh .sr-rc { width: 112px; } .sr-ge > button { width: 80px; }
   .sr-tw :is(th, td) { padding: 10px 9px; font-size: 15px; } .sr-ck .i { width: 22px; height: 22px; } .sr-ck { gap: 3px; }
 }

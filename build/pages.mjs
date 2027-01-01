@@ -50,7 +50,7 @@ export async function pages({ WEB, put, cfg, DATA, files, shell, boot, styles, c
       'tables', 'words', 'me', 'tafheem', 'about', 'faq', 'sources', 'contact', 'privacy', 'terms', 'accessibility',
     ].map(r => [r, APP.path(r)]);
   });
-  const some = ['home', 'lessons', 'lessons/1', '1', '8', 'top', 'quran', 'read/1', 'read/112', 'faq', 'about', ...['', '/life', '/life.5', '/life.5.3', '/raheeq.7.2', '/sahaba', '/sahaba.3', '/sahaba.3.2', '/simple', '/simple.1', '/simple.1.1', '/simple.2.1', '/map', '/time', '/people', '/p.umar'].map(r => 'sirah' + r)];
+  const some = ['home', 'lessons', 'lessons/1', '1', '8', 'top', 'quran', 'read/1', 'read/112', 'faq', 'about', ...['', '/life', '/life.5', '/life.5.3', '/raheeq.7.2', '/sahaba', '/sahaba.3', '/sahaba.3.2', '/simple', '/simple.1', '/simple.1.1', '/simple.2.1', '/tareq', '/map', '/time', '/people', '/p.umar'].map(r => 'sirah' + r)];
   const routes = [...all, ...inSirah].filter(([r]) => !quick || some.includes(r));
 
   const folder = l => (l == 'bn' ? 'bn/' : '');

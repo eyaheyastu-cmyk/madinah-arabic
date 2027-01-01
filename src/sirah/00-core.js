@@ -1,7 +1,7 @@
 /* The Sirah section. This file and the ones after it become one function, SIRAHAPP(M): M holds what the section borrows from the app
    (srTools in src/app/76-sirah.js). Everything here is in Bangla. */
 const {
-  DOC, SITE, BUILD, HASH, ROOT, HOSTED, $, $$, store, today, hit, bump, shuf, norm, loose, undigit, calm, jump, centre, main, bd, icon, I, ring, rosette, to, nav, path,
+  DOC, SITE, BUILD, HASH, ROOT, HOSTED, CFG, $, $$, store, today, hit, bump, shuf, norm, loose, undigit, calm, jump, centre, main, bd, icon, I, ring, rosette, to, nav, path,
   ayah, quiz, verse, need, ref, QN, toast, copyText, share, closeBtn, openSheet, sideways, pulse, party, narrow, finger, get, pack, saveKept, last, redraw, at, em,
 } = M;
 const S = window.SIRAH;

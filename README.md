@@ -86,7 +86,7 @@ node tests/run.mjs quran       # one of them
 | `src/sirah/` | the Sirah section, code and design; a visitor gets it only when opening that section |
 | `src/shell.html`, `boot.js`, `sw.js` | the frame of a page, the first lines that run, the offline part |
 | `build/` | Python reads the content and prepares the fonts; Node writes the pages |
-| `pictures/`, `static/` | lesson pictures, the photographs and the map of the Sirah section; the icon and the author’s photo |
+| `pictures/`, `static/` | lesson pictures, the photographs and the map of the Sirah section; the icon, the author’s photo, and books that are a page of their own |
 | `books/` | the three books of the Sirah section; the rights stay with their publishers |
 | `vendor/` | fonts, the Qur’an text and its translations, unchanged, with their licences |
 
@@ -95,6 +95,8 @@ node tests/run.mjs quran       # one of them
 The section has the complete text of three books, with the permission of their publishers. The rights stay with the authors, translators and publishers: whoever wants to use these texts elsewhere has to ask them. `build/books.py` put the books into `books/`, one file for each; not a letter of them is changed by the site. The summaries of all parts in simple Bangla (`content/sirah/`) are ours. `BOOKS=0 ./build.sh` makes the site with the summaries only.
 
 A fourth book, *Islam Simplified*, stands there in two languages: each paragraph of the English with our Bangla translation beside it. Its source is `content/sirah/simple.txt` (the texts) and `simple-figs.txt` (its diagrams in Bangla); `build/two.py` says what each line means. The pictures of the book are in `pictures/sirah/simple/`. The copy we have lacks the printed pages 92–101 and 145 to the end.
+
+The same author's lecture series *The Islamic Civilization of Tomorrow*, told in Bangla with an editor's studies and sources, is a page of its own: `static/books/islamic-civilization.html`, with its fonts and code inside, served as `books/islamic-civilization.html`. Its page in the section, `sirah/tareq-al-suwaidan/` (`src/sirah/37-tareq.js`), is the *Dr. Tareq Al-Suwaidan collection* with both works; the first page of the section and the home page lead there.
 
 `content/sirah/index.txt` (page numbers, length, who is named where, which verses are quoted) and `content/sirah/map.json` (coasts, rivers, heights) are made by `build/books.py` and `build/map.py`. The normal build only reads them.
 

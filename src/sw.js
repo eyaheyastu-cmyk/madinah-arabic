@@ -34,13 +34,13 @@ const isFile = u => /^\/(js|css|fonts|img|icons|q|s)\//.test(u.slice(ROOT.length
 const place = u => (isFile(u) ? (/^\/(img|q|s)\//.test(u.slice(ROOT.length - 1)) ? KEPT : FILES) : PAGES);
 
 async function page(req) {
-  const u = req.url.split('#')[0], c = await caches.open(PAGES);
+  const u = req.url.split('#')[0], book = u.startsWith(ROOT + 'books/'), c = await caches.open(book ? KEPT : PAGES);     // a book that is a page of its own stays, like the texts
   const slow = new Promise(ok => setTimeout(ok, 4000));
   const net = fetch(req).then(async r => {
     if (r.ok && r.type == 'basic') {
       await c.put(u, r.clone());
       const k = await c.keys();
-      if (k.length > 120) await c.delete(k[0]);
+      if (!book && k.length > 120) await c.delete(k[0]);
     }
     return r;
   });
