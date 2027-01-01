@@ -110,7 +110,7 @@ html.dark{--bg:#0c1512;--panel:#14201b;--ink:#e8f2ec;--accent:#69d6a5;--line:#2a
 #bar{background:color-mix(in srgb,var(--bg) 90%,transparent);-webkit-backdrop-filter:saturate(1.4) blur(10px);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line);box-shadow:0 1px 2px #0b2c1f0d}
 #bar strong{font-size:18px;color:var(--ink)}#bar strong:before{display:none}
 #home{display:inline-flex;align-items:center;gap:10px;flex:none;margin-right:6px;padding:4px 16px 4px 0;border-right:1px solid var(--line);color:var(--ink);text-decoration:none;font:700 17px/1.2 var(--ui)}
-#home svg{width:36px;height:36px;flex:none}#home:hover{color:var(--accent);text-decoration:none}
+#home svg{position:static;width:36px;height:36px;flex:none;opacity:1;z-index:auto}#home:hover{color:var(--accent);text-decoration:none}
 #progress{height:3px;background:linear-gradient(90deg,#f0b03a,#c99a3c)}
 button{border-radius:12px;border-color:var(--line);background:var(--panel)}
 button:hover{border-color:var(--accent)}
