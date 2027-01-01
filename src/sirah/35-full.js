@@ -2,7 +2,7 @@
    Only where books/ is there (see README). Not a letter of it is changed: page numbers of the printed book stand where a page begins,
    notes are folded under their paragraph, and a very long paragraph gets a little air after every few sentences. */
 const asIs = s => esc(s).replace(ARAB, m => `<span class="${PRAISE.test(m) ? 'sr-hn' : 'ar'}" lang="ar" dir="rtl">${m}</span>`);
-const pageNo = n => `<span class="sr-pg" data-p="${n}" title="মূল বইয়ের পৃষ্ঠা ${bd(n)}">${bd(n)}</span>`;
+const pageNo = (n, en) => `<span class="sr-pg${en ? ' en' : ''}" data-p="${n}" title="মূল বইয়ের পৃষ্ঠা ${bd(n)}">${en ? n : bd(n)}</span>`;
 /* a line of Arabic that could only be kept as a picture of the printed page: it takes the colour of the text */
 const crop = ([w, h, d], inline) => `<span class="sr-cr" role="img" aria-label="বইয়ের আরবি লেখা" style="--w:${(w / (inline ? 46 : 38)).toFixed(2)}em;aspect-ratio:${w}/${h};--m:${BUILD ? 'linear-gradient(#0000,#0000)' : `url(data:image/webp;base64,${d})`}"></span>`;
 const airy = t => {
@@ -74,8 +74,10 @@ const CITE = {
   life: 'The Noble Life of the Prophet ﷺ, ড. আলী মুহাম্মাদ আস-সাল্লাবী, ইংরেজি অনুবাদ: ফয়সাল শফীক',
   raheeq: 'আর-রাহীকুল মাখতুম, সফিউর রহমান মোবারকপুরী, অনুবাদ: খাদিজা আখতার রেজায়ী, আল কোরআন একাডেমী লন্ডন',
   sahaba: 'হায়াতুস সাহাবাহ্ (রাঃ), মাওলানা মুহাম্মদ ইউসুফ কান্ধলভী (রহঃ), অনুবাদ: হাফেয মাওলানা মুহাম্মদ যুবায়ের, দারুল কিতাব, ঢাকা',
+  simple: ['Islam Simplified (সহজ ইসলাম), ড. তারেক আল-সুওয়াইদান, LeadUS, ২০২০', 'Islam Simplified, Dr. Tareq AlSuwaidan, ed. Dr. Azman Hussin, LeadUS, 2020'],
 };
-const cited = (u, how, t, page) => {
+const cited = (u, how, t, page, block = 0) => {
+  if (BOOKS[u.b].two) return block >= EN ? `“${t}”\n(${CITE[u.b][1]}, p. ${page || u.p0})` : `“${t}”\n(${CITE[u.b][0]}, পৃষ্ঠা ${bd(page || u.p0)}। বাংলা অনুবাদ: মদিনা আরবি)`;
   const vol = u.ch.vol ? `, ${VOL[u.ch.vol]}` : '';
   if (how == 'f') return `“${t}”\n(${CITE[u.b]}${vol}, পৃষ্ঠা ${bd(page || u.p0)})`;
   return `“${t}”\n(${bare(u.t)}। “${BOOKS[u.b].n}”${vol}, পৃষ্ঠা ${pages(u)} অবলম্বনে। মদিনা আরবি${SITE && !HASH ? `, ${to('sirah/' + u.id)}` : ''})`;

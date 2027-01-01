@@ -2,7 +2,7 @@
 let asked1 = '', whole = null;                                                     // whole: every paragraph of our own texts, ready to be searched
 const plainWord = s => norm(s.replace(/[ঁ\u09bc]/g, '').replace(/[ণ]/g, 'ন').replace(/[শষ]/g, 'স').replace(/ী/g, 'ি').replace(/ূ/g, 'ু').replace(/য়/g, 'য়').replace(/[ঃ'’‘]/g, '').replace(/ো/g, 'ও'));
 const INDEX = () => (INDEX.o ??= [
-  ...Object.values(BOOKS).flatMap(B => [[1, B.n + ' ' + B.by, B.k, B.n, B.by, B.k], ...B.ch.map(c => [2, c.t + ' ' + c.sub, c.id, c.t, `${B.n}, ${c.c ? c.name : 'শুরু'}`, B.k]), ...B.us.map(u => [3, u.t, u.id, u.t, `${B.n}, ${u.ch.c ? u.ch.name : T(u.ch.t)}`, B.k])]),
+  ...Object.values(BOOKS).flatMap(B => [[1, [B.n, B.by, B.two ? B.of : ''].join(' '), B.k, B.n, B.by, B.k], ...B.ch.map(c => [2, [c.t, c.sub, c.en].join(' '), c.id, c.t, `${B.n}, ${c.c ? c.name : 'শুরু'}`, B.k]), ...B.us.map(u => [3, u.t + ' ' + u.en, u.id, u.t, `${B.n}, ${u.ch.c ? u.ch.name : T(u.ch.t)}`, B.k])]),
   ...Object.keys(S.who).map(k => [0, S.who[k].slice(0, 2).join(' ') + ' ' + S.who[k][3], 'p.' + k, S.who[k][0], S.who[k][3], 'p']),
   ...S.time.map((e, i) => [4, e[3] + ' ' + e[1], 'time.' + i, e[3], yearOf(e), 't']),
   ...Object.keys(S.place).map(k => [5, S.place[k][0], 'map.at-' + k, S.place[k][0], 'মানচিত্র', 'm']),
@@ -16,10 +16,13 @@ const lit1 = (t, words) => {                                                    
   return w.length ? T(t).replace(RegExp(`(?![^<]*>)(${w.join('|')})`, 'gi'), '<mark>$1</mark>') : T(t);
 };
 async function everyText(tick) {
-  const C = Object.values(BOOKS).flatMap(B => B.ch.filter(c => c.us.some(u => u.min)));
+  const C = SEERAH.flatMap(b => BOOKS[b].ch.filter(c => c.us.some(u => u.min))), P = TWO.flatMap(b => S.pack[b].map((_, i) => `full-${b}-${i}`));
   let n = 0;
-  await Promise.all(C.map(async c => { await get(`${c.b}-${c.c}`); tick?.(++n, C.length); }));
-  whole ??= C.flatMap(c => c.us.flatMap(u => { let k = 0; return (pack[`${c.b}-${c.c}`].t[u.n] || []).flat().map(t => [u.id, 's' + k++, t, plainWord(t)]); }));
+  await Promise.all([...C.map(c => `${c.b}-${c.c}`), ...P].map(async k => { await get(k); tick?.(++n, C.length + P.length); }));
+  whole ??= [
+    ...C.flatMap(c => c.us.flatMap(u => { let k = 0; return (pack[`${c.b}-${c.c}`].t[u.n] || []).flat().map(t => [u.id, 's' + k++, t, plainWord(t)]); })),
+    ...TWO.flatMap(b => BOOKS[b].us.flatMap(u => blocksOf(u).flatMap((x, i) => ('pbgrdvhwk'.includes(x[0]) ? [['f' + i, x[1]], ['f' + (EN + i), x[2] && (x[0] == 'k' ? x[4] + ': ' : '') + x[2]]] : []).filter(k => k[1]).map(([k, t]) => [u.id, k, t, plainWord(t)])))),
+  ];
 }
 function search() {
   asked1 = M.asked() || asked1;
@@ -49,7 +52,7 @@ ${block('<div id="srr1" class="sr-res"></div><div id="srr2" class="sr-res"></div
       const F = whole.filter(x => W.every(w => x[3].includes(w)));
       B.innerHTML = F.length ? `<h2>লেখার ভেতরে<small>${bd(F.length)}</small></h2><div class="sr-rt">${F.slice(0, 40).map(([id, k, t]) => `<a href="${to(`sirah/${id}.${k}`)}" data-sb="${U[id].b}"><b>${T(U[id].t)}</b><small>${BOOKS[U[id].b].n}</small><p>${lit1(cut(t, W), raw.split(/\s+/))}</p></a>`).join('')}</div>${F.length > 40 ? '<p class="src">প্রথম ৪০টা দেখানো হচ্ছে। আরেকটা শব্দ যোগ করলে কমে আসবে।</p>' : ''}`
         : A.innerHTML ? '' : '<div class="emp"><h2>কিছু পাওয়া গেল না</h2><p>অন্য বানানে বা ছোট একটা শব্দ দিয়ে খুঁজে দেখুন।</p></div>';
-      if (FULL) B.insertAdjacentHTML('beforeend', `<div class="row mt"><button class="btn" id="srfq">${icon(I.book)}মূল বইয়ের ভেতরেও খুঁজুন</button></div><p class="src">তিনটা বই পুরো নামিয়ে খোঁজা হয়, তাই একটু সময় আর ডাটা লাগে।</p><div id="srr3" class="sr-res"></div>`);
+      if (FULL) B.insertAdjacentHTML('beforeend', `<div class="row mt"><button class="btn" id="srfq">${icon(I.book)}মূল বইয়ের ভেতরেও খুঁজুন</button></div><p class="src">সীরাতের তিনটা বই পুরো নামিয়ে খোঁজা হয়, তাই একটু সময় আর ডাটা লাগে।</p><div id="srr3" class="sr-res"></div>`);
       if ($('#srfq')) $('#srfq').onclick = () => inBooks(W, raw, () => me == turn);
     }, 350);
   };
@@ -57,11 +60,11 @@ ${block('<div id="srr1" class="sr-res"></div><div id="srr2" class="sr-res"></div
   main.onclick = e => { const b = e.target.closest('[data-try]'); if (b) { box.value = b.dataset.try; go(); } };
   go();
   if (!BUILD && (!finger.matches || !asked1)) box.focus();
-  return meta('সীরাহ ও সাহাবায় খুঁজুন', 'তিনটা বইয়ের লেখা, মানুষ, জায়গা, ঘটনা, শব্দ আর ছবি থেকে খুঁজুন।');
+  return meta('সীরাহ ও সাহাবায় খুঁজুন', 'সব বইয়ের লেখা, মানুষ, জায়গা, ঘটনা, শব্দ আর ছবি থেকে খুঁজুন।');
 }
 /* the complete books: piece after piece, so that results come while it is still looking */
 async function inBooks(W, raw, alive) {
-  const box = $('#srr3'), P = Object.keys(S.pack).flatMap(b => S.pack[b].map((x, i) => [b, i]));
+  const box = $('#srr3'), P = SEERAH.flatMap(b => S.pack[b].map((x, i) => [b, i]));
   let n = 0, done = 0;
   box.setAttribute('aria-busy', 'true');
   box.innerHTML = '<h2>মূল বইয়ে<small id="srfn"></small></h2><p class="ld" id="srfp"></p><div class="sr-rt" id="srfl"></div>';

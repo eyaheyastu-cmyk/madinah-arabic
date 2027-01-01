@@ -1,4 +1,4 @@
-/* ---------- the first page: the cloth of the Kaaba, three arches, three books ---------- */
+/* ---------- the first page: the cloth of the Kaaba, three arches, three books, and the books in two languages ---------- */
 const ARCHES = [['raheeq', 32], ['life', 61], ['sahaba', 57]];
 const belt = () => `<div class="sr-belt">${S.belt.map(([r, t, m]) => `<button data-cite="${r}"><span class="ar qr" lang="ar" dir="rtl">${t}</span><small>${m} <i>(${QN[r.split(':')[0] - 1][0]} ${bd(r)})</i></small></button>`).join(`<i class="sr-md" aria-hidden="true">${rosette(8)}</i>`)}</div>`;
 
@@ -6,6 +6,14 @@ const bookCard = b => {
   const B = BOOKS[b], k = doneOf(B.us), n = B.us.length, u = nextOf(b);
   return `<article class="sr-bc" data-sb="${b}"><a class="sr-bl" href="${to('sirah/' + b)}">${cover(b)}<span><b>${B.n}</b><small>${B.by}</small></span></a><p>${T(B.d)}</p><p class="sr-ct">${bd(B.ch.length - 1)}টা অধ্যায়, ${bd(n)}টা ${B.part}</p>
 <div class="sr-pr">${bar(k, n)}<span>${k ? `${bd(k)}টা পড়েছেন` : 'এখনো শুরু হয়নি'}</span></div><a class="btn p" href="${to(k ? 'sirah/' + u.id : 'sirah/' + b)}">${k ? 'চালিয়ে যান' : 'বইটা খুলুন'}</a></article>`;
+};
+
+/* a book in two languages has the whole width: its cover, what it is about, and its plan */
+const twoCard = b => {
+  const B = BOOKS[b], k = doneOf(B.us), n = B.us.length, u = nextOf(b);
+  return `<article class="sr-b2" data-sb="${b}"><a class="sr-b2c" href="${to('sirah/' + b)}" aria-label="${attr(B.n)}">${realCover(b)}</a><div><h3><a href="${to('sirah/' + b)}">${B.n}</a></h3><p class="sr-b2e"><span lang="en">${B.of}</span>, ${B.by}</p><p>${T(B.d)}</p>
+<p class="sr-b2f">${[`${bd(B.ch.length - 1)}টা অধ্যায়`, B.lost ? 'প্রতিটা অনুচ্ছেদের অনুবাদ' : 'পুরো বই, কিছু বাদ না দিয়ে', 'বাংলা আর English পাশাপাশি'].map(x => `<span>${icon(I.tick)}${x}</span>`).join('')}</p>
+<div class="row"><a class="btn g" href="${to('sirah/' + (k ? u.id : b + '.0.1'))}">${k ? 'চালিয়ে যান' : 'পড়া শুরু করি'}</a><a class="btn gl" href="${to('sirah/' + b)}">${icon(I.list)}সব অধ্যায়</a></div>${k ? `<div class="sr-of">${bar(k, n)}${bd(n)}টার মধ্যে ${bd(k)}টা ${B.part} পড়েছেন</div>` : ''}</div>${plan(b)}</article>`;
 };
 
 /* the life of the Prophet ﷺ along the years */
@@ -44,7 +52,7 @@ function wireAges() {
 
 /* one part a day: a story of the companions one day, an event the next */
 const daily = () => {
-  const own = [BOOKS.raheeq.us, BOOKS.life.us, BOOKS.sahaba.us.filter(u => u.min)].filter(x => x.length), d = BUILD ? 0 : today(), us = own[d % own.length];
+  const own = [BOOKS.raheeq.us, BOOKS.life.us, BOOKS.sahaba.us.filter(u => u.min), ...TWO.map(b => BOOKS[b].us.filter(u => u.c))].filter(x => x.length), d = BUILD ? 0 : today(), us = own[d % own.length];
   return us[(BUILD ? 12 : d * 37) % us.length];
 };
 const dayCard = u => {
@@ -67,7 +75,8 @@ function home() {
     side: `<div class="sr-arc">${ARCHES.map(([b, p]) => `<a class="sr-an" href="${to('sirah/' + b)}"><span class="sr-arch">${shot(p, { now: true, alt: '' })}</span><b>${BOOKS[b].n}</b></a>`).join('')}</div>`,
     end: belt(),
   })}${places('')}
-${block(heading('তিনটা বই', 'যেকোনোটা দিয়ে শুরু করা যায়। একই ঘটনা অন্য বইয়ে থাকলে পড়ার সময়ই বলে দেওয়া হবে।') + `<div class="sr-bks">${Object.keys(BOOKS).map(bookCard).join('')}</div>`)}
+${block(heading('তিনটা বই', 'যেকোনোটা দিয়ে শুরু করা যায়। একই ঘটনা অন্য বইয়ে থাকলে পড়ার সময়ই বলে দেওয়া হবে।') + `<div class="sr-bks">${SEERAH.map(bookCard).join('')}</div>`)}
+${TWO.length ? block(heading('আরও বই, বাংলা অনুবাদসহ', 'ইংরেজি বই, পাশে সহজ বাংলা। যে ভাষায় ইচ্ছা পড়ুন, চাইলে দুটো একসাথে।') + TWO.map(twoCard).join(''), 'und') : ''}
 ${block(heading('তাঁর জীবন, বছর ধরে ধরে', 'নিচের দাগ টেনে দেখুন, কোন বয়সে কী ঘটেছিল।', more('sirah/time', 'পুরো সময়রেখা')) + ages(), 'alt')}
 <section class="sr-mapb"><div class="wrap"><div><h2>ঘটনাগুলো কোথায় ঘটেছিল?</h2><p>হিজরতের পথ, বদর, খন্দক, তাবুক। আসল মানচিত্রে পথটা ধাপে ধাপে দেখুন।</p><div class="row"><a class="btn g" href="${to('sirah/map')}">${icon(I.map)}মানচিত্র খুলুন</a>${['hijrah', 'badr', 'tabuk'].map(k => `<a class="btn gl" href="${to('sirah/map.' + k)}">${S.way.find(w => w[0] == k)[1]}</a>`).join('')}</div></div></div></section>
 ${block(heading('যাঁরা পাশে ছিলেন', `${bd(kin)} জনের পরিচয়, আর কোন বইয়ের কোথায় কার কথা আছে।`, more('sirah/people', 'সবাইকে দেখুন')) + `<div class="sr-ppl">${FAMOUS.map(k => personCard(k)).join('')}</div>`)}

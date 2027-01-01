@@ -3,7 +3,7 @@
    they wait in js/sirah, css/sirah and s/ (made from src/sirah/ and content/sirah/) and come with the first of its pages. Here is only
    what the app must know before that: the addresses, how the parts are fetched, and what the reader has done.
    A route has two parts, so what is below a page follows a dot: sirah/life.5.3 is the third part of chapter 5 of the first book. */
-const SBOOK = { life: 'noble-life', raheeq: 'ar-raheeq', sahaba: 'hayatus-sahabah' };
+const SBOOK = { life: 'noble-life', raheeq: 'ar-raheeq', sahaba: 'hayatus-sahabah', simple: 'islam-simplified' }, SANY = Object.keys(SBOOK).join('|');
 const SPAGE = { people: 'people', map: 'map', time: 'timeline', photos: 'photos', words: 'words', verses: 'verses', games: 'games', saved: 'saved', search: 'search', about: 'about' };
 const srPath = s => {
   const [a, b = '', c = '', d = ''] = s.split('.');
@@ -19,17 +19,17 @@ function srUnpath([a, b, c], hash) {
   return flip(SPAGE)[a] ? `sirah/${flip(SPAGE)[a]}${id}` : null;
 }
 /* the parts of a book, its chapters, and the people are one place each: the way back leads out of the book */
-const srPlace = s => s.replace(/^(life|raheeq|sahaba)\.\d+(\.\d.*)?(\.\..*)?$/, (_, b, u) => b + (u ? '.u' : '.c')).replace(/^([pg]|map|time|photos|words)\..*/, '$1');
+const srPlace = s => s.replace(RegExp(`^(${SANY})\\.\\d+(\\.\\d.*)?(\\.\\..*)?$`), (_, b, u) => b + (u ? '.u' : '.c')).replace(/^([pg]|map|time|photos|words)\..*/, '$1');
 
 /* what the reader has done here */
-const SRKEYS = ['srd', 'srm', 'srs', 'srp', 'srz', 'srt'];                        // parts read, marks and notes, saved pages, the last page, size of the letters, which text
+const SRKEYS = ['srd', 'srm', 'srs', 'srp', 'srz', 'srt', 'srl'];                 // parts read, marks and notes, saved pages, the last page, size of the letters, which text, which language
 const srSaved = () => {
   const o = store.get('srp', null) || {};
-  return /^(life|raheeq|sahaba)\.\d+\.\d+(\.f\d+)?$/.test(o.r) && typeof o.t == 'string' && !/[<&]/.test(o.t) ? o : null;      // out of a backup it could be anything
+  return RegExp(`^(${SANY})\\.\\d+\\.\\d+(\\.f\\d+)?$`).test(o.r) && typeof o.t == 'string' && !/[<&]/.test(o.t) ? o : null;      // out of a backup it could be anything
 };
 /* the same out of a backup: only what has the right form is taken */
 function srTake(o) {
-  const part = x => typeof x == 'string' && /^(life|raheeq|sahaba)\.\d{1,2}\.\d{1,3}$/.test(x), obj = v => v && typeof v == 'object' && !Array.isArray(v), int = v => Number.isInteger(v) && v >= 0 && v < 1e6;
+  const part = x => typeof x == 'string' && RegExp(`^(${SANY})\\.\\d{1,2}\\.\\d{1,3}$`).test(x), obj = v => v && typeof v == 'object' && !Array.isArray(v), int = v => Number.isInteger(v) && v >= 0 && v < 1e6;
   const mark = m => Array.isArray(m) && /^[sf]$/.test(m[0]) && m.slice(1, 4).every(int) && m[3] > m[2] && [1, 2, 3].includes(m[4]) && typeof m[5] == 'string' && typeof m[6] == 'string';
   if (obj(o.srd)) store.set('srd', Object.fromEntries(Object.entries(o.srd).filter(([k, v]) => part(k) && int(v))));
   if (Array.isArray(o.srs)) store.set('srs', o.srs.filter(part));
@@ -37,12 +37,13 @@ function srTake(o) {
   if (obj(o.srp)) store.set('srp', { r: o.srp.r, t: o.srp.t });
   if (o.srz >= 0.85 && o.srz <= 1.5) store.set('srz', +o.srz);
   if (/^[sf]$/.test(o.srt)) store.set('srt', o.srt);
+  if (/^(bn|two|en)$/.test(o.srl)) store.set('srl', o.srl);
   SR?.again();
 }
 
 /* ---- the section in the rest of the app: a band on the home page, the books on the page about the reader's progress */
 const srPic = i => window.SIRAHPICS?.[i] ?? `${ROOT}img/sirah/${String(i).padStart(3, '0')}.webp`;
-const SRNAME = { raheeq: 'আর-রাহীকুল মাখতুম', life: 'মহান জীবন', sahaba: 'হায়াতুস সাহাবাহ্' };
+const SRNAME = { raheeq: 'আর-রাহীকুল মাখতুম', life: 'মহান জীবন', sahaba: 'হায়াতুস সাহাবাহ্', simple: 'সহজ ইসলাম' };
 const srHome = () => {
   const l = BUILD ? null : srSaved();
   return `<section class="band srb"><div class="wrap split"><div><h2>সীরাহ ও সাহাবা</h2><p>নবীজি <span class="sr-hn" lang="ar">ﷺ</span> এর জীবন আর তাঁর সাহাবিদের কথা, তিনটা বড় বই থেকে সহজ বাংলায়। সাথে আসল মানচিত্র, বছর ধরে সময়রেখা আর ${bd(CFG.sirah.photos)}টা ছবি।</p>

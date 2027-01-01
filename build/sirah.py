@@ -5,6 +5,7 @@ import json, os, re, shutil
 
 from PIL import Image
 
+import two
 from quran import SIMPLE, arabic, translation
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -12,7 +13,8 @@ at = lambda p: os.path.join(HERE, p)
 rows = lambda n: [l for l in open(at(f'content/sirah/{n}.txt'), encoding='utf-8').read().split('\n') if l and l[0] != '#']
 cut = lambda l: [x.strip() for x in l.split(' | ')]
 OUT = at('build/out/sirah')
-BOOKS = ('life', 'raheeq', 'sahaba')
+BOOKS = ('life', 'raheeq', 'sahaba')                                     # the three books of the Sirah; their complete texts are in books/
+TWO = ('simple',)                                                        # books in two languages, see two.py
 
 
 def book(name):
@@ -130,30 +132,49 @@ def main():
             books[n].append(chapter)
             quiz[n].append(ask)
             save(f'{n}-{c}', {'l': lessons, 't': own, 'v': ayat})
+    both, pics = {}, []
+    for n in filter(two.here, TWO):
+        books[n], both[n] = [], {}
+        for c, (title, en, pic, sub, parts) in enumerate(two.book(n)):
+            units, own, drawn = [], {}, []
+            for p, (t, t_en, a, b, blocks) in enumerate(parts, 1):
+                units.append([t, a, b, minutes(two.words(blocks)), two.words(blocks), '', '', ' '.join(two.verses(blocks)), '', '', 0, t_en])
+                own[str(p)] = [[two.opening(blocks)]]
+                drawn += [[p, i, x[5]] for i, x in enumerate(blocks) if x[0] == 'f' and x[4] != 'pic']
+                both[n][f'{c}.{p}'] = blocks
+            books[n].append([title, sub, 0, '', pic, 0, units, en])
+            save(f'{n}-{c}', {'l': [], 't': own, 'v': {}, 'f': drawn})
+        pics += [f'{n}/{f[:-5]}' for f in sorted(os.listdir(at(f'pictures/sirah/{n}')))]
     save('quiz', quiz)
     shutil.copy(at('content/sirah/map.json'), OUT + '/map.json')
     wide = sorted(int(f[:3]) for f in os.listdir(at('pictures/sirah/wide')))
 
     pack, size = {}, 0
+    def pieces(n, full):
+        """a complete book in files of a size that loads quickly; pack[n] is the first part of each"""
+        now, length, all_ = {}, 0, 0
+        pack[n] = []
+        for k, v in list(full.items()) + [(None, None)]:
+            add = len(json.dumps(v, ensure_ascii=False).encode()) if k else 0
+            if now and (k is None or length + add > 260_000):
+                save(f'full-{n}-{len(pack[n]) - 1}', now)
+                now, length = {}, 0
+            if k is None: return all_
+            if not now: pack[n].append(k)
+            now[k] = v; length += add; all_ += add
     if os.environ.get('BOOKS') != '0' and os.path.isdir(at('books')):
         for n in BOOKS:
-            full, now, length = json.load(open(at(f'books/{n}.json'), encoding='utf-8')), {}, 0
+            full = json.load(open(at(f'books/{n}.json'), encoding='utf-8'))
             for c, chapter in enumerate(books[n]):                                # the book itself opens first: its reading time
                 for p, u in enumerate(chapter[-1], 1):
                     if u[3] and (x := full.get(f'{c}.{p}')): u[3] = minutes(sum(len(y[1].split()) for y in (x[0] if n == 'sahaba' else x) if y[0] not in '#ianc'))
             assert {f'{n}.{k}' for k in full} == {k for k in ids if k.startswith(n)}
-            pack[n] = []
-            for k, v in list(full.items()) + [(None, None)]:
-                add = len(json.dumps(v, ensure_ascii=False).encode()) if k else 0
-                if now and (k is None or length + add > 260_000):
-                    save(f'full-{n}-{len(pack[n]) - 1}', now)
-                    now, length = {}, 0
-                if k is None: break
-                if not now: pack[n].append(k)
-                now[k] = v; length += add; size += add
-    save('index', {'books': books, 'who': who, 'place': place, 'way': way, 'time': time, 'word': word, 'photo': photo, 'wide': wide, 'belt': belt, 'pack': pack})
+            size += pieces(n, full)
+    for n in both: pieces(n, both[n])
+    save('index', {'books': books, 'who': who, 'place': place, 'way': way, 'time': time, 'word': word, 'photo': photo, 'wide': wide, 'belt': belt, 'pack': pack, 'pics': pics})
     print(f'Sirah: {len(ids)} parts, {told} told in our words, {len(who)} people, {len(place)} places, {len(way)} journeys, {len(time)} events, {len(photo)} photos, '
-          f'index {os.path.getsize(OUT + "/index.json") >> 10} KB' + (f', complete books {size / 1e6:.0f} MB in {sum(map(len, pack.values()))} pieces' if pack else ', without the complete books'))
+          f'index {os.path.getsize(OUT + "/index.json") >> 10} KB' + (f', complete books {size / 1e6:.0f} MB in {sum(len(pack[n]) for n in BOOKS)} pieces' if size else ', without the complete books')
+          + ''.join(f'; {n} in two languages, {len(both[n])} parts, {sum(two.words(b) for b in both[n].values())} words' for n in both))
 
 
 def pairs(name):

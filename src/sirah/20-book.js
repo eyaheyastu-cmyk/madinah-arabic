@@ -8,11 +8,11 @@ const contents = b => BOOKS[b].ch.map(ch => `<section><h3><a href="${to('sirah/'
 function book(b) {
   const B = BOOKS[b], k = doneOf(B.us), n = B.us.length, u = nextOf(b), vols = [...new Set(B.ch.map(c => c.vol))];
   show(`${band({
-    k: 'sirah-' + b, c: 'sr-bh', up: [['', B.n]], t: B.n, p: T(B.d),
+    k: 'sirah-' + b, c: 'sr-bh', up: [['', B.n]], t: B.two ? `${B.n}<small lang="en">${B.of}</small>` : B.n, p: T(B.d),
     row: `<p class="sr-by">${T(B.by)}</p><div class="row"><a class="btn g" href="${to('sirah/' + u.id)}">${k ? 'চালিয়ে যান' : 'প্রথম থেকে পড়ি'}</a>${k ? `<span class="sr-of">${bar(k, n)}${bd(n)}টার মধ্যে ${bd(k)}টা ${B.part} পড়েছেন</span>` : `<span class="sr-of">${bd(B.ch.length - 1)}টা অধ্যায়, ${bd(n)}টা ${B.part}</span>`}</div>`,
-    side: cover(b, 'big'),
+    side: B.two ? realCover(b) : cover(b, 'big'),
   })}${places(null)}
-${block(`<div class="sr-vh">${seg('srv', [['0', 'ছবিসহ'], ['1', 'সূচিপত্র']], '0')}</div><div id="srcs">${vols.map(v => `${v ? `<h2 class="sr-vo">${VOL[v]}</h2>` : ''}<div class="sr-ccs">${B.ch.filter(c => c.vol == v).map(chapterCard).join('')}</div>`).join('')}</div>`, 'und')}`, b);
+${block(`<div class="sr-vh">${seg('srv', [['0', 'ছবিসহ'], ['1', 'সূচিপত্র']], '0')}</div><div id="srcs">${vols.map(v => `${v ? `<h2 class="sr-vo">${VOL[v]}</h2>` : ''}<div class="sr-ccs">${B.ch.filter(c => c.vol == v).map(chapterCard).join('')}</div>`).join('')}</div>`, 'und')}${B.two ? block(credit(b), 'alt') : ''}`, b);
   const cards = $('#srcs').innerHTML;
   $('#srv').onclick = e => {
     const x = e.target.closest('[data-v]');
@@ -20,6 +20,7 @@ ${block(`<div class="sr-vh">${seg('srv', [['0', 'ছবিসহ'], ['1', 'স�
     $$('#srv button').forEach(y => y.setAttribute('aria-pressed', y == x));
     $('#srcs').innerHTML = x.dataset.v == 1 ? `<div class="sr-toc">${contents(b)}</div>` : cards;
   };
+  if (B.two) return meta(`${B.n} (${B.of}) বাংলায়`, `${B.by} এর বই “${B.of}” এর বাংলা অনুবাদ, প্রতিটা অনুচ্ছেদের পাশে মূল ইংরেজি। ${bare(B.d)}`);
   return meta(`${B.n}: সহজ বাংলায়`, `${B.by} এর বই “${B.n}” অবলম্বনে, সহজ বাংলায়: ${bd(B.ch.length - 1)}টা অধ্যায়, ছোট ছোট ${bd(n)}টা অংশে ভাগ করা।`);
 }
 
@@ -46,12 +47,12 @@ function chapter(ch, spot) {
   const places1 = pics.length > 1 ? heading('এই অধ্যায়ের জায়গাগুলো') + (few ? `<div class="sr-ga">${pics.map(tile).join('')}</div>` : photoRow(pics)) : '';
   const quiz1 = ch.asks ? `<div id="srqz" class="sr-qz"><div class="fin">${rosette(12)}<h2>কতটা মনে আছে?</h2><p>এই অধ্যায় থেকে ${bd(ch.asks)}টা ছোট প্রশ্ন।</p><button class="btn p" id="srq0">শুরু করি</button></div></div>` : '';
   show(`${band({
-    k: 'sirah-' + ch.b, c: 'sr-hc' + (written(ch.photo) ? ' sr-by' : ''), up: [['sirah/' + ch.b, B.n], ['', ch.c ? ch.name : ch.t]], t: `${ch.c ? `<small>${B.n}, ${ch.name}</small>` : ''}${T(ch.t)}`, p: T(ch.sub),
+    k: 'sirah-' + ch.b, c: 'sr-hc' + (written(ch.photo) ? ' sr-by' : ''), up: [['sirah/' + ch.b, B.n], ['', ch.c ? ch.name : ch.t]], t: `${ch.c ? `<small>${B.n}, ${ch.name}</small>` : ''}${T(ch.t)}${ch.en && `<small lang="en" class="sr-e1">${esc(ch.en)}</small>`}`, p: T(ch.sub),
     row: `<div class="row"><a class="btn g" href="${to('sirah/' + u.id)}">${k && k < n ? 'চালিয়ে যান' : k == n ? 'আবার পড়ি' : 'পড়া শুরু করি'}</a><span class="sr-of">${bd(n)}টা ${B.part}${time ? `, ${mins(time)}` : ''}${k ? `, ${bd(k)}টা পড়া হয়েছে` : ''}</span></div>`,
     back: `<div class="sr-cv">${shot(ch.photo, { wide: true, now: true, alt: '' })}</div>`,
   })}
 <div class="wrap sr-2${n > 9 ? ' m' : ''}"><div><div class="sr-us">${ch.us.map(u => unitRow(u, fresh(u))).join('')}</div>${few ? places1 + quiz1 : ''}</div>
-<aside class="sr-as${learn && people && rel.length > 3 ? ' sr-two' : ''}">${n > 9 ? learn + like + people : learn + people + like}</aside></div>
+<aside class="sr-as${learn && people && rel.length > 3 ? ' sr-two' : ''}">${B.two ? inChapter(ch, o) : n > 9 ? learn + like + people : learn + people + like}</aside></div>
 ${few || !places1 ? '' : block(places1, 'alt sr-pc')}
 ${few || !quiz1 ? '' : block(quiz1, 'und')}
 <div class="wrap">${steps(B.ch[ch.c - 1], B.ch[ch.c + 1], 'অধ্যায়')}</div>`, ch.b);

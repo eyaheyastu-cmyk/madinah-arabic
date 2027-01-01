@@ -60,5 +60,6 @@ This section is in Bangla only. Each file explains its lines at the top.
 | `links.txt` | which pages of Hayatus Sahabah belong to a part of the other two books |
 | `belt.txt` | the two verses on the first page |
 | `index.txt`, `map.json` | made by `build/books.py` and `build/map.py`, not by hand |
+| `simple.txt`, `simple-figs.txt` | the book *Islam Simplified*: our Bangla and the English of the book, paragraph by paragraph, and its diagrams in Bangla. What each line means is written on top of `build/two.py` |
 
 A part is named by its book, chapter and number: `life.5.3` is part 3 of chapter 5. When a part is added or taken away, `index.txt` has to be made again.

@@ -13,6 +13,11 @@ document.addEventListener('click', e => {
     const from = b.closest('.sr-ga, .sr-prw, .sr-ps');
     return openPhoto(+b.dataset.srphoto, b.closest('.foot2') ? null : from ? $$('[data-srphoto]', from).map(x => +x.dataset.srphoto) : [+b.dataset.srphoto]);
   }
+  if ((b = q('[data-srpic]'))) return picSheet(b.dataset.srpic);
+  if ((b = q('[data-ring]'))) {                                                   // a ring of a diagram and its name in the list
+    const on = !b.classList.contains('on');
+    return $$('[data-ring]', b.closest('.sf-ri')).forEach(x => x.classList.toggle('on', on && x.dataset.ring == b.dataset.ring));
+  }
   if ((b = q('[data-srw]')) && getSelection().isCollapsed) return wordSheet(+b.dataset.srw);
   if (q('[data-srfind]')) return nav('sirah/search');
   if ((b = q('[data-srsave]'))) {
@@ -23,6 +28,7 @@ document.addEventListener('click', e => {
     return toast(isSaved(id) ? 'সেভ হলো। সীরাহর “সেভ করা” পাতায় পাবেন।' : 'সেভ থেকে সরানো হলো।', '');
   }
   if ((b = q('[data-srgo]'))) return $(`#srb [data-b="${b.dataset.srgo}"]`)?.scrollIntoView({ block: 'start', behavior: calm.matches ? 'instant' : 'smooth' });
+  if ((b = q('[data-lg="bn"] #srb [data-b]')) && !b.lang && getSelection().isCollapsed && !q('mark, button, a')) return peek(b);
   if ((b = q('[data-srs]')) && getSelection().isCollapsed && !q('mark')) {        // the English of a sentence
     const n = b.nextElementSibling;
     if (n?.classList.contains('sr-ei')) return n.remove();

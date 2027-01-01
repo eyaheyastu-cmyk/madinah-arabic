@@ -94,6 +94,8 @@ node tests/run.mjs quran       # one of them
 
 The section has the complete text of three books, with the permission of their publishers. The rights stay with the authors, translators and publishers: whoever wants to use these texts elsewhere has to ask them. `build/books.py` put the books into `books/`, one file for each; not a letter of them is changed by the site. The summaries of all parts in simple Bangla (`content/sirah/`) are ours. `BOOKS=0 ./build.sh` makes the site with the summaries only.
 
+A fourth book, *Islam Simplified*, stands there in two languages: each paragraph of the English with our Bangla translation beside it. Its source is `content/sirah/simple.txt` (the texts) and `simple-figs.txt` (its diagrams in Bangla); `build/two.py` says what each line means. The pictures of the book are in `pictures/sirah/simple/`. The copy we have lacks the printed pages 92–101 and 145 to the end.
+
 `content/sirah/index.txt` (page numbers, length, who is named where, which verses are quoted) and `content/sirah/map.json` (coasts, rivers, heights) are made by `build/books.py` and `build/map.py`. The normal build only reads them.
 
 ## Sources and thanks
@@ -107,6 +109,7 @@ This is an independent project. It is not affiliated with the authors and publis
 - **Recitation:** streamed from [everyayah.com](https://everyayah.com).
 - **Tafheem pages:** shown live from [amartafheem.com](https://www.amartafheem.com), with permission.
 - **Sirah section:** the complete text, with permission, of *Ar-Raheeq Al-Makhtum* by Safiur Rahman Mubarakpuri (Bangla translation by Khadija Akhter Rezayee), *The Noble Life of the Prophet* by Dr. Ali Muhammad As-Sallabi (English translation by Faisal Shafeeq) and *Hayatus Sahabah* by Muhammad Yusuf Kandhlawi (Bangla translation by Hafez Maulana Muhammad Zubair).
+- ***Islam Simplified***, in the same section: by Dr. Tareq AlSuwaidan, edited by Dr. Azman Hussin, LeadUS, Malaysia, July 2020; a free e-book whose foreword asks to “share and help us spread this humble work”. The Bangla translation and the redrawn diagrams are ours.
 - **Photographs of the Sirah section:** Wikimedia Commons, made smaller or cropped; author, licence and source of each are in [content/sirah/photos.txt](content/sirah/photos.txt) and beside each photograph.
 - **Map:** coasts and rivers from [Natural Earth](https://www.naturalearthdata.com), heights from [Terrain Tiles](https://registry.opendata.aws/terrain-tiles/) (SRTM and GMTED2010: NASA and USGS; ETOPO1: NOAA).
 - **Fonts:** Amiri, Scheherazade New, Alegreya, Commissioner, Noto Sans Bengali, Noto Serif Bengali (SIL Open Font License 1.1).

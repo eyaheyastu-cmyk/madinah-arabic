@@ -1,7 +1,7 @@
 /* ---------- what the reader kept: saved parts, marks and notes ---------- */
-/* everything of the section for reading without the internet: texts, map and photos; with full = 2 the complete books too */
-const wanted = full => [...Object.entries(S.files).filter(([n]) => full == 2 || !n.startsWith('full-')).map(x => x[1]),
-  ...S.photo.map((_, i) => src(i)), ...(narrow.matches ? [] : S.wide.map(i => src(i, true))), ...['all', 'hijaz', 'makkah', 'madinah'].flatMap(n => ['day', 'night'].map(t => `${ROOT}img/sirah/map/${n}-${t}.webp`)), ROOT + 'img/sirah/map.webp'].map(u => u.replace(ROOT, ''));
+/* everything of the section for reading without the internet: texts, map and photos; with full = 2 the complete books of the Sirah too */
+const wanted = full => [...Object.entries(S.files).filter(([n]) => full == 2 || !SEERAH.some(b => n.startsWith('full-' + b))).map(x => x[1]),
+  ...S.photo.map((_, i) => src(i)), ...S.pics.map(f => src(f)), ...(narrow.matches ? [] : S.wide.map(i => src(i, true))), ...['all', 'hijaz', 'makkah', 'madinah'].flatMap(n => ['day', 'night'].map(t => `${ROOT}img/sirah/map/${n}-${t}.webp`)), ROOT + 'img/sirah/map.webp'].map(u => u.replace(ROOT, ''));
 const keepBox = () => (!BUILD && SITE && !HASH && window.caches ? '<div class="inst" id="srof"></div>' : '');
 async function showKept() {
   const h = $('#srof'), had = store.get('sroff', 0), mb = n => bd(Math.round(n)) + ' MB';
@@ -31,7 +31,7 @@ async function showKept() {
 }
 function savedPage() {
   const L = saved.filter(id => U[id]), G = Object.keys(marks).filter(id => U[id] && marks[id].length).sort((a, b) => U[a].b.localeCompare(U[b].b) || U[a].i - U[b].i), n = G.reduce((s, id) => s + marks[id].length, 0);
-  const all = () => G.map(id => marks[id].map(k => cited(U[id], k[0], k[5], '') + (k[6] ? `\nআমার নোট: ${k[6]}` : '')).join('\n\n')).join('\n\n');
+  const all = () => G.map(id => marks[id].map(k => cited(U[id], k[0], k[5], '', k[1]) + (k[6] ? `\nআমার নোট: ${k[6]}` : '')).join('\n\n')).join('\n\n');
   show(`${band({ up: [['', 'সেভ করা']], t: 'আপনার সেভ করা', p: 'সেভ করা পাতা, রঙের দাগ আর নোট। সব শুধু এই ডিভাইসে থাকে।' })}${places('saved')}
 ${block(`<div class="sr-prs">${Object.values(BOOKS).map(B => { const k = doneOf(B.us); return `<a href="${to('sirah/' + B.k)}" data-sb="${B.k}"><b>${B.n}</b>${bar(k, B.us.length)}<small>${bd(B.us.length)}টার মধ্যে ${bd(k)}টা পড়েছেন</small></a>`; }).join('')}</div>
 ${L.length ? heading('সেভ করা পাতা') + `<div class="sr-svl">${L.map(id => `<div>${linkRow(id)}<button class="ico g" data-srsave="${id}" aria-pressed="true" aria-label="সেভ থেকে সরান">${icon(I.star)}</button></div>`).join('')}</div>` : ''}

@@ -10,7 +10,7 @@ const fullOf = u => {                                                           
   const at = x => U[`${u.b}.${x}`].i, L = S.pack[u.b] || [];
   return `full-${u.b}-${L.findLastIndex(x => at(x) <= u.i)}`;
 };
-const wants = (u, spot = '') => (FULL && (spot[0] == 'f' || (spot[0] != 's' && (store.get('srt') != 's' || !u.min))) ? 'f' : 's');
+const wants = (u, spot = '') => (BOOKS[u.b].two || (FULL && (spot[0] == 'f' || (spot[0] != 's' && (store.get('srt') != 's' || !u.min)))) ? 'f' : 's');
 
 const ownText = (u, o) => {
   let n = 0;
@@ -37,7 +37,7 @@ const ageThen = u => {
 };
 
 function unit(u, spot = '') {
-  const ch = u.ch, B = BOOKS[u.b], o = pack[`${u.b}-${u.c}`], how = wants(u, spot), prev = B.us[u.i - 1], next = B.us[u.i + 1];
+  const ch = u.ch, B = BOOKS[u.b], o = pack[`${u.b}-${u.c}`], how = wants(u, spot), l = B.two && langOf(spot), prev = B.us[u.i - 1], next = B.us[u.i + 1];
   const pic = photosOf(u)[0], pics = photosOf(u).slice(1, 5), twin = U[u.twin], related = u.b == 'sahaba' ? backs[u.id] || [] : u.more, where = [...has(u.id, 'way').map(i => S.way[i]), ...has(u.id, 'place')].slice(0, 3);
   show(`${band({
     k: 'sirah-' + u.b, c: 'sr-uh', up: [['sirah/' + u.b, B.n], ['sirah/' + ch.id, ch.c ? ch.name : ch.t], ['', u.t]], t: T(u.t),
@@ -45,13 +45,13 @@ function unit(u, spot = '') {
     side: `<span class="sr-arch u">${shot(pic ?? ch.photo, { now: true, alt: '' })}</span>`,
   })}
 <div class="rtb sr-rb"><div class="wrap"><button class="btn" id="srtoc" aria-label="সূচি">${icon(I.list)}<span>সূচি</span></button><b>${T(u.t)}</b>${tools(u)}</div><i id="rpg"></i></div>
-<div class="wrap sr-2 sr-rd"><div><article class="sr-tx" id="srt" data-u="${u.id}" data-how="${how}">${FULL && u.min ? `<div class="sr-sw">${seg('srhow', [['f', 'মূল বই'], ['s', 'সংক্ষেপে']], how)}</div>` : ''}<div id="srb">${how == 'f' ? fullText(u) : ownText(u, o?.t[u.n])}</div>${
-    how == 's' ? `<p class="src">“${B.n}” বইয়ের পৃষ্ঠা ${pages(u)} অবলম্বনে, আমাদের নিজের ভাষায় লেখা।${u.src ? ` বইয়ে যেসব সূত্র আছে: ${T(u.src)}।` : ''}</p>` : `<p class="src">“${B.n}” বইয়ের পৃষ্ঠা ${pages(u)}, পুরো লেখা। স্বত্ব লেখক, অনুবাদক আর প্রকাশকের।</p>`}</article>
+<div class="wrap sr-2 sr-rd"><div><article class="sr-tx" id="srt" data-u="${u.id}" data-how="${how}"${l ? ` data-lg="${l}"` : ''}>${B.two ? `<div class="sr-sw">${seg('srlg', LANGS, l, 'যে ভাষায় পড়তে চান')}</div>` : FULL && u.min ? `<div class="sr-sw">${seg('srhow', [['f', 'মূল বই'], ['s', 'সংক্ষেপে']], how)}</div>` : ''}<div id="srb">${B.two ? twoText(u, l) : how == 'f' ? fullText(u) : ownText(u, o?.t[u.n])}</div>${
+    B.two ? `<p class="src">“${B.n}” (<span lang="en">${B.of}</span>) বইয়ের পৃষ্ঠা ${pages(u)}, পুরো লেখা। বাংলা অনুবাদ আমাদের। ${more('sirah/' + u.b, 'বইটা নিয়ে')}</p>` : how == 's' ? `<p class="src">“${B.n}” বইয়ের পৃষ্ঠা ${pages(u)} অবলম্বনে, আমাদের নিজের ভাষায় লেখা।${u.src ? ` বইয়ে যেসব সূত্র আছে: ${T(u.src)}।` : ''}</p>` : `<p class="src">“${B.n}” বইয়ের পৃষ্ঠা ${pages(u)}, পুরো লেখা। স্বত্ব লেখক, অনুবাদক আর প্রকাশকের।</p>`}</article>
 ${how == 's' ? verses(u, o?.v[u.n]) : ''}
 <div class="sr-dn" id="srdn">${doneBox(u, next)}</div>
 ${steps(prev, next, B.part)}</div>
 <aside class="sr-as">${pic != null && how == 's' ? photoFig(pic, 'sr-fl') : ''}
-${how == 'f' ? headings(u) : ''}
+${how == 'f' ? headings(u) : ''}${B.two ? ayat(u.ay, 'এই পর্বের আয়াত') : ''}
 ${twin ? `<section class="sr-bx"><h2>${icon(I.again)}একই ঘটনা, আরেক বইয়ে</h2>${linkRow(twin.id)}</section>` : ''}
 ${related.length ? `<section class="sr-bx"><h2>${icon(I.book)}${u.b == 'sahaba' ? 'সীরাহর যে ঘটনার সাথে মেলে' : 'সাহাবিদের কথায়'}</h2>${related.slice(0, 5).map(x => linkRow(x)).join('')}</section>` : ''}
 ${u.who.length ? `<section class="sr-bx"><h2>${icon(I.people)}যাঁদের কথা আছে</h2><div class="sr-pns">${u.who.slice(0, 10).map(x => person(x[0])).join('')}</div></section>` : ''}
@@ -63,7 +63,7 @@ ${pics.length ? `<section class="sr-bx"><h2>${icon(I.pic)}আরও ছবি</h
     hit();
     wireReader(u, how, prev, next);
   }
-  return meta(`${bare(u.t)} | ${B.n}`, `${bare(first((o?.t[u.n]?.[0] || [ch.sub]).join(' ')))} ${B.n}, ${ch.c ? ch.name : 'শুরু'}, ${B.part} ${bd(u.n)}।`, { at: spot && (() => $(`#srb [data-b="${spot.slice(1)}"]`)) });
+  return meta(`${bare(u.t)} | ${B.n}`, `${bare(first((o?.t[u.n]?.[0] || [ch.sub]).join(' ')))} ${B.n}, ${ch.c ? ch.name : 'শুরু'}, ${B.part} ${bd(u.n)}।`, { at: spot && (() => $(`#srb :is([data-b="${spot.slice(1)}"], [data-b2="${spot.slice(1)}"])`)) });
 }
 const doneBox = (u, next) => {
   const d = isRead(u.id);

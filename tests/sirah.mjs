@@ -5,7 +5,7 @@ import { BASE, WEB, browser, check, finish, many, ready, visitor, wide } from '.
 
 const b = await browser(), S = BASE + 'bn/sirah/';
 const here = f => new URL(f, import.meta.url);
-const FULL = fs.readdirSync(WEB + '/s').some(f => f.startsWith('full-'));
+const FULL = fs.readdirSync(WEB + '/s').some(f => f.startsWith('full-life'));
 const arabic = Object.fromEntries(JSON.parse(fs.readFileSync(here('../vendor/quran/ara-quransimple.json'), 'utf8')).quran.map(v => [`${v.chapter}:${v.verse}`, v.text]));
 const page = async (u, o = {}) => {
   const p = await visitor(b, { store: { mode: 'bn', ...(FULL && { srt: 's' }), ...o.store }, width: o.width || 1280, height: o.height || 800, permissions: ['clipboard-read', 'clipboard-write'], ...(o.phone ? { isMobile: true, hasTouch: true } : {}), ...(o.still ? { reducedMotion: 'reduce' } : {}) });
@@ -52,6 +52,7 @@ const jobs = [
       const p = await page('', { width });
       const o = await p.evaluate(() => ({ arch: [...document.querySelectorAll('.sr-arc a')].map(a => a.getAttribute('href')), belt: [...document.querySelectorAll('.sr-belt .ar')].map(x => x.textContent), books: document.querySelectorAll('.sr-bc').length, age: document.querySelector('#sra h3').textContent }));
       check(`start (${width}) three doors and three books`, o.arch.length == 3 && o.books == 3, o);
+      check(`start (${width}) the book in two languages`, (await p.$$eval('.sr-b2 a', A => A.map(a => a.getAttribute('href')))).some(h => h.endsWith('/islam-simplified/0/1/')) && await p.$eval('.sr-b2 img', x => x.scrollIntoView() || x.decode().then(() => x.naturalWidth > 300)));
       check(`start (${width}) the belt is the Qur'an's own text`, o.belt.length == 2 && arabic['33:21'].includes(o.belt[0]) && arabic['9:100'].includes(o.belt[1]), o.belt);
       await p.evaluate(() => { const r = document.querySelector('#srr'); r.value = r.max; r.dispatchEvent(new Event('input', { bubbles: true })); });
       await p.waitForTimeout(400);
@@ -459,6 +460,101 @@ const jobs = [
     await q.context().close();
   },
 ];
+/* ---- the books in two languages: content/sirah/NAME.txt is their source */
+const inTwo = name => {
+  const P = {};
+  let c, n, L;
+  for (const l of fs.readFileSync(here(`../content/sirah/${name}.txt`), 'utf8').split('\n')) {
+    const k = l.split(' ', 1)[0], x = l.slice(k.length + 1);
+    if (k == '==') { c = +x.split(' | ')[0]; n = 0; } else if (k == '--') P[`${c}/${++n}`] = L = { bn: [], en: [] };
+    else if (k.length == 1 && 'pbgrd'.includes(k)) L.bn.push(x);
+    else if (k == 'e') L.en.push(x);
+    else if (k == 'h' || k == 'w') { const [a, b] = x.split(' | '); L.bn.push(a); L.en.push(b); }
+  }
+  return P;
+};
+for (const [name, dir, parts] of [['simple', 'islam-simplified', ['0/1', '0/4', '2/4', '3/3', '6/3', '9/2', '10/4', '11/5']]]) {
+  const T = inTwo(name), squeeze = s => s.normalize('NFC').replace(/\s+/g, '');
+  jobs.push(async () => {                                                          // every word of the source, in its order, in both languages
+    for (const u of parts) {
+      const p = await page(`${dir}/${u}/`, { width: u == '2/4' || u == '9/2' ? 390 : 1280, store: { srl: 'two' } });
+      await p.waitForSelector('#srt[data-lg="two"]');
+      for (const l of ['bn', 'en']) {
+        const a = squeeze(await p.$$eval('#srb [data-b]', (E, en) => E.filter(x => (x.lang == 'en') == en).map(x => { const c = x.cloneNode(true); c.querySelectorAll('.sr-pg').forEach(y => y.remove()); return c.textContent; }).join(' '), l == 'en'));
+        let i = 0;
+        const lost = T[u][l].map(squeeze).filter(w => { const j = a.indexOf(w, i); if (j >= 0) i = j + w.length; return j < 0; });
+        check(`${name} ${u} ${l} is there word for word`, T[u][l].length && !lost.length, [T[u][l].length, lost.slice(0, 3)]);
+      }
+      const o = await p.evaluate(() => ({
+        cut: [...document.querySelectorAll('.sf *')].filter(x => !x.closest('svg') && getComputedStyle(x).display != 'inline' && x.scrollWidth > x.clientWidth + 2).map(x => x.textContent.slice(0, 40)),
+        side: innerWidth < 861 || [...document.querySelectorAll('.sr-rw.p')].every(r => { const [a, b] = r.querySelectorAll(':scope > [data-b]'); return !b || Math.abs(a.getBoundingClientRect().top - b.getBoundingClientRect().top) < 30; }),
+      }));
+      check(`${name} ${u} diagrams fit, languages side by side`, !o.cut.length && o.side, o);
+      await end(p, `${name} ${u}`);
+    }
+  });
+  jobs.push(async () => {                                                          // one language, the other, both; what a tap opens
+    for (const width of [1280, 390]) {
+      const p = await page(`${dir}/2/3/`, { width, still: true }), at = `${name} (${width})`;
+      check(`${at} opens in Bangla`, (await p.getAttribute('#srt', 'data-lg')) == 'bn' && !(await p.$('#srb [lang="en"][data-b]')));
+      await click(p, '#srb .sr-rw.p p[data-b]', 1);
+      const en = await text(p, '#srb .sr-ei');
+      check(`${at} a paragraph shows its English`, squeeze(en || '') == squeeze(T['2/3'].en[1]), en);
+      await click(p, '#srb .sr-rw.p p[data-b]', 1);
+      check(`${at} and hides it again`, !(await p.$('#srb .sr-ei')));
+      const y = k => p.evaluate(k => document.querySelector(`#srb [data-b="${k}"]`).getBoundingClientRect().top, k), k = await p.$eval('#srb .sr-rw.d [data-b]', x => +x.dataset.b);
+      await p.evaluate(k => scrollBy(0, document.querySelector(`#srb [data-b="${k}"]`).getBoundingClientRect().top - 160), k);
+      const a = await y(k);
+      await click(p, '#srlg [data-v="two"]');
+      const b1 = await y(k);
+      await click(p, '#srlg [data-v="en"]');
+      const c = await y(10000 + k);
+      check(`${at} another language, the same place`, Math.abs(a - b1) < 3 && Math.abs(a - c) < 3, [a, b1, c]);
+      check(`${at} the choice is kept`, (await stored(p, 'srl')) == 'en');
+      await select(p, 2, 4, 40);
+      await p.waitForTimeout(350);
+      await click(p, '#srsel [data-c="1"]');
+      await select(p, 3, 4, 40);
+      await p.waitForTimeout(350);
+      await click(p, '#srsel [data-do="copy"]');
+      await p.waitForTimeout(200);
+      const t = await p.evaluate(() => navigator.clipboard.readText());
+      check(`${at} English copy names the book and its page`, /\(Islam Simplified, .+, p\. \d+\)$/.test(t), t);
+      await p.goto(S + 'saved/');
+      await ready(p);
+      const L = await p.$$eval('main a[href*="islam-simplified/2/3"]', A => A.map(x => x.getAttribute('href')));
+      check(`${at} the marked English is among what was saved`, L.some(h => /#f100\d\d$/.test(h)), L);
+      await end(p, at);
+    }
+  });
+  jobs.push(async () => {                                                          // its pictures, its verses, and finding a word of it
+    const p = await page(`${dir}/1/1/`, { still: true });
+    check(`${name} diagrams are drawn in Bangla`, (await count(p, '.sr-fg .sf')) == 4 && !(await p.$('.sr-fg img')));
+    for (let i = 0; i < 4; i++) {
+      await click(p, '[data-srpic]', i);
+      await p.waitForSelector('#sheet[open] .sr-pi img');
+      check(`${name} picture ${i} of the book opens`, await p.$eval('#sheet .sr-pi img', x => x.decode().then(() => x.naturalWidth == x.width || x.naturalWidth > 200, () => false)));
+      await p.keyboard.press('Escape');
+      await p.waitForSelector('#sheet[open]', { state: 'detached' }).catch(() => {});
+    }
+    await click(p, '.sf-ri ol [data-ring="3"]');
+    check(`${name} a ring and its name light up together`, (await count(p, '.sf-ri .on')) == 2);
+    await p.goto(S + `${dir}/6/3/`);
+    await ready(p);
+    await click(p, '#srb .sr-rf [data-cite]');
+    await p.waitForSelector('#sheet[open] .ar');
+    check(`${name} a verse opens whole`, (await text(p, '#sheet')).includes('১৩:১৬'), await text(p, '#sheet'));
+    await p.goto(S + 'search/');
+    await ready(p);
+    for (const [q, h] of [['অনেকটা লক্ষ্য না জেনে একটা টিভি', /\/1\/1\/#f\d{1,3}$/], ['making a TV program without knowing', /\/1\/1\/#f100\d\d$/]]) {
+      await p.fill('#srq', q);
+      await p.waitForSelector('#srr2 a[href*="islam-simplified/1/1"]', { timeout: 20000, state: 'attached' }).catch(() => {});
+      const L = await p.$$eval('#srr2 a', A => A.map(x => x.getAttribute('href')));
+      check(`${name} search finds “${q}”`, L.some(x => h.test(x)), L.slice(0, 5));
+    }
+    await end(p, `${name} pictures and search`);
+  });
+}
 if (FULL) {
   const book = k => JSON.parse(fs.readFileSync(here(`../books/${k}.json`), 'utf8'));
   const squeeze = s => s.normalize('NFC').replace(/\s+/g, '');

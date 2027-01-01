@@ -166,10 +166,11 @@ for (const n of PICTURES) fs.cpSync(picture(n), path.join(WEB, `img/${n}.webp`))
    Its code and styles, an index of everything in it, and its texts in pieces: a chapter, or a stretch of a complete book */
 const part = f => read('build/out/sirah', f), SPARTS = Object.fromEntries(fs.readdirSync(at('build/out/sirah')).filter(f => f != 'index.json').map(f => [f.slice(0, -5), part(f)]));
 const sirahJs = js(`window.SIRAHAPP=M=>{${folder('src/sirah', '.js')}\n}`), sirahCss = styled(folder('src/sirah', '.css'));
-/* how much there is to keep on a device, in MB: our own texts with the pictures, and the complete books */
+/* how much there is to keep on a device, in MB: our own texts and translations with the pictures, and the complete books of the Sirah */
 const sizeOf = d => fs.readdirSync(d, { withFileTypes: true }).reduce((n, f) => n + (f.isDirectory() ? sizeOf(path.join(d, f.name)) : fs.statSync(path.join(d, f.name)).size), 0);
 const heavy = f => Object.entries(SPARTS).filter(([n]) => f(n)).reduce((n, x) => n + Buffer.byteLength(x[1]), 0);
-SINDEX.mb = [heavy(n => !n.startsWith('full-')) + sizeOf(at('pictures/sirah')), heavy(n => n.startsWith('full-'))].map(n => +(n / 1048576).toFixed(1));
+const large = n => /^full-(life|raheeq|sahaba)/.test(n);
+SINDEX.mb = [heavy(n => !large(n)) + sizeOf(at('pictures/sirah')), heavy(large)].map(n => +(n / 1048576).toFixed(1));
 const sindex = files => `window.SIRAHPACKS??={};window.SIRAHPACK=(n,o)=>{SIRAHPACKS[n]=o};\nwindow.SIRAH=JSON.parse('${JSON.stringify({ ...SINDEX, files }).replace(/[\\']/g, '\\$&')}');\n`, spart = n => `SIRAHPACK(${JSON.stringify(n)},${SPARTS[n]});\n`;
 files.sirah = { js: named('js/sirah.js', sirahJs), css: named('css/sirah.css', sirahCss), parts: Object.fromEntries(Object.keys(SPARTS).map(n => [n, named(`s/${n}.js`, spart(n))])) };
 files.sirah.index = named('s/index.js', sindex(files.sirah.parts));
@@ -224,9 +225,9 @@ ${shell}</body>
 {
   const pack = s => zlib.deflateSync(Buffer.from(s), { level: 9 }).toString('base64');
   const one = ['ar', 'lat', 'bn', 'en'], safe = s => s.replace(/<\/(script|style)/gi, '<\\/$1');
-  /* the Sirah section: its texts packed like the others, its photos under their numbers, the pictures of the map under their names */
+  /* the Sirah section: its texts packed like the others, its photos under their numbers, the pictures of the map and of the books under their names */
   const spic = f => 'data:image/webp;base64,' + fs.readFileSync(at('pictures/sirah', f)).toString('base64');
-  const spics = Object.fromEntries([...SINDEX.photo.map((_, i) => [i, spic(String(i).padStart(3, '0') + '.webp')]), ...fs.readdirSync(at('pictures/sirah/map')).map(f => [f.slice(0, -5), spic('map/' + f)])]);
+  const spics = Object.fromEntries([...SINDEX.photo.map((_, i) => [i, spic(String(i).padStart(3, '0') + '.webp')]), ...fs.readdirSync(at('pictures/sirah/map')).map(f => [f.slice(0, -5), spic('map/' + f)]), ...SINDEX.pics.map(f => [f, spic(f + '.webp')])]);
   const html = `<!DOCTYPE html>
 <html lang="en">
 <head>

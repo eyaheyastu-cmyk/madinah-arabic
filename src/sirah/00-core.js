@@ -6,7 +6,7 @@ const {
 } = M;
 const S = window.SIRAH;
 
-/* ---------- the three books ---------- */
+/* ---------- the books: the three of the Sirah, and those that are here in two languages (two: see 36-two.js) ---------- */
 const BOOKS = {
   life: {
     n: 'মহান জীবন', of: 'The Noble Life of the Prophet ﷺ', by: 'ড. আলী মুহাম্মাদ আস-সাল্লাবী', part: 'পর্ব', star: 16,
@@ -20,16 +20,23 @@ const BOOKS = {
     n: 'হায়াতুস সাহাবাহ্', of: 'حياة الصحابة', by: 'মাওলানা মুহাম্মদ ইউসুফ কান্ধলভী (রহঃ)', part: 'পাতা', star: 20,
     d: 'সাহাবিরা কীভাবে বাঁচতেন: দাওয়াত, কষ্ট, হিজরত, দান, নামাজ আর শেখা। তিন খণ্ড একসাথে।',
   },
+  simple: {
+    n: 'সহজ ইসলাম', of: 'Islam Simplified', by: 'ড. তারেক আল-সুওয়াইদান', part: 'পর্ব', star: 8, two: true,
+    d: 'ইসলাম কেন এসেছে, তার লক্ষ্য কী? খুঁটিনাটি থেকে না, পুরো ছবিটা থেকে শুরু: ঈমান, আখলাক আর শরিয়াহ।',
+    lost: 'আমাদের কাছে বইটার যে ফাইল এসেছে, তার মাঝের একটা অংশ নষ্ট ছিল। তাই মূল বইয়ের ৯২ থেকে ১০১ আর ১৪৫ থেকে শেষ পৃষ্ঠা পর্যন্ত লেখা এখনো এখানে নেই। ভালো কপি পেলে যোগ হবে ইনশাআল্লাহ।',
+  },
 };
+for (const b in BOOKS) if (!S.books[b]) delete BOOKS[b];
+const SEERAH = Object.keys(BOOKS).filter(b => !BOOKS[b].two), TWO = Object.keys(BOOKS).filter(b => BOOKS[b].two);
 const VOL = ['', 'প্রথম খণ্ড', 'দ্বিতীয় খণ্ড', 'তৃতীয় খণ্ড'];
 const list = s => s.split(' ').filter(Boolean);
 const U = {};                                                                      // every part by its address: life.5.3
 for (const b in BOOKS) {
   BOOKS[b].k = b;
-  BOOKS[b].ch = S.books[b].map(([t, sub, vol, word, photo, asks, us], c) => {
-    const ch = { b, c, id: `${b}.${c}`, t, sub, vol, word, photo, asks, name: c ? 'অধ্যায় ' + bd(c) : 'শুরু' };
-    ch.us = us.map(([t, p0, p1, min, len, twin, who, ay, more, src = '', heads = 0], i) => U[`${b}.${c}.${i + 1}`] =
-      { b, c, n: i + 1, id: `${b}.${c}.${i + 1}`, ch, t, p0, p1, min, len, twin, who: list(who).map(x => x.split(':')), ay: list(ay), more: list(more), src, heads });
+  BOOKS[b].ch = S.books[b].map(([t, sub, vol, word, photo, asks, us, en = ''], c) => {
+    const ch = { b, c, id: `${b}.${c}`, t, sub, vol, word, photo, asks, en, name: c ? 'অধ্যায় ' + bd(c) : 'শুরু' };
+    ch.us = us.map(([t, p0, p1, min, len, twin, who, ay, more, src = '', heads = 0, en = ''], i) => U[`${b}.${c}.${i + 1}`] =
+      { b, c, n: i + 1, id: `${b}.${c}.${i + 1}`, ch, t, p0, p1, min, len, twin, who: list(who).map(x => x.split(':')), ay: list(ay), more: list(more), src, heads, en });
     return ch;
   });
   BOOKS[b].us = BOOKS[b].ch.flatMap(ch => ch.us);
@@ -46,7 +53,7 @@ const has = (id, kind) => spoken[id]?.[kind] || [];
 const whoIn = {};                                                                  // a person -> [[part, how often]…], most often first
 for (const id in U) for (const [k, n] of U[id].who) (whoIn[k] ??= []).push([id, +n]);
 for (const k in whoIn) whoIn[k].sort((a, b) => b[1] - a[1]);
-const FULL = !!Object.keys(S.pack).length;                                         // are the complete books here?
+const FULL = !!S.pack.life;                                                        // are the complete books of the Sirah here?
 /* a page of Hayatus Sahabah -> the events of the Prophet's ﷺ life it goes with */
 const backs = {};
 for (const b of ['raheeq', 'life']) for (const u of BOOKS[b].us) for (const x of u.more) if (!backs[x]?.some(y => U[y].twin == u.id)) (backs[x] ??= []).push(u.id);

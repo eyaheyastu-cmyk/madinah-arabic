@@ -1,0 +1,153 @@
+# The pictures of the book “Islam Simplified” (pictures/sirah/simple/), and what they say in Bangla. In the Bangla text a diagram is drawn
+# anew from the rows here, with the picture of the book one tap away; in the English text the picture itself stands.
+# == places in simple.txt (the picture is named after the first) | kind | title | what the picture says, in English
+# > a line under the title
+# - a part | a smaller line | its Arabic        -- something in it | its Arabic        --- something in that | its Arabic
+# Kinds: pic (only the picture), tree, rings (from the centre outwards), frame (three columns), stairs, slide, quote, table.
+# A row that begins with ~ instead of - is not spoken of yet: it stands pale, as it stands empty in the book.
+== p5 | pic | বইয়ের লোগো। আরবিতে লেখা الإسلام ببساطة, মানে “সহজ ইসলাম”। | The logo: Islam Simplified, in Arabic Al-Islam bi Basatah
+== p6 | pic | বইয়ের একটা স্লাইড: “আমরা এখন উদ্দেশ্যের যুগে আছি।” | We are in the era of Purpose.
+== p7 p29 | tree | “সহজ ইসলাম” এর তিনটা দিক | Islam Simplified has three perspectives. Islam: its goals. Al-Quran: its topics. The Prophet: his roles.
+> সহজ ইসলাম
+- ইসলাম | তার লক্ষ্যগুলো
+- কুরআন | তার বিষয়গুলো
+- নবীজি ﷺ | তাঁর ভূমিকাগুলো
+== p8 | rings | সোনালি বৃত্ত: ভেতর থেকে বাইরে | The Golden Circle: Why in the centre, then How, then What
+- কেন | Why
+- কীভাবে | How
+- কী | What
+== p10 p32 | frame | “সহজ ইসলাম” এর পুরো কাঠামো | The framework of Islam. Its end goal is Falah, salvation of the human soul in this life and the Hereafter. 1 Iman (Faith), principal goal Tauheed or Monotheism: knowledge of Allah, oneness of Allah, worship of Allah, closeness to Allah, comfort of the heart. 2 Akhlaq (Morals), principal goal the realization of mercy and justice: perfects morals based on the Fitrah, motivated for the pleasure of Allah, balance between human, society and creation, premise that everything belongs to Allah, social responsibility. 3 Shariah (Law), principal goal: rule is for Allah. Preserving the Essentials (religion, life, wealth, mind, progeny), meeting the Needs (facilitating the Essentials), Embellishments (make life and religion beautiful).
+> ইসলামের শেষ লক্ষ্য ফালাহ (الفلاح): দুনিয়া আর আখিরাতে মানুষের আত্মার মুক্তি।
+- ঈমান | প্রধান লক্ষ্য তাওহিদ (التوحيد): আল্লাহ এক | الإيمان
+-- আল্লাহকে চেনা | معرفة الله
+-- আল্লাহর একত্ব | توحيد الله
+-- আল্লাহর ইবাদত | عبادة الله
+-- আল্লাহর আরও কাছে যাওয়া | التقرب إلى الله
+-- মনের প্রশান্তি | اطمئنان القلب
+- আখলাক | প্রধান লক্ষ্য রহমত (الرحمة) আর ইনসাফ (العدل) | الأخلاق
+-- ফিতরাতের ওপর দাঁড়ানো চরিত্রকে পূর্ণ করা
+-- আল্লাহর সন্তুষ্টির জন্য করা | مرضات الله
+-- মানুষ, সমাজ আর সৃষ্টির মধ্যে ভারসাম্য
+-- সবকিছুর মালিক আল্লাহ | الملك لله
+-- সমাজের প্রতি দায়িত্ব
+- শরিয়াহ | প্রধান লক্ষ্য: হুকুম শুধু আল্লাহর (الحكم لله) | الشريعة
+-- অপরিহার্য বিষয়গুলো রক্ষা করা
+--- দ্বীন | الدين
+--- প্রাণ | النفس
+--- সম্পদ | المال
+--- বুদ্ধি | العقل
+--- বংশ | النسل
+-- প্রয়োজন মেটানো
+--- অপরিহার্য বিষয়গুলোকে সহজ করা
+-- সৌন্দর্য এনে দেওয়া
+--- জীবন আর দ্বীনকে সুন্দর করা
+== p34 p135 | rings | কুরআনের সাতটা প্রধান বিষয়, কেন্দ্রে আল্লাহ | The 7 main topics of the Quran, from the centre outwards: Allah, World of Unseen and Seen, Prophets and Scriptures, The Prophet, Laws and Morals, The End, Types of People
+- আল্লাহ
+- গায়েব আর দৃশ্যমান জগৎ
+- নবী-রাসূল আর আসমানি কিতাব
+- নবীজি ﷺ
+- আইন আর আখলাক
+- শেষ পরিণতি
+- মানুষের নানা ধরন
+== p35 | table | নবীজি ﷺ এর কয়েকটা আলাদা ভূমিকা | Some unique roles of the Prophet (SAW): Prophethood (Prophet, Messenger), Human, Legislation, Issuing edicts, Adjudication, Political leadership of the state, Guidance, Conciliation, Advice to those seeking his opinion, Counselling
+- নবুয়ত: নবী আর রাসূল | | نُبُوَّة (نبي - رسول)
+- একজন মানুষ | | إنسان
+- শরিয়াহর বিধান দেওয়া | | تشريع
+- ফতোয়া দেওয়া | | فتوى
+- বিচারক হিসেবে ফয়সালা | | قضاء
+- রাষ্ট্রের নেতৃত্ব | | إمارة
+- পথ দেখানো | | هدي
+- মীমাংসা করিয়ে দেওয়া | | صلح
+- কেউ মত চাইলে পরামর্শ | | إشارة
+- কল্যাণের উপদেশ, নসিহত | | نصيحة
+== p37 | stairs | ইসলামের তিনটা বড় অংশ, গুরুত্বের ক্রমে | Islam has three components, one below the other: 1 Iman (Faith), 2 Akhlaq (Morals), 3 Shariah (Law)
+- ঈমান | বিশ্বাস | الإيمان
+- আখলাক | চরিত্র | الأخلاق
+- শরিয়াহ | আইন | الشريعة
+== p41 | tree | শরিয়াহর তিনটা দিক | 3 aspects of Shariah (Law). Preserving the Essentials: religion, life, wealth, mind, progeny. Meeting the Needs: removing obstacles and facilitating the Essentials. Embellishments: beauty, make life and religion beautiful.
+> শরিয়াহ (الشريعة)
+- অপরিহার্য বিষয়গুলো রক্ষা করা | | حفظ الضروريات
+-- দ্বীন | الدين
+-- প্রাণ | النفس
+-- সম্পদ | المال
+-- বুদ্ধি | العقل
+-- বংশ | النسل
+- প্রয়োজন মেটানো | | تلبية الحاجيات
+-- বাধা সরিয়ে অপরিহার্য বিষয়গুলোকে সহজ করা
+- সৌন্দর্য এনে দেওয়া | | التحسينيات
+-- জীবন আর দ্বীনকে সুন্দর করা
+== p42 | frame | কাঠামো গড়া শুরু: শরিয়াহর তিনটা দিক | The framework of Islam with its three columns: 1 Iman (Faith), 2 Akhlaq (Morals), 3 Shariah (Law): preserving the Essentials, meeting the Needs, Embellishments
+~ ঈমান | বিশ্বাস | الإيمان
+~ আখলাক | চরিত্র | الأخلاق
+- শরিয়াহ | আইন | الشريعة
+-- অপরিহার্য বিষয়গুলো রক্ষা করা
+-- প্রয়োজন মেটানো
+-- সৌন্দর্য এনে দেওয়া
+== p44 | frame | কাঠামোতে যোগ হলো পাঁচটা অপরিহার্য বিষয় | The framework of Islam: 1 Iman (Faith), 2 Akhlaq (Morals), 3 Shariah (Law). Preserving the Essentials: religion, life, wealth, mind, progeny. Meeting the Needs. Embellishments.
+~ ঈমান | বিশ্বাস | الإيمان
+~ আখলাক | চরিত্র | الأخلاق
+- শরিয়াহ | আইন | الشريعة
+-- অপরিহার্য বিষয়গুলো রক্ষা করা
+--- দ্বীন | الدين
+--- প্রাণ | النفس
+--- সম্পদ | المال
+--- বুদ্ধি | العقل
+--- বংশ | النسل
+-- প্রয়োজন মেটানো
+-- সৌন্দর্য এনে দেওয়া
+== p104 | slide | শরিয়াহর তিনটা দিক | 3 aspects of Shariah (Law). Its principal goal: rule is for Allah. 1 Preserving the Essentials: religion, life, wealth, mind, progeny. 2 Meeting the Needs: removing obstacles and facilitating the Essentials. 3 Embellishments: beauty, make life and religion beautiful.
+> শরিয়াহর প্রধান লক্ষ্য: হুকুম শুধু আল্লাহর (الحكم لله)।
+- অপরিহার্য বিষয়গুলো রক্ষা করা | | حفظ الضروريات
+-- দ্বীন | الدين
+-- প্রাণ | النفس
+-- সম্পদ | المال
+-- বুদ্ধি | العقل
+-- বংশ | النسل
+- প্রয়োজন মেটানো | | تلبية الحاجيات
+-- বাধা সরিয়ে অপরিহার্য বিষয়গুলোকে সহজ করা
+- সৌন্দর্য এনে দেওয়া | | التحسينيات
+-- জীবন আর দ্বীনকে সুন্দর করা
+== p105 | stairs | শরিয়াহর সৌন্দর্য থেকে আখলাকের দিকে | Islam in three steps: 1 Iman (Faith), 2 Akhlaq (Morals), 3 Shariah (Law): preserving the Essentials, meeting the Needs, Embellishments. An arrow leads from the Embellishments to Akhlaq.
+- ঈমান | বিশ্বাস | الإيمان
+- আখলাক | চরিত্র | الأخلاق
+- শরিয়াহ | আইন | الشريعة
+-- অপরিহার্য বিষয়গুলো রক্ষা করা
+-- প্রয়োজন মেটানো
+-- সৌন্দর্য এনে দেওয়া → এখান থেকেই আখলাকের দিকে
+== p123 | quote | আখলাকের ভিত্তি | Basis of Akhlaq. Prophet Muhammad (SAW) summed up his mission on morals: “I was sent to uphold and complement ethical values.” (Narrated by Ahmad)
+> নবীজি ﷺ তাঁর দায়িত্বের কথা এক কথায় বলে দিয়েছেন:
+- “সুন্দর চরিত্রকে পূর্ণতা দিতেই আমি প্রেরিত হয়েছি।” | [আহমাদ]
+== p131 | slide | আখলাকের মূল উদ্দেশ্য আর লক্ষ্য | Main objectives and goals of Akhlaq (Morals). Its principal goal is the realization of mercy and justice. 1 Perfects and complements morals based on the Fitrah. 2 Motivated to seek the pleasure of Allah. 3 Balance between the human, society and creation (environment). 4 Fundamental premise that everything belongs to Allah. 5 Social responsibility.
+> আখলাকের প্রধান লক্ষ্য রহমত (الرحمة) আর ইনসাফ (العدل) কায়েম করা।
+- ফিতরাতের ওপর দাঁড়ানো চরিত্রকে পূর্ণ করা
+- আল্লাহর সন্তুষ্টি পাওয়ার জন্য করা | | مرضات الله
+- মানুষ, সমাজ আর সৃষ্টির (পরিবেশের) মধ্যে ভারসাম্য
+- সবকিছুর মূলে একটা কথা: সবকিছুর মালিক আল্লাহ | | الملك لله
+- সমাজের প্রতি দায়িত্ব
+== p132 | stairs | সবার ওপরে ঈমান | Islam in three steps: 1 Iman (Faith), 2 Akhlaq (Morals), 3 Shariah (Law): preserving the Essentials, meeting the Needs, Embellishments
+- ঈমান | বিশ্বাস | الإيمان
+- আখলাক | চরিত্র | الأخلاق
+- শরিয়াহ | আইন | الشريعة
+-- অপরিহার্য বিষয়গুলো রক্ষা করা
+-- প্রয়োজন মেটানো
+-- সৌন্দর্য এনে দেওয়া
+== p137 | slide | ঈমানের মূল উদ্দেশ্য আর লক্ষ্য | Main objectives and goals of Iman (Faith). Its principal goal is Tauheed or Monotheism, oneness of Allah (SWT). 1 Knowledge of Allah. 2 Oneness of Allah. 3 Worship of Allah.
+> ঈমানের প্রধান লক্ষ্য তাওহিদ (التوحيد): আল্লাহ এক।
+- আল্লাহকে চেনা | | معرفة الله
+- আল্লাহর একত্ব | | توحيد الله
+- আল্লাহর ইবাদত | | عبادة الله
+== p142 | slide | ঈমানের মূল উদ্দেশ্য আর লক্ষ্য | Main objectives and goals of Iman (Faith). Its principal goal is Tauheed or Monotheism, oneness of Allah (SWT). 1 Knowledge of Allah. 2 Oneness of Allah. 3 Worship of Allah. 4 Closeness to Allah.
+> ঈমানের প্রধান লক্ষ্য তাওহিদ (التوحيد): আল্লাহ এক।
+- আল্লাহকে চেনা | | معرفة الله
+- আল্লাহর একত্ব | | توحيد الله
+- আল্লাহর ইবাদত | | عبادة الله
+- আল্লাহর আরও কাছে যাওয়া | | التقرب إلى الله
+== p145 | slide | ঈমানের পাঁচটা লক্ষ্য একসাথে | Main objectives and goals of Iman (Faith). Its principal goal is Tauheed or Monotheism, oneness of Allah (SWT). 1 Knowledge of Allah. 2 Oneness of Allah. 3 Worship of Allah. 4 Closeness to Allah. 5 Comfort of the heart.
+> ঈমানের প্রধান লক্ষ্য তাওহিদ (التوحيد): আল্লাহ এক।
+- আল্লাহকে চেনা | | معرفة الله
+- আল্লাহর একত্ব | | توحيد الله
+- আল্লাহর ইবাদত | | عبادة الله
+- আল্লাহর আরও কাছে যাওয়া | | التقرب إلى الله
+- মনের প্রশান্তি | | اطمئنان القلب
+== p13 | pic | বইয়ের লেখক ড. তারেক আল-সুওয়াইদান | The author, Dr. Tareq AlSuwaidan
+== p15 | pic | বইয়ের সম্পাদক ড. আজমান হুসিন | The editor, Dr. Azman Hussin

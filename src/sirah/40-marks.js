@@ -124,7 +124,7 @@ function selection(u, how) {
     if (what == 'off') { mine().splice(picked.m, 1); saveMarks(u.id); drawMarks(u.id, how); return hide(); }
     if (what == 'copy') {
       const p = old ? [[old[1], old[2], old[3], old[5]]] : picked.parts;
-      copyText(cited(u, how, p.map(x => x[3]).join('\n\n'), pageAt($(`[data-b="${p[0][0]}"]`, box))), 'সূত্রসহ কপি হয়েছে।', '');
+      copyText(cited(u, how, p.map(x => x[3]).join('\n\n'), pageAt($(`[data-b="${p[0][0]}"]`, box)), p[0][0]), 'সূত্রসহ কপি হয়েছে।', '');
       return hide();
     }
     const k = old || add(1);
@@ -166,7 +166,7 @@ function hear(end) {
   if (ear) return hush();
   const box = $('#srb');
   if (!window.speechSynthesis) return toast('এই ব্রাউজারে শোনার সুবিধা নেই। Chrome এ খুলে দেখুন।', '');
-  const E = $$('[data-b]', box), voice = l => M.voices().find(v => v.lang.toLowerCase().startsWith(l)), L = el => (el.lang == 'en' ? 'en' : 'bn');
+  const E = $$($('#srt').dataset.lg == 'two' ? '[data-b]:not([lang])' : '[data-b]:not(.sr-ei)', box), voice = l => M.voices().find(v => v.lang.toLowerCase().startsWith(l)), L = el => (el.lang == 'en' ? 'en' : 'bn');
   if (M.voices().length && !voice(L(E.find(x => x.tagName == 'P') || box)))
     return toast('আপনার ডিভাইসে বাংলা voice নেই। ফোনের Text-to-speech সেটিং থেকে বাংলা নামিয়ে নিন।', '');
   const top = $('.sr-rb').getBoundingClientRect().bottom, from = Math.max(0, E.findIndex(x => x.getBoundingClientRect().bottom > top + 30)), Q = [];
@@ -202,10 +202,11 @@ const size = () => (BUILD ? 1 : store.get('srz', 1));
 const tools = u => `<div class="sr-tl"><button class="btn" id="srhear" aria-pressed="false" aria-label="পড়ে শোনান">${icon(I.say)}<span>শুনুন</span></button><button class="btn" id="srsz" aria-label="লেখার আকার">${icon(I.type)}</button><button class="btn" data-srsave="${u.id}" aria-pressed="${isSaved(u.id)}" aria-label="সেভ করুন">${icon(I.star)}</button>${SITE && !HASH || BUILD ? `<button class="btn" data-share="sirah/${u.id}" aria-label="শেয়ার">${icon(I.share)}</button>` : ''}</div>`;
 function sizeSheet(u) {
   const d = $('#sheet');
-  d.innerHTML = `<div class="dl"><div class="sh"><h2>পড়ার সুবিধা</h2>${closeBtn()}</div><div class="fd"><label for="srz1">লেখার আকার</label><input type="range" id="srz1" min=".85" max="1.5" step=".05" value="${size()}"><p class="sr-tx" style="font-size:calc(18px * var(--srz))">আল্লাহর রসূলের মধ্যে তোমাদের জন্য আছে সুন্দর আদর্শ।</p></div><p class="src">রাতের রঙ, কম্পন আর অন্য সব কিছু সেটিং থেকে বদলানো যায়।</p><div class="row"><button class="btn" id="srset">${icon(I.gear)}সেটিং খুলুন</button></div></div>`;
+  d.innerHTML = `<div class="dl"><div class="sh"><h2>পড়ার সুবিধা</h2>${closeBtn()}</div>${BOOKS[u.b].two ? `<div class="fd"><b>ভাষা</b><div class="sr-sw">${seg('srlg2', LANGS, $('#srt').dataset.lg, 'যে ভাষায় পড়তে চান')}</div></div>` : ''}<div class="fd"><label for="srz1">লেখার আকার</label><input type="range" id="srz1" min=".85" max="1.5" step=".05" value="${size()}"><p class="sr-tx" style="font-size:calc(18px * var(--srz))">আল্লাহর রসূলের মধ্যে তোমাদের জন্য আছে সুন্দর আদর্শ।</p></div><p class="src">রাতের রঙ, কম্পন আর অন্য সব কিছু সেটিং থেকে বদলানো যায়।</p><div class="row"><button class="btn" id="srset">${icon(I.gear)}সেটিং খুলুন</button></div></div>`;
   openSheet('পড়ার সুবিধা');
   $('#srz1').oninput = e => { store.set('srz', +e.target.value); DOC.style.setProperty('--srz', e.target.value); };
   $('#srset').onclick = () => { d.close(); M.settings(); };
+  if ($('#srlg2')) $('#srlg2').onclick = e => { const b = e.target.closest('[data-v]'); if (b) { d.close(); speakIn(u, b.dataset.v); } };
 }
 function tocSheet(u) {
   const B = BOOKS[u.b], d = $('#sheet');
@@ -213,6 +214,18 @@ function tocSheet(u) {
   openSheet(B.n);
   const on = $('[aria-current]', d);
   if (on) $('.sr-tcl', d).scrollTop = on.offsetTop - 160;
+}
+
+/* the same text in another language: the paragraph at the top of the screen stays where it is */
+function speakIn(u, l) {
+  const box = $('#srb');
+  if (l == $('#srt').dataset.lg) return;
+  store.set('srl', l);
+  const here = $$('[data-b]:not(.sr-ei)', box).find(x => x.getBoundingClientRect().bottom > 150), n = here && here.dataset.b % EN, y = here && here.getBoundingClientRect().top;
+  at('sirah/' + u.id);
+  redraw();
+  const same = n > 0 && y < innerHeight - 200 && ($(`#srb [data-b="${n}"]`) || $(`#srb [data-b="${EN + n}"]`));
+  jump(same && scrollY > 200 ? scrollY + same.getBoundingClientRect().top - Math.max(y, 140) : scrollY);
 }
 
 function wireReader(u, how, prev, next) {
@@ -238,6 +251,7 @@ function wireReader(u, how, prev, next) {
     redraw();
     jump(Math.min(y, $('#srt').getBoundingClientRect().top + scrollY - 120));
   };
+  if ($('#srlg')) $('#srlg').onclick = e => { const b = e.target.closest('[data-v]'); if (b) speakIn(u, b.dataset.v); };
   $('#srdn').onclick = e => {
     if (!e.target.closest('#srd')) return;
     const on = !isRead(u.id);
