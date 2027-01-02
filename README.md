@@ -100,6 +100,8 @@ The same author's lecture series *The Islamic Civilization of Tomorrow*, told in
 
 Shaykh Muhammad Salih Al-Munajjid's book *Khuluqun Azim* (*How He Treated Them?*), volume 1, in its Bangla translation, is a page of its own in the same way: `static/books/khuluqun-azim.html`, with its cover `khuluqun-azim-cover.webp`, the whole text typed from the printed book with its 1132 footnotes and the printed page numbers. Its page in the section is `sirah/saleh-al-munajjid/` (`src/sirah/38-munajjid.js`).
 
+The *library* (`sirah/library/`, `src/sirah/39-library.js`) puts every book of the section on one shelf, with its cover and kind, and the ones being read on top: the books of the section keep their progress in the app, the two books that are a page of their own in their own page in the same browser.
+
 `content/sirah/index.txt` (page numbers, length, who is named where, which verses are quoted) and `content/sirah/map.json` (coasts, rivers, heights) are made by `build/books.py` and `build/map.py`. The normal build only reads them.
 
 ## Sources and thanks

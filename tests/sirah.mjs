@@ -658,8 +658,26 @@ jobs.push(async () => {                                                         
       await p.keyboard.press('Escape');
     }
     const t = await p.evaluate(() => { const b = [...document.querySelectorAll('p[data-i]')].find(x => { const r = x.getBoundingClientRect(); return r.top > 120 && r.top < innerHeight - 260 && r.height > 30; }); if (!b) return null; const r = b.getBoundingClientRect(); return [r.left + r.width / 2, r.top + 18]; });
+    const under = t && await p.evaluate(([x, y]) => document.elementFromPoint(x, y)?.closest('[data-i]')?.dataset.i, t);
     if (t) await p.mouse.click(...t);
-    check(`${at} a tap on a paragraph offers to keep, copy or share it`, t && await p.evaluate(() => !document.querySelector('#tools').hidden && document.querySelectorAll('#tools button').length == 4), t);
+    await p.waitForTimeout(150);
+    const k = await p.evaluate(() => ({ open: !document.querySelector('#tools').hidden, buttons: document.querySelectorAll('#tools button').length, sel: document.querySelector('[data-i].sel')?.dataset.i }));
+    check(`${at} a tap on a paragraph offers to keep, copy or share it`, t && k.open && k.buttons == 4 && k.sel == under, [t, under, k]);
+    await end(p, at);
+  }
+});
+jobs.push(async () => {                                                            // the library: every book on one shelf, and the ones being read on top
+  for (const width of [1280, 390]) {
+    const p = await page('library/', { width, store: {} }), at = `library (${width})`;
+    const o = await p.evaluate(() => ({ books: document.querySelectorAll('#srlib .sr-lb').length, now: document.querySelectorAll('.sr-lib:not(#srlib) .sr-lb').length, kinds: document.querySelectorAll('[data-srkind]').length, h1: document.querySelector('h1')?.textContent }));
+    check(`${at} every book, and nothing yet being read`, o.books == 6 && o.now == 0 && o.kinds == 5 && /লাইব্রেরি/.test(o.h1), o);
+    await click(p, '[data-srkind="আখলাক"]');
+    check(`${at} one kind of book at a time`, await count(p, '#srlib .sr-lb') == 1, await count(p, '#srlib .sr-lb'));
+    await p.evaluate(() => { localStorage.setItem('khq-at', JSON.stringify({ i: 40 })); localStorage.setItem('khq-read', JSON.stringify({ 'c1-1': 1, 'c1-2': 0.5 })); });
+    await p.reload();
+    await ready(p);
+    const r = await p.evaluate(() => ({ now: [...document.querySelectorAll('.sr-lib:not(#srlib) .sr-lb')].map(x => x.dataset.sb), go: document.querySelector('.sr-lib:not(#srlib) .btn')?.getAttribute('href') }));
+    check(`${at} the book being read comes first, and opens where the reader stopped`, r.now.join() == 'khq' && r.go?.endsWith('books/khuluqun-azim.html#b40'), r);
     await end(p, at);
   }
 });

@@ -87,3 +87,22 @@
   .sr-tw :is(th, td) { padding: 10px 9px; font-size: 15px; } .sr-ck .i { width: 22px; height: 22px; } .sr-ck { gap: 3px; }
 }
 @media print { .sr-fg figcaption button, .sr-rf { display: none !important; } .sr-rw.v, .sr-rw.d, .sr-fg, .sr-ge { break-inside: avoid; } }
+
+/* the library: every book on one shelf (39-library.js) */
+.sr-lib { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 20px; }
+.sr-lb { display: grid; grid-template-columns: 118px minmax(0, 1fr); gap: 18px; padding: 18px; border-radius: 22px; background: var(--pan); border: 1px solid var(--line); box-shadow: var(--sh); align-items: start;
+  &[hidden] { display: none; }
+  .sr-lbc { display: block; .sr-bk.big, .sr-rc { width: 118px; } .sr-bk.big { padding: 12px 10px 14px 18px; b { font-size: 15px; } small { font-size: 11px; } } }
+  .sr-lbt { display: grid; gap: 6px; min-width: 0; > small { font: 700 13px var(--ui, inherit); color: var(--a); letter-spacing: .02em; } }
+  h3 { font-size: 21px; line-height: 1.35; a { color: inherit; text-decoration: none; } a:hover { color: var(--a); } }
+  p { margin: 0; font-size: 15px; color: var(--mut); }
+  .sr-ct { font-size: 14px; }
+  .btn { justify-self: start; margin-top: 4px; }
+}
+.sr-lf { margin: 0 0 18px; }
+.sr-lbs { display: flex; align-items: flex-end; gap: 0; flex: none;
+  > span { display: block; margin-left: -34px; transform: rotate(var(--r, 0deg)); filter: drop-shadow(0 18px 22px #0006); }
+  > span:first-child { margin-left: 0; --r: -5deg; } > span:nth-child(2) { --r: -1deg; } > span:nth-child(3) { --r: 3deg; } > span:nth-child(4) { --r: 6deg; }
+  .sr-bk.big, .sr-rc { width: 122px; } .sr-bk.big b { font-size: 15px; } }
+@media (max-width: 760px) { .sr-lbs { display: none; } }
+@media (max-width: 560px) { .sr-lib { grid-template-columns: minmax(0, 1fr); gap: 14px; } .sr-lb { grid-template-columns: 96px minmax(0, 1fr); gap: 14px; padding: 14px; .sr-lbc .sr-bk.big, .sr-lbc .sr-rc { width: 96px; } .sr-lbc .sr-bk.big { padding: 10px 8px 12px 15px; b { font-size: 13px; } small { display: none; } } h3 { font-size: 19px; } } }

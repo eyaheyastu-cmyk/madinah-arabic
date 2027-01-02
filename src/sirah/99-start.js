@@ -1,5 +1,5 @@
 /* ---------- which page, and what it needs ---------- */
-const ONLY = { tareq, munajjid, people, time: timeline, map: mapPage, photos, words, verses: verseIndex, games, saved: savedPage, search, about };
+const ONLY = { tareq, munajjid, library, people, time: timeline, map: mapPage, photos, words, verses: verseIndex, games, saved: savedPage, search, about };
 const parse = s => {
   const [a, b, c, ...d] = s.split('.');
   if (!BOOKS[a]) return { a, b };

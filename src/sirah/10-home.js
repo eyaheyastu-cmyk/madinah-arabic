@@ -75,7 +75,7 @@ function home() {
     side: `<div class="sr-arc">${ARCHES.map(([b, p]) => `<a class="sr-an" href="${to('sirah/' + b)}"><span class="sr-arch">${shot(p, { now: true, alt: '' })}</span><b>${BOOKS[b].n}</b></a>`).join('')}</div>`,
     end: belt(),
   })}${places('')}
-${block(heading('তিনটা বই', 'যেকোনোটা দিয়ে শুরু করা যায়। একই ঘটনা অন্য বইয়ে থাকলে পড়ার সময়ই বলে দেওয়া হবে।') + `<div class="sr-bks">${SEERAH.map(bookCard).join('')}</div>`)}
+${block(heading('তিনটা বই', 'যেকোনোটা দিয়ে শুরু করা যায়। একই ঘটনা অন্য বইয়ে থাকলে পড়ার সময়ই বলে দেওয়া হবে।', more('sirah/library', 'লাইব্রেরিতে সব বই')) + `<div class="sr-bks">${SEERAH.map(bookCard).join('')}</div>`)}
 ${block(heading('ড. তারেক আল-সুওয়াইদান সংগ্রহ', 'তাঁর বক্তৃতা আর বই, সহজ বাংলায়: আগামী দিনের ইসলামী সভ্যতা থেকে ইসলামের মূল লক্ষ্য পর্যন্ত।', more('sirah/tareq', 'পুরো সংগ্রহ')) + collection(), 'und')}
 ${block(heading('শায়খ সালেহ আল-মুনাজ্জিদ সংগ্রহ', 'নবীজি ﷺ পরিবার, প্রতিবেশী আর সমাজের মানুষের সাথে কেমন আচরণ করতেন: খুলুকুন আজিম, পুরো বই বাংলায়।', more('sirah/munajjid', 'পুরো সংগ্রহ')) + khqCard(), 'und')}
 ${block(heading('তাঁর জীবন, বছর ধরে ধরে', 'নিচের দাগ টেনে দেখুন, কোন বয়সে কী ঘটেছিল।', more('sirah/time', 'পুরো সময়রেখা')) + ages(), 'alt')}
