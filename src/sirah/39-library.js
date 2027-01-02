@@ -14,6 +14,7 @@ const shelf = () => [
   (m => ({ k: 'civ', kind: 'বক্তৃতা', n: CIV.n, by: CIV.by, c: civCover(), href: civAt(m || 'ch1'), more: to('sirah/tareq'), done: null, on: !!m, what: `${bd(CIV.ch.length)}টা বক্তৃতা আর গবেষণাপাঠ` }))(civMark()),
   (w => ({ k: 'khq', kind: 'আখলাক', n: KHQ.n, by: KHQ.by, c: khqCover(), href: w ? khqAt('b' + w.i) : khqAt('c1'), more: to('sirah/munajjid'), done: w ? w.done : 0, on: !!w, what: `${bd(KHQ.ch.length)}টা অধ্যায়, ${bd(khqParts)}টা পরিচ্ছেদ` }))(khqWhere()),
 ];
+const onFirst = all => [...all.filter(x => x.on), ...all.filter(x => !x.on)];          // the books being read first, the rest in shelf order
 const shelfCard = x => `<article class="sr-lb" data-sb="${x.k}" data-kind="${x.kind}"><a class="sr-lbc" href="${x.href}" aria-label="${attr(x.n)}">${x.c}</a><div class="sr-lbt"><small>${x.kind}</small><h3><a href="${x.more}">${T(x.n)}</a></h3><p>${x.by}</p><p class="sr-ct">${x.what}</p>
 <div class="sr-pr">${x.done == null ? '' : bar(Math.round(x.done * 100), 100)}<span>${x.on ? (x.done == null ? 'যেখানে থেমেছিলেন, সেখান থেকে খুলবে' : `${bd(Math.max(1, Math.round(x.done * 100)))}% পড়া হয়েছে`) : 'এখনো শুরু হয়নি'}</span></div>
 <a class="btn ${x.on ? 'g' : 'p'}" href="${x.href}">${x.on ? 'চালিয়ে যাই' : 'পড়া শুরু করি'}</a></div></article>`;

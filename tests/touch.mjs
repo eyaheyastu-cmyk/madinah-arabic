@@ -162,6 +162,11 @@ job('inside', async () => {
     const p = await visitor(b, { ...screen, store }), say = x => `inside (${who}) ${x}`;
     await p.goto(BASE + path);
     await ready(p);
+    if (who == 'a returning reader') {                                          // a phone that knows the app: its tiles stand for this part, so the page is shorter
+      check(say('is left out, the tiles stand for it'), await p.evaluate(() => !document.querySelector('.ins') && !!document.querySelector('.apps a')));
+      await p.context().close();
+      continue;
+    }
     await p.locator('.insw').scrollIntoViewIfNeeded();
     await p.waitForTimeout(300);
     const o = await p.evaluate(async () => {
@@ -175,13 +180,13 @@ job('inside', async () => {
       };
     });
     check(say('is there, before the books'), /এই অ্যাপে কী কী আছে|What is in this app/.test(o.title) && o.first && o.books == 8, o);
-    const lines = path ? 11 : 8;                                                 // three more in Bangla: the Sirah section, Dr. Tareq Al-Suwaidan’s collection and Khuluqun Azim
+    const lines = path ? 10 : 8;                                                 // two more in Bangla: the Sirah section and its library of books
     check(say('each line leads to a page of its own'), o.links == lines && o.answers.every(x => x == 200) && !o.low, o);
     check(say('the numbers are true'), o.real.every(n => new RegExp(`(^|\\D)${n}(\\D|$)`).test(o.text)), [o.real, o.text]);
     check(say('and so is the number of verses'), o.said % 100 == 0 && o.said <= o.verses && o.said > o.verses - 100, [o.said, o.verses]);
     check(say('names the book it follows'), /মদিনা অ্যারাবিক রিডার|Madinah Arabic Reader/.test(o.text));
     check(say('the button goes where this reader begins'), o.go.startsWith(BASE + start), [o.go, start]);
-    check(say('fits the screen'), !(await wide(p)) && (screen == PHONE ? o.lines == lines && !o.beside : o.lines == Math.ceil(lines / 2) && o.beside), [await wide(p), o.lines, o.beside]);
+    check(say('fits the screen'), !(await wide(p)) && o.lines == Math.ceil(lines / 2) && (screen == PHONE ? !o.beside : o.beside), [await wide(p), o.lines, o.beside]);
     const tall = [];
     for (const [i, root, ref] of [[1, 'بيت', '106:3'], [2, 'شمس', '91:1'], [3, 'قمر', '55:5'], [0, 'قلم', '96:4']]) {
       const w = p.locator('.insw button').nth(i);

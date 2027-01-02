@@ -75,14 +75,12 @@ function home() {
     side: `<div class="sr-arc">${ARCHES.map(([b, p]) => `<a class="sr-an" href="${to('sirah/' + b)}"><span class="sr-arch">${shot(p, { now: true, alt: '' })}</span><b>${BOOKS[b].n}</b></a>`).join('')}</div>`,
     end: belt(),
   })}${places('')}
-${block(heading('তিনটা বই', 'যেকোনোটা দিয়ে শুরু করা যায়। একই ঘটনা অন্য বইয়ে থাকলে পড়ার সময়ই বলে দেওয়া হবে।', more('sirah/library', 'লাইব্রেরিতে সব বই')) + `<div class="sr-bks">${SEERAH.map(bookCard).join('')}</div>`)}
-${block(heading('ড. তারেক আল-সুওয়াইদান সংগ্রহ', 'তাঁর বক্তৃতা আর বই, সহজ বাংলায়: আগামী দিনের ইসলামী সভ্যতা থেকে ইসলামের মূল লক্ষ্য পর্যন্ত।', more('sirah/tareq', 'পুরো সংগ্রহ')) + collection(), 'und')}
-${block(heading('শায়খ সালেহ আল-মুনাজ্জিদ সংগ্রহ', 'নবীজি ﷺ পরিবার, প্রতিবেশী আর সমাজের মানুষের সাথে কেমন আচরণ করতেন: খুলুকুন আজিম, পুরো বই বাংলায়।', more('sirah/munajjid', 'পুরো সংগ্রহ')) + khqCard(), 'und')}
+${block(heading('বইয়ের তাক', `${bd(shelf().length)}টা বই: সীরাত, সাহাবিদের জীবন, বক্তৃতা আর নবীজি ﷺ এর আখলাক। যে বই পড়ছেন, সেটা আগে।`, more('sirah/library', 'লাইব্রেরি')) + `<div class="sr-lib sr-strip">${onFirst(shelf()).map(shelfCard).join('')}</div>`)}
 ${block(heading('তাঁর জীবন, বছর ধরে ধরে', 'নিচের দাগ টেনে দেখুন, কোন বয়সে কী ঘটেছিল।', more('sirah/time', 'পুরো সময়রেখা')) + ages(), 'alt')}
 <section class="sr-mapb"><div class="wrap"><div><h2>ঘটনাগুলো কোথায় ঘটেছিল?</h2><p>হিজরতের পথ, বদর, খন্দক, তাবুক। আসল মানচিত্রে পথটা ধাপে ধাপে দেখুন।</p><div class="row"><a class="btn g" href="${to('sirah/map')}">${icon(I.map)}মানচিত্র খুলুন</a>${['hijrah', 'badr', 'tabuk'].map(k => `<a class="btn gl" href="${to('sirah/map.' + k)}">${S.way.find(w => w[0] == k)[1]}</a>`).join('')}</div></div></div></section>
-${block(heading('যাঁরা পাশে ছিলেন', `${bd(kin)} জনের পরিচয়, আর কোন বইয়ের কোথায় কার কথা আছে।`, more('sirah/people', 'সবাইকে দেখুন')) + `<div class="sr-ppl">${FAMOUS.map(k => personCard(k)).join('')}</div>`)}
+${block(heading('যাঁরা পাশে ছিলেন', `${bd(kin)} জনের পরিচয়, আর কোন বইয়ের কোথায় কার কথা আছে।`, more('sirah/people', 'সবাইকে দেখুন')) + `<div class="sr-ppl">${FAMOUS.map(k => personCard(k)).join('')}</div>`, 'sr-hp')}
 ${block(`<div class="sr-duo"><div>${heading('আজকের পড়া', 'রোজ একটা ছোট অংশ।')}<div id="srdy">${dayCard(daily())}</div></div><div>${heading('খেলে মনে রাখুন', '', more('sirah/games', 'সব খেলা'))}<div class="sr-gms">${GAMES.map(gameCard).join('')}</div></div></div>`, 'alt')}
-${block(heading('আসল জায়গা, আসল ছবি', `${bd(S.photo.length)}টা ছবি: মক্কা, মদিনা, যুদ্ধের মাঠ, পুরোনো পাণ্ডুলিপি।`, more('sirah/photos', 'সব ছবি')) + `<div class="sr-mos">${MOSAIC.map(i => `<a href="${to('sirah/photos.' + i)}"${written(i) ? ' class="sr-ms"' : ''}>${shot(i)}<span>${T(S.photo[i][0])}</span></a>`).join('')}</div><p class="src">বই আর ছবির সূত্র: ${more('sirah/about', 'কোথা থেকে নেওয়া')}</p>`)}`);
+${block(heading('আসল জায়গা, আসল ছবি', `${bd(S.photo.length)}টা ছবি: মক্কা, মদিনা, যুদ্ধের মাঠ, পুরোনো পাণ্ডুলিপি।`, more('sirah/photos', 'সব ছবি')) + `<div class="sr-mos">${MOSAIC.map(i => `<a href="${to('sirah/photos.' + i)}"${written(i) ? ' class="sr-ms"' : ''}>${shot(i)}<span>${T(S.photo[i][0])}</span></a>`).join('')}</div><p class="src">বই আর ছবির সূত্র: ${more('sirah/about', 'কোথা থেকে নেওয়া')}</p>`, 'sr-hm')}`);
   wireAges();
   return meta('সীরাহ ও সাহাবা: নবীজি ﷺ এর জীবন সহজ বাংলায়', 'নবীজি ﷺ এর জীবন আর সাহাবিদের গল্প সহজ বাংলায়: আর-রাহীকুল মাখতুম, The Noble Life আর হায়াতুস সাহাবাহ্ অবলম্বনে। মানচিত্র, সময়রেখা, ছবি আর খেলাসহ।');
 }

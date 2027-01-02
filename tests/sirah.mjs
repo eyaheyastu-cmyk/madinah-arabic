@@ -50,9 +50,9 @@ const jobs = [
   async () => {                                                                    // the start page
     for (const width of [1280, 390]) {
       const p = await page('', { width });
-      const o = await p.evaluate(() => ({ arch: [...document.querySelectorAll('.sr-arc a')].map(a => a.getAttribute('href')), belt: [...document.querySelectorAll('.sr-belt .ar')].map(x => x.textContent), books: document.querySelectorAll('.sr-bc').length, age: document.querySelector('#sra h3').textContent }));
-      check(`start (${width}) three doors and three books`, o.arch.length == 3 && o.books == 3, o);
-      check(`start (${width}) the book in two languages`, (await p.$$eval('.sr-b2 a', A => A.map(a => a.getAttribute('href')))).some(h => h.endsWith('/islam-simplified/0/1/')) && await p.$eval('.sr-b2 img', x => x.scrollIntoView() || x.decode().then(() => x.naturalWidth > 300)));
+      const o = await p.evaluate(() => ({ arch: [...document.querySelectorAll('.sr-arc a')].map(a => a.getAttribute('href')), belt: [...document.querySelectorAll('.sr-belt .ar')].map(x => x.textContent), books: document.querySelectorAll('.sr-strip .sr-lb').length, age: document.querySelector('#sra h3').textContent }));
+      check(`start (${width}) three doors, and the shelf of six books`, o.arch.length == 3 && o.books == 6, o);
+      check(`start (${width}) the book in two languages`, (await p.$$eval('.sr-strip [data-sb="simple"] a, .sr-strip .sr-lb a', A => A.map(a => a.getAttribute('href')))).some(h => h.endsWith('/islam-simplified/0/1/')) && await p.$eval('.sr-strip .sr-lbc img', x => x.scrollIntoView() || x.decode().then(() => x.naturalWidth > 300)));
       check(`start (${width}) the belt is the Qur'an's own text`, o.belt.length == 2 && arabic['33:21'].includes(o.belt[0]) && arabic['9:100'].includes(o.belt[1]), o.belt);
       await p.evaluate(() => { const r = document.querySelector('#srr'); r.value = r.max; r.dispatchEvent(new Event('input', { bubbles: true })); });
       await p.waitForTimeout(400);

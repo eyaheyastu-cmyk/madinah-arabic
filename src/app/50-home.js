@@ -103,7 +103,7 @@ const inside = go => {
     row('quran/dua', `কুরআনের ${bd(DU.length)}টা দোয়া`, `${DU.length} prayers from the Qur’an`, 'কোনটা কখন পড়বেন, সেটাসহ', 'And when to say each of them'),
     mode == 'en' ? row('abc', '', 'The alphabet', '', `${AL.length} letters and the vowel signs, from zero`) : row('tafheem', 'তাফহীমুল কুরআন', 'Tafheemul Quran', 'আয়াতের ব্যাখ্যা, অ্যাপের ভেতরেই', 'The commentary, inside the app'),
     row('review', `${bd(games)} রকমের খেলা`, `${games} kinds of games`, 'খেলতে খেলতে শব্দ মনে থাকে', 'Play, and the words stay with you'),
-    ...(mode == 'en' ? [] : [row('sirah', 'সীরাহ ও সাহাবা', '', 'নবীজির জীবন আর সাহাবিদের কথা, তিনটা বই আর মানচিত্রে', ''), row('sirah/tareq', 'ড. তারেক আল-সুওয়াইদান সংগ্রহ', '', 'আগামী দিনের ইসলামী সভ্যতা আর সহজ ইসলাম, সহজ বাংলায়', '', ['sirah-tareq', I.book]), row('sirah/munajjid', 'খুলুকুন আজিম', '', 'কেমন ছিলেন নবীজি ﷺ, শায়খ সালেহ আল মুনাজ্জিদের বই বাংলায়', '', ['sirah-munajjid', I.note])]),
+    ...(mode == 'en' ? [] : [row('sirah', 'সীরাহ ও সাহাবা', '', 'নবীজির জীবন আর সাহাবিদের কথা, তিনটা বই আর মানচিত্রে', ''), row('sirah/library', 'বইয়ের লাইব্রেরি', '', 'তারেক আল-সুওয়াইদান আর খুলুকুন আজিমসহ ছয়টা বই, এক জায়গায়', '', ['sirah-library', I.book])]),
     row('me', 'নিজের অগ্রগতি', 'Your own progress', 'কতদূর এগোলেন, কোন শব্দ আবার দেখবেন', 'How far you have come, and which words to see again'),
   ].join('')}</ul></div>
 <div class="inse"><p>${solo('একদম নতুন হলেও চলবে, শুরু অক্ষর থেকেই। টাকা, ডাউনলোড বা অ্যাকাউন্ট কিছুই লাগে না, বিজ্ঞাপনও নেই।', 'New to Arabic? You begin with the letters. It is free, with nothing to download, no account and no ads.')}</p>${go}</div></div>`, 'alt');
@@ -164,7 +164,7 @@ function home() {
   const go = to(isNew ? 'abc' : store.get('pos', '') || String(nextL())), on = solo('চালিয়ে যান', 'Continue');
   const start = `<a class="btn g lg" href="${go}">${isNew ? solo('শেখা শুরু করি', 'Start learning') : on}</a>`;
   if (!BUILD) { DOC.dataset.ph = PH[p][0]; DOC.classList.toggle('ret', !isNew); }
-  const small = !isNew && narrow.matches;
+  const phone = !BUILD && narrow.matches, small = !isNew && phone;   // phones get a shorter page
   const books = sec(`${title('আটটা বই, একটা পথ', 'Eight books, one path', st('বই ১ থেকে ৩ এ মূল শেখা। বই ৪ থেকে ৮ এ বই ২ আর ৩ এর বাড়তি চর্চা।', 'Books 1 to 3 teach the language. Books 4 to 8 are extra practice for Books 2 and 3.'), more('lessons', 'সব লেসন', 'All lessons'))}<div class="books">${BKS.map(bookCard).join('')}</div>`, isNew ? 'alt' : '');
   const games = sec(`${title('খেলে খেলে শেখা', 'Learn by playing', st('দিনে পাঁচ মিনিট হলেও চলে।', 'Even five minutes a day helps.'), more('review', 'সব খেলা', 'All games'))}<div class="gm">${GAMES.slice(1, 5).map(gameCard).join('')}</div>`, 'alt');
   const what = inside(`<a class="btn g" href="${go}">${isNew ? solo('আজই শুরু করুন', 'Start today') : on}</a>`);
@@ -175,12 +175,12 @@ function home() {
 ${isNew ? tryVerse() : dashboard()}
 ${small ? '' : what}
 ${isNew ? howItWorks() : ''}
-${small ? sec(`${title('আজকের ৫টা শব্দ', 'Five words for today')}<div id="fv"></div>`, 'alt') + day + (mode == 'en' ? '' : srHome()) + what + books + games : books}
+${small ? sec(`${title('আজকের ৫টা শব্দ', 'Five words for today')}<div id="fv"></div>`, 'alt') + day + (mode == 'en' ? '' : srHome()) + books + games : books}
 ${words125()}
-${tenLanguages()}
+${phone ? '' : tenLanguages()}
 ${mode == 'en' ? '' : `<section class="band tfb"><div class="wrap"><div><h2>${st('তাফহীমুল কুরআন', 'Tafheemul Quran')}</h2><p>${st('যেকোনো আয়াতের বাংলা অর্থ আর তাফসীর, amartafheem.com থেকে সরাসরি।', 'The Bangla meaning and commentary of any verse, live from amartafheem.com.')}</p></div><div class="row"><a class="btn g" href="${to('tafheem')}">${icon(I.book)}${solo('খুলুন', 'Open')}</a><a class="btn gl" href="${to('tafheem/2:255')}">${solo('আয়াতুল কুরসি', 'Ayat al-Kursi')}</a><a class="btn gl" href="${to('tafheem/36')}">${solo('ইয়াসীন', 'Ya-Sin')}</a></div></div></section>`}
 ${small ? '' : games + (mode == 'en' ? '' : srHome())}
-${isNew ? promise() + sec(`${title('অনেকে যা জানতে চান', 'Questions people ask', '', more('faq', 'সব প্রশ্ন', 'All questions'))}${faqList(PG.faq.x, 5)}`, 'faq') : small ? '' : day}
+${isNew ? (phone ? '' : promise()) + sec(`${title('অনেকে যা জানতে চান', 'Questions people ask', '', more('faq', 'সব প্রশ্ন', 'All questions'))}${faqList(PG.faq.x, 5)}`, 'faq') : small ? '' : day}
 ${isNew ? `<section class="band deep last"><div class="wrap">${rosette(16)}<h2>${st('আজ একটা শব্দ দিয়েই শুরু হোক।', 'Start with one word today.')}</h2><div class="row mid"><a class="btn g lg" href="${to('1')}">${solo('লেসন ১ খুলুন', 'Open Lesson 1')}</a><a class="btn gl lg" href="${to('abc')}">${solo('আগে অক্ষর শিখব', 'Learn the letters first')}</a></div></div></section>` : ''}`;
 
   $('#sk').onclick = () => {
@@ -193,13 +193,15 @@ ${isNew ? `<section class="band deep last"><div class="wrap">${rosette(16)}<h2>$
   if (small) { centre($(`.books [data-bk="${L[nextL() - 1].bk}"]`)); playFive(); }
   reachNow(+$('#wn').value);
   $('#wn').oninput = e => reachNow(+e.target.value);
-  $('.insw').onclick = e => {
+  const iw = $('.insw');
+  if (iw) iw.onclick = e => {
     const b = e.target.closest('[data-met]');
     if (!b) return;
     $$('[data-met]').forEach(x => x.setAttribute('aria-pressed', x == b));
     $('#insv').innerHTML = metIn(MET[b.dataset.met]);
   };
-  $('.qxc .chips').onclick = e => {
+  const qc = $('.qxc .chips');
+  if (qc) qc.onclick = e => {
     const b = e.target.closest('[data-ml]');
     if (!b) return;
     $$('[data-ml]').forEach(x => x.setAttribute('aria-pressed', x == b));

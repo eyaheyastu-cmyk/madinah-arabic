@@ -118,3 +118,9 @@
 .sr-tpx .chips { margin-bottom: 8px; a { text-decoration: none; } }
 .chips a { display: inline-flex; align-items: center; min-height: 36px; padding: 0 14px; border-radius: 18px; border: 1px solid var(--line); background: var(--pan); color: var(--ink); font-size: 15px; }
 .chips a:hover { border-color: var(--a); color: var(--a); }
+/* the shelf on the first page of the section: on a phone one row that slides sideways, each card nearly the width of the screen */
+@media (max-width: 560px) {
+  .sr-strip { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; gap: 12px; margin-inline: -16px; padding: 4px 16px 10px; scroll-padding-inline: 16px;
+    > .sr-lb { flex: 0 0 86%; scroll-snap-align: start; } }
+  .sr-strip::-webkit-scrollbar { display: none; }
+}

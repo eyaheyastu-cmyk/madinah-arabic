@@ -19,6 +19,12 @@ document.addEventListener('click', e => {
     return $$('[data-ring]', b.closest('.sf-ri')).forEach(x => x.classList.toggle('on', on && x.dataset.ring == b.dataset.ring));
   }
   if ((b = q('[data-srw]')) && getSelection().isCollapsed) return wordSheet(+b.dataset.srw);
+  if ((b = q('[data-srmore]'))) {
+    const o = b.getAttribute('aria-expanded') != 'true';
+    b.setAttribute('aria-expanded', o);
+    $('#srmore').hidden = !o;
+    return;
+  }
   if (q('[data-srfind]')) return nav('sirah/search');
   if ((b = q('[data-srsave]'))) {
     const id = b.dataset.srsave;

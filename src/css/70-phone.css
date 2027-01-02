@@ -94,7 +94,13 @@ span.ar.saying { color: var(--a); }
   .shelf { margin-top: 20px; i { height: 84px; } }
   .insr { gap: 4px; padding: 10px; }
   .insx { grid-template-columns: 1fr; gap: 14px; padding: 18px 14px 14px; h3 { font-size: 21px; } }
-  .insl { grid-template-columns: 1fr; gap: 0; a { gap: 14px; padding: 12px 8px; } li + li { border-top: 1px solid var(--line); } }
+  /* phones: the parts of the app two to a row, each a name beside its icon */
+  .insl { --tl: 46px; grid-template-columns: 1fr 1fr; gap: 4px 6px; padding: 4px 0;
+    a { gap: 11px; padding: 9px 6px; }
+    i { border-radius: 15px; }
+    b { font-size: 15.5px; line-height: 1.3; }
+    small, a > .i { display: none; } }
+  .insl > li:last-child:nth-child(odd) { grid-column: auto; }
   .inse { padding: 22px 22px 24px; .btn { width: 100%; } }
   .gm { grid-template-columns: 1fr 1fr; gap: 12px; }
   .gc { flex-direction: column; align-items: flex-start; gap: 10px; padding: 16px; .em { width: 50px; height: 50px; } b { font-size: 18.5px; } small { font-size: 14.5px; } }

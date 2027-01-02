@@ -21,6 +21,13 @@
 
 /* the places of the section */
 .sr-tabs nav { align-items: center; }
+.sr-mb { display: inline-flex; align-items: center; gap: 4px; flex: none; padding: 15px 12px 12px; color: var(--mut); font-weight: 500; border-bottom: 3px solid transparent;
+  .i { width: 16px; height: 16px; transition: rotate .2s; }
+  &[aria-expanded=true] { color: var(--a); .i { rotate: 180deg; } } }
+.sr-tabs nav.sr-mp { flex-wrap: wrap; gap: 8px; padding: 4px 0 14px;
+  &[hidden] { display: none; }
+  a { padding: 7px 15px; border: 1px solid var(--line); border-radius: 20px; background: var(--bg); }
+  a[aria-current] { border-color: var(--a); background: var(--as); } }
 .sr-fb { display: inline-flex; align-items: center; gap: 7px; margin-inline-start: auto; min-height: 40px; padding: 4px 14px; border-radius: 20px; background: var(--as); color: var(--a); font-weight: 600; font-size: 15.5px; white-space: nowrap; flex: none; .i { width: 18px; height: 18px; } }
 
 /* a book */

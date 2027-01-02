@@ -98,7 +98,12 @@ const HOME = [['home', 'হোম'], ['sirah', 'সীরাহ ও সাহা
 const band = ({ k = 'sirah', c = '', up = [], t, p = '', row = '', side = '', back = '', end = '' }) => `<header class="ph ${c}" data-k="${k}">${back}<div class="wrap"><div class="pt"><nav class="crumb" aria-label="আপনি এখানে">${
   [...HOME, ...up].map(([r, x], i, a) => (i < a.length - 1 ? `<a href="${to(r)}">${T(x)}</a>` : `<span>${T(bare(x))}</span>`)).join('')}</nav><h1>${t}</h1>${p && `<div class="pp">${p}</div>`}${row}</div>${side}</div>${end}</header>`;
 const PLACES = [['', 'শুরু'], ['library', 'লাইব্রেরি'], ['topics', 'বিষয়'], ['time', 'সময়রেখা'], ['map', 'মানচিত্র'], ['people', 'মানুষ'], ['photos', 'ছবি'], ['words', 'শব্দ'], ['verses', 'আয়াত'], ['games', 'খেলা'], ['saved', 'সেভ করা']];
-const places = on => `<div class="tabsb sr-tabs"><div class="wrap"><nav aria-label="সীরাহ ও সাহাবা">${PLACES.map(([k, t]) => `<a href="${to('sirah' + (k && '/' + k))}"${k == on ? ' aria-current="page"' : ''}>${t}</a>`).join('')}<button class="sr-fb" data-srfind>${icon(I.find)}<span>খুঁজুন</span></button></nav></div></div>`;
+const MAINP = ['', 'library', 'topics', 'map'];                          // the rest wait behind “আরও”, so a phone shows every tab at once
+const places = on => {
+  const a = ([k, t]) => `<a href="${to('sirah' + (k && '/' + k))}"${k == on ? ' aria-current="page"' : ''}>${t}</a>`;
+  const top = PLACES.filter(([k]) => MAINP.includes(k) || k == on), rest = PLACES.filter(([k]) => !MAINP.includes(k));
+  return `<div class="tabsb sr-tabs"><div class="wrap"><nav aria-label="সীরাহ ও সাহাবা">${top.map(a).join('')}<button class="sr-mb" data-srmore aria-expanded="false" aria-controls="srmore">আরও${icon(I.chev)}</button><button class="sr-fb" data-srfind>${icon(I.find)}<span>খুঁজুন</span></button></nav><nav class="sr-mp" id="srmore" aria-label="সীরাহর আরও পাতা" hidden>${rest.map(a).join('')}<a href="${to('sirah/search')}"${on == 'search' ? ' aria-current="page"' : ''}>খুঁজুন</a></nav></div></div>`;
+};
 const show = (html, sb = '') => {
   main.innerHTML = `<div class="sr"${sb && ` data-sb="${sb}"`}>${html}</div>`;
   centre($('.sr-tabs [aria-current]'));
