@@ -86,7 +86,7 @@ const cited = () => new Set([...QA, ...L.flatMap(l => l.v.map(v => v.y)), ...TP.
 const inside = go => {
   const first = L.slice(0, 3).flatMap(l => l.v), verses = Math.floor(cited() / 100) * 100;
   const short = SU.filter(s => !s.k).length - 1, voices = new Set(QARI.map(q => q[0].split('_')[0])).size, games = GAMES.length - 1;
-  const row = (k, b, e, b2, e2) => `<li>${tile(k, `<span><b>${solo(b, e)}</b><small>${solo(b2, e2)}</small></span>${icon(I.right)}`)}</li>`;
+  const row = (k, b, e, b2, e2, own) => `<li>${tile(k, `<span><b>${solo(b, e)}</b><small>${solo(b2, e2)}</small></span>${icon(I.right)}`, own)}</li>`;
   return sec(`${title('এই অ্যাপে কী কী আছে', 'What is in this app')}
 <div class="ins"><div class="insq">${rosette(16)}<p>${solo('নামাজে প্রতিদিন যা পড়ি, তার অর্থ কি জানি?', 'We recite it in prayer every day. Do we know what it means?')}</p><p>${solo(
     'আরবি শেখার জন্য সারা দুনিয়ায় বিখ্যাত বই “মদিনা অ্যারাবিক রিডার”, লিখেছেন ড. ভি. আবদুর রহিম। সেই সিরিজের ৮টা বই ধরেই এই অ্যাপ বানানো, পুরোটা সহজ বাংলায়।',
@@ -103,7 +103,7 @@ const inside = go => {
     row('quran/dua', `কুরআনের ${bd(DU.length)}টা দোয়া`, `${DU.length} prayers from the Qur’an`, 'কোনটা কখন পড়বেন, সেটাসহ', 'And when to say each of them'),
     mode == 'en' ? row('abc', '', 'The alphabet', '', `${AL.length} letters and the vowel signs, from zero`) : row('tafheem', 'তাফহীমুল কুরআন', 'Tafheemul Quran', 'আয়াতের ব্যাখ্যা, অ্যাপের ভেতরেই', 'The commentary, inside the app'),
     row('review', `${bd(games)} রকমের খেলা`, `${games} kinds of games`, 'খেলতে খেলতে শব্দ মনে থাকে', 'Play, and the words stay with you'),
-    ...(mode == 'en' ? [] : [row('sirah', 'সীরাহ ও সাহাবা', '', 'নবীজির জীবন আর সাহাবিদের কথা, তিনটা বই আর মানচিত্রে', ''), row('sirah/tareq', 'ড. তারেক আল-সুওয়াইদান সংগ্রহ', '', 'আগামী দিনের ইসলামী সভ্যতা আর সহজ ইসলাম, সহজ বাংলায়', ''), row('sirah/munajjid', 'খুলুকুন আজিম', '', 'কেমন ছিলেন নবীজি ﷺ, শায়খ সালেহ আল মুনাজ্জিদের বই বাংলায়', '')]),
+    ...(mode == 'en' ? [] : [row('sirah', 'সীরাহ ও সাহাবা', '', 'নবীজির জীবন আর সাহাবিদের কথা, তিনটা বই আর মানচিত্রে', ''), row('sirah/tareq', 'ড. তারেক আল-সুওয়াইদান সংগ্রহ', '', 'আগামী দিনের ইসলামী সভ্যতা আর সহজ ইসলাম, সহজ বাংলায়', '', ['sirah-tareq', I.book]), row('sirah/munajjid', 'খুলুকুন আজিম', '', 'কেমন ছিলেন নবীজি ﷺ, শায়খ সালেহ আল মুনাজ্জিদের বই বাংলায়', '', ['sirah-munajjid', I.note])]),
     row('me', 'নিজের অগ্রগতি', 'Your own progress', 'কতদূর এগোলেন, কোন শব্দ আবার দেখবেন', 'How far you have come, and which words to see again'),
   ].join('')}</ul></div>
 <div class="inse"><p>${solo('একদম নতুন হলেও চলবে, শুরু অক্ষর থেকেই। টাকা, ডাউনলোড বা অ্যাকাউন্ট কিছুই লাগে না, বিজ্ঞাপনও নেই।', 'New to Arabic? You begin with the letters. It is free, with nothing to download, no account and no ads.')}</p>${go}</div></div>`, 'alt');

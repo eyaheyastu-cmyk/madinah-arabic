@@ -13,11 +13,20 @@ const KHQ = {
   ],
 };
 const khqAt = (id = '') => KHQ.url + (id && '#' + id);
+/* where the reader stopped in the book, and how much of it is read: the book's own page keeps these in the same browser (khq-at, khq-read) */
+const khqWhere = () => {
+  if (BUILD) return null;
+  try {
+    const at = JSON.parse(localStorage.getItem('khq-at')), R = JSON.parse(localStorage.getItem('khq-read')) || {};
+    const v = Object.entries(R).filter(([k]) => /^c\d/.test(k)).map(([, x]) => +x || 0), done = v.length ? v.reduce((a, b) => a + b, 0) / khqParts : 0;
+    return at && Number.isInteger(at.i) ? { i: at.i, done: Math.min(1, done) } : null;
+  } catch { return null; }
+};
 const khqParts = KHQ.ch.reduce((n, c) => n + c[1].length, 0);
 const khqCover = (c = '') => `<span class="sr-rc sr-kq ${c}"><img src="${KHQ.img}" alt="${attr(KHQ.n)}, বইয়ের প্রচ্ছদ" width="519" height="832" decoding="async"></span>`;
 const khqCard = () => `<article class="sr-b2" data-sb="khq"><a class="sr-b2c" href="${khqAt()}" aria-label="${attr(KHQ.n)}">${khqCover()}</a><div><h3><a href="${khqAt()}">${KHQ.n}</a></h3><p class="sr-b2e">${T(KHQ.sub)} • ${KHQ.by}</p><p>${T(KHQ.d)}</p>
 <p class="sr-b2f">${[`${bd(KHQ.ch.length)}টা অধ্যায়, ${bd(khqParts)}টা পরিচ্ছেদ`, '১১৩২টা টীকা, এক চাপে খোলে', 'ছাপা বইয়ের পৃষ্ঠা ধরে খোঁজা যায়'].map(x => `<span>${icon(I.tick)}${x}</span>`).join('')}</p>
-<div class="row"><a class="btn g" href="${khqAt('c1')}">পড়া শুরু করি</a><a class="btn gl" href="${khqAt('about')}">${icon(I.list)}বইটি সম্পর্কে</a></div></div><ol class="sr-b2p">${[['স্ত্রীদের সাথে', 'দাম্পত্যের আদর্শ', 'c2-1'], ['প্রতিবেশী', 'প্রতিবেশীর হক', 'c2-7'], ['গরিবদের সাথে', 'দয়া আর সমতা', 'c3-3']].map(([t, s, r], i) => `<li><a href="${khqAt(r)}"><i>${bd(i + 1)}</i><span><b>${t}</b>${s}</span></a></li>`).join('')}</ol></article>`;
+${(w => (w ? `<p class="sr-of"><span class="bar"><i style="width:${Math.max(2, Math.round(w.done * 100))}%"></i></span><small>${bd(Math.round(w.done * 100))}% পড়া হয়েছে</small></p>` : ''))(khqWhere())}<div class="row"><a class="btn g" href="${(w => (w ? khqAt('b' + w.i) : khqAt('c1')))(khqWhere())}">${khqWhere() ? 'চালিয়ে যাই' : 'পড়া শুরু করি'}</a><a class="btn gl" href="${khqAt('about')}">${icon(I.list)}বইটি সম্পর্কে</a></div></div><ol class="sr-b2p">${[['স্ত্রীদের সাথে', 'দাম্পত্যের আদর্শ', 'c2-1'], ['প্রতিবেশী', 'প্রতিবেশীর হক', 'c2-7'], ['গরিবদের সাথে', 'দয়া আর সমতা', 'c3-3']].map(([t, s, r], i) => `<li><a href="${khqAt(r)}"><i>${bd(i + 1)}</i><span><b>${t}</b>${s}</span></a></li>`).join('')}</ol></article>`;
 
 function munajjid() {
   show(`${band({

@@ -92,7 +92,7 @@ const shutPopups = () => { for (const p of $$('.panel:not([hidden])')) popup($(`
 
 /* a page as a small tile in the colour of that page, with its picture */
 const HUE = { words: 'words', tables: 'tables', me: 'me', level: 'level', tafheem: 'tafheem', review: 'review', sirah: 'sirah' };
-const tile = (k, t) => { const h = k.split('/')[0]; return `<a href="${to(k)}"${HUE[h] ? ` data-k="${h}"` : h == 'abc' || h == 'lessons' ? ' data-bk="1"' : ''}${nowIn(k, cur)}><i>${icon((PAGE[k] || PAGE[h])[2])}</i>${t}</a>`; };
+const tile = (k, t, own) => { const h = k.split('/')[0]; return `<a href="${to(k)}"${own ? ` data-k="${own[0]}"` : HUE[h] ? ` data-k="${h}"` : h == 'abc' || h == 'lessons' ? ' data-bk="1"' : ''}${nowIn(k, cur)}><i>${icon(own ? own[1] : (PAGE[k] || PAGE[h])[2])}</i>${t}</a>`; };     // own: [colour, icon] of a page that has none in PAGE
 
 /* the whole menu, for phones */
 function menu() {

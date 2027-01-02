@@ -657,7 +657,7 @@ jobs.push(async () => {                                                         
       check(`${at} the contents scroll inside their drawer`, d.h < d.vh && d.all > d.h && d.top > 0, d);
       await p.keyboard.press('Escape');
     }
-    const t = await p.evaluate(() => { const b = [...document.querySelectorAll('p[data-i]')].find(x => { const r = x.getBoundingClientRect(); return r.top > 120 && r.bottom < innerHeight - 120; }); if (!b) return null; const r = b.getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2]; });
+    const t = await p.evaluate(() => { const b = [...document.querySelectorAll('p[data-i]')].find(x => { const r = x.getBoundingClientRect(); return r.top > 120 && r.top < innerHeight - 260 && r.height > 30; }); if (!b) return null; const r = b.getBoundingClientRect(); return [r.left + r.width / 2, r.top + 18]; });
     if (t) await p.mouse.click(...t);
     check(`${at} a tap on a paragraph offers to keep, copy or share it`, t && await p.evaluate(() => !document.querySelector('#tools').hidden && document.querySelectorAll('#tools button').length == 4), t);
     await end(p, at);
