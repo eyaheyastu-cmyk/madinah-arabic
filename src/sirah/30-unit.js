@@ -53,6 +53,7 @@ ${steps(prev, next, B.part)}</div>
 <aside class="sr-as">${pic != null && how == 's' ? photoFig(pic, 'sr-fl') : ''}
 ${how == 'f' ? headings(u) : ''}${B.two ? ayat(u.ay, 'এই পর্বের আয়াত') : ''}
 ${twin ? `<section class="sr-bx"><h2>${icon(I.again)}একই ঘটনা, আরেক বইয়ে</h2>${linkRow(twin.id)}</section>` : ''}
+${topicBox(u)}
 ${related.length ? `<section class="sr-bx"><h2>${icon(I.book)}${u.b == 'sahaba' ? 'সীরাহর যে ঘটনার সাথে মেলে' : 'সাহাবিদের কথায়'}</h2>${related.slice(0, 5).map(x => linkRow(x)).join('')}</section>` : ''}
 ${u.who.length ? `<section class="sr-bx"><h2>${icon(I.people)}যাঁদের কথা আছে</h2><div class="sr-pns">${u.who.slice(0, 10).map(x => person(x[0])).join('')}</div></section>` : ''}
 ${where.length ? `<section class="sr-bx mp"><h2>${icon(I.map)}কোথায়</h2>${where.map(x => (Array.isArray(x) ? `<a class="sr-lk" href="${to('sirah/map.' + x[0])}"><i></i><span><b>${T(x[1])}</b><small>পথটা মানচিত্রে দেখুন</small></span>${icon(I.right)}</a>` : `<a class="sr-lk" href="${to('sirah/map.at-' + x)}"><i></i><span><b>${T(S.place[x][0])}</b><small>${T(first(S.place[x][7]))}</small></span>${icon(I.right)}</a>`)).join('')}</section>` : ''}

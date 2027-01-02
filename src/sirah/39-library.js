@@ -23,7 +23,7 @@ function library() {
   show(`${band({
     k: 'sirah-library', c: 'sr-bh', up: [['', 'লাইব্রেরি']], t: 'লাইব্রেরি',
     p: `এই অংশের ${bd(all.length)}টা বই এক তাকে: সীরাত, সাহাবিদের জীবন, বক্তৃতা আর নবীজি ﷺ এর আখলাক। যে বই পড়ছেন, সেটা কতদূর পড়েছেন তাও এখানে দেখা যায়।`,
-    row: now.length ? `<div class="row"><a class="btn g" href="${now[0].href}">চালিয়ে যাই: ${T(now[0].n)}</a></div>` : `<div class="row"><a class="btn g" href="${all[0].href}">${T(all[0].n)} দিয়ে শুরু করি</a></div>`,
+    row: `<div class="row">${now.length ? `<a class="btn g" href="${now[0].href}">চালিয়ে যাই: ${T(now[0].n)}</a>` : `<a class="btn g" href="${all[0].href}">${T(all[0].n)} দিয়ে শুরু করি</a>`}<a class="btn gl" href="${to('sirah/topics')}">${icon(I.list)}বিষয় ধরে পড়ুন</a></div>`,
     side: `<div class="sr-lbs" aria-hidden="true">${all.slice(0, 4).map(x => `<span>${x.c}</span>`).join('')}</div>`,
   })}${places('library')}
 ${now.length ? block(heading('যে বইগুলো পড়ছেন', 'যেখানে থেমেছিলেন, চাপ দিলে সেখান থেকেই খুলবে।') + `<div class="sr-lib">${now.map(shelfCard).join('')}</div>`, 'und') : ''}

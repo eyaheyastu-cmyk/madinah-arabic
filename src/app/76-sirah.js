@@ -4,7 +4,7 @@
    what the app must know before that: the addresses, how the parts are fetched, and what the reader has done.
    A route has two parts, so what is below a page follows a dot: sirah/life.5.3 is the third part of chapter 5 of the first book. */
 const SBOOK = { life: 'noble-life', raheeq: 'ar-raheeq', sahaba: 'hayatus-sahabah', simple: 'islam-simplified' }, SANY = Object.keys(SBOOK).join('|');
-const SPAGE = { tareq: 'tareq-al-suwaidan', munajjid: 'saleh-al-munajjid', library: 'library', people: 'people', map: 'map', time: 'timeline', photos: 'photos', words: 'words', verses: 'verses', games: 'games', saved: 'saved', search: 'search', about: 'about' };
+const SPAGE = { tareq: 'tareq-al-suwaidan', munajjid: 'saleh-al-munajjid', library: 'library', topics: 'topics', people: 'people', map: 'map', time: 'timeline', photos: 'photos', words: 'words', verses: 'verses', games: 'games', saved: 'saved', search: 'search', about: 'about' };
 const srPath = s => {
   const [a, b = '', c = '', d = ''] = s.split('.');
   if (SBOOK[a]) return `${SBOOK[a]}/${b && b + '/'}${c && c + '/'}${d && '#' + d}`;

@@ -13,7 +13,7 @@ const attr = (tag, a) => tag.match(new RegExp(`\\s${a}="([^"]*)"`))?.[1];
 const url = text['index.html'].match(/<link rel="canonical" href="([^"]+)"/)?.[1];
 const seen = { en: new Map(), bn: new Map() }, asked = new Map();
 /* the parts of the site that are in Bangla only, and the pages whose places the app itself draws when they are asked for */
-const bangla = p => /^(bn\/)?(tafheem|sirah)\//.test(p), drawn = f => /^(bn\/)?(tafheem\/|sirah\/(map|photos|timeline|people)\/)/.test(f);
+const bangla = p => /^(bn\/)?(tafheem|sirah)\//.test(p), drawn = f => /^(bn\/)?(tafheem\/|sirah\/(map|photos|timeline|people|topics)\/)/.test(f);
 const exists = f => { if (!asked.has(f)) asked.set(f, fs.existsSync(path.join(WEB, f)) && fs.statSync(path.join(WEB, f)).isFile()); return asked.get(f); };
 
 for (const f of all) {

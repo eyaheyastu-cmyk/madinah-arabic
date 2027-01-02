@@ -657,7 +657,7 @@ jobs.push(async () => {                                                         
       check(`${at} the contents scroll inside their drawer`, d.h < d.vh && d.all > d.h && d.top > 0, d);
       await p.keyboard.press('Escape');
     }
-    const t = await p.evaluate(() => { const b = [...document.querySelectorAll('p[data-i]')].find(x => { const r = x.getBoundingClientRect(); return r.top > 120 && r.top < innerHeight - 260 && r.height > 30; }); if (!b) return null; const r = b.getBoundingClientRect(); return [r.left + r.width / 2, r.top + 18]; });
+    const t = await p.evaluate(() => { for (let y = 200; y < innerHeight - 200; y += 30) { const e = document.elementFromPoint(innerWidth / 2, y); if (e?.closest('p[data-i]') && !e.closest('a,.pg')) return [innerWidth / 2, y]; } return null; });
     const under = t && await p.evaluate(([x, y]) => document.elementFromPoint(x, y)?.closest('[data-i]')?.dataset.i, t);
     if (t) await p.mouse.click(...t);
     await p.waitForTimeout(150);
@@ -680,6 +680,25 @@ jobs.push(async () => {                                                         
     check(`${at} the book being read comes first, and opens where the reader stopped`, r.now.join() == 'khq' && r.go?.endsWith('books/khuluqun-azim.html#b40'), r);
     await end(p, at);
   }
+});
+jobs.push(async () => {                                                            // topics through all the books, and the way to them from a part and from the two books of their own
+  for (const width of [1280, 390]) {
+    const p = await page('topics/', { width }), at = `topics (${width})`;
+    const o = await p.evaluate(() => ({ topics: document.querySelectorAll('.sr-tps a').length, first: document.querySelector('.sr-tps a')?.getAttribute('href') }));
+    check(`${at} every topic, each to open`, o.topics > 40 && /#salah$/.test(o.first), o);
+    await p.goto(S + 'topics/#neighbours');
+    await ready(p);
+    const t = await p.evaluate(() => ({ h1: document.querySelector('h1')?.textContent, books: [...document.querySelectorAll('.sr-tpb .sr-bx')].map(x => x.dataset.sb), khq: [...document.querySelectorAll('.sr-tpb [data-sb="khq"] a')].map(a => a.getAttribute('href')) }));
+    check(`${at} one topic, in the books that speak of it`, /প্রতিবেশী/.test(t.h1) && t.books.length >= 4 && t.books.includes('khq') && t.khq.length && t.khq.every(h => /books\/khuluqun-azim\.html#(h\d+|c\d+-\d+)$/.test(h)), t);
+    await end(p, at);
+  }
+  const p = await page('noble-life/5/3/'), at = 'a part names its topics';
+  const u = await p.evaluate(() => ({ chips: [...document.querySelectorAll('.sr-tpx .chips a')].map(a => a.getAttribute('href')), rows: document.querySelectorAll('.sr-tpx .sr-lk').length }));
+  check(`${at}, and the same topics in other books`, u.chips.length && u.chips.every(h => /\/topics\/#\w+$/.test(h)) && u.rows > 0, u);
+  await p.goto(S.replace(/bn\/sirah\/$/, '') + 'books/khuluqun-azim.html');
+  const r = await p.evaluate(() => [...document.querySelectorAll('div.tpx a')].map(a => a.getAttribute('href')));
+  check('the book of its own leads to the same topic in the other books', r.length > 30 && r.every(h => h.startsWith('../bn/sirah/topics/#')), r.length);
+  await end(p, at);
 });
 await many(jobs, +process.env.WIDE || 4, () => job => job().catch(e => check('sirah a check stopped', false, e.stack.split('\n').slice(0, 3).join(' '))));
 await b.close();

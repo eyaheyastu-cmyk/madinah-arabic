@@ -1,0 +1,135 @@
+# The topics that link the books of the Sirah section to each other (build/topics.py, the library and the page "বিষয়").
+# "== key | name | what it is about in a line" then "bn:" and "en:" with the words that find it in the books (a|b). A Bangla word matches at the
+# start of a word, with any ending after it; an English word matches a whole word or its start.
+== salah | নামাজ | নামাজ, তাহাজ্জুদ, জামাত আর মসজিদে নবীজি ﷺ
+bn: নামাজ|নামায|সালাত|তাহাজ্জুদ|জামাতে|ইমামতি|রুকু|সিজদা|সেজদা
+en: prayer|salah|salat|tahajjud|prostrat
+== fasting | রোজা ও রমজান | রোজা, রমজান, ইতিকাফ আর ইফতার
+bn: রোজা|রোযা|সিয়াম|রমযান|রমজান|ইফতার|সাহরি|ইতিকাফ|ই'তিকাফ
+en: fasting|fast of|ramadan|ramadhan|i'tikaf|iftar
+== hajj | হজ ও উমরা | হজ, উমরা, ইহরাম আর তাওয়াফ
+bn: হজ্জ|হজ্ব|হজ|উমরা|উমরাহ|ইহরাম|তাওয়াফ|মিনা|আরাফা
+en: hajj|umrah|ihram|tawaf|arafah
+== charity | দান ও সদকা | দান, সদকা, যাকাত আর অন্যের জন্য খরচ
+bn: সদকা|সদাকা|সাদকা|সাদাকা|যাকাত|জাকাত|দানশীল|দান করে|দান কর|খরচ কর
+en: charity|sadaqah|zakah|zakat|alms|spent his wealth
+== dhikr | দোয়া ও জিকির | দোয়া, জিকির আর আল্লাহর কাছে চাওয়া
+bn: দোয়া|দু'আ|দুআ|দোআ|জিকির|যিকির|ইস্তিগফার|মুনাজাত
+en: supplicat|invocation|remembrance of allah|dhikr
+== marriage | স্ত্রী ও দাম্পত্য | স্ত্রী, বিয়ে আর ঘরের ভেতরের জীবন
+bn: স্ত্রী|দাম্পত্য|স্বামী|বিয়ে|বিবাহ|মোহর|উম্মাহাতুল|উম্মুল মুমিনীন
+en: wife|wives|married|marriage|husband|mothers of the believers
+== children | সন্তান ও শিশু | ছেলেমেয়ে, নাতি-নাতনি আর ছোটদের প্রতি আদর
+bn: সন্তান|শিশু|বাচ্চা|ছেলেমেয়ে|দৌহিত্র|নাতি|হাসান ও হুসাইন|হাসান-হুসাইন
+en: children|child|grandson|infant
+== parents | বাবা-মা | বাবা-মা আর তাঁদের সেবা
+bn: পিতামাতা|পিতা-মাতা|মাতা-পিতা|মা-বাবা|বাবা-মা|মাতাপিতা|আম্মাজান|মায়ের সেবা|মায়ের সাথে
+en: parents|his mother|her mother|foster mother|wet nurse
+== kin | আত্মীয়তা | আত্মীয়, চাচা আর রক্তের সম্পর্ক
+bn: আত্মীয়|আত্মীয়তা|চাচা|ফুফু|আত্মীয়স্বজন
+en: relatives|kinship|kindred|uncle
+== neighbours | প্রতিবেশী | প্রতিবেশীর হক আর তাদের সাথে আচরণ
+bn: প্রতিবেশী|প্রতিবেশির|পড়শি
+en: neighbour|neighbor
+== guests | অতিথি ও মেহমানদারি | অতিথি, মেহমান আর আপ্যায়ন
+bn: অতিথি|মেহমান|মেজবান|আপ্যায়ন|আতিথেয়তা
+en: guest|hospitality
+== orphans | এতিম ও বিধবা | এতিম, বিধবা আর অসহায় মানুষ
+bn: এতিম|ইয়াতিম|ইয়াতীম|ইয়াতীম|বিধবা|অসহায়
+en: orphan|widow
+== poor | গরিব ও অভাবী | গরিব, দরিদ্র আর ক্ষুধার্ত মানুষ
+bn: গরিব|গরীব|দরিদ্র|মিসকিন|মিসকীন|অভাবী|অভাবগ্রস্ত|ক্ষুধার্ত|আহলে সুফফা|সুফফা
+en: poor|poverty|needy|hungry|suffah
+== servants | দাস ও খাদেম | খাদেম, দাস-দাসী আর তাদের মুক্তি
+bn: খাদেম|খাদিম|দাসী|দাসদের|দাসকে|গোলাম|ক্রীতদাস|আজাদ কর|মুক্ত কর
+en: servant|slave|freed
+== sick | অসুস্থ ও বিপদগ্রস্ত | অসুস্থ মানুষ, বিপদ আর সান্ত্বনা
+bn: অসুস্থ|রোগী|রোগে|বিপদ|মুসিবত|সান্ত্বনা|শোক
+en: sick|illness|disease|grief|consol
+== disabled | প্রতিবন্ধী মানুষ | অন্ধ, বধির আর প্রতিবন্ধী মানুষের সাথে আচরণ
+bn: প্রতিবন্ধী|অন্ধ|দৃষ্টিহীন|বধির|খোঁড়া|পঙ্গু
+en: blind|disabled|deaf|lame
+== patience | ধৈর্য | কষ্টে ধৈর্য আর অবিচল থাকা
+bn: ধৈর্য|সবর|অবিচল|নির্যাতন সহ|কষ্ট সহ্য
+en: patience|patient|persever|steadfast
+== mercy | দয়া ও ক্ষমা | দয়া, কোমলতা আর ভুলকারীকে ক্ষমা
+bn: দয়া|রহম|ক্ষমা|কোমল|মাফ করে|মাফ কর
+en: mercy|merciful|forgiv|pardon|gentle
+== humility | বিনয় | বিনয়, সরল জীবন আর অহংকার থেকে দূরে থাকা
+bn: বিনয়|নম্রতা|অহংকার|দুনিয়াবিমুখ|সাদাসিধে|সরল জীবন
+en: humble|humility|arrogan|simple life
+== honesty | সততা ও আমানত | সত্য কথা, আমানত রক্ষা আর ওয়াদা
+bn: সত্যবাদী|সততা|আমানত|আল-আমীন|আল আমিন|বিশ্বস্ত|ওয়াদা|অঙ্গীকার|প্রতিশ্রুতি
+en: honest|trustworth|al-ameen|truthful|promise|covenant
+== justice | ন্যায় ও বিচার | ন্যায়বিচার, ইনসাফ আর জুলুমের বিরুদ্ধে দাঁড়ানো
+bn: ন্যায়|ইনসাফ|সুবিচার|বিচার|জুলুম|অত্যাচার|বাদী|বিবাদী
+en: justice|judge|judgement|oppress|injustice
+== trade | ব্যবসা ও লেনদেন | ব্যবসা, বাজার, ঋণ আর হালাল উপার্জন
+bn: ব্যবসা|বাণিজ্য|বেচাকেনা|ক্রয়|বিক্রয়|ঋণ|দেনা|বাজারে|উপার্জন
+en: trade|trading|merchant|market|debt|caravan
+== knowledge | জ্ঞান ও শিক্ষা | শেখা, শেখানো আর আলেমদের মর্যাদা
+bn: জ্ঞান|শিক্ষা|ইলম|শেখা|শিখিয়ে|শেখান|আলেম|আলিম|উস্তাদ
+en: knowledge|learning|scholar|taught|teach
+== leadership | নেতৃত্ব ও পরামর্শ | নেতা, খলিফা, শূরা আর পরামর্শ করে চলা
+bn: নেতৃত্ব|পরামর্শ|শূরা|খলিফা|খিলাফত|আমির|শাসক|নেতা
+en: leader|caliph|consult|shura|governor|ruler
+== dawah | দাওয়াত | মানুষকে ইসলামের দিকে ডাকা
+bn: দাওয়াত|দাওয়াহ|দাওয়াতের|ইসলামের দিকে আহ্বান|ইসলাম গ্রহণ
+en: da'wah|dawah|invit|accepted islam|embraced islam
+== hijrah | হিজরত | মক্কা থেকে হাবশা আর মদিনায় হিজরত
+bn: হিজরত|হাবশা|আবিসিনিয়া
+en: hijrah|migrat|abyssinia
+== badr | বদর | বদরের যুদ্ধ
+bn: বদর
+en: badr
+== uhud | উহুদ | উহুদের যুদ্ধ
+bn: উহুদ|ওহুদ
+en: uhud
+== khandaq | খন্দক | খন্দক আর আহযাবের যুদ্ধ
+bn: খন্দক|আহযাব|পরিখা
+en: khandaq|trench|ahzab|confederat
+== hudaybiyah | হুদায়বিয়া | হুদায়বিয়ার সন্ধি
+bn: হুদায়বিয়া|হুদাইবিয়া|হুদায়বিয়্যা|হুদায়বিয়ার
+en: hudaibiyah|hudaybiyah|hudaibiyyah
+== conquest | মক্কা বিজয় | মক্কা বিজয় আর সবাইকে ক্ষমা
+bn: মক্কা বিজয়|মক্কাবিজয়|ফাতহে মক্কা|মক্কা জয়
+en: conquest of makkah|conquest of mecca|conquered makkah
+== taif | তায়েফ | তায়েফে দাওয়াত আর তায়েফের যুদ্ধ
+bn: তায়েফ|তাইফ
+en: taif|ta'if
+== jihad | জিহাদ ও যুদ্ধ | যুদ্ধ, সেনাবাহিনী আর আল্লাহর পথে সংগ্রাম
+bn: জিহাদ|যুদ্ধ|সেনা|মুজাহিদ|গাযওয়া|গাজওয়া|সারিয়া
+en: jihad|battle|army|expedition|campaign
+== death | মৃত্যু ও শহীদ | মৃত্যু, শাহাদাত, জানাযা আর কবর
+bn: মৃত্যু|ইন্তেকাল|ইন্তিকাল|শহীদ|শাহাদাত|জানাযা|জানাজা|কবর
+en: death|died|martyr|funeral|grave
+== hereafter | জান্নাত ও আখিরাত | জান্নাত, জাহান্নাম আর কিয়ামত
+bn: জান্নাত|জাহান্নাম|আখিরাত|আখেরাত|কিয়ামত|কেয়ামত|পরকাল
+en: paradise|jannah|hellfire|hereafter|day of judgement|resurrection
+== trust | তাওয়াক্কুল | আল্লাহর ওপর ভরসা আর নির্ভরতা
+bn: তাওয়াক্কুল|ভরসা|নির্ভর
+en: reliance|tawakkul|trust in allah|relied
+== women | নারীর মর্যাদা | নারীদের সাথে আচরণ আর তাঁদের মর্যাদা
+bn: নারী|মহিলা|মুমিন নারী|মেয়েদের
+en: women|woman|female
+== food | খাবার ও আদব | খাবার, পানীয় আর খাওয়ার আদব
+bn: খাবার|খাদ্য|আহার|দুধ|খেজুর|রুটি
+en: food|dates|milk|bread|meal
+== joy | হাসি ও রসিকতা | হাসিমুখ, রসিকতা আর আনন্দ
+bn: হাসি|হাসলেন|মুচকি|রসিকতা|কৌতুক|আনন্দ
+en: smile|laugh|joke|jest
+== anger | রাগ | রাগ সামলানো আর আল্লাহর জন্য রাগ
+bn: রাগ|রাগান্বিত|ক্রোধ|ক্রুদ্ধ|গোস্বা
+en: anger|angry|wrath
+== gifts | উপহার | উপহার দেওয়া আর নেওয়া
+bn: উপহার|হাদিয়া|হাদীয়া|উপঢৌকন
+en: gift|present
+== others | অমুসলিমদের সাথে | ইহুদি, খ্রিস্টান আর মুশরিকদের সাথে আচরণ
+bn: ইহুদি|ইহুদী|খ্রিস্টান|খৃস্টান|নাসারা|মুশরিক|অমুসলিম|কাফের|কাফির
+en: jew|christian|polytheist|disbeliev|idolater|non-muslim
+== animals | পশুপাখির প্রতি দয়া | পশুপাখি আর প্রাণীর প্রতি আচরণ
+bn: পশুপাখি|পশুর|প্রাণী|পাখি|বিড়াল|কুকুর
+en: animal|bird|cat|dog
+== society | সমাজ ও সভ্যতা | সমাজ গড়া, রাষ্ট্র, অর্থনীতি আর সভ্যতা
+bn: সভ্যতা|সমাজ|রাষ্ট্র|অর্থনীতি|ওয়াকফ|ওয়াক্‌ফ|নাগরিক
+en: civilization|civilisation|society|state|economy|waqf

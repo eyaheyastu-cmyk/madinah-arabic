@@ -106,3 +106,15 @@
   .sr-bk.big, .sr-rc { width: 122px; } .sr-bk.big b { font-size: 15px; } }
 @media (max-width: 760px) { .sr-lbs { display: none; } }
 @media (max-width: 560px) { .sr-lib { grid-template-columns: minmax(0, 1fr); gap: 14px; } .sr-lb { grid-template-columns: 96px minmax(0, 1fr); gap: 14px; padding: 14px; .sr-lbc .sr-bk.big, .sr-lbc .sr-rc { width: 96px; } .sr-lbc .sr-bk.big { padding: 10px 8px 12px 15px; b { font-size: 13px; } small { display: none; } } h3 { font-size: 19px; } } }
+
+/* topics through all the books (40-topics.js) */
+.sr-tps { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 10px;
+  a { display: grid; gap: 2px; padding: 12px 14px; border-radius: 14px; background: var(--pan); border: 1px solid var(--line); color: var(--ink); text-decoration: none; }
+  a:hover { border-color: var(--a); } a[aria-current] { background: var(--as); border-color: var(--a); color: var(--a); }
+  b { font-size: 17px; } small { font-size: 13px; color: var(--mut); } }
+.sr-tpb { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 380px), 1fr)); gap: 18px; align-items: start;
+  .sr-bx h2 { display: flex; align-items: center; gap: 10px; small { margin-inline-start: auto; font-size: 13px; font-weight: 400; color: var(--mut); } } }
+.sr-tpd { width: 12px; height: 12px; border-radius: 50%; background: var(--a); flex: none; }
+.sr-tpx .chips { margin-bottom: 8px; a { text-decoration: none; } }
+.chips a { display: inline-flex; align-items: center; min-height: 36px; padding: 0 14px; border-radius: 18px; border: 1px solid var(--line); background: var(--pan); color: var(--ink); font-size: 15px; }
+.chips a:hover { border-color: var(--a); color: var(--a); }

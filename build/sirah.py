@@ -5,6 +5,7 @@ import json, os, re, shutil
 
 from PIL import Image
 
+import topics
 import two
 from quran import SIMPLE, arabic, translation
 
@@ -171,9 +172,27 @@ def main():
             assert {f'{n}.{k}' for k in full} == {k for k in ids if k.startswith(n)}
             size += pieces(n, full)
     for n in both: pieces(n, both[n])
-    save('index', {'books': books, 'who': who, 'place': place, 'way': way, 'time': time, 'word': word, 'photo': photo, 'wide': wide, 'belt': belt, 'pack': pack, 'pics': pics})
+    # the topics that link the books (topics.py): every part of the books here, and the two books that are a page of their own
+    places, full = [], {}
+    if os.environ.get('BOOKS') != '0' and os.path.isdir(at('books')):
+        full = {n: json.load(open(at(f'books/{n}.json'), encoding='utf-8')) for n in BOOKS}
+    for n in BOOKS:
+        for c, (f, sub, lessons, ask, parts) in enumerate(texts[n]):
+            for p, (g, short, long) in enumerate(parts, 1):
+                inside = full.get(n, {}).get(f'{c}.{p}')
+                places.append((n, f'{n}.{c}.{p}', g[0], ' '.join(topics.flat((inside[0] if n == 'sahaba' else inside) if inside else [])), ' '.join(topics.flat([short, long or []]))))
+    for n in both:
+        for k, blocks in both[n].items(): places.append((n, f'{n}.{k}', '', ' '.join(topics.flat(blocks))))
+    names = {}
+    for bk, page, read_ in (('khq', 'static/books/khuluqun-azim.html', topics.khuluq), ('civ', 'static/books/islamic-civilization.html', topics.lectures)):
+        if not os.path.exists(at(page)): continue
+        for x in read_(open(at(page), encoding='utf-8').read()):
+            names[bk, x[0]] = list(x[1:-1]); places.append((bk, x[0], x[1], x[-1]))
+    found = topics.find(places)
+    topic = [[k, name, what, {b: [[x, *names[b, x]] if (b, x) in names else x for x in v] for b, v in found.get(k, {}).items()}] for k, name, what, _ in topics.TOPICS]
+    save('index', {'topic': topic, 'books': books, 'who': who, 'place': place, 'way': way, 'time': time, 'word': word, 'photo': photo, 'wide': wide, 'belt': belt, 'pack': pack, 'pics': pics})
     print(f'Sirah: {len(ids)} parts, {told} told in our words, {len(who)} people, {len(place)} places, {len(way)} journeys, {len(time)} events, {len(photo)} photos, '
-          f'index {os.path.getsize(OUT + "/index.json") >> 10} KB' + (f', complete books {size / 1e6:.0f} MB in {sum(len(pack[n]) for n in BOOKS)} pieces' if size else ', without the complete books')
+          f'{len(topic)} topics in {sum(len(v) for t in topic for v in t[3].values())} places, index {os.path.getsize(OUT + "/index.json") >> 10} KB' + (f', complete books {size / 1e6:.0f} MB in {sum(len(pack[n]) for n in BOOKS)} pieces' if size else ', without the complete books')
           + ''.join(f'; {n} in two languages, {len(both[n])} parts, {sum(two.words(b) for b in both[n].values())} words' for n in both))
 
 

@@ -102,6 +102,8 @@ Shaykh Muhammad Salih Al-Munajjid's book *Khuluqun Azim* (*How He Treated Them?*
 
 The *library* (`sirah/library/`, `src/sirah/39-library.js`) puts every book of the section on one shelf, with its cover and kind, and the ones being read on top: the books of the section keep their progress in the app, the two books that are a page of their own in their own page in the same browser.
 
+*Topics* (`sirah/topics/`, `src/sirah/40-topics.js`) run through all six books: `content/sirah/topics.txt` names each topic and the words that find it, and `build/topics.py`, called from `build/sirah.py`, keeps for every topic the places in each book that are most about it. A part of a book names its topics and leads to the same topic in the other books. The two books that are a page of their own get the same links at the end of each part from `build/readers.py`: run it after `build/sirah.py` when a book or the topics change, and keep the pages it changes.
+
 `content/sirah/index.txt` (page numbers, length, who is named where, which verses are quoted) and `content/sirah/map.json` (coasts, rivers, heights) are made by `build/books.py` and `build/map.py`. The normal build only reads them.
 
 ## Sources and thanks
