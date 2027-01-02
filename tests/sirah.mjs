@@ -651,6 +651,15 @@ jobs.push(async () => {                                                         
     await p.waitForTimeout(400);
     const g = await p.evaluate(() => ({ hash: location.hash, y: document.querySelector('#pg300')?.getBoundingClientRect().top, h: innerHeight }));
     check(`${at} a printed page can be opened by its number`, g.hash == '#pg300' && g.y > 0 && g.y < g.h, g);
+    if (width < 900) {
+      await p.click('#menu');
+      const d = await p.evaluate(() => { const n = document.querySelector('#side'); n.scrollTop = 900; return { h: n.clientHeight, all: n.scrollHeight, top: n.scrollTop, vh: innerHeight }; });
+      check(`${at} the contents scroll inside their drawer`, d.h < d.vh && d.all > d.h && d.top > 0, d);
+      await p.keyboard.press('Escape');
+    }
+    const t = await p.evaluate(() => { const b = [...document.querySelectorAll('p[data-i]')].find(x => { const r = x.getBoundingClientRect(); return r.top > 120 && r.bottom < innerHeight - 120; }); if (!b) return null; const r = b.getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2]; });
+    if (t) await p.mouse.click(...t);
+    check(`${at} a tap on a paragraph offers to keep, copy or share it`, t && await p.evaluate(() => !document.querySelector('#tools').hidden && document.querySelectorAll('#tools button').length == 4), t);
     await end(p, at);
   }
 });
