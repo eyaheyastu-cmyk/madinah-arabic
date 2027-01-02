@@ -473,7 +473,7 @@ const inTwo = name => {
   }
   return P;
 };
-for (const [name, dir, parts] of [['simple', 'islam-simplified', ['0/1', '0/4', '2/4', '3/3', '6/3', '9/2', '10/4', '11/5']]]) {
+for (const [name, dir, parts] of [['simple', 'islam-simplified', ['0/1', '0/4', '2/4', '3/3', '6/3', '8/2', '9/2', '10/4', '11/5', '12/3', '12/8']]]) {
   const T = inTwo(name), squeeze = s => s.normalize('NFC').replace(/\s+/g, '');
   jobs.push(async () => {                                                          // every word of the source, in its order, in both languages
     for (const u of parts) {

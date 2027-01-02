@@ -7,7 +7,7 @@
 # A row that begins with ~ instead of - is not spoken of yet: it stands pale, as it stands empty in the book.
 == p5 | pic | বইয়ের লোগো। আরবিতে লেখা الإسلام ببساطة, মানে “সহজ ইসলাম”। | The logo: Islam Simplified, in Arabic Al-Islam bi Basatah
 == p6 | pic | বইয়ের একটা স্লাইড: “আমরা এখন উদ্দেশ্যের যুগে আছি।” | We are in the era of Purpose.
-== p7 p29 | tree | “সহজ ইসলাম” এর তিনটা দিক | Islam Simplified has three perspectives. Islam: its goals. Al-Quran: its topics. The Prophet: his roles.
+== p7 p29 p146 | tree | “সহজ ইসলাম” এর তিনটা দিক | Islam Simplified has three perspectives. Islam: its goals. Al-Quran: its topics. The Prophet: his roles.
 > সহজ ইসলাম
 - ইসলাম | তার লক্ষ্যগুলো
 - কুরআন | তার বিষয়গুলো
@@ -16,7 +16,7 @@
 - কেন | Why
 - কীভাবে | How
 - কী | What
-== p10 p32 | frame | “সহজ ইসলাম” এর পুরো কাঠামো | The framework of Islam. Its end goal is Falah, salvation of the human soul in this life and the Hereafter. 1 Iman (Faith), principal goal Tauheed or Monotheism: knowledge of Allah, oneness of Allah, worship of Allah, closeness to Allah, comfort of the heart. 2 Akhlaq (Morals), principal goal the realization of mercy and justice: perfects morals based on the Fitrah, motivated for the pleasure of Allah, balance between human, society and creation, premise that everything belongs to Allah, social responsibility. 3 Shariah (Law), principal goal: rule is for Allah. Preserving the Essentials (religion, life, wealth, mind, progeny), meeting the Needs (facilitating the Essentials), Embellishments (make life and religion beautiful).
+== p10 p32 p157 | frame | “সহজ ইসলাম” এর পুরো কাঠামো | The framework of Islam. Its end goal is Falah, salvation of the human soul in this life and the Hereafter. 1 Iman (Faith), principal goal Tauheed or Monotheism: knowledge of Allah, oneness of Allah, worship of Allah, closeness to Allah, comfort of the heart. 2 Akhlaq (Morals), principal goal the realization of mercy and justice: perfects morals based on the Fitrah, motivated for the pleasure of Allah, balance between human, society and creation, premise that everything belongs to Allah, social responsibility. 3 Shariah (Law), principal goal: rule is for Allah. Preserving the Essentials (religion, life, wealth, mind, progeny), meeting the Needs (facilitating the Essentials), Embellishments (make life and religion beautiful).
 > ইসলামের শেষ লক্ষ্য ফালাহ (الفلاح): দুনিয়া আর আখিরাতে মানুষের আত্মার মুক্তি।
 - ঈমান | প্রধান লক্ষ্য তাওহিদ (التوحيد): আল্লাহ এক | الإيمان
 -- আল্লাহকে চেনা | معرفة الله
@@ -41,7 +41,7 @@
 --- অপরিহার্য বিষয়গুলোকে সহজ করা
 -- সৌন্দর্য এনে দেওয়া
 --- জীবন আর দ্বীনকে সুন্দর করা
-== p34 p135 | rings | কুরআনের সাতটা প্রধান বিষয়, কেন্দ্রে আল্লাহ | The 7 main topics of the Quran, from the centre outwards: Allah, World of Unseen and Seen, Prophets and Scriptures, The Prophet, Laws and Morals, The End, Types of People
+== p34 p135 p159 | rings | কুরআনের সাতটা প্রধান বিষয়, কেন্দ্রে আল্লাহ | The 7 main topics of the Quran, from the centre outwards: Allah, World of Unseen and Seen, Prophets and Scriptures, The Prophet, Laws and Morals, The End, Types of People
 - আল্লাহ
 - গায়েব আর দৃশ্যমান জগৎ
 - নবী-রাসূল আর আসমানি কিতাব
@@ -49,7 +49,7 @@
 - আইন আর আখলাক
 - শেষ পরিণতি
 - মানুষের নানা ধরন
-== p35 | table | নবীজি ﷺ এর কয়েকটা আলাদা ভূমিকা | Some unique roles of the Prophet (SAW): Prophethood (Prophet, Messenger), Human, Legislation, Issuing edicts, Adjudication, Political leadership of the state, Guidance, Conciliation, Advice to those seeking his opinion, Counselling
+== p35 p160 | table | নবীজি ﷺ এর কয়েকটা আলাদা ভূমিকা | Some unique roles of the Prophet (SAW): Prophethood (Prophet, Messenger), Human, Legislation, Issuing edicts, Adjudication, Political leadership of the state, Guidance, Conciliation, Advice to those seeking his opinion, Counselling
 - নবুয়ত: নবী আর রাসূল | | نُبُوَّة (نبي - رسول)
 - একজন মানুষ | | إنسان
 - শরিয়াহর বিধান দেওয়া | | تشريع
@@ -64,7 +64,7 @@
 - ঈমান | বিশ্বাস | الإيمان
 - আখলাক | চরিত্র | الأخلاق
 - শরিয়াহ | আইন | الشريعة
-== p41 | tree | শরিয়াহর তিনটা দিক | 3 aspects of Shariah (Law). Preserving the Essentials: religion, life, wealth, mind, progeny. Meeting the Needs: removing obstacles and facilitating the Essentials. Embellishments: beauty, make life and religion beautiful.
+== p41 p93 | tree | শরিয়াহর তিনটা দিক | 3 aspects of Shariah (Law). Preserving the Essentials: religion, life, wealth, mind, progeny. Meeting the Needs: removing obstacles and facilitating the Essentials. Embellishments: beauty, make life and religion beautiful.
 > শরিয়াহ (الشريعة)
 - অপরিহার্য বিষয়গুলো রক্ষা করা | | حفظ الضروريات
 -- দ্বীন | الدين
@@ -151,3 +151,14 @@
 - মনের প্রশান্তি | | اطمئنان القلب
 == p13 | pic | বইয়ের লেখক ড. তারেক আল-সুওয়াইদান | The author, Dr. Tareq AlSuwaidan
 == p15 | pic | বইয়ের সম্পাদক ড. আজমান হুসিন | The editor, Dr. Azman Hussin
+== p148 p153 | tree | ইসলামের তিনটা বড় অংশ আর তাদের লক্ষ্য | 3 main components of Islam and the goals. The end goal of Islam is Falah, salvation of the human soul in this life and the Hereafter. Iman (Faith): its principal goal is Tauheed or Monotheism, oneness of Allah (SWT). Akhlaq (Morals): its principal goal is the realization of mercy and justice. Shariah (Law): its principal goal is that rule is for Allah.
+> ইসলাম (الإسلام)। শেষ লক্ষ্য ফালাহ (الفلاح): দুনিয়া আর আখিরাতে মানুষের আত্মার মুক্তি।
+- ঈমান | বিশ্বাস | الإيمان
+-- প্রধান লক্ষ্য তাওহিদ: আল্লাহ এক | التوحيد
+- আখলাক | চরিত্র | الأخلاق
+-- প্রধান লক্ষ্য রহমত, মানে দয়া | الرحمة
+-- আর ইনসাফ, মানে ন্যায়বিচার | العدل
+- শরিয়াহ | আইন | الشريعة
+-- প্রধান লক্ষ্য: হুকুম শুধু আল্লাহর | الحكم لله
+== p162 | pic | LeadUS এর আরেকটা বই: “নবী মুহাম্মদ ﷺ: নেতৃত্বের আদর্শ” | Prophet Muhammad: the hallmark of leadership
+== p163 | pic | LeadUS এর আরেকটা বই: “মানবতার বড় উদ্দেশ্য” | The Higher Objectives of Humanity, by Dr. Azman Hussin

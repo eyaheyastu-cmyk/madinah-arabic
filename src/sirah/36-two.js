@@ -43,15 +43,17 @@ const DRAW = {
     }).join('')}</svg>${few ? '' : `<ol>${rows.map((x, i) => `<li><button data-ring="${i}"><i>${bd(i + 1)}</i><span>${asIs(x[0])}</span></button></li>`).join('')}</ol>`}</div>`;
   },
 };
+/* what a picture is, in English; for a diagram only its name, not all it says */
+const nameEn = (kind, en) => esc(kind == 'pic' ? en : en.split(/[.:]/)[0]);
 /* a picture of the book: drawn in Bangla with the picture one tap away, or, in the English text, the picture itself */
 const figure2 = ([, file, w, h, kind, t, en, top, rows], i, l) => {
   const own = kind == 'pic' || l == 'en';
-  return `<figure class="sr-fg ${own ? 'photo' : kind}${own && h > w * 0.9 ? ' tall' : ''}" id="f${i}" data-b2="${i}">${own ? `<button data-srpic="${file}" aria-label="ছবিটা বড় করে দেখুন"><img src="${src(file)}" alt="${attr(en)}" width="${w}" height="${h}" loading="lazy" decoding="async"></button>` : `<div class="sf">${DRAW[kind](rows, top, t)}</div>`}<figcaption><span>${l == 'en' ? `<span lang="en">${esc(en.split(/[.:]/)[0])}</span>` : T(t)}</span>${own ? '' : `<button data-srpic="${file}">${icon(I.pic)}বইয়ের ছবিটা</button>`}</figcaption></figure>`;
+  return `<figure class="sr-fg ${own ? 'photo' : kind}${own && h > w * 0.9 ? ' tall' : ''}" id="f${i}" data-b2="${i}"${own ? ` style="--w:${w}px"` : ''}>${own ? `<button data-srpic="${file}" aria-label="ছবিটা বড় করে দেখুন"><img src="${src(file)}" alt="${attr(en)}" width="${w}" height="${h}" loading="lazy" decoding="async"></button>` : `<div class="sf">${DRAW[kind](rows, top, t)}</div>`}<figcaption><span>${l == 'en' ? `<span lang="en">${nameEn(kind, en)}</span>` : T(t)}</span>${own ? '' : `<button data-srpic="${file}">${icon(I.pic)}বইয়ের ছবিটা</button>`}</figcaption></figure>`;
 };
 function picSheet(file) {
   const u = U[$('#srt')?.dataset.u], x = u && blocksOf(u)?.find(b => b[0] == 'f' && b[1] == file), d = $('#sheet');
   if (!x) return;
-  d.innerHTML = `<div class="dl sr-pv sr-bp"><div class="sh"><h2>${T(x[5])}</h2>${closeBtn()}</div><div class="sr-pi"><img src="${src(file)}" alt="${attr(x[6])}" width="${x[2]}" height="${x[3]}"></div><div class="sr-px"><p lang="en">${esc(x[6].split(/[.:]/)[0])}</p><p class="src">“<span lang="en">${BOOKS[u.b].of}</span>” বইয়ের নিজের ছবি।</p></div></div>`;
+  d.innerHTML = `<div class="dl sr-pv sr-bp"><div class="sh"><h2>${T(x[5])}</h2>${closeBtn()}</div><div class="sr-pi"><img src="${src(file)}" alt="${attr(x[6])}" width="${x[2]}" height="${x[3]}"></div><div class="sr-px"><p lang="en">${nameEn(x[4], x[6])}</p><p class="src">“<span lang="en">${BOOKS[u.b].of}</span>” বইয়ের নিজের ছবি।</p></div></div>`;
   openSheet('ছবি');
 }
 
