@@ -1,5 +1,5 @@
 /* ---------- which page, and what it needs ---------- */
-const ONLY = { tareq, people, time: timeline, map: mapPage, photos, words, verses: verseIndex, games, saved: savedPage, search, about };
+const ONLY = { tareq, munajjid, people, time: timeline, map: mapPage, photos, words, verses: verseIndex, games, saved: savedPage, search, about };
 const parse = s => {
   const [a, b, c, ...d] = s.split('.');
   if (!BOOKS[a]) return { a, b };
@@ -67,7 +67,7 @@ return {
     if (p.ch) return bare(p.ch.t);
     if (BOOKS[p.a]) return BOOKS[p.a].n;
     if (p.a == 'p') return S.who[p.b] ? bare(S.who[p.b][0]) : 'মানুষ';
-    return (PLACES.find(x => x[0] == p.a) || ['', { g: 'খেলা', search: 'খুঁজুন', about: 'সূত্র', tareq: 'তারেক আল-সুওয়াইদান সংগ্রহ' }[p.a] || 'সীরাহ ও সাহাবা'])[1];
+    return (PLACES.find(x => x[0] == p.a) || ['', { g: 'খেলা', search: 'খুঁজুন', about: 'সূত্র', tareq: 'তারেক আল-সুওয়াইদান সংগ্রহ', munajjid: 'সালেহ আল-মুনাজ্জিদ সংগ্রহ' }[p.a] || 'সীরাহ ও সাহাবা'])[1];
   },
   /* the reader's progress was loaded or deleted elsewhere */
   again() { read = store.get('srd', {}); saved = store.get('srs', []); marks = store.get('srm', {}); DOC.style.setProperty('--srz', size()); },

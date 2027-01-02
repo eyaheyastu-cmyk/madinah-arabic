@@ -1,4 +1,4 @@
-/* ---------- the first page: the cloth of the Kaaba, three arches, three books, and Dr. Tareq Al-Suwaidan's collection (37-tareq.js) ---------- */
+/* ---------- the first page: the cloth of the Kaaba, three arches, three books, Dr. Tareq Al-Suwaidan's collection (37-tareq.js) and Shaykh Salih Al-Munajjid's (38-munajjid.js) ---------- */
 const ARCHES = [['raheeq', 32], ['life', 61], ['sahaba', 57]];
 const belt = () => `<div class="sr-belt">${S.belt.map(([r, t, m]) => `<button data-cite="${r}"><span class="ar qr" lang="ar" dir="rtl">${t}</span><small>${m} <i>(${QN[r.split(':')[0] - 1][0]} ${bd(r)})</i></small></button>`).join(`<i class="sr-md" aria-hidden="true">${rosette(8)}</i>`)}</div>`;
 
@@ -77,6 +77,7 @@ function home() {
   })}${places('')}
 ${block(heading('তিনটা বই', 'যেকোনোটা দিয়ে শুরু করা যায়। একই ঘটনা অন্য বইয়ে থাকলে পড়ার সময়ই বলে দেওয়া হবে।') + `<div class="sr-bks">${SEERAH.map(bookCard).join('')}</div>`)}
 ${block(heading('ড. তারেক আল-সুওয়াইদান সংগ্রহ', 'তাঁর বক্তৃতা আর বই, সহজ বাংলায়: আগামী দিনের ইসলামী সভ্যতা থেকে ইসলামের মূল লক্ষ্য পর্যন্ত।', more('sirah/tareq', 'পুরো সংগ্রহ')) + collection(), 'und')}
+${block(heading('শায়খ সালেহ আল-মুনাজ্জিদ সংগ্রহ', 'নবীজি ﷺ পরিবার, প্রতিবেশী আর সমাজের মানুষের সাথে কেমন আচরণ করতেন: খুলুকুন আজিম, পুরো বই বাংলায়।', more('sirah/munajjid', 'পুরো সংগ্রহ')) + khqCard(), 'und')}
 ${block(heading('তাঁর জীবন, বছর ধরে ধরে', 'নিচের দাগ টেনে দেখুন, কোন বয়সে কী ঘটেছিল।', more('sirah/time', 'পুরো সময়রেখা')) + ages(), 'alt')}
 <section class="sr-mapb"><div class="wrap"><div><h2>ঘটনাগুলো কোথায় ঘটেছিল?</h2><p>হিজরতের পথ, বদর, খন্দক, তাবুক। আসল মানচিত্রে পথটা ধাপে ধাপে দেখুন।</p><div class="row"><a class="btn g" href="${to('sirah/map')}">${icon(I.map)}মানচিত্র খুলুন</a>${['hijrah', 'badr', 'tabuk'].map(k => `<a class="btn gl" href="${to('sirah/map.' + k)}">${S.way.find(w => w[0] == k)[1]}</a>`).join('')}</div></div></div></section>
 ${block(heading('যাঁরা পাশে ছিলেন', `${bd(kin)} জনের পরিচয়, আর কোন বইয়ের কোথায় কার কথা আছে।`, more('sirah/people', 'সবাইকে দেখুন')) + `<div class="sr-ppl">${FAMOUS.map(k => personCard(k)).join('')}</div>`)}

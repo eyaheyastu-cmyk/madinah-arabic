@@ -103,7 +103,7 @@ const inside = go => {
     row('quran/dua', `কুরআনের ${bd(DU.length)}টা দোয়া`, `${DU.length} prayers from the Qur’an`, 'কোনটা কখন পড়বেন, সেটাসহ', 'And when to say each of them'),
     mode == 'en' ? row('abc', '', 'The alphabet', '', `${AL.length} letters and the vowel signs, from zero`) : row('tafheem', 'তাফহীমুল কুরআন', 'Tafheemul Quran', 'আয়াতের ব্যাখ্যা, অ্যাপের ভেতরেই', 'The commentary, inside the app'),
     row('review', `${bd(games)} রকমের খেলা`, `${games} kinds of games`, 'খেলতে খেলতে শব্দ মনে থাকে', 'Play, and the words stay with you'),
-    ...(mode == 'en' ? [] : [row('sirah', 'সীরাহ ও সাহাবা', '', 'নবীজির জীবন আর সাহাবিদের কথা, তিনটা বই আর মানচিত্রে', ''), row('sirah/tareq', 'ড. তারেক আল-সুওয়াইদান সংগ্রহ', '', 'আগামী দিনের ইসলামী সভ্যতা আর সহজ ইসলাম, সহজ বাংলায়', '')]),
+    ...(mode == 'en' ? [] : [row('sirah', 'সীরাহ ও সাহাবা', '', 'নবীজির জীবন আর সাহাবিদের কথা, তিনটা বই আর মানচিত্রে', ''), row('sirah/tareq', 'ড. তারেক আল-সুওয়াইদান সংগ্রহ', '', 'আগামী দিনের ইসলামী সভ্যতা আর সহজ ইসলাম, সহজ বাংলায়', ''), row('sirah/munajjid', 'খুলুকুন আজিম', '', 'কেমন ছিলেন নবীজি ﷺ, শায়খ সালেহ আল মুনাজ্জিদের বই বাংলায়', '')]),
     row('me', 'নিজের অগ্রগতি', 'Your own progress', 'কতদূর এগোলেন, কোন শব্দ আবার দেখবেন', 'How far you have come, and which words to see again'),
   ].join('')}</ul></div>
 <div class="inse"><p>${solo('একদম নতুন হলেও চলবে, শুরু অক্ষর থেকেই। টাকা, ডাউনলোড বা অ্যাকাউন্ট কিছুই লাগে না, বিজ্ঞাপনও নেই।', 'New to Arabic? You begin with the letters. It is free, with nothing to download, no account and no ads.')}</p>${go}</div></div>`, 'alt');

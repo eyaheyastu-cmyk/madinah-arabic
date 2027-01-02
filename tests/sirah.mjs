@@ -630,6 +630,30 @@ jobs.push(async () => {                                                         
     await end(p, at);
   }
 });
+jobs.push(async () => {                                                            // Shaykh Salih Al-Munajjid's collection, and Khuluqun Azim, a page of its own
+  for (const width of [1280, 390]) {
+    const p = await page('saleh-al-munajjid/', { width }), at = `Khuluqun Azim (${width})`;
+    const o = await p.evaluate(() => ({ works: document.querySelectorAll('.sr-b2').length, toc: document.querySelectorAll('.sr-toc li a').length, book: [...document.querySelectorAll('a')].filter(a => a.getAttribute('href')?.includes('books/khuluqun-azim.html')).length, h1: document.querySelector('h1')?.textContent }));
+    o.cover = await p.$eval('.sr-kq img', x => x.decode().then(() => x.naturalWidth)).catch(e => e.message);
+    check(`${at} the book, its cover and its contents`, o.works == 1 && o.toc == 19 && o.book > 20 && o.cover > 400 && /মুনাজ্জিদ/.test(o.h1), o);
+    await click(p, '.sr-b2[data-sb="khq"] .btn.g');
+    await p.waitForURL(/books\/khuluqun-azim\.html#c1$/);
+    await p.waitForLoadState('load');
+    await p.waitForTimeout(300);
+    const r = await p.evaluate(() => ({ title: document.title, home: document.querySelector('#home')?.href, parts: document.querySelectorAll('section.part').length, notes: document.querySelectorAll('aside.notes li').length, y: document.querySelector('#c1').getBoundingClientRect().top, wide: document.documentElement.scrollWidth - innerWidth }));
+    check(`${at} the book opens at its first chapter, with the way back`, /খুলুকুন আজিম/.test(r.title) && r.home?.endsWith('/bn/sirah/saleh-al-munajjid/') && r.parts >= 20 && r.notes == 1132 && r.y >= 0 && r.y < 300 && r.wide <= 1, r);
+    await p.click('a.fn[data-n="1"]');
+    const n = await p.evaluate(() => ({ open: !document.querySelector('#note').hidden, text: document.querySelector('#notebody').textContent.length, y: scrollY }));
+    await p.keyboard.press('Escape');
+    check(`${at} a footnote opens in its panel and closes`, n.open && n.text > 10 && await p.evaluate(() => document.querySelector('#note').hidden), n);
+    await p.fill('#pageno', '৩০০');
+    await p.press('#pageno', 'Enter');
+    await p.waitForTimeout(400);
+    const g = await p.evaluate(() => ({ hash: location.hash, y: document.querySelector('#pg300')?.getBoundingClientRect().top }));
+    check(`${at} a printed page can be opened by its number`, g.hash == '#pg300' && g.y > 0 && g.y < innerHeight, g);
+    await end(p, at);
+  }
+});
 await many(jobs, +process.env.WIDE || 4, () => job => job().catch(e => check('sirah a check stopped', false, e.stack.split('\n').slice(0, 3).join(' '))));
 await b.close();
 finish('sirah');

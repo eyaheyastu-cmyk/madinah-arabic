@@ -3,6 +3,9 @@
 [data-theme="dark"] :is(.sr[data-sb="simple"], .sr [data-sb="simple"]) { --a: #eeb58d; --as: #3d251a; }
 .sr[data-sb="civ"], .sr [data-sb="civ"] { --a: #0b6b4a; --as: #e0f1e8; --b1: #137054; --b2: #06291f; }
 [data-theme="dark"] :is(.sr[data-sb="civ"], .sr [data-sb="civ"]) { --a: #74d3a4; --as: #16382a; }
+.sr[data-sb="khq"], .sr [data-sb="khq"] { --a: #8a3327; --as: #f6e6df; --b1: #7a2f25; --b2: #2a0e0b; }
+[data-theme="dark"] :is(.sr[data-sb="khq"], .sr [data-sb="khq"]) { --a: #f0a795; --as: #3a1a15; }
+.sr-rc.sr-kq { aspect-ratio: 519 / 832; }
 
 /* each paragraph is a row: its Arabic over the whole width, under it one language or both */
 .sr-rw { margin-top: 1em; > * { margin-top: 0 !important; } > * + * { margin-top: .6em !important; } .ar.txt { text-align: center; text-wrap: balance; color: var(--a); font-size: calc(1.36em * var(--arz)); line-height: 1.9; } }

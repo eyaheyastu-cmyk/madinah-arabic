@@ -77,6 +77,7 @@ html:not(.sug) #bar { display: none; }
 [data-k="sirah-sahaba"] { --ak: #1a3757; }
 [data-k="sirah-simple"] { --ak: #4a221f; }
 [data-k="sirah-tareq"] { --ak: #0b4634; }
+[data-k="sirah-munajjid"] { --ak: #5a231c; }
 .top[data-bk] { --a: var(--c0); --as: var(--c0s); }
 
 .sec { padding-block: clamp(52px, 7.4vw, 96px); }

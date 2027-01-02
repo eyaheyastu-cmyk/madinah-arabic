@@ -98,6 +98,8 @@ A fourth book, *Islam Simplified*, stands there in two languages: each paragraph
 
 The same author's lecture series *The Islamic Civilization of Tomorrow*, told in Bangla with an editor's studies and sources, is a page of its own: `static/books/islamic-civilization.html`, with its fonts and code inside, served as `books/islamic-civilization.html`. Its page in the section, `sirah/tareq-al-suwaidan/` (`src/sirah/37-tareq.js`), is the *Dr. Tareq Al-Suwaidan collection* with both works; the first page of the section and the home page lead there.
 
+Shaykh Muhammad Salih Al-Munajjid's book *Khuluqun Azim* (*How He Treated Them?*), volume 1, in its Bangla translation, is a page of its own in the same way: `static/books/khuluqun-azim.html`, with its cover `khuluqun-azim-cover.webp`, the whole text typed from the printed book with its 1132 footnotes and the printed page numbers. Its page in the section is `sirah/saleh-al-munajjid/` (`src/sirah/38-munajjid.js`).
+
 `content/sirah/index.txt` (page numbers, length, who is named where, which verses are quoted) and `content/sirah/map.json` (coasts, rivers, heights) are made by `build/books.py` and `build/map.py`. The normal build only reads them.
 
 ## Sources and thanks
@@ -112,6 +114,7 @@ This is an independent project. It is not affiliated with the authors and publis
 - **Tafheem pages:** shown live from [amartafheem.com](https://www.amartafheem.com), with permission.
 - **Sirah section:** the complete text, with permission, of *Ar-Raheeq Al-Makhtum* by Safiur Rahman Mubarakpuri (Bangla translation by Khadija Akhter Rezayee), *The Noble Life of the Prophet* by Dr. Ali Muhammad As-Sallabi (English translation by Faisal Shafeeq) and *Hayatus Sahabah* by Muhammad Yusuf Kandhlawi (Bangla translation by Hafez Maulana Muhammad Zubair).
 - ***Islam Simplified***, in the same section: by Dr. Tareq AlSuwaidan, edited by Dr. Azman Hussin, LeadUS, Malaysia, July 2020; a free e-book whose foreword asks to “share and help us spread this humble work”. The Bangla translation and the redrawn diagrams are ours.
+- ***Khuluqun Azim***, in the same section: by Shaykh Muhammad Salih Al-Munajjid, Bangla translation by Shaykh Abu Saeed Muhammad Numan, edited by Mufti Muhammad Amimul Ihsan, Darut Tazkiyah, Dhaka, September 2020 (ISBN 978-984-8001-61-5); all rights reserved by the publisher, here with their permission.
 - **Photographs of the Sirah section:** Wikimedia Commons, made smaller or cropped; author, licence and source of each are in [content/sirah/photos.txt](content/sirah/photos.txt) and beside each photograph.
 - **Map:** coasts and rivers from [Natural Earth](https://www.naturalearthdata.com), heights from [Terrain Tiles](https://registry.opendata.aws/terrain-tiles/) (SRTM and GMTED2010: NASA and USGS; ETOPO1: NOAA).
 - **Fonts:** Amiri, Scheherazade New, Alegreya, Commissioner, Noto Sans Bengali, Noto Serif Bengali (SIL Open Font License 1.1).
