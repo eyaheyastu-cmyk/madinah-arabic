@@ -181,7 +181,7 @@ job('inside', async () => {
     check(say('and so is the number of verses'), o.said % 100 == 0 && o.said <= o.verses && o.said > o.verses - 100, [o.said, o.verses]);
     check(say('names the book it follows'), /মদিনা অ্যারাবিক রিডার|Madinah Arabic Reader/.test(o.text));
     check(say('the button goes where this reader begins'), o.go.startsWith(BASE + start), [o.go, start]);
-    check(say('fits the screen'), !(await wide(p)) && (screen == PHONE ? o.lines == lines && !o.beside : o.lines == lines / 2 && o.beside), [await wide(p), o.lines, o.beside]);
+    check(say('fits the screen'), !(await wide(p)) && (screen == PHONE ? o.lines == lines && !o.beside : o.lines == Math.ceil(lines / 2) && o.beside), [await wide(p), o.lines, o.beside]);
     const tall = [];
     for (const [i, root, ref] of [[1, 'بيت', '106:3'], [2, 'شمس', '91:1'], [3, 'قمر', '55:5'], [0, 'قلم', '96:4']]) {
       const w = p.locator('.insw button').nth(i);

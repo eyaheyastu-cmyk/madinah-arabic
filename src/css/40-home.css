@@ -108,6 +108,7 @@
   small { display: block; margin-top: 1px; font-size: 15.5px; line-height: 1.42; color: var(--mut); text-wrap: balance; }
   a > .i { width: 20px; height: 20px; color: var(--mut); }
 }
+.insl > li:last-child:nth-child(odd) { grid-column: 1 / -1; }                 /* an odd line at the end takes the whole row */
 
 /* one lesson, five steps */
 .how { display: grid; grid-template-columns: minmax(280px, 5fr) 7fr; gap: 26px; align-items: start; }

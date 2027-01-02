@@ -649,8 +649,8 @@ jobs.push(async () => {                                                         
     await p.fill('#pageno', '৩০০');
     await p.press('#pageno', 'Enter');
     await p.waitForTimeout(400);
-    const g = await p.evaluate(() => ({ hash: location.hash, y: document.querySelector('#pg300')?.getBoundingClientRect().top }));
-    check(`${at} a printed page can be opened by its number`, g.hash == '#pg300' && g.y > 0 && g.y < innerHeight, g);
+    const g = await p.evaluate(() => ({ hash: location.hash, y: document.querySelector('#pg300')?.getBoundingClientRect().top, h: innerHeight }));
+    check(`${at} a printed page can be opened by its number`, g.hash == '#pg300' && g.y > 0 && g.y < g.h, g);
     await end(p, at);
   }
 });
